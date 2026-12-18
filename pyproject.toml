@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openinspect-aoi"
+version = "0.1.0"
+description = "Choose, validate and export CPU inspection recipes"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5"]
+
+[project.scripts]
+openinspect = "openinspect.__main__:main"
+
+[tool.setuptools]
+packages = ["openinspect"]
+
+[tool.setuptools.package-data]
+openinspect = ["*.html"]

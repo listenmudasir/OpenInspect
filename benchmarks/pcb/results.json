@@ -1,0 +1,142 @@
+{
+  "method": "tolerance",
+  "threshold": 108.4800033569336,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    320,
+    320
+  ],
+  "paired": true,
+  "grouped": true,
+  "roi": [
+    0,
+    0,
+    320,
+    320
+  ],
+  "status": "QUALIFIED",
+  "trials": [
+    {
+      "method": "tolerance",
+      "name": "Edge tolerance",
+      "threshold": 108.4800033569336,
+      "validation": {
+        "tp": 397,
+        "fp": 4,
+        "tn": 137,
+        "fn": 23,
+        "recall": 0.9452380952380952,
+        "false_call": 0.028368794326241134,
+        "p95_ms": 0.874744
+      },
+      "failed": []
+    },
+    {
+      "method": "blur",
+      "name": "Smoothed difference",
+      "threshold": 219.09878540039062,
+      "validation": {
+        "tp": 338,
+        "fp": 6,
+        "tn": 135,
+        "fn": 82,
+        "recall": 0.8047619047619048,
+        "false_call": 0.0425531914893617,
+        "p95_ms": 0.65462
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "binary",
+      "name": "Binary core",
+      "threshold": 3.0,
+      "validation": {
+        "tp": 325,
+        "fp": 4,
+        "tn": 137,
+        "fn": 95,
+        "recall": 0.7738095238095238,
+        "false_call": 0.028368794326241134,
+        "p95_ms": 0.592453
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "adaptive",
+      "name": "Variation map",
+      "threshold": 36.846923828125,
+      "validation": {
+        "tp": 228,
+        "fp": 7,
+        "tn": 134,
+        "fn": 192,
+        "recall": 0.5428571428571428,
+        "false_call": 0.04964539007092199,
+        "p95_ms": 0.898911
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "memory",
+      "name": "Patch memory",
+      "threshold": 6.2810845375061035,
+      "validation": {
+        "tp": 18,
+        "fp": 5,
+        "tn": 136,
+        "fn": 402,
+        "recall": 0.04285714285714286,
+        "false_call": 0.03546099290780142,
+        "p95_ms": 8.34324
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "spot",
+      "name": "Dark spot",
+      "threshold": 252.26815795898438,
+      "validation": {
+        "tp": 12,
+        "fp": 5,
+        "tn": 136,
+        "fn": 408,
+        "recall": 0.02857142857142857,
+        "false_call": 0.03546099290780142,
+        "p95_ms": 9.253755
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  ],
+  "test": {
+    "tp": 283,
+    "fp": 2,
+    "tn": 86,
+    "fn": 16,
+    "recall": 0.9464882943143813,
+    "false_call": 0.022727272727272728,
+    "p95_ms": 0.8872325
+  },
+  "failed_test": [],
+  "sizes": {
+    "fit": 65,
+    "validation": 561,
+    "test": 387
+  },
+  "dataset": "deeppcb",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6"
+}

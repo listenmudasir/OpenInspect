@@ -1,0 +1,134 @@
+{
+  "method": "blur",
+  "threshold": 95.74810028076172,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    308,
+    512
+  ],
+  "paired": false,
+  "grouped": true,
+  "roi": [
+    0,
+    0,
+    512,
+    308
+  ],
+  "status": "QUALIFIED",
+  "trials": [
+    {
+      "method": "blur",
+      "name": "Smoothed difference",
+      "threshold": 95.74810028076172,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 0.8115101000000002
+      },
+      "failed": []
+    },
+    {
+      "method": "tolerance",
+      "name": "Edge tolerance",
+      "threshold": 21.0,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 1.0107131000000005
+      },
+      "failed": []
+    },
+    {
+      "method": "adaptive",
+      "name": "Variation map",
+      "threshold": 3.641244649887085,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 1.2605940500000001
+      },
+      "failed": []
+    },
+    {
+      "method": "memory",
+      "name": "Patch memory",
+      "threshold": 1.9262534379959106,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 8.234819000000002
+      },
+      "failed": []
+    },
+    {
+      "method": "binary",
+      "name": "Binary core",
+      "threshold": 4.0,
+      "validation": {
+        "tp": 33,
+        "fp": 0,
+        "tn": 36,
+        "fn": 3,
+        "recall": 0.9166666666666666,
+        "false_call": 0.0,
+        "p95_ms": 0.7207598500000001
+      },
+      "failed": []
+    },
+    {
+      "method": "spot",
+      "name": "Dark spot",
+      "threshold": 79.51908874511719,
+      "validation": {
+        "tp": 12,
+        "fp": 0,
+        "tn": 36,
+        "fn": 24,
+        "recall": 0.3333333333333333,
+        "false_call": 0.0,
+        "p95_ms": 13.037176
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  ],
+  "test": {
+    "tp": 48,
+    "fp": 1,
+    "tn": 47,
+    "fn": 0,
+    "recall": 1.0,
+    "false_call": 0.020833333333333332,
+    "p95_ms": 0.9675245
+  },
+  "failed_test": [],
+  "sizes": {
+    "fit": 24,
+    "validation": 72,
+    "test": 96
+  },
+  "dataset": "connectors",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6"
+}

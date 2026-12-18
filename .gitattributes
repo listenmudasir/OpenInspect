@@ -1,0 +1,5 @@
+*.png binary
+*.webp binary
+*.zip binary
+*.html -diff
+openinspect/*.html diff

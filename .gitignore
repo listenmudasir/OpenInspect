@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+runs/
+data/
+*.npz
+*.zip
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+!docs/runner.zip

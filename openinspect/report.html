@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenInspect · Recipe evaluation</title>
+<style>
+:root{--ink:#122235;--muted:#536278;--blue:#134fc8;--line:#dce3ed;--good:#00684f;--hold:#a62e19}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f2f5f9;font:15px/1.5 system-ui,sans-serif}
+header{background:#101f34;color:white}a{color:var(--blue);text-decoration:none}button,a{cursor:pointer}
+a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit}
+button{border:0;background:transparent;padding:0}button:hover{color:var(--blue)}
+:focus-visible{outline:3px solid #5197ff;outline-offset:3px}
+.wrap{width:min(92%,1300px);margin:auto}
+.row,.bar,nav,.logo,.badge,.btn,.switch,#rail{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{justify-content:space-between}
+header .wrap{min-height:68px;padding:12px 0}
+.logo{font-size:23px;letter-spacing:-1px;font-weight:720;gap:10px}
+.logo svg{width:32px}header a{color:#e7f0ff;font-size:14px}.btn{border-radius:7px;padding:10px 16px;background:#1958d5;color:#fff;font-weight:600;font-size:14px;justify-content:center}
+.btn:hover{text-decoration:none;background:#1047b0;color:white}
+main{padding:28px 0}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1.1px;line-height:1.3}h2{font-size:19px;letter-spacing:-.55px}
+p,.muted,small{color:var(--muted)}small,.sub{font-size:13px}.mono{font:13px/1.45 ui-monospace,monospace;overflow-wrap:anywhere}
+.label{letter-spacing:1.2px;text-transform:uppercase;font-size:11px;font-weight:750;color:var(--muted)}
+.badge{font-size:13px;font-weight:650;gap:7px;border-radius:5px;background:#dbf3eb;color:var(--good);padding:5px 10px}
+.badge:before{content:"";border-radius:50%;width:7px;height:7px;background:currentColor}
+.bad{color:var(--hold);background:#fce7e2}.tag{font-size:12px;color:#345378;background:#dfeaf8;padding:4px 8px;border-radius:4px;font-weight:650}
+nav{gap:30px;margin:16px 0 22px;border-bottom:1px solid #cbd6e3}
+nav button{color:var(--muted);font-weight:600;padding:12px 0;border-bottom:3px solid transparent}
+nav button[aria-selected=true]{border-color:var(--blue);color:var(--blue)}
+.card,.metrics{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0 0}
+.metric{padding:17px 22px;border-left:1px solid var(--line)}.metric:first-child{border:0}
+.metric strong{display:block;font-size:28px;font-weight:660;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.metric strong.bad{background:white}
+#stage{display:grid;grid-template-columns:1.67fr 1fr;gap:20px;align-items:start}
+.panel{padding:21px}.toolbar{padding:14px 18px;min-height:65px}
+.switch{gap:3px;background:#ecf1f6;border-radius:7px;padding:3px}
+.switch button{font-size:13px;font-weight:600;padding:6px 11px;border-radius:5px}
+.switch button[aria-pressed=true]{color:var(--blue);background:white;box-shadow:0 1px 3px #061b3626}
+.viewport{background-color:#0e1926;background-image:radial-gradient(#354154 .65px,transparent .8px);background-size:14px 14px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;min-height:280px}
+#frame{position:relative;max-width:100%;overflow:hidden}
+#frame img{display:block;width:100%;height:auto}
+#mark{position:absolute;translate:-50% -50%;width:44px;height:44px;border:2px solid #ffc445;box-shadow:0 0 0 1px #221b12, inset 0 0 0 1px #221b12;border-radius:3px}
+#mark:after{content:"";position:absolute;background:#fff;border:2px solid #952610;border-radius:50%;left:50%;top:50%;translate:-50% -50%;width:5px;height:5px}
+#rail{padding:10px 16px;gap:8px;overflow:auto;flex-wrap:nowrap}
+#rail button{border:2px solid transparent;border-radius:6px;flex:0 0 68px;padding:2px}
+#rail img{width:100%;height:42px;object-fit:cover;display:block;border-radius:3px}
+#rail button[aria-pressed=true]{border-color:var(--blue)}
+.caption{padding:9px 16px;background:#18293c;color:#d4e0ef;font-size:12px}
+#decision{font-size:18px;font-weight:700}.review{color:#a64609}
+dl{margin:16px 0;display:grid;grid-template-columns:1fr auto;gap:7px;line-height:1.65;font-variant-numeric:tabular-nums}
+dd{margin:0;text-align:right;font-weight:600}dt{color:var(--muted)}
+.rule{border-top:1px solid var(--line);margin:18px 0}
+.track{height:10px;position:relative;background:#e1e7ef;border-radius:8px;margin:14px 0 9px}
+#fill{height:100%;background:#2262cf;border-radius:8px}
+#cut{position:absolute;top:-5px;width:3px;background:var(--ink);height:20px}
+.tip{background:#eff5fc;color:#294c76;font-size:13px;border-radius:7px;padding:12px;margin-top:16px}
+.sub{margin:7px 0 15px}
+.table{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:13px 15px;border-bottom:1px solid var(--line)}th{font-weight:650;color:var(--muted);background:#f4f7fb}
+tr.selected{background:#ebf3ff}
+input,select{background:white;border:1px solid #b9c8d9;border-radius:6px;padding:7px 9px;max-width:100%}
+footer{padding:22px 0;font-size:13px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:900px){#stage{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.metric{border-bottom:1px solid var(--line)}}
+@media(max-width:600px){h1{font-size:24px}.metric{padding:12px}.metric strong{font-size:23px}.label{font-size:10px}nav{gap:15px;font-size:14px}.viewport{padding:9px;min-height:200px}.logo{font-size:20px}header .btn{padding:8px 10px}.panel{padding:15px}.toolbar{padding:12px}.switch button{padding:6px 9px}.row{gap:8px}.wrap{width:94%}.caption{font-size:11px}}
+</style>
+<header><div class="wrap bar"><div class="logo"><svg viewBox="0 0 32 32" fill="none" stroke="#72acff" stroke-width="3"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><circle cx="16" cy="16" r="6" stroke="white"/></svg>OpenInspect</div>
+<div class="row"><a href="https://github.com/listenmudasir/OpenInspect#quick-start">Run on your images</a><a class="btn" href="runner.zip" id="download" download>↓ Export runner</a></div></div></header>
+<main class="wrap">
+<div class="bar"><div><div class="row"><h1 id="name"></h1><span class="tag" id="type"></span></div><p id="desc"></p></div><div class="badge" id="badge"></div></div>
+<div id="metrics" class="metrics"></div>
+<nav><button aria-selected="true" data-page="inspect">Inspection</button><button data-page="compare">Recipes</button><button data-page="results">Test results</button></nav>
+<div id="inspect">
+<div id="stage">
+<section class="card">
+<div class="bar toolbar"><h2>Evidence viewer</h2>
+<div class="switch"><button data-mode="capture">Capture</button><button data-mode="reference">Reference</button><button data-mode="heat">Response</button></div></div>
+<div class="viewport"><div id="frame"><img id="picture" alt="Selected inspection region"><div id="mark"></div></div></div>
+<div class="bar caption"><span class="mono" id="file"></span><span id="frameNo"></span></div>
+<div id="rail" aria-label="Selected test examples"></div></section>
+<section class="card panel">
+<div class="bar"><span class="label">Inspection decision</span><span id="decision"></span></div>
+<div class="track"><div id="fill"></div><div id="cut"></div></div>
+<div class="bar"><small id="score"></small><small id="threshold"></small></div>
+<dl id="details"></dl>
+<div class="rule"></div>
+<h2 id="recipe"></h2><p id="method" class="sub"></p>
+<div class="bar"><b>Test outcomes</b><a href="test.csv" download>↓ CSV</a></div>
+<dl id="counts"></dl>
+<div class="tip" id="warning"></div>
+</section>
+</div>
+</div>
+<section class="card panel" id="compare" hidden>
+<div class="bar"><h2>Validation leaderboard</h2><a href="validation.csv" download>↓ Validation scores</a></div>
+<p class="sub" id="limits"></p>
+<div class="table"><table><thead><tr><th>Candidate</th><th>Threshold</th><th>Recall</th><th>False calls</th><th>p95</th><th>Validation</th></tr></thead><tbody id="trials"></tbody></table></div>
+<p class="tip">Each method gets its own threshold from labeled validation images. Only the locked selection is evaluated on test. If all candidates miss the limits, one is shown for diagnosis and export stays disabled.</p>
+</section>
+<section class="card panel" id="results" hidden>
+<div class="bar"><h2 id="num"></h2><div class="row"><input id="find" aria-label="Find image" placeholder="Filter by filename"><select id="filter" aria-label="Filter by outcome"><option>All results</option><option>Missed defect</option><option>False call</option><option>Flagged defect</option><option>Good clear</option></select></div></div>
+<p class="sub">Rows with a viewer link have embedded previews. All coordinates refer to the original image.</p>
+<div class="table"><table><thead><tr><th>Capture</th><th>Outcome</th><th>Score</th><th>Peak (x, y)</th><th>Time</th></tr></thead><tbody id="test"></tbody></table></div>
+</section>
+<footer class="bar"><span>Image-level evaluation · Advisory decisions only · Latency excludes file I/O</span><a href="results.json" download>Run metadata ↓</a></footer></main>
+<script>
+const {summary:s,rows,samples}=/*PAYLOAD*/;
+const $=id=>document.getElementById(id);
+const set=(id,text)=>$(id).textContent=text;
+const make=(tag,text)=>{const node=document.createElement(tag);node.textContent=text;return node};
+const pct=n=>(n*100).toFixed(1)+'%';
+const ms=n=>n.toFixed(2)+' ms';
+const outcome=r=>r.truth==='good'?(r.decision==='CLEAR'?'Good clear':'False call'):(r.decision==='CLEAR'?'Missed defect':'Flagged defect');
+const winner=s.trials[0], m=s.test,L=s.limits,ok=s.status==='QUALIFIED';
+const synth=s.dataset==='connectors';
+set('name',synth?'J8 connector study':s.dataset);
+set('type',synth?'Synthetic fixture':s.paired?'Paired templates':'Fixed view');
+set('desc',s.sizes.fit+' fit · '+s.sizes.validation+' validation · '+s.sizes.test+' test images · '+s.shape[1]+' × '+s.shape[0]+' px');
+set('badge',ok?'Test limits met':'Hold · export blocked');
+$('badge').classList.toggle('bad',!ok);$('download').hidden=!ok;
+for(const [label,v,hint,failed] of [['Defect recall',pct(m.recall),'Minimum '+pct(L.min_recall),m.recall<L.min_recall],['False calls',pct(m.false_call),'Maximum '+pct(L.max_false),m.false_call>L.max_false],['p95 processing',ms(m.p95_ms),'Maximum '+L.max_ms+' ms',m.p95_ms>L.max_ms],['Missed defects',m.fn,'Of '+(m.tp+m.fn)+' defective images',m.fn>0]]){
+ const col=make('div','');col.className='metric';const top=make('div',label);top.className='label';const val=make('strong',v);if(failed)val.className='bad';col.append(top,val,make('small',hint));$('metrics').append(col)
+}
+const notes={blur:'Smooth the absolute difference to suppress isolated pixel noise.',binary:'Measure the thickness of connected disagreement after binarization.',tolerance:'Compare each pixel against its reference neighborhood with three pixels of edge tolerance.',adaptive:'Compare the residual against the variation learned at each location.',memory:'Score each patch by its distance to the nearest good examples.',spot:'Look for a darker center surrounded by brighter material in eight directions.'};
+set('recipe',winner.name);set('method',notes[s.method]);
+set('warning',ok?(synth?'Synthetic benchmark. Try the runner on the example captures. Refit with your own part before any trial.':'Limits met on this test set only. Confirm performance on independent production lots.'):'No export. Check the validation ranking and inspect the missed cases. Keep a fresh test set for any revised recipe.');
+function pairs(id,items){$(id).replaceChildren();for(const [a,b] of items)$(id).append(make('dt',a),make('dd',b))}
+pairs('counts',[['Flagged defects',m.tp],['Missed defects',m.fn],['Correctly cleared',m.tn],['False calls',m.fp]]);
+let active=0,mode='capture';
+function show(){
+ const sample=samples[active],r=rows[sample.index], [x,y,w,h]=s.roi,scale=Math.max(r.score,s.threshold,.0001)*1.18;
+ $('picture').src=sample[mode];$('frame').style.width=Math.min(690,370*w/h)+'px';
+ $('mark').hidden=mode==='reference';$('mark').style.left=(r.peak_xy[0]-x+.5)/w*100+'%';$('mark').style.top=(r.peak_xy[1]-y+.5)/h*100+'%';
+ set('file',r.image.split('/').pop());set('frameNo',(active+1)+' / '+samples.length+' examples');
+ set('decision',r.decision);$('decision').className=r.decision==='REVIEW'?'review':'';
+ $('fill').style.width=r.score/scale*100+'%';$('cut').style.left=s.threshold/scale*100+'%';
+ set('score','Score '+r.score.toFixed(2));set('threshold','Limit '+s.threshold.toFixed(2));
+ pairs('details',[['Known label',r.truth],['Outcome',outcome(r)],['Peak (x, y)',r.peak_xy.join(', ')],['Processing',ms(r.ms)]]);
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+ Array.from($('rail').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===active));
+}
+samples.forEach((sample,i)=>{const b=make('button',''),im=new Image();im.alt=rows[sample.index].image;im.src=sample.capture;b.append(im);b.onclick=()=>{active=i;show()};$('rail').append(b)});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;show()});
+function tab(page){document.querySelectorAll('[data-page]').forEach(b=>{const on=b.dataset.page===page;$(b.dataset.page).hidden=!on;b.setAttribute('aria-selected',on)})}
+document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>tab(b.dataset.page));
+set('limits','Recall ≥ '+pct(L.min_recall)+' · False calls ≤ '+pct(L.max_false)+' · p95 ≤ '+L.max_ms+' ms');
+for(const t of s.trials){
+ const tr=make('tr','');if(t===winner)tr.className='selected';
+ for(const v of [t.name+(t===winner?' · locked':''),t.threshold.toFixed(2),pct(t.validation.recall),pct(t.validation.false_call),ms(t.validation.p95_ms),t.failed.length?'Failed '+t.failed.join(', '):'Met'])tr.append(make('td',v));
+ $('trials').append(tr)
+}
+function results(){
+ $('test').replaceChildren();let count=0;
+ rows.forEach((r,i)=>{
+  if(!r.image.toLowerCase().includes($('find').value.toLowerCase())||($('filter').selectedIndex&&outcome(r)!==$('filter').value))return;
+  const tr=make('tr',''),cell=make('td',r.image),preview=samples.findIndex(o=>o.index===i);
+  if(preview>=0){const b=make('button',r.image+' ↗');b.style.color='#134fc8';b.onclick=()=>{active=preview;show();tab('inspect')};cell.replaceChildren(b)}
+  tr.append(cell);for(const v of [outcome(r),r.score.toFixed(3),r.peak_xy.join(', '),ms(r.ms)])tr.append(make('td',v));
+  $('test').append(tr);count++;
+ });
+ set('num',count+' test images');
+}
+$('find').oninput=results;$('filter').onchange=results;
+results();show();
+</script></html>

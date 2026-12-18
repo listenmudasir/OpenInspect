@@ -1,0 +1,21 @@
+{
+  "method": "binary",
+  "threshold": 34.95659255981445,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    240,
+    320
+  ],
+  "paired": false,
+  "grouped": true,
+  "roi": [
+    0,
+    0,
+    320,
+    240
+  ]
+}

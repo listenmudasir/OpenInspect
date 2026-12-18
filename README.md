@@ -1,0 +1,75 @@
+# OpenInspect
+
+**Find an optical inspection recipe that meets your recall, false-call and latency limits.** Compare six CPU methods on the same labeled images, investigate mistakes, and export the selected method as an independent Python program.
+
+[Interactive demo](https://listenmudasir.github.io/OpenInspect/) · [Use your own images](docs/data.md) · [Benchmark protocols](docs/benchmarks.md) · [Run an exported recipe](docs/deployment.md)
+
+[![OpenInspect identifies a missing contact in a synthetic connector, marks the strongest response and shows the measured test outcomes.](docs/assets/report.webp)](https://listenmudasir.github.io/OpenInspect/)
+
+The demo is a recorded run on generated connector images. **Inspection** shows the capture, reference and response map. **Recipes** compares candidates on the validation set. **Test results** lets you filter the locked recipe's decisions by outcome.
+
+## Quick start
+
+Python 3.10+ · CPU · NumPy and OpenCV · No cloud account required
+
+```sh
+git clone https://github.com/listenmudasir/OpenInspect.git
+cd OpenInspect
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python tools/connectors.py data/connectors
+python -m openinspect.studio data/connectors --out runs/first
+```
+
+On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell. Studio opens on localhost. Draw the inspection region or keep the full image, set the operating limits and select **Run comparison**. Reports remain available in the output directory after the server stops.
+
+![Local Studio displaying a good reference capture with a selectable inspection region and editable operating limits.](docs/assets/studio.webp)
+
+### Try the exported program
+
+The repository includes a [starter runner](docs/runner.zip) and five [sample captures](examples/images). The command below extracts it into a temporary directory and checks all five predictions in a separate Python process.
+
+```sh
+python tools/check_demo.py
+```
+
+For your own study, use the same workflow from the command line.
+
+```sh
+python -m openinspect data/connectors --out runs/batch --min-recall 0.90 --max-false 0.05 --max-ms 25
+python runs/batch/runner/inspect_image.py examples/images --overlays runs/evidence
+```
+
+A runner that finds images for review returns exit code 2. If the study itself returns 2, open `runs/batch/index.html` to investigate the hold. No runner is exported for that study.
+
+## What worked and what failed
+
+The same limits were used in the three recorded studies below. Each result counts **images or crops**, not individual defects or entire manufactured parts.
+
+| Study | Selected method | Defect recall | Good images flagged | p95 scoring | Export |
+| --- | --- | ---: | ---: | ---: | --- |
+| [DeepPCB · reserved group](benchmarks/pcb/results.json) | Edge tolerance | 283/299 · 94.6% | 2/88 · 2.3% | 0.89 ms | Yes |
+| [Magnetic tiles · exp3](benchmarks/tiles/results.json) | Binary core | 3/34 · 8.8% | 3/47 · 6.4% | 0.59 ms | **Hold** |
+| [Generated connectors](docs/results.json) | Smoothed difference | 48/48 | 1/48 · 2.1% | 0.97 ms | Yes |
+
+The PCB experiment uses aligned, binarized images with some artificial defects. An earlier PCB study failed the false-call limit. The revised method was evaluated on a separate group. The tile result shows the limits of these approaches on variable surfaces. [See the splits, original results, limitations and reproduction commands](docs/benchmarks.md).
+
+## How selection works
+
+1. **Fit.** Learn a reference, variation statistics and patch features from known-good captures. Supply paired templates when the expected pattern changes per image.
+2. **Validate.** Compare edge tolerance, smoothed difference, binary core, variation maps, patch memory and dark-spot detection. Tune one threshold per method. Lock the selection before test scoring.
+3. **Test.** Evaluate the locked recipe on a separate set. A failure at either stage blocks export. A hold still includes the evidence and individual scores.
+4. **Export.** The runner contains the method, model parameters, inspection region and threshold. Input images stay local. Review reports and model files can contain sensitive visual information.
+
+Read the [method notes](docs/methods.md) for details. A passing study is evidence for its test set only. Keep the existing quality process in control during trials.
+
+## Development
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+[Contributing](CONTRIBUTING.md) · [Data sources and credits](NOTICE.md) · [Report a problem](https://github.com/listenmudasir/OpenInspect/issues)
+
+Created by [Mudasir Hussain Bhat](https://github.com/listenmudasir).

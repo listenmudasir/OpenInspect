@@ -1,0 +1,57 @@
+import argparse
+from pathlib import Path
+import sys
+
+import cv2
+
+from .search import run
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Compare six inspection recipes and export a qualified CPU runner"
+    )
+    parser.add_argument(
+        "dataset", type=Path, help="Folder containing fit, validation and test"
+    )
+    parser.add_argument(
+        "--out", required=True, type=Path, help="Fresh directory for evidence"
+    )
+    parser.add_argument("--min-recall", default=0.90, type=float)
+    parser.add_argument("--max-false", default=0.05, type=float)
+    parser.add_argument("--max-ms", default=25, type=float)
+    parser.add_argument(
+        "--roi", nargs=4, type=int, metavar=("X", "Y", "WIDTH", "HEIGHT")
+    )
+    args = parser.parse_args()
+    limits = {key: getattr(args, key) for key in ("min_recall", "max_false", "max_ms")}
+    try:
+        report = run(args.dataset, args.out, limits, args.roi)
+    except (OSError, ValueError, KeyError, cv2.error) as error:
+        parser.exit(1, f"Cannot complete evaluation: {error}\n")
+    print("Validation             Recall  False calls   p95 ms")
+    for row in report["trials"]:
+        v = row["validation"]
+        print(
+            f"{row['name']:<22} {v['recall']:6.1%}  {v['false_call']:10.1%}  {v['p95_ms']:7.2f}"
+        )
+    m = report["test"]
+    print(
+        f"{report['status']} · {report['method']} · test recall {m['recall']:.1%} · "
+        f"false calls {m['false_call']:.1%} · p95 {m['p95_ms']:.2f} ms"
+    )
+    print(args.out / "index.html")
+    if report["status"] != "QUALIFIED":
+        print(
+            "No export. Failed validation:",
+            report["trials"][0]["failed"],
+            "Failed test:",
+            report["failed_test"],
+        )
+        return 2
+    print(args.out / "runner.zip")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
