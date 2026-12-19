@@ -1,6 +1,6 @@
 # Reproduce the inspection studies
 
-All three studies used a minimum recall of 90%, a maximum false-call rate of 5% and a p95 read, decode and score limit of 25 ms. The settings demonstrate the software. Actual production limits must come from the target use case.
+The recorded studies used a minimum recall of 90%, a maximum false-call rate of 5% and a p95 read, decode and score limit of 25 ms. The settings demonstrate the software. Actual production limits must come from the target use case.
 
 **Recorded environment** · Linux x86-64, Intel Core i9-10900E, Python 3.10, NumPy 2.2.6, OpenCV headless 4.12.0.88, one OpenCV thread. Scores may vary with numerical libraries. Latency varies with hardware and file caching. A fixed method order resolves ties within each eligibility class.
 
@@ -15,8 +15,21 @@ git clone https://github.com/tangsanli5201/DeepPCB.git ../DeepPCB
 git -C ../DeepPCB checkout 08e98c4db5922613fb97176eb3d6497d48260cb1
 python tools/prepare.py pcb ../DeepPCB/PCBData data/deeppcb
 python -m openinspect data/deeppcb --out runs/board
-python tools/replay.py data/deeppcb runs/board
-python tools/peak_check.py ../DeepPCB/PCBData runs/board
+```
+
+**Current outcome — input error, exit 1.** The exposure guard stops the study at `fit/good/77000005_0_0.png`. Only 94 of its 102,400 pixels fall below intensity 247. The corresponding template and the template for `00041043_0_0.png` also fail the guard. Sparse binary patterns can resemble saturation. No current runner is exported. Do not remove failed inputs to recover a passing score.
+
+The results linked above predate this guard. To reproduce the historical evaluation in a separate checkout after preparing the dataset, run the following from the repository root.
+
+```sh
+study="$PWD/data/deeppcb"
+git worktree add --detach ../openinspect-historical 7bbe60b
+(
+  cd ../openinspect-historical
+  python -m openinspect "$study" --out runs/board
+  python tools/replay.py "$study" runs/board
+  python tools/peak_check.py ../DeepPCB/PCBData runs/board
+)
 ```
 
 Each 640 × 640 pair yields four non-overlapping 320 × 320 quadrants. Exclude quadrants that clip any annotation. A crop with one or more complete boxes counts as defective. A crop without an intersecting annotation counts as good. Unannotated defects remain possible. Skip flat inputs and repeated grayscale captures. The split is deterministic from the upstream text files and SHA-256 sorting.
@@ -31,7 +44,7 @@ The script takes up to 48 parent pairs per development group. Groups 12100, 1230
 
 **Development history.** The [first study](../benchmarks/first/pcb.json) flagged 251 of 269 annotated crops and 7 of 77 unmarked crops. It failed the false-call requirement. We inspected errors around crop edges and compared neighborhood settings on those development groups. The revised edge method uses three pixels of tolerance and a 5 × 5 average with zero padding. We added the previous evaluation groups to validation, then evaluated the revised approach on reserved group 00041. The studies use different test sets, so their difference does not isolate the effect of that change.
 
-**Reserved evaluation.** The fixed edge threshold was 108.96 after midpoint calibration (previously 108.48). This rerun uses the same reserved crops as the original report. The method flagged 283 of 299 annotated crops, missed 16 and flagged 2 of 88 unmarked crops. In all 283 correctly flagged crops, the strongest response was inside at least one labeled box using inclusive coordinates. This checks one point per image. It does not establish box-level recall, mask accuracy or performance across independent factories. The exported runner reproduced all 387 peak locations and decisions.
+**Historical reserved evaluation.** The fixed edge threshold was 108.96 after midpoint calibration (previously 108.48). This rerun uses the same reserved crops as the original report. The method flagged 283 of 299 annotated crops, missed 16 and flagged 2 of 88 unmarked crops. In all 283 correctly flagged crops, the strongest response was inside at least one labeled box using inclusive coordinates. This checks one point per image. It does not establish box-level recall, mask accuracy or performance across independent factories. The exported runner reproduced all 387 peak locations and decisions.
 
 ## Magnetic tiles · a held export
 

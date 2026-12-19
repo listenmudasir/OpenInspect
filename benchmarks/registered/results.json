@@ -1,0 +1,160 @@
+{
+  "method": "tolerance",
+  "threshold": 82.5,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    308,
+    512
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "registration": {
+    "marks": [
+      [
+        23,
+        30,
+        40,
+        40
+      ],
+      [
+        449,
+        238,
+        40,
+        40
+      ]
+    ],
+    "max_shift": 8,
+    "min_quality": 0.85
+  },
+  "roi": [
+    70,
+    75,
+    370,
+    160
+  ],
+  "status": "QUALIFIED",
+  "trials": [
+    {
+      "method": "tolerance",
+      "name": "Edge tolerance",
+      "threshold": 82.5,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 1.78297375,
+        "read_and_score_p95_ms": 3.6630488500000005
+      },
+      "failed": []
+    },
+    {
+      "method": "binary",
+      "name": "Binary core",
+      "threshold": 2.798449993133545,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 1.5920815,
+        "read_and_score_p95_ms": 3.6907126999999997
+      },
+      "failed": []
+    },
+    {
+      "method": "blur",
+      "name": "Smoothed difference",
+      "threshold": 106.14538955688477,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 1.600505,
+        "read_and_score_p95_ms": 3.4267108
+      },
+      "failed": []
+    },
+    {
+      "method": "adaptive",
+      "name": "Variation map",
+      "threshold": 8.13347613811493,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 2.112967150000001,
+        "read_and_score_p95_ms": 4.132564050000002
+      },
+      "failed": []
+    },
+    {
+      "method": "memory",
+      "name": "Patch memory",
+      "threshold": 2.5736312866210938,
+      "validation": {
+        "tp": 36,
+        "fp": 0,
+        "tn": 36,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "p95_ms": 8.51556325,
+        "read_and_score_p95_ms": 10.6531586
+      },
+      "failed": []
+    },
+    {
+      "method": "spot",
+      "name": "Dark spot",
+      "threshold": 6.372616767883301,
+      "validation": {
+        "tp": 19,
+        "fp": 0,
+        "tn": 36,
+        "fn": 17,
+        "recall": 0.5277777777777778,
+        "false_call": 0.0,
+        "p95_ms": 6.333542200000001,
+        "read_and_score_p95_ms": 8.18181835
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  ],
+  "test": {
+    "tp": 48,
+    "fp": 0,
+    "tn": 48,
+    "fn": 0,
+    "recall": 1.0,
+    "false_call": 0.0,
+    "p95_ms": 2.367356,
+    "read_and_score_p95_ms": 4.4315085
+  },
+  "failed_test": [],
+  "sizes": {
+    "fit": 24,
+    "validation": 72,
+    "test": 96
+  },
+  "dataset": "connectors",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6"
+}

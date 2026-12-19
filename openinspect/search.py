@@ -1,5 +1,6 @@
 """Fit on good images, rank on validation, and audit one locked recipe on test."""
 
+from contextlib import contextmanager
 import csv
 from io import BytesIO
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
@@ -13,29 +14,43 @@ import cv2
 import numpy as np
 
 from .data import dataset
-from .runtime import NAMES, crop, grid, evaluate, decide
+from .runtime import NAMES, crop, grid, evaluate, decide, register, check_exposure
+
+
+@contextmanager
+def capture_context(item):
+    try:
+        yield
+    except (ValueError, OSError, cv2.error) as exc:
+        raise ValueError(f"{item.key}: {exc}") from exc
 
 
 def fit(items, config):
     rng = np.random.default_rng(512)
     # Bound the template stack; all fit images still contribute to the residuals.
     sample = rng.choice(len(items), min(64, len(items)), replace=False)
-    ref = np.median([crop(items[i].load()[0], config) for i in sample], axis=0).astype(
-        np.uint8
-    )
+    marks = {}
+    if "registration" in config:
+        anchor = items[0].load()[0]
+        for i, (x, y, w, h) in enumerate(config["registration"]["marks"]):
+            marks[f"mark_{i}"] = anchor[y : y + h, x : x + w].copy()
+    stack = []
+    for i in sample:
+        with capture_context(items[i]):
+            stack.append(register(items[i].load()[0], config, marks)[0])
+    ref = np.median(stack, axis=0).astype(np.uint8)
+    del stack
     bias, squares = (
         np.zeros_like(ref, dtype=np.float64),
         np.zeros_like(ref, dtype=np.float64),
     )
     patches = []
     for item in items:
-        raw, paired = item.load()
-        image = crop(raw, config)
-        if np.ptp(image) < 3:
-            raise ValueError(f"Flat fit image: {item.key}")
-        template = crop(paired, config) if config["paired"] else ref
-        if np.ptp(template) < 3:
-            raise ValueError("Flat reference. Check alignment or use a different ROI.")
+        with capture_context(item):
+            raw, paired = item.load()
+            image, _ = register(raw, config, marks)
+            template = crop(paired, config) if config["paired"] else ref
+            check_exposure(template)
         residual = image.astype(float) - template
         bias += residual
         squares += residual**2
@@ -47,6 +62,7 @@ def fit(items, config):
     center, scale = table.mean(0), np.maximum(table.std(0), 1)
     bank = table[rng.choice(len(table), min(1024, len(table)), replace=False)]
     return dict(
+        **marks,
         reference=ref,
         bias=bias.astype(np.float32),
         spread=spread.astype(np.float32),
@@ -62,6 +78,7 @@ def subset(method, model, paired):
     )
     if not paired:
         keys = [*keys, "reference"]
+    keys.extend(k for k in model if k.startswith("mark_"))
     return {name: model[name] for name in keys}
 
 
@@ -130,25 +147,28 @@ def rank(item):
 def measure(items, methods, config, model):
     result = {k: [] for k in methods}
     for i, item in enumerate(items):
-        for method in methods:
-            if i == 0:
-                evaluate(method, *item.load(), config, model)
-            before_read = perf_counter_ns()
-            im, ref = item.load()
-            start = perf_counter_ns()
-            score, peak, _ = evaluate(method, im, ref, config, model)
-            end = perf_counter_ns()
-            result[method].append(
-                dict(
-                    image=item.key,
-                    group=item.group,
-                    truth=item.label,
-                    score=score,
-                    peak_xy=peak,
-                    ms=(end - start) / 1e6,
-                    read_and_score_ms=(end - before_read) / 1e6,
+        with capture_context(item):
+            for method in methods:
+                if i == 0:
+                    evaluate(method, *item.load(), config, model)
+                before_read = perf_counter_ns()
+                im, ref = item.load()
+                start = perf_counter_ns()
+                details = {}
+                score, peak, _ = evaluate(method, im, ref, config, model, details)
+                end = perf_counter_ns()
+                result[method].append(
+                    dict(
+                        **details,
+                        image=item.key,
+                        group=item.group,
+                        truth=item.label,
+                        score=score,
+                        peak_xy=peak,
+                        ms=(end - start) / 1e6,
+                        read_and_score_ms=(end - before_read) / 1e6,
+                    )
                 )
-            )
     return result
 
 
@@ -182,16 +202,26 @@ def export_runner(folder, recipe, params):
     (folder / "README.txt").write_text(
         "OpenInspect | CPU inspection runner\n\npython -m pip install -r requirements.txt\n"
         "python inspect_image.py /path/to/images" + ref + " --overlays review\n\n"
-        "Use registered 8-bit images matching recipe.json. A REVIEW requires human inspection. "
-        "CLEAR only means the score did not exceed the threshold. ERROR must stop downstream use. "
-        "Test-set qualification is not production certification.\n"
+        "Use 8-bit captures matching recipe.json. Without registration settings, supply aligned images. A REVIEW requires human inspection. "
+        "CLEAR only means the score did not exceed the threshold. On ERROR, missing results or timeout, reject the part or stop the line. Use an independent watchdog. "
+        "Test-set qualification is not production certification. See inspect_image.py for the MIT license.\n"
     )
     with ZipFile(folder.with_suffix(".zip"), "w") as archive:
         for path in sorted(folder.iterdir()):
             archive.writestr(archive_entry(path.name), path.read_bytes(), ZIP_DEFLATED)
 
 
-def run(root, out, limits, roi=None, binary_cutoff=127):
+def run(
+    root,
+    out,
+    limits,
+    roi=None,
+    binary_cutoff=127,
+    *,
+    fiducials=None,
+    max_shift=8,
+    min_quality=0.85,
+):
     from .report import report
 
     if out.exists():
@@ -207,11 +237,30 @@ def run(root, out, limits, roi=None, binary_cutoff=127):
             "Invalid limits. Use fractions for recall and false calls, milliseconds for latency."
         )
     cv2.setNumThreads(1)
-    splits, config, manifest = dataset(root)
+    splits, config, manifest = dataset(root, allow_shift=bool(fiducials))
     if type(binary_cutoff) is not int or not 0 <= binary_cutoff <= 254:
         raise ValueError("Binary cutoff must be an integer from 0 to 254")
     config["binary_cutoff"] = binary_cutoff
     h, w = config["shape"]
+    if fiducials:
+        if (
+            len(fiducials) < 2
+            or type(max_shift) is not int
+            or not 1 <= max_shift <= 128
+            or not 0 < min_quality <= 1
+        ):
+            raise ValueError(
+                "Use at least two marks, max shift 1–128 and correlation in (0,1]"
+            )
+        for i, (x, y, mw, mh) in enumerate(fiducials):
+            if min(x, y) < 0 or min(mw, mh) < 8 or x + mw > w or y + mh > h:
+                raise ValueError("Fiducials must fit the anchor and be at least 8 × 8")
+            for a, b, c, d in fiducials[:i]:
+                if x < a + c and a < x + mw and y < b + d and b < y + mh:
+                    raise ValueError("Fiducials must not overlap")
+        config["registration"] = dict(
+            marks=fiducials, max_shift=max_shift, min_quality=min_quality
+        )
     x, y, rw, rh = roi or (0, 0, w, h)
     if min(rw, rh) < 32 or min(x, y) < 0 or x + rw > w or y + rh > h:
         raise ValueError("ROI must fit the frame and cover at least 32 by 32 pixels.")
@@ -280,6 +329,11 @@ def run(root, out, limits, roi=None, binary_cutoff=127):
                     "y",
                     "ms",
                     "read_and_score_ms",
+                    *(
+                        ["alignment_quality", "dx", "dy", "rotation_deg", "residual_px"]
+                        if fiducials
+                        else []
+                    ),
                 ]
             )
             for method, rows in data.items():
@@ -297,6 +351,16 @@ def run(root, out, limits, roi=None, binary_cutoff=127):
                             *r["peak_xy"],
                             r["ms"],
                             r["read_and_score_ms"],
+                            *(
+                                [
+                                    r["alignment_quality"],
+                                    *r["shift_xy"],
+                                    r["rotation_deg"],
+                                    r["residual_px"],
+                                ]
+                                if fiducials
+                                else []
+                            ),
                         ]
                     )
     report(out, summary, test, splits["test"], config, selected)

@@ -23,6 +23,27 @@ The program checks the model checksum and expected geometry. It processes suppor
 
 Valid JSON records contain the image filename, recipe ID, score, threshold, peak coordinates, decision and read-plus-score time. A failing image produces an ERROR record with the cause when possible. The overlay folder receives markers for REVIEW cases. Preserve original images to investigate missed defects.
 
+## Failure handling
+
+**An ERROR, timeout or missing result must cause rejection of the affected part or a line stop.** Never reuse an earlier CLEAR. If part identity is uncertain, stop and reconcile the affected sequence. A REVIEW requires disposition by an authorized reviewer. In shadow mode, log the proposed disposition while the existing process retains control.
+
+| Condition | Expected behavior |
+| --- | --- |
+| Missing explicit filename, corrupt input, invalid geometry or failed registration | ERROR record and exit 1 |
+| Empty directory, invalid recipe or startup failure | No valid part result. Treat as failure even without a JSON record. |
+| Flat or severely underexposed or overexposed image | ERROR. Check optics, exposure and lighting. |
+| Late result, crashed runner, missing trigger or unmatched part ID | Discard any late decision. Reject or stop through the independent controller. |
+
+The exposure guard rejects an intensity range below 3, at least 99.9% of pixels at or below 8, or at least 99.9% at or above 247. It checks the inspection region and, for registered captures, also the source frame. These are gross-failure checks. They cannot verify correct lighting or detect every obstructed view.
+
+```sh
+python inspect_image.py /path/to/one.png --timeout-ms 100
+```
+
+The optional per-image deadline starts before file reading and is checked after processing, including optional overlay writing. It suppresses late verdicts when control returns. It cannot interrupt a hung call. The 100 ms value illustrates usage. The study's p95 limit is a separate statistical check.
+
+The offline runner cannot detect an omitted file during directory enumeration. A line integration must independently track every expected part, enforce a trigger-to-result watchdog and reject duplicate, late or absent responses. OpenInspect has no actuator interface or certified safety function. See the [runtime acceptance tests](roadmap.md#4-line-runtime).
+
 ## Reproduce the export
 
 ```sh
@@ -39,7 +60,7 @@ The script unpacks the trusted runner into a temporary directory, runs it as an 
 
 ## Before a plant trial
 
-1. Confirm identical camera geometry, exposure, lighting, image bit depth and reference mapping. A flat-frame rejection is only a basic guard.
+1. Confirm identical camera geometry, exposure, lighting, image bit depth and reference mapping. Verify rejection of missing, shifted and invalid frames.
 2. Run alongside the current quality process. Keep the existing operator or controller responsible for disposition. Verify known defects and acceptable samples at the start of each shift.
 3. Measure acquisition, trigger loss, transfer, scoring, communication and actuation time on target hardware. Size queues separately.
 4. Recheck every important defect family by lot. Investigate false calls and escapes with independent labels. Freeze the model and maintain rollback copies.

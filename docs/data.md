@@ -15,7 +15,7 @@ parts/
   references/             optional, paired templates only
 ```
 
-Each leaf folder contains image files directly. Formats include PNG, JPEG, BMP and TIFF. Supply 8-bit images at the same resolution. The engine converts color to grayscale. Use registered images. The program does not align moving parts or detect color-only defects.
+Each leaf folder contains image files directly. Formats include PNG, JPEG, BMP and TIFF. Supply 8-bit images. The default mode requires identical resolution. The engine converts color to grayscale. Supply prealigned captures or use the [fiducial registration CLI](registration.md) for small rigid motions. Color-only defects can disappear during conversion.
 
 - Use **fit** for good examples. A median image is meaningful only when the geometry is consistent.
 - Use **validation** to select the method and threshold. Cover every important defect family.

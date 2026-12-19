@@ -6,7 +6,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from .runtime import evaluate, crop
+from .runtime import evaluate, crop, register
 
 
 def jpeg(image):
@@ -46,7 +46,7 @@ def report(out, summary, rows, items, config, model):
         score, peak, heat = evaluate(summary["method"], image, ref, config, model)
         if score != rows[i]["score"] or peak != rows[i]["peak_xy"]:
             raise ValueError("Evidence differs from evaluation")
-        base = crop(image, config)
+        base, _ = register(image, config, model)
         reference = crop(ref, config) if ref is not None else model["reference"]
         normalized = (heat / max(score, 1e-6) * 255).clip(0, 255).astype(np.uint8)
         thermal = cv2.applyColorMap(normalized, cv2.COLORMAP_TURBO)

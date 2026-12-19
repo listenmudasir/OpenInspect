@@ -7,6 +7,7 @@ name = "openinspect-aoi"
 version = "0.1.0"
 description = "Choose, validate and export CPU inspection recipes"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5"]
 

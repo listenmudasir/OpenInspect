@@ -24,7 +24,7 @@ def fingerprint(image):
     return sha256(str(image.shape).encode() + image.tobytes()).hexdigest()
 
 
-def dataset(root):
+def dataset(root, allow_shift=False):
     paired = (root / "references").is_dir()
     groups = {}
     if (root / "groups.csv").is_file():
@@ -62,7 +62,9 @@ def dataset(root):
                 image, template = item.load()
                 if shape is None:
                     shape = image.shape
-                if image.shape != shape or (paired and template.shape != shape):
+                if (not allow_shift and image.shape != shape) or (
+                    paired and template.shape != shape
+                ):
                     raise ValueError(f"Inconsistent dimensions at {key}")
                 digest = fingerprint(image)
                 if digest in seen:

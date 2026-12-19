@@ -1,0 +1,40 @@
+{
+  "method": "tolerance",
+  "threshold": 82.5,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    308,
+    512
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "registration": {
+    "marks": [
+      [
+        23,
+        30,
+        40,
+        40
+      ],
+      [
+        449,
+        238,
+        40,
+        40
+      ]
+    ],
+    "max_shift": 8,
+    "min_quality": 0.85
+  },
+  "roi": [
+    70,
+    75,
+    370,
+    160
+  ]
+}

@@ -31,10 +31,38 @@ def main():
     parser.add_argument(
         "--roi", nargs=4, type=int, metavar=("X", "Y", "WIDTH", "HEIGHT")
     )
+    parser.add_argument(
+        "--fiducial",
+        action="append",
+        type=int,
+        nargs=4,
+        metavar=("X", "Y", "W", "H"),
+        help="Repeat for at least two fixed marks on the first good fit frame",
+    )
+    parser.add_argument(
+        "--max-shift",
+        type=int,
+        default=8,
+        help="Maximum translation in pixels per axis",
+    )
+    parser.add_argument(
+        "--min-quality", type=float, default=0.85, help="Minimum correlation per mark"
+    )
     args = parser.parse_args()
+    if args.fiducial is None and (args.max_shift != 8 or args.min_quality != 0.85):
+        parser.error("Registration settings require --fiducial")
     limits = {key: getattr(args, key) for key in ("min_recall", "max_false", "max_ms")}
     try:
-        report = run(args.dataset, args.out, limits, args.roi, args.binary_cutoff)
+        report = run(
+            args.dataset,
+            args.out,
+            limits,
+            args.roi,
+            args.binary_cutoff,
+            fiducials=args.fiducial,
+            max_shift=args.max_shift,
+            min_quality=args.min_quality,
+        )
     except (OSError, ValueError, KeyError, cv2.error) as error:
         parser.exit(1, f"Cannot complete evaluation: {error}\n")
     print(

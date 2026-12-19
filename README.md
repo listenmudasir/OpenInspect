@@ -8,6 +8,10 @@
 
 The demo is a recorded run on generated connector images. **Inspection** shows the capture, reference and response map. **Recipes** compares candidates on the validation set. **Test results** lets you filter the locked recipe's decisions by outcome.
 
+**Before a trial** · [Register moving parts](docs/registration.md) · [Handle errors and timeouts](docs/deployment.md#failure-handling) · [Production roadmap](docs/roadmap.md) · [MIT license](LICENSE)
+
+OpenInspect evaluates files offline. Studio and the starter runner assume aligned captures. The CLI can learn fixture marks and reject poor alignment. Keep the existing quality process in control during evaluation.
+
 ## Quick start
 
 Python 3.10+ · CPU · NumPy and OpenCV · No cloud account required
@@ -49,11 +53,13 @@ Each study required at least 90% recall, at most 5% false calls and a **25 ms p9
 
 | Study | Selected method | Defect recall | Good images flagged | Score p95 | Read + score p95 | Export |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| [DeepPCB · reserved group](benchmarks/pcb/results.json) | Edge tolerance | 283/299 · 94.6% | 2/88 · 2.3% | 0.54 ms | 2.09 ms | Yes |
+| [Connectors with registration](benchmarks/registered/results.json) | Edge tolerance | 48/48 | 0/48 | 2.37 ms | 4.43 ms | Yes |
+| DeepPCB · current exposure checks | Input rejected | — | — | — | — | **Blocked** |
+| [DeepPCB · historical run at 7bbe60b](benchmarks/pcb/results.json) | Edge tolerance | 283/299 · 94.6% | 2/88 · 2.3% | 0.54 ms | 2.09 ms | Yes |
 | [Magnetic tiles · exp3](benchmarks/tiles/results.json) | Binary core | 2/34 · 5.9% | 3/47 · 6.4% | 0.54 ms | 1.59 ms | **Hold** |
 | [Generated connectors](docs/results.json) | Edge tolerance | 48/48 | 0/48 | 1.18 ms | 3.31 ms | Yes |
 
-The PCB experiment uses aligned, binarized images with some artificial defects. An earlier PCB study failed the false-call limit. The revised method was evaluated on a separate group. The tile study stretches unregistered crops to a common size. Its median reference is unreliable, so the failure applies to that setup. [See the splits, original results, limitations and reproduction commands](docs/benchmarks.md).
+The current input guard rejects a nearly white PCB crop during fitting. The historical PCB experiment uses aligned, binarized images with some artificial defects. An earlier PCB study failed the false-call limit. The revised method was evaluated on a separate group. The tile study stretches unregistered crops to a common size. Its median reference is unreliable, so the failure applies to that setup. [See the splits, original results, limitations and reproduction commands](docs/benchmarks.md).
 
 ## How selection works
 
