@@ -1,6 +1,6 @@
 # OpenInspect
 
-**Find an optical inspection recipe that meets your recall, false-call and latency limits.** Compare six CPU methods on the same labeled images, investigate mistakes, and export the selected method as an independent Python program.
+**Find an optical inspection recipe that meets your recall, false-call and latency limits.** Compare six classical CPU methods and an optional learned patch detector on the same labeled images, investigate mistakes, and export the selected method as an independent Python program.
 
 [Interactive demo](https://listenmudasir.github.io/OpenInspect/) · [Use your own images](docs/data.md) · [Benchmark protocols](docs/benchmarks.md) · [Run an exported recipe](docs/deployment.md)
 
@@ -11,6 +11,12 @@ The demo is a recorded run on generated connector images. **Inspection** shows t
 **Before a trial** · [Register moving parts](docs/registration.md) · [Handle errors and timeouts](docs/deployment.md#failure-handling) · [Production roadmap](docs/roadmap.md) · [MIT license](LICENSE)
 
 OpenInspect evaluates files offline. Studio and the starter runner assume aligned captures. The CLI can learn fixture marks and reject poor alignment. Keep the existing quality process in control during evaluation.
+
+## Learned inspection on CPU
+
+[Run the ONNX workflow](docs/learned.md) · [Review all seven validation results](benchmarks/tiles-learned/results.json)
+
+A frozen ResNet-18 encoder builds a memory of known-good patches. On magnetic tiles, it flagged **17 of 34** defective images, compared with **2 of 34** for the earlier classical recipe. False calls rose from 3 to 6 of 47 good images. Only 3 of the 17 flagged defects had a peak inside the annotated mask. The [defect-family audit](docs/learned.md#where-did-the-detector-respond) explains why this run stayed on hold.
 
 ## Quick start
 
@@ -56,6 +62,7 @@ Each study required at least 90% recall, at most 5% false calls and a **25 ms p9
 | [Connectors with registration](benchmarks/registered/results.json) | Edge tolerance | 48/48 | 0/48 | 2.37 ms | 4.43 ms | Yes |
 | DeepPCB · current exposure checks | Input rejected | — | — | — | — | **Blocked** |
 | [DeepPCB · historical run at 7bbe60b](benchmarks/pcb/results.json) | Edge tolerance | 283/299 · 94.6% | 2/88 · 2.3% | 0.54 ms | 2.09 ms | Yes |
+| [Magnetic tiles · learned](benchmarks/tiles-learned/results.json) | Deep patch memory | 17/34 · 50.0% | 6/47 · 12.8% | 28.03 ms | 29.11 ms | **Hold** |
 | [Magnetic tiles · exp3](benchmarks/tiles/results.json) | Binary core | 2/34 · 5.9% | 3/47 · 6.4% | 0.54 ms | 1.59 ms | **Hold** |
 | [Generated connectors](docs/results.json) | Edge tolerance | 48/48 | 0/48 | 1.18 ms | 3.31 ms | Yes |
 

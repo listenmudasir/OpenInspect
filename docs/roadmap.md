@@ -1,12 +1,14 @@
 # From offline studies to a shadow pilot
 
-This is a development plan. Sections 2–6 describe future work. Each milestone has a test that must pass before anyone reports it as delivered. A qualified offline recipe alone gives no permission to actuate equipment.
+This is a development plan. Sections 2–6 track work toward a pilot. Each milestone has a test that must pass before anyone reports it as delivered. A qualified offline recipe alone gives no permission to actuate equipment.
 
 ## 1. Adoption prerequisites
 
 The original code has an [MIT license](../LICENSE). [Registration](registration.md) and [input failure handling](deployment.md#failure-handling) are available for offline evaluation. The [registration tests](../tests/test_registration.py) exercise the standalone runner. The synthetic results establish software behavior only. Validate the marks and exposure limits on the target optics before a pilot.
 
 ## 2. Detection and measurement
+
+The [ONNX patch memory baseline and tile audit](learned.md) are implemented. The learned run failed qualification. EfficientAD, broader family reporting and the remaining acceptance criteria are open.
 
 | Deliverable | Acceptance test |
 | --- | --- |

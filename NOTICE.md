@@ -9,3 +9,5 @@ OpenInspect was developed by Mudasir Hussain Bhat. The scoring methods and bench
 NumPy and OpenCV are installed separately and retain their own licenses. No institutional endorsement is implied.
 
 The [MIT license](LICENSE) covers the original OpenInspect software, including the exported Python runner. Third-party datasets, model weights and dependencies retain their own terms.
+
+The optional learned method adapts [PatchCore](https://arxiv.org/abs/2106.08265) by Roth et al. and uses [TorchVision ResNet-18](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html) ImageNet weights. The original authors and dataset providers retain their rights. The MIT license for this repository does not grant rights to third-party weights. Check the applicable terms before deployment or redistribution.

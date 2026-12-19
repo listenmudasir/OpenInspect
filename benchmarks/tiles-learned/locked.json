@@ -1,0 +1,27 @@
+{
+  "method": "patchcore",
+  "threshold": 0.8918376863002777,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    240,
+    320
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "roi": [
+    0,
+    0,
+    320,
+    240
+  ],
+  "learned": {
+    "encoder_sha256": "b1c408b1d8b754a6405cf3567dfcec2157a7c4b071db29bab5644f9830e0fa1d",
+    "onnxruntime": "1.23.2",
+    "bank_size": 512
+  }
+}

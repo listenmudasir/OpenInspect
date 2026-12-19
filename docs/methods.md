@@ -2,7 +2,7 @@
 
 [Search implementation](../openinspect/search.py) · [Scoring implementation](../openinspect/runtime.py)
 
-OpenInspect selects among six predefined scoring methods. Input intensity ranges from 0 to 255. Higher values of each score indicate a stronger anomaly. Scores are method-specific and are not defect probabilities.
+OpenInspect selects among six classical scoring methods. The [optional ONNX encoder](learned.md) adds deep patch memory as the seventh and last tie-break candidate. Input intensity ranges from 0 to 255. Higher values of each score indicate a stronger anomaly. Scores are method-specific and are not defect probabilities.
 
 ## Reference and scoring
 

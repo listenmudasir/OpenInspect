@@ -101,7 +101,62 @@ def spot_map(im):
     return response
 
 
+def load_encoder(model):
+    try:
+        import onnxruntime as ort
+    except ImportError as exc:
+        raise ValueError("Install onnxruntime to run the learned encoder") from exc
+    opts = ort.SessionOptions()
+    opts.intra_op_num_threads = 1
+    opts.inter_op_num_threads = 1
+    try:
+        session = ort.InferenceSession(
+            model["encoder"].tobytes(),
+            sess_options=opts,
+            providers=["CPUExecutionProvider"],
+        )
+    except Exception as exc:
+        raise ValueError(f"Cannot initialize ONNX encoder: {exc}") from exc
+    inputs, outputs = session.get_inputs(), session.get_outputs()
+    if (
+        len(inputs) != 1
+        or inputs[0].name != "gray"
+        or inputs[0].shape != [1, 1, 160, 160]
+        or len(outputs) != 1
+        or outputs[0].shape != [1, 384, 20, 20]
+    ):
+        raise ValueError("Expected the OpenInspect 160px patch encoder")
+    model["session"] = session
+    return ort.__version__
+
+
+def patch_features(im, model):
+    x = cv2.resize(im, (160, 160), interpolation=cv2.INTER_AREA).astype(np.float32)
+    try:
+        features = model["session"].run(None, {"gray": x[None, None]})[0]
+    except Exception as exc:
+        raise ValueError(f"Encoder inference failed: {exc}") from exc
+    if (
+        features.shape != (1, 384, 20, 20)
+        or features.dtype != np.float32
+        or not np.isfinite(features).all()
+    ):
+        raise ValueError("Invalid ONNX feature map")
+    return np.ascontiguousarray(features[0].reshape(384, -1).T)
+
+
+def nearest_distances(patches, bank):
+    # Squared query norms are constant across candidates. Recompute the selected
+    # distance directly to avoid cancellation near an exact match.
+    costs = (bank * bank).sum(axis=1) - 2 * (patches @ bank.T)
+    return np.linalg.norm(patches - bank[costs.argmin(axis=1)], axis=1)
+
+
 def response(method, im, ref, model, binary_cutoff):
+    if method == "patchcore":
+        patches = patch_features(im, model)
+        distances = nearest_distances(patches, model["deep_bank"])
+        return cv2.resize(distances.reshape(20, 20), im.shape[::-1])
     if method == "spot":
         return spot_map(im)
     if method == "memory":
@@ -315,6 +370,8 @@ def main():
             raise ValueError("Parameter checksum mismatch")
         with np.load(weights, allow_pickle=False) as params:
             model = dict(params)
+        if recipe["method"] == "patchcore":
+            load_encoder(model)
         if recipe["paired"] != bool(args.references):
             raise ValueError("Supply --references exactly when paired is true")
         paths = (

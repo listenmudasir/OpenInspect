@@ -11,6 +11,9 @@ license = {file = "LICENSE"}
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5"]
 
+[project.optional-dependencies]
+learned = ["onnxruntime>=1.20,<2"]
+
 [project.scripts]
 openinspect = "openinspect.__main__:main"
 

@@ -14,7 +14,20 @@ import cv2
 import numpy as np
 
 from .data import dataset
-from .runtime import NAMES, crop, grid, evaluate, decide, register, check_exposure
+from .learned import fit_bank
+
+from .runtime import (
+    load_encoder,
+    NAMES,
+    crop,
+    grid,
+    evaluate,
+    decide,
+    register,
+    check_exposure,
+)
+
+LEARNED = {"patchcore": "Deep patch memory"}
 
 
 @contextmanager
@@ -76,6 +89,8 @@ def subset(method, model, paired):
     keys = {"adaptive": ["bias", "spread"], "memory": ["center", "scale", "bank"]}.get(
         method, []
     )
+    if method == "patchcore":
+        keys = ["encoder", "session", "deep_bank"]
     if not paired:
         keys = [*keys, "reference"]
     keys.extend(k for k in model if k.startswith("mark_"))
@@ -140,7 +155,7 @@ def rank(item):
         bool(item["failed"]),
         -m["recall"],
         m["false_call"],
-        tuple(NAMES).index(item["method"]),
+        tuple({**NAMES, **LEARNED}).index(item["method"]),
     )
 
 
@@ -189,10 +204,13 @@ def export_runner(folder, recipe, params):
     shutil.copyfile(source, folder / "inspect_image.py")
     (folder / "requirements.txt").write_text(
         "numpy>=1.26,<3\nopencv-python-headless>=4.9,<5\n"
+        + ("onnxruntime>=1.20,<2\n" if recipe["method"] == "patchcore" else "")
     )
     # Keep compression outside the checksum so zlib builds cannot affect recipe IDs.
     with ZipFile(folder / "parameters.npz", "w") as archive:
         for key, array in sorted(params.items()):
+            if key == "session":
+                continue
             buf = BytesIO()
             np.save(buf, array, allow_pickle=False)
             archive.writestr(archive_entry(key + ".npy"), buf.getvalue(), ZIP_STORED)
@@ -221,6 +239,8 @@ def run(
     fiducials=None,
     max_shift=8,
     min_quality=0.85,
+    encoder=None,
+    learned_only=False,
 ):
     from .report import report
 
@@ -274,7 +294,21 @@ def run(
     out.mkdir(parents=True)
     write(out / "manifest.json", manifest)
     params = fit(splits["fit"], config)
-    scores = measure(splits["validation"], list(NAMES), config, params)
+    methods = dict(NAMES)
+    if learned_only and encoder is None:
+        raise ValueError("Learned-only evaluation requires --encoder")
+    if encoder is not None:
+        raw = encoder.read_bytes()
+        params["encoder"] = np.frombuffer(raw, dtype=np.uint8)
+        version = load_encoder(params)
+        params["deep_bank"] = fit_bank(splits["fit"], config, params)
+        config["learned"] = dict(
+            encoder_sha256=sha256(raw).hexdigest(),
+            onnxruntime=version,
+            bank_size=len(params["deep_bank"]),
+        )
+        methods = LEARNED if learned_only else {**methods, **LEARNED}
+    scores = measure(splits["validation"], list(methods), config, params)
     trials = []
     for method, rows in scores.items():
         threshold = tune(rows, limits["max_false"])
@@ -282,7 +316,7 @@ def run(
         trials.append(
             dict(
                 method=method,
-                name=NAMES[method],
+                name=methods[method],
                 threshold=threshold,
                 validation=val,
                 failed=failures(val, limits),

@@ -9,7 +9,7 @@ from .search import run
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Compare six inspection recipes and export a qualified CPU runner"
+        description="Compare inspection recipes and export a qualified CPU runner"
     )
     parser.add_argument(
         "dataset", type=Path, help="Folder containing fit, validation and test"
@@ -48,7 +48,19 @@ def main():
     parser.add_argument(
         "--min-quality", type=float, default=0.85, help="Minimum correlation per mark"
     )
+    parser.add_argument(
+        "--encoder",
+        type=Path,
+        help="Trusted ONNX patch encoder from tools/export_encoder.py",
+    )
+    parser.add_argument(
+        "--learned-only",
+        action="store_true",
+        help="Evaluate the learned baseline alone",
+    )
     args = parser.parse_args()
+    if args.learned_only and not args.encoder:
+        parser.error("--learned-only requires --encoder")
     if args.fiducial is None and (args.max_shift != 8 or args.min_quality != 0.85):
         parser.error("Registration settings require --fiducial")
     limits = {key: getattr(args, key) for key in ("min_recall", "max_false", "max_ms")}
@@ -62,6 +74,8 @@ def main():
             fiducials=args.fiducial,
             max_shift=args.max_shift,
             min_quality=args.min_quality,
+            encoder=args.encoder,
+            learned_only=args.learned_only,
         )
     except (OSError, ValueError, KeyError, cv2.error) as error:
         parser.exit(1, f"Cannot complete evaluation: {error}\n")

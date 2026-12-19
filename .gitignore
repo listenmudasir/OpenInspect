@@ -10,3 +10,6 @@ dist/
 build/
 .ruff_cache/
 !docs/runner.zip
+
+*.onnx
+*.pth

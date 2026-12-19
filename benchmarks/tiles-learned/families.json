@@ -1,0 +1,32 @@
+{
+  "Blowhole": {
+    "images": 10,
+    "flagged": 5,
+    "peaks_in_mask": 1
+  },
+  "Break": {
+    "images": 8,
+    "flagged": 5,
+    "peaks_in_mask": 1
+  },
+  "Crack": {
+    "images": 5,
+    "flagged": 2,
+    "peaks_in_mask": 0
+  },
+  "Fray": {
+    "images": 2,
+    "flagged": 1,
+    "peaks_in_mask": 1
+  },
+  "Free": {
+    "images": 47,
+    "flagged": 6,
+    "peaks_in_mask": 0
+  },
+  "Uneven": {
+    "images": 9,
+    "flagged": 4,
+    "peaks_in_mask": 0
+  }
+}

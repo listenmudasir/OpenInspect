@@ -1,0 +1,180 @@
+{
+  "method": "patchcore",
+  "threshold": 0.8918376863002777,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    240,
+    320
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "roi": [
+    0,
+    0,
+    320,
+    240
+  ],
+  "learned": {
+    "encoder_sha256": "b1c408b1d8b754a6405cf3567dfcec2157a7c4b071db29bab5644f9830e0fa1d",
+    "onnxruntime": "1.23.2",
+    "bank_size": 512
+  },
+  "status": "HOLD",
+  "trials": [
+    {
+      "method": "patchcore",
+      "name": "Deep patch memory",
+      "threshold": 0.8918376863002777,
+      "validation": {
+        "tp": 13,
+        "fp": 2,
+        "tn": 38,
+        "fn": 19,
+        "recall": 0.40625,
+        "false_call": 0.05,
+        "p95_ms": 26.23271575,
+        "read_and_score_p95_ms": 27.44145745
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    },
+    {
+      "method": "binary",
+      "name": "Binary core",
+      "threshold": 35.37674331665039,
+      "validation": {
+        "tp": 6,
+        "fp": 1,
+        "tn": 39,
+        "fn": 26,
+        "recall": 0.1875,
+        "false_call": 0.025,
+        "p95_ms": 0.60111825,
+        "read_and_score_p95_ms": 1.6530628000000003
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "blur",
+      "name": "Smoothed difference",
+      "threshold": 178.80379486083984,
+      "validation": {
+        "tp": 6,
+        "fp": 2,
+        "tn": 38,
+        "fn": 26,
+        "recall": 0.1875,
+        "false_call": 0.05,
+        "p95_ms": 0.45408145000000005,
+        "read_and_score_p95_ms": 1.5065872000000005
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "tolerance",
+      "name": "Edge tolerance",
+      "threshold": 184.45999908447266,
+      "validation": {
+        "tp": 5,
+        "fp": 0,
+        "tn": 40,
+        "fn": 27,
+        "recall": 0.15625,
+        "false_call": 0.0,
+        "p95_ms": 0.5844133000000001,
+        "read_and_score_p95_ms": 1.7178448000000006
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "spot",
+      "name": "Dark spot",
+      "threshold": 36.16742706298828,
+      "validation": {
+        "tp": 5,
+        "fp": 0,
+        "tn": 40,
+        "fn": 27,
+        "recall": 0.15625,
+        "false_call": 0.0,
+        "p95_ms": 7.2456389,
+        "read_and_score_p95_ms": 8.60741615
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "adaptive",
+      "name": "Variation map",
+      "threshold": 4.745157718658447,
+      "validation": {
+        "tp": 4,
+        "fp": 2,
+        "tn": 38,
+        "fn": 28,
+        "recall": 0.125,
+        "false_call": 0.05,
+        "p95_ms": 0.7364896000000005,
+        "read_and_score_p95_ms": 1.8699550500000013
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "memory",
+      "name": "Patch memory",
+      "threshold": 13.618205070495605,
+      "validation": {
+        "tp": 2,
+        "fp": 2,
+        "tn": 38,
+        "fn": 30,
+        "recall": 0.0625,
+        "false_call": 0.05,
+        "p95_ms": 7.541644750000002,
+        "read_and_score_p95_ms": 8.536640450000002
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  ],
+  "test": {
+    "tp": 17,
+    "fp": 6,
+    "tn": 41,
+    "fn": 17,
+    "recall": 0.5,
+    "false_call": 0.1276595744680851,
+    "p95_ms": 28.026747,
+    "read_and_score_p95_ms": 29.109346
+  },
+  "failed_test": [
+    "recall",
+    "false calls",
+    "latency"
+  ],
+  "sizes": {
+    "fit": 70,
+    "validation": 72,
+    "test": 81
+  },
+  "dataset": "tiles",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6"
+}
