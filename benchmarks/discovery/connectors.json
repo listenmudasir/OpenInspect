@@ -1,0 +1,47 @@
+{
+  "replay": {
+    "scored": 199,
+    "errors": 1,
+    "patterns": 4,
+    "recipe_id": "583ea7fae41f3400"
+  },
+  "outcomes": {
+    "good": {
+      "CLEAR": 161
+    },
+    "bridge": {
+      "REVIEW": 11
+    },
+    "pit": {
+      "REVIEW": 7
+    },
+    "missing": {
+      "REVIEW": 20
+    },
+    "invalid": {
+      "ERROR": 1
+    }
+  },
+  "grouping": {
+    "images": 38,
+    "same_group_pairs": 202,
+    "same_family_pairs": 266,
+    "correct_pairs": 202,
+    "precision": 1.0,
+    "recall": 0.7593984962406015,
+    "groups": {
+      "1": {
+        "bridge": 11
+      },
+      "2": {
+        "pit": 7
+      },
+      "3": {
+        "missing": 16
+      },
+      "4": {
+        "missing": 4
+      }
+    }
+  }
+}

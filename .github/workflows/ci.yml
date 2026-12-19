@@ -42,3 +42,10 @@ jobs:
           python -m openinspect data/c --out runs/b
           python tools/check_repeat.py runs/a runs/b
           python tools/replay.py data/c runs/a
+      - name: Verify shadow station backup, replay and rate alert
+        run: |
+          python -m tools.shadow_demo runs/shift
+          python -m openinspect.monitor backup runs/shift/demo.db --out runs/check.db
+          python -m openinspect.monitor verify runs/check.db
+          python -m openinspect.monitor report runs/check.db > runs/report.json
+          python -c "import json; r=json.load(open('runs/report.json')); assert r['total']==200 and r['lines']['Press A']['comparison']['rate_alert'] and r['lines']['Press B']['errors']==1"

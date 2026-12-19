@@ -28,6 +28,8 @@ Run public comparisons on MVTec AD or VisA after checking the terms for the inte
 
 ## 4. Line runtime
 
+The [shadow worker](monitor.md) now reads a persistent stream of file references and stores one result per unique ID. Hardware acquisition, independent deadlines, controller integration and load qualification remain open.
+
 | Deliverable | Acceptance test |
 | --- | --- |
 | Persistent service | Load an approved recipe once. Compare all decisions against offline replay. Exercise bounded queues, restart, cancellation, overload and malformed requests. Keep the CLI for diagnosis. |
@@ -39,6 +41,8 @@ Run public comparisons on MVTec AD or VisA after checking the terms for the inte
 Any live output requires a separate plant-approved integration and commissioning plan. The shadow pilot must keep actuation disabled.
 
 ## 5. Operations and governance
+
+The local station includes a named approval record, SQLite evidence, replay, backups, operator review history, [visual grouping](discovery.md) and descriptive rate alerts. The items below specify the broader deployment targets. Authentication, retention automation, calibrated control limits and formal change control remain open.
 
 - **Traceability.** Store image or durable image reference, timestamp, lot, serial, trigger ID, recipe and runtime versions, scores, decision, timing and error reason. Test record recovery, access controls, retention expiry and disk-full behavior.
 - **Version control.** Preserve immutable recipes and evidence. Require named approval with time and reason before promotion. Demonstrate refusal of an unapproved recipe and one-step rollback to a previously approved version.

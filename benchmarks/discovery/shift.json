@@ -1,0 +1,52 @@
+{
+  "total": 200,
+  "window": 200,
+  "lines": {
+    "Press A": {
+      "captures": 100,
+      "errors": 0,
+      "scored": 100,
+      "flagged": 25,
+      "qa_good": 0,
+      "qa_defect": 0,
+      "qa_false_calls": 0,
+      "qa_misses": 0,
+      "comparison": {
+        "previous": {
+          "start": "2026-01-12T08:00:00.000000+00:00",
+          "end": "2026-01-12T08:19:36.000000+00:00",
+          "flagged": 4,
+          "median_score": 11.880000114440918
+        },
+        "current": {
+          "start": "2026-01-12T08:20:00.000000+00:00",
+          "end": "2026-01-12T08:39:36.000000+00:00",
+          "flagged": 21,
+          "median_score": 13.599999904632568
+        },
+        "rate_alert": true,
+        "emerging": [
+          {
+            "pattern": 3,
+            "count": 16
+          },
+          {
+            "pattern": 4,
+            "count": 4
+          }
+        ]
+      }
+    },
+    "Press B": {
+      "captures": 100,
+      "errors": 1,
+      "scored": 99,
+      "flagged": 13,
+      "qa_good": 0,
+      "qa_defect": 0,
+      "qa_false_calls": 0,
+      "qa_misses": 0,
+      "comparison": null
+    }
+  }
+}

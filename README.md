@@ -1,16 +1,25 @@
 # OpenInspect
 
-**Find an optical inspection recipe that meets your recall, false-call and latency limits.** Compare six classical CPU methods and an optional learned patch detector on the same labeled images, investigate mistakes, and export the selected method as an independent Python program.
+**Inspect images, group recurring visual anomalies and track quality changes by production line and lot.** OpenInspect runs locally on a CPU. Compare six classical methods and an optional ONNX patch detector, then run an approved recipe alongside an existing inspection process.
 
-[Interactive demo](https://listenmudasir.github.io/OpenInspect/) · [Use your own images](docs/data.md) · [Benchmark protocols](docs/benchmarks.md) · [Run an exported recipe](docs/deployment.md)
+[Explore the quality monitor](https://listenmudasir.github.io/OpenInspect/monitor.html) · [Compare detectors](https://listenmudasir.github.io/OpenInspect/) · [Station guide](docs/monitor.md) · [Measured results](docs/benchmarks.md) · [MIT license](LICENSE)
 
-[![OpenInspect identifies a missing contact in a synthetic connector, marks the strongest response and shows the measured test outcomes.](docs/assets/report.webp)](https://listenmudasir.github.io/OpenInspect/)
+[![Synthetic shift showing a rising review rate, recurring visual groups and inspection evidence](docs/assets/monitor.png)](https://listenmudasir.github.io/OpenInspect/monitor.html)
 
-The demo is a recorded run on generated connector images. **Inspection** shows the capture, reference and response map. **Recipes** compares candidates on the validation set. **Test results** lets you filter the locked recipe's decisions by outcome.
+### Investigate a shift
 
-**Before a trial** · [Register moving parts](docs/registration.md) · [Handle errors and timeouts](docs/deployment.md#failure-handling) · [Production roadmap](docs/roadmap.md) · [MIT license](LICENSE)
+In the generated J8 example, Press A jumped from **4 to 21 flagged parts per 50**. Select G03 to inspect a recurring missing contact. The [grouping study](docs/discovery.md) also shows where this approach failed on real tile images. Groups suggest what to investigate. They cannot establish a cause.
 
-OpenInspect evaluates files offline. Studio and the starter runner assume aligned captures. The CLI can learn fixture marks and reject poor alignment. Keep the existing quality process in control during evaluation.
+After cloning the repository, run the following in a Python 3.10+ virtual environment.
+
+```sh
+python -m pip install .
+python -m tools.shadow_demo runs/shift --serve
+```
+
+This creates a fresh 200-capture stream, replays the stored decisions and opens the local review screen. Reopen it with `openinspect-monitor serve runs/shift/demo.db`. The online snapshot is read-only.
+
+**Operating scope** · Local shadow inspection with file input, persistent evidence and human review. No direct camera trigger or machine control. Keep the current quality process in charge. [Registration](docs/registration.md) · [Error handling](docs/deployment.md#failure-handling) · [Production roadmap](docs/roadmap.md)
 
 ## Learned inspection on CPU
 
@@ -19,6 +28,10 @@ OpenInspect evaluates files offline. Studio and the starter runner assume aligne
 A frozen ResNet-18 encoder builds a memory of known-good patches. On magnetic tiles, it flagged **17 of 34** defective images, compared with **2 of 34** for the earlier classical recipe. False calls rose from 3 to 6 of 47 good images. Only 3 of the 17 flagged defects had a peak inside the annotated mask. The [defect-family audit](docs/learned.md#where-did-the-detector-respond) explains why this run stayed on hold.
 
 ## Quick start
+
+[![Connector capture and inspection response in the recipe workbench](docs/assets/report.webp)](https://listenmudasir.github.io/OpenInspect/)
+
+Use the recipe workbench for a new study. Studio and the starter ZIP assume aligned captures. The CLI supports [fiducial registration](docs/registration.md).
 
 Python 3.10+ · CPU · NumPy and OpenCV · No cloud account required
 

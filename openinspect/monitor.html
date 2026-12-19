@@ -1,0 +1,139 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenInspect · Quality monitor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#142438;font:14px/1.5 system-ui,sans-serif;--muted:#53677c;--rule:#dde4ec;--blue:#154fdf}header{background:#102338;color:white}
+nav,main{max-width:1360px;margin:auto;padding:0 32px}nav,.row,.top,.brand,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,.row,.top{justify-content:space-between}nav{padding-block:17px}.brand{font-weight:650;letter-spacing:-.5px;font-size:18px}.brand span{font-weight:400;color:#b8cadd;padding-left:18px;border-left:1px solid #54657b;font-size:15px;letter-spacing:0}
+nav small{color:#99eccf}.mark{border:2px solid #77eac6;border-radius:9px;padding:5px;width:28px;height:28px;display:grid;place-items:center}.mark:before{content:'';border:3px solid #77eac6;border-radius:50%;width:8px;height:8px}
+main{padding-block:26px 48px}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1px;line-height:1.25}h2{font-size:17px;letter-spacing:-.35px}h3{font-size:14px}small,.sub{color:var(--muted);font-size:12px}.sub{margin-top:4px;font-size:13px}.tag,.mono,.stat strong,code{font-family:ui-monospace,Consolas,monospace}.tag{font-size:11px;letter-spacing:.7px;font-weight:600;text-transform:uppercase}.top{margin-bottom:22px}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #ced9e4;border-radius:7px;background:white;padding:9px 12px;max-width:100%}button,select{cursor:pointer}button{font-weight:600}button:hover{border-color:var(--blue)}button:focus-visible{outline:3px solid #99c4ff}button.active,button.primary{color:white;background:var(--blue);border-color:var(--blue)}.cards,.grid{display:grid;gap:16px;margin:16px 0}.cards{grid-template-columns:repeat(4,1fr)}.card,.stat{background:white;border:1px solid var(--rule);border-radius:13px;min-width:0;padding:20px;box-shadow:0 2px 3px #10233804}.stat strong{display:block;font-size:30px;line-height:1.5;letter-spacing:-1px}.stat .tag{color:var(--muted)}.grid{grid-template-columns:minmax(0,1.45fr) minmax(355px,1fr)}.note{background:#e5efff;color:#19437e;border:1px solid #cadffc;padding:12px 16px;border-radius:9px}.note.bad{background:#fff0ee;border-color:#ffc4bd;color:#973327}
+#chart{display:flex;height:148px;gap:4px;align-items:end;background:repeating-linear-gradient(0deg,var(--rule) 0 1px,transparent 1px 25%);margin:20px 0 5px}#chart div{background:#3468dc;flex:1;border-radius:3px 3px 0 0;position:relative;min-height:2px}#chart div:hover{background:#102338}#chart .hot{background:#d66c1d}.spark{height:28px;width:94px;display:flex;gap:3px;align-items:end}.spark i{background:#316bea;flex:1;border-radius:2px;min-height:1px}
+#groups{margin-top:12px}.group{display:flex;align-items:center;gap:12px;width:100%;padding:9px 2px;border:0;border-radius:0;border-top:1px solid var(--rule);font-weight:500;text-align:left}.group:hover,.group.pick{background:#ecf3ff}.group img{width:68px;height:43px;object-fit:contain;background:#142438;border-radius:5px}.group b{font-size:14px}.group span:nth-child(2){flex:1}.group small{display:block}.count{padding:3px 10px;background:#edf2fc;border-radius:16px;font-family:monospace}
+#queue{max-height:416px;overflow:auto;margin-top:14px}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left;white-space:nowrap}td,th{padding:10px 9px;border-bottom:1px solid var(--rule)}th{font-size:11px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;position:sticky;top:0;background:white;color:var(--muted)}tbody tr:hover,tr.selected{background:#eef4ff}tbody tr{cursor:pointer}td button{border:0;background:none;color:var(--blue);padding:0;font:600 12px monospace}
+.pill{background:#e2f6ee;color:#116545;font:600 11px monospace;padding:4px 7px;border-radius:5px}.REVIEW{background:#fff0dd;color:#95440c}.ERROR{background:#ffe0df;color:#a32524}#picture{display:block;width:100%;background:#152334;border-radius:9px;object-fit:contain;height:216px;margin:12px 0}#facts{display:grid;grid-template-columns:auto 1fr;gap:5px 15px;font-size:13px}#facts span:nth-child(odd){color:var(--muted)}#facts span:nth-child(even){text-align:right;overflow-wrap:anywhere}footer{margin-top:20px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}#form{margin-top:15px;display:grid;gap:8px}#history{overflow-wrap:anywhere}#detail{scroll-margin:12px}#reviewer{flex:1;min-width:100px}#note{width:100%}[hidden]{display:none!important}.actions>*{min-width:0}.actions{gap:8px}#subset{font-size:12px;color:var(--muted)}.empty{padding:18px 0;color:var(--muted)}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}main,nav{padding-inline:16px}}@media(max-width:540px){.card,.stat{padding:13px}.cards,.grid{gap:9px}.stat strong{font-size:26px}.actions{width:100%}h1{font-size:25px}.spark{width:64px}.group img{width:54px}input,button,select{font-size:13px;padding:8px}.brand span{padding-left:10px}.actions select{max-width:46%}}
+</style></head><body>
+<header><nav><div class="brand"><i class="mark"></i>OpenInspect <span>Quality monitor</span></div><small class="tag" id="mode">Shadow mode</small></nav></header>
+<main><section class="top"><div><h1 id="title">Inspection overview</h1><p id="subtitle" class="sub"></p></div>
+<div class="actions"><select aria-label="Line" id="line"></select><select aria-label="Lot" id="lot"></select><button id="download">Export JSON ↓</button></div></section>
+<div id="warning" class="note bad" role="alert" hidden></div>
+<section id="cards" class="cards"></section>
+<div class="note" id="signal"></div>
+<section class="grid">
+<div class="card"><div class="row"><h2>Review rate over time</h2><small id="window"></small></div>
+<div class="sub">Flagged / scored · capture order · UTC</div><div id="chart" aria-label="Review rate by capture block"></div>
+<div class="row"><small id="start"></small><small id="scale"></small><small id="end"></small></div>
+<div id="quality" class="sub"></div></div>
+<div class="card"><div class="row"><h2>Recurring visual patterns</h2><button id="all">Reset</button></div><div class="sub">Similar responses · select a group to inspect its parts</div><div id="groups"></div></div>
+</section>
+<section class="grid">
+<div class="card"><div class="row"><h2>Inspection history</h2><span id="subset"></span></div>
+<div class="actions" style="margin-top:12px"><select id="filter" aria-label="Decision"><option value="">All decisions</option><option>REVIEW</option><option>ERROR</option><option>CLEAR</option><option>Unlabeled</option></select><input id="find" type="search" placeholder="Find part ID" aria-label="Part ID"></div>
+<div id="queue"><table><thead><tr><th>Part</th><th>UTC</th><th>Line</th><th>Lot</th><th>Decision</th><th>Group</th><th>QA</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="card" id="detail"><div class="row"><h2 id="part">Select a part</h2><span id="state"></span></div>
+<img id="picture" hidden alt="Inspection crop with the strongest review response circled"><div id="facts"></div>
+<form id="form" hidden><h3>Record QA assessment</h3><div class="actions"><input id="reviewer" placeholder="Reviewer name" required maxlength="100" aria-label="Reviewer"><select id="label" aria-label="QA assessment" required><option value="">Assessment</option><option>defect</option><option>good</option><option>uncertain</option></select></div>
+<input id="note" required maxlength="400" placeholder="Reason or observed defect" aria-label="Reason"><button class="primary">Save assessment</button><small>Preserves the original decision and prior assessments.</small></form><div id="history" class="sub"></div></div>
+</section><footer id="footer"></footer></main><script>
+const snapshot=/*SNAPSHOT*/null;
+const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+let data,visible=[],active=null,pattern=null,selection=null,dirty=false;
+const percent=(a,b)=>b?(100*a/b).toFixed(1)+'%':'—',time=r=>r.capture.slice(11,19),groupName=n=>'G'+String(n).padStart(2,'0');
+const scored=r=>r.decision!=='ERROR',flag=r=>r.decision==='REVIEW',preview=r=>snapshot?'data:image/jpeg;base64,'+r.preview:'preview/'+r.seq;
+function options(id,values,title){const node=$(id),prev=node.value;node.replaceChildren(new Option(title,''));for(const x of new Set(values))node.add(new Option(x,x));node.value=values.includes(prev)?prev:''}
+function blocks(records,n){const bins=[];for(let i=0;i<records.length;i+=n)bins.push(records.slice(i,i+n));return bins}
+function chart(records){
+ const n=Math.max(1,Math.ceil(records.length/20)),bins=blocks(records,n);
+ $('window').textContent=n+' captures / block';
+ $('chart').replaceChildren();
+ for(const b of bins){
+  const valid=b.filter(scored).length,k=b.filter(flag).length;
+  const d=el('div');d.style.height=(valid?100*k/valid:0)+'%';
+  d.title=time(b[0])+' · '+k+'/'+valid+' flagged · '+(b.length-valid)+' errors';
+  if(!valid)d.style.background='#b42318';$('chart').append(d);
+ }
+ $('start').textContent=records.length?time(records[0]):'';
+ $('end').textContent=records.length?time(records.at(-1)):'';
+ $('scale').textContent='Scale 0–100%';
+ const good=records.filter(r=>r.label==='good'),defects=records.filter(r=>r.label==='defect');
+ $('quality').textContent='QA sample · '+good.length+' good, '+good.filter(flag).length+' false calls · '+defects.length+' defective, '+defects.filter(r=>!flag(r)).length+' missed';
+}
+function render(){
+ const events=data.events.filter(r=>(!$('line').value||r.line===$('line').value)&&(!$('lot').value||r.lot===$('lot').value));
+ const valid=events.filter(scored),reviews=events.filter(flag),errors=events.length-valid.length;
+ const cards=[['Captures',events.length,'Current selection'],['Review rate',percent(reviews.length,valid.length),reviews.length+' flagged / '+valid.length+' scored'],['Input errors',errors,'Excluded from rate'],['Awaiting QA',reviews.filter(r=>!r.label).length,'Unlabeled reviews']];
+ $('cards').replaceChildren();for(const [k,v,h] of cards){const a=el('div',undefined,'stat');a.append(el('div',k,'tag'),el('strong',v),el('small',h));$('cards').append(a)}
+ chart(events);
+ const groups=new Map();for(const r of reviews){if(!groups.has(r.pattern))groups.set(r.pattern,[]);groups.get(r.pattern).push(r)}
+ const sorted=[...groups].sort((a,b)=>b[1].length-a[1].length);
+ if(!groups.has(pattern))pattern=null;
+ $('groups').replaceChildren();
+ for(const [id,members] of sorted){
+ const button=el('button',undefined,'group'+(id===pattern?' pick':'')),image=el('img');image.src=preview(members[0]);image.alt='';
+ const label=el('span');label.append(el('b','Group '+groupName(id)),el('small','From '+time(members[0])));
+ const spark=el('div',undefined,'spark'),bins=blocks(events,Math.ceil(events.length/12));
+ const counts=bins.map(b=>b.filter(r=>r.pattern===id).length);
+ counts.forEach(c=>{const bar=el('i');bar.style.height=(c/Math.max(...counts)*100)+'%';bar.title=c+' reviews';spark.append(bar)});
+ button.append(image,label,spark,el('span',members.length,'count'));
+ button.onclick=()=>{pattern=id;$('filter').value='';$('find').value='';active=null;render();$('subset').scrollIntoView({block:'nearest'})};
+ $('groups').append(button);
+ }
+ if(!groups.size)$('groups').append(el('div','No flagged parts in this selection.','empty'));
+ let signals=[];
+ for(const line of new Set(valid.map(r=>r.line))){
+ const a=valid.filter(r=>r.line===line);
+ if(a.length<100)continue;
+ const curr=a.slice(-50),prev=a.slice(-100,-50),k=curr.filter(flag).length,j=prev.filter(flag).length;
+ if(k-j>=5)signals.push(line+' · '+j+'/50 → '+k+'/50 flagged in consecutive scored blocks');
+ for(const id of groups.keys()){
+ const m=curr.filter(r=>r.pattern===id).length;
+ if(m>=3&&!prev.some(r=>r.pattern===id))signals.push(line+' · '+groupName(id)+' appeared '+m+' times after a block with none');
+ }}
+ $('signal').textContent=signals.join('   /   ')||'No rate or pattern alert. Comparison needs 100 scored captures per line in this selection.';
+ $('subtitle').textContent='Last '+data.events.length+' of '+data.total+' records · '+(data.events[0]?.capture.slice(0,10)||'No captures')+' · UTC';
+ $('footer').textContent='Shadow inspection only · Recipe '+(data.events[0]?.recipe_id||'—')+' · Approved by '+data.station.approved_by+' · Group similarity ≥ '+data.station.cutoff+' · Patterns require human confirmation.';
+ visible=events.filter(r=>(!pattern||r.pattern===pattern)&&(!$('filter').value||r.decision===$('filter').value||($('filter').value==='Unlabeled'&&flag(r)&&!r.label))&&r.part.toLowerCase().includes($('find').value.toLowerCase())).reverse();
+ $('subset').textContent=(pattern?groupName(pattern)+' · ':'')+visible.length+' parts';
+ const rows=$('rows');rows.replaceChildren();
+ if(!visible.some(r=>r.seq===active))active=(visible.find(flag)||visible[0])?.seq;
+ for(const r of visible){
+ const tr=el('tr'),td=el('td');td.append(el('button',r.part));tr.append(td);
+ for(const v of [time(r),r.line,r.lot])tr.append(el('td',v));
+ const s=el('td');s.append(el('span',r.decision,'pill '+r.decision));tr.append(s,el('td',r.pattern?groupName(r.pattern):'—'),el('td',r.label||'—'));
+ tr.classList.toggle('selected',active===r.seq);tr.onclick=()=>{active=r.seq;render();if(innerWidth<960)$('detail').scrollIntoView()};rows.append(tr)
+ }
+ detail(visible.find(r=>r.seq===active));
+}
+async function detail(r){
+ if(selection?.seq!==r?.seq){$('note').value='';$('label').value='';dirty=false}
+ selection=r;$('part').textContent=r?.part||'No matching parts';$('state').textContent=r?.decision||'';$('state').className=r?'pill '+r.decision:'';
+ $('facts').replaceChildren();$('picture').hidden=true;$('form').hidden=true;$('history').textContent='';
+ if(!r)return;
+ if(scored(r)){$('picture').hidden=false;$('picture').src=preview(r)}
+ const info=[['Line / lot',r.line+' · '+r.lot],['Capture UTC',r.capture.slice(0,19).replace('T',' ')]];
+ if(scored(r))info.push(['Score / limit',r.score.toFixed(3)+' / '+r.threshold.toFixed(3)],['Peak (px)',r.peak_xy.join(', ')],['Processing',r.processing_ms+' ms']);
+ else info.push(['Error',r.error]);
+ for(const [a,b] of info)$('facts').append(el('span',a),el('span',b));
+ if(snapshot||!scored(r))return;
+ $('form').hidden=false;
+ try{const history=await get('history/'+r.seq);if(selection===r)$('history').textContent=history.map(h=>h.reviewer+' · '+h.label+' · '+h.note).join(' / ')}catch(e){warn(e)}
+}
+function warn(e){$('warning').hidden=false;$('warning').textContent='Check station connection or input · '+e.message}
+async function get(url,opts){const response=await fetch(url,opts);if(!response.ok)throw new Error((await response.json()).error||response.status);return response.json()}
+let busy=false;
+async function refresh(){
+ if(busy||dirty)return;busy=true;
+ try{const next=snapshot||await get('summary');if(dirty)return;data=next;for(const key of ['line','lot'])options(key,data.events.map(r=>r[key]),key==='line'?'All lines':'All lots');render();$('warning').hidden=true}catch(e){warn(e)}finally{busy=false}
+}
+for(const id of ['filter','line','lot','find'])$(id).oninput=()=>{active=null;render()};
+$('all').onclick=()=>{pattern=null;$('filter').value='';$('find').value='';active=null;render()};
+$('form').oninput=()=>{dirty=true};
+$('form').onsubmit=async e=>{
+ e.preventDefault();const r=selection;
+ try{await get('review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({seq:r.seq,revision:r.revision,reviewer:$('reviewer').value,label:$('label').value,note:$('note').value})});dirty=false;$('note').value='';$('label').value='';await refresh()}catch(error){warn(error)}
+};
+$('download').onclick=()=>{const link=el('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(visible.map(({preview,...r})=>r),null,2)],{type:'application/json'}));link.download='inspection-selection.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
+$('groups').style.cssText='max-height:254px;overflow:auto';
+$('mode').textContent=snapshot?'Recorded · read only':'Local · shadow mode';
+$('title').textContent=snapshot?snapshot.title:'Inspection overview';refresh();if(!snapshot)setInterval(refresh,5000);
+</script></body></html>

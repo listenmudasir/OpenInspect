@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "openinspect-aoi"
-version = "0.1.0"
+version = "0.2.0"
 description = "Choose, validate and export CPU inspection recipes"
 readme = "README.md"
 license = {file = "LICENSE"}
@@ -16,6 +16,7 @@ learned = ["onnxruntime>=1.20,<2"]
 
 [project.scripts]
 openinspect = "openinspect.__main__:main"
+openinspect-monitor = "openinspect.monitor:main"
 
 [tool.setuptools]
 packages = ["openinspect"]
