@@ -1,4 +1,4 @@
-"""Compare two qualified studies, ignoring only observed timing fields."""
+"""Compare two qualified studies in the same environment, ignoring only observed timing fields."""
 
 import json
 from pathlib import Path

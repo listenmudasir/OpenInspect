@@ -19,6 +19,9 @@ jobs:
       - name: Verify packaged starter runner
         run: |
           unzip -q docs/runner.zip -d /tmp/runner
+          for file in /tmp/runner/*; do
+            sudo -u nobody test -r "$file"
+          done
           cmp /tmp/runner/inspect_image.py openinspect/runtime.py
           python tools/check_demo.py
   determinism:

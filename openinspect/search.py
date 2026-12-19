@@ -2,7 +2,7 @@
 
 import csv
 from io import BytesIO
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -156,6 +156,13 @@ def write(path, obj):
     path.write_text(json.dumps(obj, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
+def archive_entry(name):
+    info = ZipInfo(name)  # Fixed timestamp, including on non-Unix hosts.
+    info.create_system = 3  # Unix mode bits
+    info.external_attr = 0o644 << 16
+    return info
+
+
 def export_runner(folder, recipe, params):
     folder.mkdir()
     source = Path(__file__).with_name("runtime.py")
@@ -163,12 +170,12 @@ def export_runner(folder, recipe, params):
     (folder / "requirements.txt").write_text(
         "numpy>=1.26,<3\nopencv-python-headless>=4.9,<5\n"
     )
-    # ZipInfo defaults to 1980-01-01. Stable metadata keeps recipe IDs reproducible.
+    # Keep compression outside the checksum so zlib builds cannot affect recipe IDs.
     with ZipFile(folder / "parameters.npz", "w") as archive:
         for key, array in sorted(params.items()):
             buf = BytesIO()
             np.save(buf, array, allow_pickle=False)
-            archive.writestr(ZipInfo(key + ".npy"), buf.getvalue(), ZIP_DEFLATED)
+            archive.writestr(archive_entry(key + ".npy"), buf.getvalue(), ZIP_STORED)
     recipe["sha256"] = sha256((folder / "parameters.npz").read_bytes()).hexdigest()
     write(folder / "recipe.json", recipe)
     ref = " --references /path/to/templates" if recipe["paired"] else ""
@@ -181,7 +188,7 @@ def export_runner(folder, recipe, params):
     )
     with ZipFile(folder.with_suffix(".zip"), "w") as archive:
         for path in sorted(folder.iterdir()):
-            archive.writestr(ZipInfo(path.name), path.read_bytes(), ZIP_DEFLATED)
+            archive.writestr(archive_entry(path.name), path.read_bytes(), ZIP_DEFLATED)
 
 
 def run(root, out, limits, roi=None, binary_cutoff=127):

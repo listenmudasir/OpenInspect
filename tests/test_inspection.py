@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from unittest.mock import patch
+from zipfile import ZIP_STORED, ZipFile
 
 import cv2
 import numpy as np
@@ -112,6 +113,14 @@ class RunTest(unittest.TestCase):
         for folder in (self.out, other):
             run(self.base, folder, self.limits)
         compare(self.out, other)
+        with ZipFile(self.out / "runner/parameters.npz") as params:
+            self.assertTrue(params.namelist())
+            for entry in params.infolist():
+                self.assertEqual(entry.compress_type, ZIP_STORED)
+        with ZipFile(self.out / "runner.zip") as runner:
+            for entry in runner.infolist():
+                self.assertEqual(entry.create_system, 3)
+                self.assertEqual(entry.external_attr >> 16, 0o644)
 
     def test_binary_noise_and_cutoff(self):
         with patch.dict(NAMES, {"binary": NAMES["binary"]}, clear=True):

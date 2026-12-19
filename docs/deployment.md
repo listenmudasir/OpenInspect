@@ -29,7 +29,11 @@ Valid JSON records contain the image filename, recipe ID, score, threshold, peak
 python tools/replay.py data/connectors runs/batch
 ```
 
-The recipe ID is the first 16 hexadecimal characters of the SHA-256 digest of `recipe.json`. That file includes the parameter checksum. Exports use fixed archive timestamps and sorted entries. Compare two runs in the same environment with `python tools/check_repeat.py runs/a runs/b`. This compares all result fields except measured timings, including the configured latency limit, and checks the exported bytes.
+The recipe ID is the first 16 hexadecimal characters of the SHA-256 digest of `recipe.json`. This includes the checksum of `parameters.npz`. The parameter archive stores uncompressed NumPy arrays in sorted key order with fixed timestamps and permissions. Switching between zlib and zlib-ng preserves the ID for identical serialized arrays and recipe settings. Re-exporting a recipe from the earlier compressed parameter format changes its ID once.
+
+Use `python tools/check_repeat.py runs/a runs/b` **within the same environment**. It checks every result field except measured timings, retains the configured latency limit and compares the exports byte for byte. The outer `runner.zip` uses compression and can differ across zlib builds. Numerical library versions can also change the last digits of float32 patch memory thresholds, which changes the recipe itself.
+
+The runner records mode `0644` for each file. When sharing a runner, make sure the destination directory permits access by the intended users. Restrict access to sensitive production parameters.
 
 The script unpacks the trusted runner into a temporary directory, runs it as an independent process and checks every decision and peak location against `test.csv`. Only run packages from trusted sources. The checksum detects mismatched parameters and does not authenticate the package.
 
