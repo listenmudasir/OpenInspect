@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import cv2
 import numpy as np
@@ -31,6 +32,10 @@ class RunTest(unittest.TestCase):
                 folder.mkdir(parents=True)
                 for i in range(6):
                     a = rng.integers(175, 185, (72, 96), dtype=np.uint8)
+                    # Include a benign shading variation in validation. Every
+                    # method tied on accuracy must support the replay fixture.
+                    if split == "validation" and i == 0:
+                        a[50:65, 10:25] = 155
                     a[8:15, 10:25] = 120
                     if label == "defect":
                         a[27:47, 37:57] = 10
@@ -50,6 +55,15 @@ class RunTest(unittest.TestCase):
         self.assertEqual(s["status"], "QUALIFIED")
         self.assertEqual(len(s["trials"]), 6)
         replay(self.base, self.out)
+
+    def test_replay_fixture_across_latency_ties(self):
+        for method, name in list(NAMES.items()):
+            with (
+                self.subTest(method=method),
+                patch.dict(NAMES, {method: name}, clear=True),
+            ):
+                result = run(self.base, self.work / method, self.limits)
+                self.assertEqual(result["status"], "QUALIFIED", result["failed_test"])
 
     def test_threshold_ties(self):
         rows = [
@@ -112,7 +126,8 @@ class RunTest(unittest.TestCase):
         self.assertIn("latency", s["trials"][0]["failed"])
 
     def test_failed_checksum(self):
-        run(self.base, self.out, self.limits)
+        result = run(self.base, self.out, self.limits)
+        self.assertEqual(result["status"], "QUALIFIED", result["failed_test"])
         directory = self.out / "runner"
         (directory / "parameters.npz").write_bytes(b"broken")
         result = subprocess.run(
