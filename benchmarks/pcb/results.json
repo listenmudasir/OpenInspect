@@ -1,6 +1,6 @@
 {
   "method": "tolerance",
-  "threshold": 108.4800033569336,
+  "threshold": 108.96000289916992,
   "limits": {
     "min_recall": 0.9,
     "max_false": 0.05,
@@ -12,6 +12,7 @@
   ],
   "paired": true,
   "grouped": true,
+  "binary_cutoff": 127,
   "roi": [
     0,
     0,
@@ -23,7 +24,7 @@
     {
       "method": "tolerance",
       "name": "Edge tolerance",
-      "threshold": 108.4800033569336,
+      "threshold": 108.96000289916992,
       "validation": {
         "tp": 397,
         "fp": 4,
@@ -31,14 +32,15 @@
         "fn": 23,
         "recall": 0.9452380952380952,
         "false_call": 0.028368794326241134,
-        "p95_ms": 0.874744
+        "p95_ms": 0.667897,
+        "read_and_score_p95_ms": 2.526354
       },
       "failed": []
     },
     {
       "method": "blur",
       "name": "Smoothed difference",
-      "threshold": 219.09878540039062,
+      "threshold": 219.38324737548828,
       "validation": {
         "tp": 338,
         "fp": 6,
@@ -46,7 +48,8 @@
         "fn": 82,
         "recall": 0.8047619047619048,
         "false_call": 0.0425531914893617,
-        "p95_ms": 0.65462
+        "p95_ms": 0.509654,
+        "read_and_score_p95_ms": 2.336268
       },
       "failed": [
         "recall"
@@ -55,7 +58,7 @@
     {
       "method": "binary",
       "name": "Binary core",
-      "threshold": 3.0,
+      "threshold": 3.098449945449829,
       "validation": {
         "tp": 325,
         "fp": 4,
@@ -63,7 +66,8 @@
         "fn": 95,
         "recall": 0.7738095238095238,
         "false_call": 0.028368794326241134,
-        "p95_ms": 0.592453
+        "p95_ms": 0.546376,
+        "read_and_score_p95_ms": 2.370188
       },
       "failed": [
         "recall"
@@ -72,7 +76,7 @@
     {
       "method": "adaptive",
       "name": "Variation map",
-      "threshold": 36.846923828125,
+      "threshold": 36.85091209411621,
       "validation": {
         "tp": 228,
         "fp": 7,
@@ -80,7 +84,8 @@
         "fn": 192,
         "recall": 0.5428571428571428,
         "false_call": 0.04964539007092199,
-        "p95_ms": 0.898911
+        "p95_ms": 0.840455,
+        "read_and_score_p95_ms": 2.651682
       },
       "failed": [
         "recall"
@@ -89,7 +94,7 @@
     {
       "method": "memory",
       "name": "Patch memory",
-      "threshold": 6.2810845375061035,
+      "threshold": 6.300614356994629,
       "validation": {
         "tp": 18,
         "fp": 5,
@@ -97,7 +102,8 @@
         "fn": 402,
         "recall": 0.04285714285714286,
         "false_call": 0.03546099290780142,
-        "p95_ms": 8.34324
+        "p95_ms": 7.045912,
+        "read_and_score_p95_ms": 8.660541
       },
       "failed": [
         "recall"
@@ -106,7 +112,7 @@
     {
       "method": "spot",
       "name": "Dark spot",
-      "threshold": 252.26815795898438,
+      "threshold": 252.27667999267578,
       "validation": {
         "tp": 12,
         "fp": 5,
@@ -114,7 +120,8 @@
         "fn": 408,
         "recall": 0.02857142857142857,
         "false_call": 0.03546099290780142,
-        "p95_ms": 9.253755
+        "p95_ms": 8.324141,
+        "read_and_score_p95_ms": 9.73518
       },
       "failed": [
         "recall"
@@ -128,7 +135,8 @@
     "fn": 16,
     "recall": 0.9464882943143813,
     "false_call": 0.022727272727272728,
-    "p95_ms": 0.8872325
+    "p95_ms": 0.5360236,
+    "read_and_score_p95_ms": 2.0947807999999997
   },
   "failed_test": [],
   "sizes": {

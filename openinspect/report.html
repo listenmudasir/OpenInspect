@@ -93,15 +93,15 @@ footer{padding:22px 0;font-size:13px;color:var(--muted)}
 <section class="card panel" id="compare" hidden>
 <div class="bar"><h2>Validation leaderboard</h2><a href="validation.csv" download>↓ Validation scores</a></div>
 <p class="sub" id="limits"></p>
-<div class="table"><table><thead><tr><th>Candidate</th><th>Threshold</th><th>Recall</th><th>False calls</th><th>p95</th><th>Validation</th></tr></thead><tbody id="trials"></tbody></table></div>
+<div class="table"><table><thead><tr><th>Candidate</th><th>Threshold</th><th>Recall</th><th>False calls</th><th>Score p95</th><th>Read + score p95</th><th>Validation</th></tr></thead><tbody id="trials"></tbody></table></div>
 <p class="tip">Each method gets its own threshold from labeled validation images. Only the locked selection is evaluated on test. If all candidates miss the limits, one is shown for diagnosis and export stays disabled.</p>
 </section>
 <section class="card panel" id="results" hidden>
 <div class="bar"><h2 id="num"></h2><div class="row"><input id="find" aria-label="Find image" placeholder="Filter by filename"><select id="filter" aria-label="Filter by outcome"><option>All results</option><option>Missed defect</option><option>False call</option><option>Flagged defect</option><option>Good clear</option></select></div></div>
 <p class="sub">Rows with a viewer link have embedded previews. All coordinates refer to the original image.</p>
-<div class="table"><table><thead><tr><th>Capture</th><th>Outcome</th><th>Score</th><th>Peak (x, y)</th><th>Time</th></tr></thead><tbody id="test"></tbody></table></div>
+<div class="table"><table><thead><tr><th>Capture</th><th>Outcome</th><th>Score</th><th>Peak (x, y)</th><th>Score time</th><th>Read + score</th></tr></thead><tbody id="test"></tbody></table></div>
 </section>
-<footer class="bar"><span>Image-level evaluation · Advisory decisions only · Latency excludes file I/O</span><a href="results.json" download>Run metadata ↓</a></footer></main>
+<footer class="bar"><span>Image-level evaluation · Advisory decisions only · Read + score includes file I/O and decoding</span><a href="results.json" download>Run metadata ↓</a></footer></main>
 <script>
 const {summary:s,rows,samples}=/*PAYLOAD*/;
 const $=id=>document.getElementById(id);
@@ -117,7 +117,7 @@ set('type',synth?'Synthetic fixture':s.paired?'Paired templates':'Fixed view');
 set('desc',s.sizes.fit+' fit · '+s.sizes.validation+' validation · '+s.sizes.test+' test images · '+s.shape[1]+' × '+s.shape[0]+' px');
 set('badge',ok?'Test limits met':'Hold · export blocked');
 $('badge').classList.toggle('bad',!ok);$('download').hidden=!ok;
-for(const [label,v,hint,failed] of [['Defect recall',pct(m.recall),'Minimum '+pct(L.min_recall),m.recall<L.min_recall],['False calls',pct(m.false_call),'Maximum '+pct(L.max_false),m.false_call>L.max_false],['p95 processing',ms(m.p95_ms),'Maximum '+L.max_ms+' ms',m.p95_ms>L.max_ms],['Missed defects',m.fn,'Of '+(m.tp+m.fn)+' defective images',m.fn>0]]){
+for(const [label,v,hint,failed] of [['Defect recall',pct(m.recall),'Minimum '+pct(L.min_recall),m.recall<L.min_recall],['False calls',pct(m.false_call),'Maximum '+pct(L.max_false),m.false_call>L.max_false],['Read + score p95',ms(m.read_and_score_p95_ms),'Limit '+L.max_ms+' ms · Score '+ms(m.p95_ms),m.read_and_score_p95_ms>L.max_ms],['Missed defects',m.fn,'Of '+(m.tp+m.fn)+' defective images',m.fn>0]]){
  const col=make('div','');col.className='metric';const top=make('div',label);top.className='label';const val=make('strong',v);if(failed)val.className='bad';col.append(top,val,make('small',hint));$('metrics').append(col)
 }
 const notes={blur:'Smooth the absolute difference to suppress isolated pixel noise.',binary:'Measure the thickness of connected disagreement after binarization.',tolerance:'Compare each pixel against its reference neighborhood with three pixels of edge tolerance.',adaptive:'Compare the residual against the variation learned at each location.',memory:'Score each patch by its distance to the nearest good examples.',spot:'Look for a darker center surrounded by brighter material in eight directions.'};
@@ -134,7 +134,7 @@ function show(){
  set('decision',r.decision);$('decision').className=r.decision==='REVIEW'?'review':'';
  $('fill').style.width=r.score/scale*100+'%';$('cut').style.left=s.threshold/scale*100+'%';
  set('score','Score '+r.score.toFixed(2));set('threshold','Limit '+s.threshold.toFixed(2));
- pairs('details',[['Known label',r.truth],['Outcome',outcome(r)],['Peak (x, y)',r.peak_xy.join(', ')],['Processing',ms(r.ms)]]);
+ pairs('details',[['Known label',r.truth],['Outcome',outcome(r)],['Peak (x, y)',r.peak_xy.join(', ')],['Read + score',ms(r.read_and_score_ms)]]);
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
  Array.from($('rail').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===active));
 }
@@ -142,10 +142,10 @@ samples.forEach((sample,i)=>{const b=make('button',''),im=new Image();im.alt=row
 document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;show()});
 function tab(page){document.querySelectorAll('[data-page]').forEach(b=>{const on=b.dataset.page===page;$(b.dataset.page).hidden=!on;b.setAttribute('aria-selected',on)})}
 document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>tab(b.dataset.page));
-set('limits','Recall ≥ '+pct(L.min_recall)+' · False calls ≤ '+pct(L.max_false)+' · p95 ≤ '+L.max_ms+' ms');
+set('limits','Recall ≥ '+pct(L.min_recall)+' · False calls ≤ '+pct(L.max_false)+' · Read + score p95 ≤ '+L.max_ms+' ms');
 for(const t of s.trials){
  const tr=make('tr','');if(t===winner)tr.className='selected';
- for(const v of [t.name+(t===winner?' · locked':''),t.threshold.toFixed(2),pct(t.validation.recall),pct(t.validation.false_call),ms(t.validation.p95_ms),t.failed.length?'Failed '+t.failed.join(', '):'Met'])tr.append(make('td',v));
+ for(const v of [t.name+(t===winner?' · locked':''),t.threshold.toFixed(2),pct(t.validation.recall),pct(t.validation.false_call),ms(t.validation.p95_ms),ms(t.validation.read_and_score_p95_ms),t.failed.length?'Failed '+t.failed.join(', '):'Met'])tr.append(make('td',v));
  $('trials').append(tr)
 }
 function results(){
@@ -154,7 +154,7 @@ function results(){
   if(!r.image.toLowerCase().includes($('find').value.toLowerCase())||($('filter').selectedIndex&&outcome(r)!==$('filter').value))return;
   const tr=make('tr',''),cell=make('td',r.image),preview=samples.findIndex(o=>o.index===i);
   if(preview>=0){const b=make('button',r.image+' ↗');b.style.color='#134fc8';b.onclick=()=>{active=preview;show();tab('inspect')};cell.replaceChildren(b)}
-  tr.append(cell);for(const v of [outcome(r),r.score.toFixed(3),r.peak_xy.join(', '),ms(r.ms)])tr.append(make('td',v));
+  tr.append(cell);for(const v of [outcome(r),r.score.toFixed(3),r.peak_xy.join(', '),ms(r.ms),ms(r.read_and_score_ms)])tr.append(make('td',v));
   $('test').append(tr);count++;
  });
  set('num',count+' test images');

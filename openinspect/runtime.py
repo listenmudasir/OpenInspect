@@ -78,7 +78,7 @@ def spot_map(im):
     return response
 
 
-def response(method, im, ref, model):
+def response(method, im, ref, model, binary_cutoff):
     if method == "spot":
         return spot_map(im)
     if method == "memory":
@@ -88,7 +88,7 @@ def response(method, im, ref, model):
         )
         return cv2.resize(d.mean(1).reshape(19, 19), im.shape[::-1])
     if method == "binary":
-        mask = ((im > 127) != (ref > 127)).astype(np.uint8)
+        mask = ((im > binary_cutoff) != (ref > binary_cutoff)).astype(np.uint8)
         return cv2.distanceTransform(mask, cv2.DIST_L2, 5)
     if method == "tolerance":
         # Permit displacement of edges by up to three pixels, in either direction.
@@ -120,7 +120,7 @@ def evaluate(method, image, template, config, model):
             raise ValueError("Flat reference")
     else:
         ref = model["reference"]
-    heat = response(method, im, ref, model)
+    heat = response(method, im, ref, model, config.get("binary_cutoff", 127))
     if not np.isfinite(heat).all():
         raise ValueError("Non-finite detector output")
     _, value, _, (x, y) = cv2.minMaxLoc(heat)

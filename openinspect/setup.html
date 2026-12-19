@@ -34,7 +34,8 @@ input{width:94px;color:#102441;border:1px solid #c0cddf;border-radius:5px;paddin
 <section><h2>Operating limits</h2>
 <label>Minimum recall (%)<input type="number" id="recall" value="90" min=".01" max="100" step=".01" required></label>
 <label>Maximum false calls (%)<input type="number" id="false" value="5" min="0" max="99.99" step=".01" required></label>
-<label>Maximum p95 (ms)<input type="number" id="latency" min=".01" step=".01" value="25" required></label>
+<label>Binary cutoff<input type="number" id="binary" min="0" max="254" step="1" value="127" required></label>
+<label>Read + score p95 limit (ms)<input type="number" id="latency" min=".01" step=".01" value="25" required></label>
 <hr><h2>Validation protocol</h2>
 <p>Compare six methods. Lock one method and threshold before scoring the test images. Export only if both stages meet every limit.</p>
 <button type="submit" id="go" disabled>Run comparison →</button>
@@ -72,7 +73,7 @@ $('form').onsubmit=async e=>{
  e.preventDefault();$('go').disabled=true;$('message').textContent='Fitting references, ranking recipes and evaluating the locked selection…';
  try{
   const res=await fetch('run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
-    roi:inputs.map(i=>+i.value),min_recall:+$('recall').value/100,max_false:+$('false').value/100,max_ms:+$('latency').value})});
+    roi:inputs.map(i=>+i.value),min_recall:+$('recall').value/100,max_false:+$('false').value/100,binary_cutoff:+$('binary').value,max_ms:+$('latency').value})});
   if(!res.ok)throw new Error(await res.text());
   location.replace('index.html')
  }catch(err){$('message').textContent=err.message;$('go').disabled=false}

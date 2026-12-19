@@ -19,26 +19,36 @@ def main():
     )
     parser.add_argument("--min-recall", default=0.90, type=float)
     parser.add_argument("--max-false", default=0.05, type=float)
-    parser.add_argument("--max-ms", default=25, type=float)
+    parser.add_argument(
+        "--max-ms", default=25, type=float, help="Read, decode and score p95 limit"
+    )
+    parser.add_argument(
+        "--binary-cutoff",
+        default=127,
+        type=int,
+        help="Binary core intensity split (0–254)",
+    )
     parser.add_argument(
         "--roi", nargs=4, type=int, metavar=("X", "Y", "WIDTH", "HEIGHT")
     )
     args = parser.parse_args()
     limits = {key: getattr(args, key) for key in ("min_recall", "max_false", "max_ms")}
     try:
-        report = run(args.dataset, args.out, limits, args.roi)
+        report = run(args.dataset, args.out, limits, args.roi, args.binary_cutoff)
     except (OSError, ValueError, KeyError, cv2.error) as error:
         parser.exit(1, f"Cannot complete evaluation: {error}\n")
-    print("Validation             Recall  False calls   p95 ms")
+    print(
+        "Validation             Recall  False calls   Score p95 ms   Read + score p95 ms"
+    )
     for row in report["trials"]:
         v = row["validation"]
         print(
-            f"{row['name']:<22} {v['recall']:6.1%}  {v['false_call']:10.1%}  {v['p95_ms']:7.2f}"
+            f"{row['name']:<22} {v['recall']:6.1%}  {v['false_call']:10.1%}  {v['p95_ms']:12.2f} {v['read_and_score_p95_ms']:20.2f}"
         )
     m = report["test"]
     print(
         f"{report['status']} · {report['method']} · test recall {m['recall']:.1%} · "
-        f"false calls {m['false_call']:.1%} · p95 {m['p95_ms']:.2f} ms"
+        f"false calls {m['false_call']:.1%} · score p95 {m['p95_ms']:.2f} ms · read + score p95 {m['read_and_score_p95_ms']:.2f} ms"
     )
     print(args.out / "index.html")
     if report["status"] != "QUALIFIED":

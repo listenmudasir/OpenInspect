@@ -45,20 +45,20 @@ A runner that finds images for review returns exit code 2. If the study itself r
 
 ## What worked and what failed
 
-The same limits were used in the three recorded studies below. Each result counts **images or crops**, not individual defects or entire manufactured parts.
+Each study required at least 90% recall, at most 5% false calls and a **25 ms p95 limit for reading, decoding and scoring**. Scoring alone is shown for comparison. Each result counts **images or crops**, not individual defects or entire manufactured parts.
 
-| Study | Selected method | Defect recall | Good images flagged | p95 scoring | Export |
-| --- | --- | ---: | ---: | ---: | --- |
-| [DeepPCB · reserved group](benchmarks/pcb/results.json) | Edge tolerance | 283/299 · 94.6% | 2/88 · 2.3% | 0.89 ms | Yes |
-| [Magnetic tiles · exp3](benchmarks/tiles/results.json) | Binary core | 3/34 · 8.8% | 3/47 · 6.4% | 0.59 ms | **Hold** |
-| [Generated connectors](docs/results.json) | Smoothed difference | 48/48 | 1/48 · 2.1% | 0.97 ms | Yes |
+| Study | Selected method | Defect recall | Good images flagged | Score p95 | Read + score p95 | Export |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [DeepPCB · reserved group](benchmarks/pcb/results.json) | Edge tolerance | 283/299 · 94.6% | 2/88 · 2.3% | 0.54 ms | 2.09 ms | Yes |
+| [Magnetic tiles · exp3](benchmarks/tiles/results.json) | Binary core | 2/34 · 5.9% | 3/47 · 6.4% | 0.54 ms | 1.59 ms | **Hold** |
+| [Generated connectors](docs/results.json) | Edge tolerance | 48/48 | 0/48 | 1.18 ms | 3.31 ms | Yes |
 
-The PCB experiment uses aligned, binarized images with some artificial defects. An earlier PCB study failed the false-call limit. The revised method was evaluated on a separate group. The tile result shows the limits of these approaches on variable surfaces. [See the splits, original results, limitations and reproduction commands](docs/benchmarks.md).
+The PCB experiment uses aligned, binarized images with some artificial defects. An earlier PCB study failed the false-call limit. The revised method was evaluated on a separate group. The tile study stretches unregistered crops to a common size. Its median reference is unreliable, so the failure applies to that setup. [See the splits, original results, limitations and reproduction commands](docs/benchmarks.md).
 
 ## How selection works
 
 1. **Fit.** Learn a reference, variation statistics and patch features from known-good captures. Supply paired templates when the expected pattern changes per image.
-2. **Validate.** Compare edge tolerance, smoothed difference, binary core, variation maps, patch memory and dark-spot detection. Tune one threshold per method. Lock the selection before test scoring.
+2. **Validate.** Compare edge tolerance, smoothed difference, binary core, variation maps, patch memory and dark-spot detection. Place each threshold inside the validation score gap when one exists. Use a fixed method order for accuracy ties. Lock the selection before test scoring.
 3. **Test.** Evaluate the locked recipe on a separate set. A failure at either stage blocks export. A hold still includes the evidence and individual scores.
 4. **Export.** The runner contains the method, model parameters, inspection region and threshold. Input images stay local. Review reports and model files can contain sensitive visual information.
 

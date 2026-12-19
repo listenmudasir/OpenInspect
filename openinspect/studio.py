@@ -84,7 +84,7 @@ def serve(root, out, launch=True):
                 limits = {
                     k: float(data[k]) for k in ("min_recall", "max_false", "max_ms")
                 }
-                run(root, out, limits, roi)
+                run(root, out, limits, roi, data.get("binary_cutoff", 127))
                 self.send(b"OK", "text/plain")
             except (OSError, ValueError, KeyError, TypeError, cv2.error) as e:
                 self.send(str(e).encode(), "text/plain; charset=utf-8", 400)

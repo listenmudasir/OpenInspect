@@ -13,7 +13,8 @@ import numpy as np
 
 from openinspect.data import dataset
 from openinspect.runtime import NAMES, evaluate, read, decide
-from openinspect.search import run, fit, metrics, tune
+from openinspect.search import run, fit, metrics, tune, rank, failures
+from tools.check_repeat import compare
 from tools.replay import replay
 
 
@@ -32,10 +33,6 @@ class RunTest(unittest.TestCase):
                 folder.mkdir(parents=True)
                 for i in range(6):
                     a = rng.integers(175, 185, (72, 96), dtype=np.uint8)
-                    # Include a benign shading variation in validation. Every
-                    # method tied on accuracy must support the replay fixture.
-                    if split == "validation" and i == 0:
-                        a[50:65, 10:25] = 155
                     a[8:15, 10:25] = 120
                     if label == "defect":
                         a[27:47, 37:57] = 10
@@ -56,24 +53,85 @@ class RunTest(unittest.TestCase):
         self.assertEqual(len(s["trials"]), 6)
         replay(self.base, self.out)
 
-    def test_replay_fixture_across_latency_ties(self):
+    def test_margins_original_and_shaded(self):
+        self.check_margins("original")
+        for label in ("good", "defect"):
+            path = self.base / "validation" / label / "0.png"
+            image = read(path)
+            image[50:65, 10:25] = 155
+            cv2.imwrite(str(path), image)
+        self.check_margins("shaded")
+
+    def check_margins(self, fixture):
         for method, name in list(NAMES.items()):
             with (
                 self.subTest(method=method),
                 patch.dict(NAMES, {method: name}, clear=True),
             ):
-                result = run(self.base, self.work / method, self.limits)
+                out = self.work / fixture / method
+                result = run(self.base, out, self.limits)
+                with (out / "validation.csv").open() as f:
+                    rows = list(csv.DictReader(f))
+                top = max(float(r["score"]) for r in rows if r["truth"] == "good")
+                hit = min(
+                    float(r["score"])
+                    for r in rows
+                    if r["truth"] == "defect" and r["decision"] == "REVIEW"
+                )
+                threshold = result["threshold"]
+                self.assertLess(top, threshold)
+                self.assertLess(threshold, hit)
+                self.assertAlmostEqual(threshold, (top + hit) / 2)
                 self.assertEqual(result["status"], "QUALIFIED", result["failed_test"])
 
     def test_threshold_ties(self):
         rows = [
-            dict(score=x, truth=t, ms=0.01)
+            dict(score=x, truth=t, ms=0.01, read_and_score_ms=0.02)
             for x, t in [(1, "good"), (2, "good"), (2, "defect"), (3, "defect")]
         ]
         t = tune(rows, 0)
         self.assertEqual(decide(t, t), "CLEAR")
         self.assertEqual(metrics(rows, t)["recall"], 0.5)
         self.assertEqual(metrics(rows, t)["fp"], 0)
+
+    def test_no_detectable_defect(self):
+        rows = [dict(score=x, truth=t) for x, t in [(3, "good"), (2, "defect")]]
+        self.assertEqual(tune(rows, 0), 3)
+
+    def test_latency_is_only_a_gate(self):
+        def candidate(method, ms):
+            m = dict(recall=1, false_call=0, p95_ms=0.1, read_and_score_p95_ms=ms)
+            return dict(method=method, validation=m, failed=failures(m, self.limits))
+
+        fast = candidate("blur", 1)
+        self.assertLess(rank(candidate("tolerance", 100)), rank(fast))
+        self.assertGreater(rank(candidate("tolerance", 10001)), rank(fast))
+
+    def test_repeat_export(self):
+        other = self.work / "again"
+        for folder in (self.out, other):
+            run(self.base, folder, self.limits)
+        compare(self.out, other)
+
+    def test_binary_noise_and_cutoff(self):
+        with patch.dict(NAMES, {"binary": NAMES["binary"]}, clear=True):
+            s = run(self.base, self.out, self.limits, binary_cutoff=100)
+        recipe = json.loads((self.out / "runner/recipe.json").read_text())
+        self.assertEqual(recipe["binary_cutoff"], 100)
+        ref = np.full((72, 96), 250, np.uint8)
+        ref[:10] = 5
+        im = ref.copy()
+        im[35, 40] = 0
+
+        def verdict():
+            value, _, _ = evaluate("binary", im, None, recipe, {"reference": ref})
+            return decide(value, s["threshold"])
+
+        self.assertEqual(verdict(), "CLEAR")
+        im[20:50, 20:50] = 115
+        self.assertEqual(verdict(), "CLEAR")
+        recipe["binary_cutoff"] = 127
+        self.assertEqual(verdict(), "REVIEW")
 
     def test_group_leak(self):
         with (self.base / "groups.csv").open("w") as f:

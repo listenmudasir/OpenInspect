@@ -1,6 +1,8 @@
 """Fit on good images, rank on validation, and audit one locked recipe on test."""
 
 import csv
+from io import BytesIO
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -81,6 +83,9 @@ def metrics(rows, threshold):
         recall=tp / (tp + fn),
         false_call=fp / (fp + tn),
         p95_ms=float(np.percentile([r["ms"] for r in rows], 95)),
+        read_and_score_p95_ms=float(
+            np.percentile([r["read_and_score_ms"] for r in rows], 95)
+        ),
     )
 
 
@@ -92,8 +97,13 @@ def tune(rows, max_false):
     above = [
         r["score"] for r in rows if r["truth"] == "defect" and r["score"] > threshold
     ]
-    first_hit = min(above, default=float("inf"))
-    return max((v for v in good if v < first_hit), default=threshold)
+    if not above:
+        return good[-1]
+    upper = min(above)
+    lower = max(v for v in good if v < upper)
+    # A rounded midpoint may equal the upper endpoint for adjacent floats.
+    midpoint = lower + (upper - lower) / 2
+    return midpoint if midpoint < upper else lower
 
 
 def failures(m, limits):
@@ -102,7 +112,7 @@ def failures(m, limits):
         failed.append("recall")
     if m["false_call"] > limits["max_false"]:
         failed.append("false calls")
-    if m["p95_ms"] > limits["max_ms"]:
+    if m["read_and_score_p95_ms"] > limits["max_ms"]:
         failed.append("latency")
     return failed
 
@@ -113,21 +123,21 @@ def rank(item):
         bool(item["failed"]),
         -m["recall"],
         m["false_call"],
-        m["p95_ms"],
-        item["method"],
+        tuple(NAMES).index(item["method"]),
     )
 
 
 def measure(items, methods, config, model):
     result = {k: [] for k in methods}
     for i, item in enumerate(items):
-        im, ref = item.load()
         for method in methods:
             if i == 0:
-                evaluate(method, im, ref, config, model)
+                evaluate(method, *item.load(), config, model)
+            before_read = perf_counter_ns()
+            im, ref = item.load()
             start = perf_counter_ns()
             score, peak, _ = evaluate(method, im, ref, config, model)
-            ms = (perf_counter_ns() - start) / 1e6
+            end = perf_counter_ns()
             result[method].append(
                 dict(
                     image=item.key,
@@ -135,7 +145,8 @@ def measure(items, methods, config, model):
                     truth=item.label,
                     score=score,
                     peak_xy=peak,
-                    ms=ms,
+                    ms=(end - start) / 1e6,
+                    read_and_score_ms=(end - before_read) / 1e6,
                 )
             )
     return result
@@ -152,7 +163,12 @@ def export_runner(folder, recipe, params):
     (folder / "requirements.txt").write_text(
         "numpy>=1.26,<3\nopencv-python-headless>=4.9,<5\n"
     )
-    np.savez_compressed(folder / "parameters.npz", **params)
+    # ZipInfo defaults to 1980-01-01. Stable metadata keeps recipe IDs reproducible.
+    with ZipFile(folder / "parameters.npz", "w") as archive:
+        for key, array in sorted(params.items()):
+            buf = BytesIO()
+            np.save(buf, array, allow_pickle=False)
+            archive.writestr(ZipInfo(key + ".npy"), buf.getvalue(), ZIP_DEFLATED)
     recipe["sha256"] = sha256((folder / "parameters.npz").read_bytes()).hexdigest()
     write(folder / "recipe.json", recipe)
     ref = " --references /path/to/templates" if recipe["paired"] else ""
@@ -163,10 +179,12 @@ def export_runner(folder, recipe, params):
         "CLEAR only means the score did not exceed the threshold. ERROR must stop downstream use. "
         "Test-set qualification is not production certification.\n"
     )
-    shutil.make_archive(str(folder), "zip", folder)
+    with ZipFile(folder.with_suffix(".zip"), "w") as archive:
+        for path in sorted(folder.iterdir()):
+            archive.writestr(ZipInfo(path.name), path.read_bytes(), ZIP_DEFLATED)
 
 
-def run(root, out, limits, roi=None):
+def run(root, out, limits, roi=None, binary_cutoff=127):
     from .report import report
 
     if out.exists():
@@ -183,6 +201,9 @@ def run(root, out, limits, roi=None):
         )
     cv2.setNumThreads(1)
     splits, config, manifest = dataset(root)
+    if type(binary_cutoff) is not int or not 0 <= binary_cutoff <= 254:
+        raise ValueError("Binary cutoff must be an integer from 0 to 254")
+    config["binary_cutoff"] = binary_cutoff
     h, w = config["shape"]
     x, y, rw, rh = roi or (0, 0, w, h)
     if min(rw, rh) < 32 or min(x, y) < 0 or x + rw > w or y + rh > h:
@@ -251,6 +272,7 @@ def run(root, out, limits, roi=None):
                     "x",
                     "y",
                     "ms",
+                    "read_and_score_ms",
                 ]
             )
             for method, rows in data.items():
@@ -267,6 +289,7 @@ def run(root, out, limits, roi=None):
                             decide(r["score"], t),
                             *r["peak_xy"],
                             r["ms"],
+                            r["read_and_score_ms"],
                         ]
                     )
     report(out, summary, test, splits["test"], config, selected)

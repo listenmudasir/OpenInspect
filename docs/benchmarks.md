@@ -1,8 +1,8 @@
 # Reproduce the inspection studies
 
-All three studies used a minimum recall of 90%, a maximum false-call rate of 5% and a p95 scoring limit of 25 ms. The settings demonstrate the software. Actual production limits must come from the target use case.
+All three studies used a minimum recall of 90%, a maximum false-call rate of 5% and a p95 read, decode and score limit of 25 ms. The settings demonstrate the software. Actual production limits must come from the target use case.
 
-**Recorded environment** · Linux x86-64, Intel Core i9-10900E, Python 3.10, NumPy 2.2.6, OpenCV headless 4.12.0.88, one OpenCV thread. Scores may vary with numerical libraries. Latency and ordering of tied candidates vary with the computer.
+**Recorded environment** · Linux x86-64, Intel Core i9-10900E, Python 3.10, NumPy 2.2.6, OpenCV headless 4.12.0.88, one OpenCV thread. Scores may vary with numerical libraries. Latency varies with hardware and file caching. A fixed method order resolves ties within each eligibility class.
 
 ## DeepPCB · paired inspection
 
@@ -31,7 +31,7 @@ The script takes up to 48 parent pairs per development group. Groups 12100, 1230
 
 **Development history.** The [first study](../benchmarks/first/pcb.json) flagged 251 of 269 annotated crops and 7 of 77 unmarked crops. It failed the false-call requirement. We inspected errors around crop edges and compared neighborhood settings on those development groups. The revised edge method uses three pixels of tolerance and a 5 × 5 average with zero padding. We added the previous evaluation groups to validation, then evaluated the revised approach on reserved group 00041. The studies use different test sets, so their difference does not isolate the effect of that change.
 
-**Reserved evaluation.** The fixed edge threshold was 108.48. The method flagged 283 of 299 annotated crops, missed 16 and flagged 2 of 88 unmarked crops. In all 283 correctly flagged crops, the strongest response was inside at least one labeled box using inclusive coordinates. This checks one point per image. It does not establish box-level recall, mask accuracy or performance across independent factories. The exported runner reproduced all 387 peak locations and decisions.
+**Reserved evaluation.** The fixed edge threshold was 108.96 after midpoint calibration (previously 108.48). This rerun uses the same reserved crops as the original report. The method flagged 283 of 299 annotated crops, missed 16 and flagged 2 of 88 unmarked crops. In all 283 correctly flagged crops, the strongest response was inside at least one labeled box using inclusive coordinates. This checks one point per image. It does not establish box-level recall, mask accuracy or performance across independent factories. The exported runner reproduced all 387 peak locations and decisions.
 
 ## Magnetic tiles · a held export
 
@@ -44,13 +44,26 @@ python tools/prepare.py tiles ../tiles data/tiles
 python -m openinspect data/tiles --out runs/tiles
 ```
 
-The final command should return 2. Open `runs/tiles/index.html`. The best validation candidate missed 31 of 34 defective images in the diagnostic test. It also flagged 3 of 47 good images. No recipe was exported.
+The final command should return 2. Open `runs/tiles/index.html`. Binary core detected **2 of 34** defective images and flagged 3 of 47 good images. It missed 32 defects. The [previous run](https://github.com/listenmudasir/OpenInspect/blob/96b0181/benchmarks/tiles/test.csv) detected 3 of 34. The score of 35.18 for `exp3_num_105826.png` falls between the old cutoff of 34.96 and the new midpoint of 35.38. This change cost one detection while preserving validation decisions. Both runs failed qualification. No runner exists to replay. The peak check requires DeepPCB box annotations.
 
-We used the exp3 filename prefix and resized variable crops to 320 × 240. Within each category, order files by SHA-256. Use 70 good images for fitting, 40 for validation and the remaining 47 for test. Use the first half of each defect category for validation and the remainder for test. These are image-level splits. Physical part identity was unavailable. This group was also explored during earlier development. Surface texture, scale and alignment vary substantially. The poor results argue against deployment on this dataset.
+**Protocol limitation.** We retained the original exp3 preprocessing for comparability. Direct resizing to 320 × 240 distorts aspect ratios. The fit median combines unregistered images, so corresponding pixels can represent different structures. This violates the assumptions of the reference-based methods. Binary core also used the default intensity split of 127 on grayscale surfaces. The hold describes this configuration and cannot establish general performance on magnetic tiles. An aligned evaluation with aspect-preserving crops would require a separate study.
+
+Within each category, order files by SHA-256. Use 70 good images for fitting, 40 for validation and the remaining 47 for test. Use the first half of each defect category for validation and the remainder for test. These are image-level splits. Physical part identity was unavailable. This group was also explored during earlier development. Surface texture, scale and alignment vary substantially. The poor results argue against deployment on this dataset.
 
 ## Connector fixture · software regression
 
 [Generator](../tools/connectors.py) · [Results](results.json) · [Interactive report](https://listenmudasir.github.io/OpenInspect/)
+
+```sh
+python tools/connectors.py data/connectors
+python -m openinspect data/connectors --out runs/a
+python -m openinspect data/connectors --out runs/b
+python tools/check_repeat.py runs/a runs/b
+python tools/replay.py data/connectors runs/a
+python tools/check_demo.py
+```
+
+Edge tolerance detected all 48 defective images with zero false calls on 48 good images. The previous smoothed difference run flagged one good image. Both studies use the same generated data.
 
 The synthetic fixture has eight contacts with simulated missing contacts, bridges and dark pits. It includes small pose, intensity, focus and noise changes. The seeded run uses 24 good fit images, 72 validation images and 96 test images. The exported program reproduced all 96 decisions and peak locations. Use this to test installation, interactive inspection and export. It supplies no evidence of real connector yield.
 

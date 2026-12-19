@@ -1,6 +1,6 @@
 {
   "method": "tolerance",
-  "threshold": 108.4800033569336,
+  "threshold": 108.96000289916992,
   "limits": {
     "min_recall": 0.9,
     "max_false": 0.05,
@@ -12,6 +12,7 @@
   ],
   "paired": true,
   "grouped": true,
+  "binary_cutoff": 127,
   "roi": [
     0,
     0,

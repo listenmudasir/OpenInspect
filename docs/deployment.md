@@ -29,6 +29,8 @@ Valid JSON records contain the image filename, recipe ID, score, threshold, peak
 python tools/replay.py data/connectors runs/batch
 ```
 
+The recipe ID is the first 16 hexadecimal characters of the SHA-256 digest of `recipe.json`. That file includes the parameter checksum. Exports use fixed archive timestamps and sorted entries. Compare two runs in the same environment with `python tools/check_repeat.py runs/a runs/b`. This compares all result fields except measured timings, including the configured latency limit, and checks the exported bytes.
+
 The script unpacks the trusted runner into a temporary directory, runs it as an independent process and checks every decision and peak location against `test.csv`. Only run packages from trusted sources. The checksum detects mismatched parameters and does not authenticate the package.
 
 ## Before a plant trial
