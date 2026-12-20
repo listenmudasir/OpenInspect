@@ -13,10 +13,16 @@ dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5"]
 
 [project.optional-dependencies]
 learned = ["onnxruntime>=1.20,<2"]
+cameras = [
+  "pypylon>=3.0",
+  "harvesters>=1.4",
+]
+uvc = ["opencv-python-headless>=4.9,<5"]
 
 [project.scripts]
 openinspect = "openinspect.__main__:main"
 openinspect-monitor = "openinspect.monitor:main"
+openinspect-camera = "openinspect.live:main"
 
 [tool.setuptools]
 packages = ["openinspect"]

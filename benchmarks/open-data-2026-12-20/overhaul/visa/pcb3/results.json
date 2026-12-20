@@ -1,0 +1,203 @@
+{
+  "method": "classical",
+  "threshold": 0.05629788522172763,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "training_protocol": {
+    "status": "TRAINED",
+    "algorithm": "class-balanced ridge classifier over handcrafted spatial-pyramid features",
+    "feature_version": "spatial-pyramid-8x8-v1",
+    "support_policy": "Per-label validation groups sorted by SHA-256 of 'openinspect-classical-support-v1:'; first half trains, remainder calibrates.",
+    "regularization": 1.0,
+    "fit_normal_cap": 128,
+    "fit_good": 128,
+    "support": 50,
+    "support_good": 25,
+    "support_defect": 25,
+    "training_good": 153,
+    "training_defect": 25
+  },
+  "shape": [
+    960,
+    1562
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "roi": [
+    0,
+    0,
+    1562,
+    960
+  ],
+  "status": "HOLD",
+  "trials": [
+    {
+      "method": "classical",
+      "name": "Supervised spatial texture",
+      "threshold": 0.05629788522172763,
+      "validation": {
+        "tp": 13,
+        "fp": 1,
+        "tn": 24,
+        "fn": 12,
+        "recall": 0.52,
+        "false_call": 0.04,
+        "p95_ms": 13.206443649999999,
+        "read_and_score_p95_ms": 20.5114502
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "binary",
+      "name": "Binary core",
+      "threshold": 21.086048126220703,
+      "validation": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 25,
+        "fn": 19,
+        "recall": 0.24,
+        "false_call": 0.0,
+        "p95_ms": 11.3197492,
+        "read_and_score_p95_ms": 20.111048649999997
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "adaptive",
+      "name": "Variation map",
+      "threshold": 16.17437171936035,
+      "validation": {
+        "tp": 4,
+        "fp": 1,
+        "tn": 24,
+        "fn": 21,
+        "recall": 0.16,
+        "false_call": 0.04,
+        "p95_ms": 18.429324949999998,
+        "read_and_score_p95_ms": 26.049373699999997
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    },
+    {
+      "method": "spot",
+      "name": "Dark spot",
+      "threshold": 125.68666458129883,
+      "validation": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 25,
+        "fn": 22,
+        "recall": 0.12,
+        "false_call": 0.0,
+        "p95_ms": 163.45343565,
+        "read_and_score_p95_ms": 171.3167258
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    },
+    {
+      "method": "tolerance",
+      "name": "Edge tolerance",
+      "threshold": 231.33999633789062,
+      "validation": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 25,
+        "fn": 23,
+        "recall": 0.08,
+        "false_call": 0.0,
+        "p95_ms": 10.87439355,
+        "read_and_score_p95_ms": 18.59818885
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "blur",
+      "name": "Smoothed difference",
+      "threshold": 223.96566009521484,
+      "validation": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 25,
+        "fn": 23,
+        "recall": 0.08,
+        "false_call": 0.0,
+        "p95_ms": 9.460426599999998,
+        "read_and_score_p95_ms": 17.30914815
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "memory",
+      "name": "Patch memory",
+      "threshold": 2.766837000846863,
+      "validation": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 25,
+        "fn": 23,
+        "recall": 0.08,
+        "false_call": 0.0,
+        "p95_ms": 16.063413699999998,
+        "read_and_score_p95_ms": 23.8445742
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  ],
+  "test": {
+    "tp": 28,
+    "fp": 1,
+    "tn": 50,
+    "fn": 22,
+    "recall": 0.56,
+    "false_call": 0.0196078431372549,
+    "p95_ms": 14.149151,
+    "read_and_score_p95_ms": 22.277021
+  },
+  "failed_test": [
+    "recall"
+  ],
+  "sizes": {
+    "fit": 905,
+    "validation": 100,
+    "test": 101
+  },
+  "calibration_size": 50,
+  "supervised_training": {
+    "status": "TRAINED",
+    "algorithm": "class-balanced ridge classifier over handcrafted spatial-pyramid features",
+    "feature_version": "spatial-pyramid-8x8-v1",
+    "support_policy": "Per-label validation groups sorted by SHA-256 of 'openinspect-classical-support-v1:'; first half trains, remainder calibrates.",
+    "regularization": 1.0,
+    "fit_normal_cap": 128,
+    "fit_good": 128,
+    "support": 50,
+    "support_good": 25,
+    "support_defect": 25,
+    "training_good": 153,
+    "training_defect": 25
+  },
+  "dataset": "pcb3",
+  "opencv": "5.0.0",
+  "numpy": "2.2.6"
+}

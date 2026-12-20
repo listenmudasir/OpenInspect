@@ -1,0 +1,27 @@
+{
+  "dataset": "VisA",
+  "category": "pcb4",
+  "license": "CC BY 4.0; attribution required",
+  "source": "https://github.com/amazon-science/spot-diff",
+  "split_file_sha256": "a48557e6033318cb90556f706196bc9d247a776a23ea51aecee5a80dd0332995",
+  "shape": [
+    1104,
+    1358
+  ],
+  "counts": {
+    "fit": {
+      "good": 904,
+      "defect": 0
+    },
+    "validation": {
+      "good": 50,
+      "defect": 50
+    },
+    "test": {
+      "good": 51,
+      "defect": 50
+    }
+  },
+  "validation_test_policy": "Official test rows were deterministically split 50/50 by label using SHA-256 of source image path; the second half is locked test.",
+  "grouping_limitation": "The public split identifies images, not physical PCB instances; repeated physical items cannot be excluded from crossing partitions."
+}

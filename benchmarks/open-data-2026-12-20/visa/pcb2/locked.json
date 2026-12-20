@@ -1,0 +1,22 @@
+{
+  "method": "tolerance",
+  "threshold": 187.23999786376953,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25.0
+  },
+  "shape": [
+    1070,
+    1404
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "roi": [
+    0,
+    0,
+    1404,
+    1070
+  ]
+}

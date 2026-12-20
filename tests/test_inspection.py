@@ -1,5 +1,6 @@
 import csv
 import json
+from math import comb
 from pathlib import Path
 import shutil
 import subprocess
@@ -13,8 +14,26 @@ import cv2
 import numpy as np
 
 from openinspect.data import dataset
-from openinspect.runtime import NAMES, evaluate, read, decide
-from openinspect.search import run, fit, metrics, tune, rank, failures
+from openinspect.runtime import (
+    NAMES,
+    _channel_quantile,
+    evaluate,
+    read,
+    decide,
+)
+from openinspect.search import (
+    run,
+    fit,
+    fit_classical,
+    partition_validation,
+    metrics,
+    tune,
+    rank,
+    failures,
+    clopper_pearson_lower,
+    clopper_pearson_upper,
+    qualification_failures,
+)
 from tools.check_repeat import compare
 from tools.replay import replay
 
@@ -39,6 +58,18 @@ class RunTest(unittest.TestCase):
                         a[27:47, 37:57] = 10
                     cv2.imwrite(str(folder / f"{i}.png"), a)
 
+    def add_qualified_test_sample(self):
+        rng = np.random.default_rng(929)
+        for label, required in (("good", 59), ("defect", 29)):
+            folder = self.base / "test" / label
+            existing = len(list(folder.glob("*.png")))
+            for i in range(existing, required):
+                image = rng.integers(175, 185, (72, 96), dtype=np.uint8)
+                image[8:15, 10:25] = 120
+                if label == "defect":
+                    image[27:47, 37:57] = 10
+                cv2.imwrite(str(folder / f"qualification-{i}.png"), image)
+
     def test_hold_test_cannot_promote_runner(self):
         original = self.base / "test"
         (original / "good").rename(original / "tmp")
@@ -49,10 +80,38 @@ class RunTest(unittest.TestCase):
         self.assertFalse((self.out / "runner.zip").exists())
 
     def test_standalone_replay(self):
+        self.add_qualified_test_sample()
         s = run(self.base, self.out, self.limits)
         self.assertEqual(s["status"], "QUALIFIED")
-        self.assertEqual(len(s["trials"]), 6)
+        self.assertEqual(len(s["trials"]), 7)
+        self.assertGreaterEqual(s["test"]["recall_lower_95"], 0.9)
+        self.assertLessEqual(s["test"]["false_call_upper_95"], 0.2)
         replay(self.base, self.out)
+
+    def test_classical_runner_replay_and_support_record(self):
+        self.add_qualified_test_sample()
+        with patch.dict(NAMES, {"classical": "Supervised spatial texture"}, clear=True):
+            summary = run(self.base, self.out, self.limits)
+        self.assertEqual(summary["method"], "classical")
+        self.assertEqual(summary["supervised_training"]["status"], "TRAINED")
+        with (self.out / "support.csv").open(newline="") as stream:
+            support = list(csv.DictReader(stream))
+        self.assertTrue(support)
+        self.assertTrue(all(row["source_split"] != "test" for row in support))
+        replay(self.base, self.out)
+
+    def test_validation_support_and_calibration_keep_groups_separate(self):
+        splits, _, _ = dataset(self.base)
+        support, calibration, reason = partition_validation(splits["validation"])
+        self.assertIsNone(reason)
+        support_groups = {item.group for item in support}
+        calibration_groups = {item.group for item in calibration}
+        self.assertFalse(support_groups & calibration_groups)
+        again, _, reason = partition_validation(splits["validation"])
+        self.assertIsNone(reason)
+        self.assertEqual(
+            {item.key for item in support}, {item.key for item in again}
+        )
 
     def test_margins_original_and_shaded(self):
         self.check_margins("original")
@@ -83,7 +142,9 @@ class RunTest(unittest.TestCase):
                 self.assertLess(top, threshold)
                 self.assertLess(threshold, hit)
                 self.assertAlmostEqual(threshold, (top + hit) / 2)
-                self.assertEqual(result["status"], "QUALIFIED", result["failed_test"])
+                self.assertEqual(result["status"], "HOLD")
+                self.assertIn("recall confidence", result["failed_test"])
+                self.assertIn("false-call confidence", result["failed_test"])
 
     def test_threshold_ties(self):
         rows = [
@@ -94,6 +155,53 @@ class RunTest(unittest.TestCase):
         self.assertEqual(decide(t, t), "CLEAR")
         self.assertEqual(metrics(rows, t)["recall"], 0.5)
         self.assertEqual(metrics(rows, t)["fp"], 0)
+
+    def test_exact_one_sided_binomial_bounds(self):
+        self.assertGreaterEqual(clopper_pearson_lower(29, 29), 0.9)
+        self.assertLess(clopper_pearson_lower(28, 28), 0.9)
+        self.assertLessEqual(clopper_pearson_upper(0, 59), 0.05)
+        self.assertGreater(clopper_pearson_upper(0, 58), 0.05)
+        recall_bound = clopper_pearson_lower(46, 50)
+        false_call_bound = clopper_pearson_upper(8, 50)
+        self.assertAlmostEqual(
+            sum(
+                comb(50, k)
+                * recall_bound**k
+                * (1 - recall_bound) ** (50 - k)
+                for k in range(46, 51)
+            ),
+            0.05,
+        )
+        self.assertAlmostEqual(
+            sum(
+                comb(50, k)
+                * false_call_bound**k
+                * (1 - false_call_bound) ** (50 - k)
+                for k in range(9)
+            ),
+            0.05,
+        )
+
+    def test_perfect_small_sample_cannot_qualify(self):
+        rows = [
+            dict(
+                score=1 if truth == "defect" else 0,
+                truth=truth,
+                ms=0.1,
+                read_and_score_ms=0.2,
+            )
+            for truth in (["good"] * 6 + ["defect"] * 6)
+        ]
+        result = metrics(rows, 0.5)
+        self.assertEqual(result["recall"], 1)
+        self.assertEqual(result["false_call"], 0)
+        self.assertEqual(
+            qualification_failures(
+                result,
+                dict(min_recall=0.9, max_false=0.05, max_ms=25),
+            ),
+            ["recall confidence", "false-call confidence"],
+        )
 
     def test_no_detectable_defect(self):
         rows = [dict(score=x, truth=t) for x, t in [(3, "good"), (2, "defect")]]
@@ -109,6 +217,7 @@ class RunTest(unittest.TestCase):
         self.assertGreater(rank(candidate("tolerance", 10001)), rank(fast))
 
     def test_repeat_export(self):
+        self.add_qualified_test_sample()
         other = self.work / "again"
         for folder in (self.out, other):
             run(self.base, folder, self.limits)
@@ -123,6 +232,7 @@ class RunTest(unittest.TestCase):
                 self.assertEqual(entry.external_attr >> 16, 0o644)
 
     def test_binary_noise_and_cutoff(self):
+        self.add_qualified_test_sample()
         with patch.dict(NAMES, {"binary": NAMES["binary"]}, clear=True):
             s = run(self.base, self.out, self.limits, binary_cutoff=100)
         recipe = json.loads((self.out / "runner/recipe.json").read_text())
@@ -167,6 +277,26 @@ class RunTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "dimensions"):
             dataset(self.base)
 
+    def test_fit_guard_failure_leaves_no_partial_output(self):
+        for i, path in enumerate(sorted((self.base / "fit/good").glob("*.png"))):
+            image = np.full((72, 96), 250, np.uint8)
+            image.flat[:3] = 20
+            image.flat[3 + i] = 30 + i
+            cv2.imwrite(str(path), image)
+        with self.assertRaisesRegex(ValueError, "Saturated"):
+            run(self.base, self.out, self.limits)
+        self.assertFalse(self.out.exists())
+
+    def test_classical_quantile_matches_numpy(self):
+        rng = np.random.default_rng(42)
+        values = rng.integers(0, 5, size=(5, 4, 12)).astype(np.float32)
+        for q in (0.5, 0.9, 0.99, 1.0):
+            np.testing.assert_allclose(
+                _channel_quantile(values, q),
+                np.quantile(values, q, axis=(0, 1)),
+                atol=1e-6,
+            )
+
     def test_roi_and_no_overwrite(self):
         with self.assertRaisesRegex(ValueError, "ROI"):
             run(self.base, self.out, self.limits, [0, 0, 2, 1])
@@ -178,11 +308,19 @@ class RunTest(unittest.TestCase):
         splits, cfg, _ = dataset(self.base)
         cfg["roi"] = [10, 8, 80, 60]
         params = fit(splits["fit"], cfg)
+        support, _, reason = partition_validation(splits["validation"])
+        self.assertIsNone(reason)
+        params.update(fit_classical(splits["fit"], support, cfg, params)[0])
         for method in NAMES:
             image, ref = splits["test"][-1].load()
             value, (x, y), heat = evaluate(method, image, ref, cfg, params)
             self.assertEqual(heat.shape, (60, 80))
-            self.assertEqual(value, heat[y - 8, x - 10])
+            if method == "classical":
+                self.assertTrue(np.isfinite(value))
+                self.assertGreaterEqual(x, 10)
+                self.assertGreaterEqual(y, 8)
+            else:
+                self.assertEqual(value, heat[y - 8, x - 10])
             with self.assertRaisesRegex(ValueError, "Flat"):
                 evaluate(method, image * 0, None, cfg, params)
 
@@ -193,6 +331,7 @@ class RunTest(unittest.TestCase):
         self.assertIn("latency", s["trials"][0]["failed"])
 
     def test_failed_checksum(self):
+        self.add_qualified_test_sample()
         result = run(self.base, self.out, self.limits)
         self.assertEqual(result["status"], "QUALIFIED", result["failed_test"])
         directory = self.out / "runner"
@@ -207,6 +346,7 @@ class RunTest(unittest.TestCase):
         self.assertIn("checksum", result.stderr)
 
     def test_paired(self):
+        self.add_qualified_test_sample()
         for i, p in enumerate(list(self.base.rglob("*.png"))):
             target = self.base / "references" / p.relative_to(self.base)
             target.parent.mkdir(parents=True, exist_ok=True)

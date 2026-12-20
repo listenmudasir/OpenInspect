@@ -41,7 +41,9 @@ NAMES = {
     "adaptive": "Variation map",
     "memory": "Patch memory",
     "spot": "Dark spot",
+    "classical": "Supervised spatial texture",
 }
+CLASSICAL_LEVELS = (8,)
 
 
 def read(path):
@@ -80,6 +82,86 @@ def grid(im):
         diff = a - cv2.blur(a, (n, n))
         cols.extend((peak(diff), peak(-diff), mean(np.abs(diff))))
     return np.stack(cols, axis=2).reshape(-1, len(cols))
+
+
+def _channel_quantile(values, q):
+    rows = values.reshape(-1, values.shape[-1])
+    position = (len(rows) - 1) * q
+    low, high = int(np.floor(position)), int(np.ceil(position))
+    selected = np.partition(rows, (low, high), axis=0)
+    if low == high:
+        return selected[low]
+    fraction = position - low
+    return selected[low] * (1 - fraction) + selected[high] * fraction
+
+
+def _classical_features_and_evidence(im, model=None):
+    """Build the spatial-pyramid vector and, for inference, a coarse cue map."""
+    patches = grid(im).reshape(19, 19, -1)
+    features = []
+    evidence = (
+        np.zeros((CLASSICAL_LEVELS[-1], CLASSICAL_LEVELS[-1]), dtype=np.float64)
+        if model is not None
+        else None
+    )
+    center = model["classical_center"] if model is not None else None
+    scale = model["classical_scale"] if model is not None else None
+    weights = model["classical_weights"] if model is not None else None
+    offset = 0
+
+    def contribution(values, index):
+        count = len(values)
+        result = (
+            (values - center[index : index + count])
+            / scale[index : index + count]
+            * weights[index : index + count]
+        )
+        return result
+
+    for level in CLASSICAL_LEVELS:
+        ys = np.linspace(0, 19, level + 1, dtype=int)
+        xs = np.linspace(0, 19, level + 1, dtype=int)
+        for iy in range(level):
+            for ix in range(level):
+                y0, y1 = ys[iy], ys[iy + 1]
+                x0, x1 = xs[ix], xs[ix + 1]
+                cell = patches[y0:y1, x0:x1]
+                mean = cell.mean((0, 1))
+                features.append(mean)
+                if level == 8 and model is not None:
+                    evidence[iy, ix] += contribution(mean, offset).sum()
+                offset += len(mean)
+
+                upper = _channel_quantile(cell, 0.9)
+                features.append(upper)
+                if level == 8 and model is not None:
+                    evidence[iy, ix] += contribution(upper, offset).sum()
+                offset += len(upper)
+
+    for quantile in (0.5, 0.9, 0.99, 1.0):
+        values = _channel_quantile(patches, quantile)
+        features.append(values)
+        offset += len(values)
+
+    vector = np.concatenate(features).astype(np.float64)
+    if model is None:
+        return vector, None, None
+    score = float(
+        ((vector - center) / scale) @ weights + model["classical_bias"]
+    )
+    evidence += (score - evidence.sum()) / evidence.size
+    return vector, evidence, score
+
+
+def classical_features(im):
+    """Spatial-pyramid summaries of local intensity, edge and texture features."""
+    return _classical_features_and_evidence(im)[0]
+
+
+def classical_response(im, model):
+    _, evidence, score = _classical_features_and_evidence(im, model)
+    heat = cv2.resize(evidence.astype(np.float32), im.shape[::-1])
+    return score, heat
 
 
 def spot_map(im):
@@ -286,12 +368,18 @@ def evaluate(method, image, template, config, model, details=None):
         check_exposure(ref)
     else:
         ref = model["reference"]
-    heat = response(method, im, ref, model, config.get("binary_cutoff", 127))
+    if method == "classical":
+        value, heat = classical_response(im, model)
+    else:
+        heat = response(method, im, ref, model, config.get("binary_cutoff", 127))
+        if not np.isfinite(heat).all():
+            raise ValueError("Non-finite detector output")
+        _, value, _, _ = cv2.minMaxLoc(heat)
     if not np.isfinite(heat).all():
         raise ValueError("Non-finite detector output")
-    _, value, _, (x, y) = cv2.minMaxLoc(heat)
+    _, _, _, (x, y) = cv2.minMaxLoc(heat)
     ox, oy, _, _ = config["roi"]
-    return value, [x + ox, y + oy], heat
+    return float(value), [x + ox, y + oy], heat
 
 
 def decide(value, threshold):

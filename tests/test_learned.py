@@ -77,12 +77,19 @@ class PatchTests(unittest.TestCase):
                 for label in ["good"] if split == "fit" else ["good", "defect"]:
                     folder = root / split / label
                     folder.mkdir(parents=True)
-                    for i in range(3):
+                    count = (
+                        59
+                        if split == "test" and label == "good"
+                        else 29
+                        if split == "test"
+                        else 3
+                    )
+                    for i in range(count):
                         im = rng.integers(100, 110, (80, 80), dtype=np.uint8)
                         if label == "defect":
                             im[20:45, 30:55] = 200
                         cv2.imwrite(str(folder / f"{i}.png"), im)
-            limits = dict(min_recall=1, max_false=0, max_ms=10000)
+            limits = dict(min_recall=0.9, max_false=0.05, max_ms=10000)
             out = Path(tmp) / "out"
             result = run(root, out, limits, encoder=encoder, learned_only=True)
             self.assertEqual(result["status"], "QUALIFIED")

@@ -32,18 +32,28 @@ class RegistrationTest(unittest.TestCase):
             for label in ["good"] if split == "fit" else ["good", "defect"]:
                 folder = cls.root / split / label
                 folder.mkdir(parents=True)
-                for i in range(4):
+                count = (
+                    59
+                    if split == "test" and label == "good"
+                    else 29
+                    if split == "test"
+                    else 4
+                )
+                for i in range(count):
                     im = cv2.add(
                         cls.target, rng.integers(0, 4, cls.target.shape, dtype=np.uint8)
                     )
                     if label == "defect":
                         im[53:73, 70:90] = 10
-                    shifted = cv2.copyMakeBorder(im, i, 0, i, 0, cv2.BORDER_REPLICATE)
+                    shift = i % 4
+                    shifted = cv2.copyMakeBorder(
+                        im, shift, 0, shift, 0, cv2.BORDER_REPLICATE
+                    )
                     cv2.imwrite(str(folder / f"{i}.png"), shifted)
         cls.summary = run(
             cls.root,
             cls.out,
-            dict(min_recall=1, max_false=0, max_ms=10000),
+            dict(min_recall=0.9, max_false=0.05, max_ms=10000),
             cls.roi,
             fiducials=cls.marks,
         )
@@ -68,7 +78,7 @@ class RegistrationTest(unittest.TestCase):
         with (self.out / "test.csv").open() as stream:
             for r in csv.DictReader(stream):
                 self.assertGreater(float(r["alignment_quality"]), 0.95)
-                self.assertEqual(float(r["dx"]), int(Path(r["image"]).stem))
+                self.assertEqual(float(r["dx"]), int(Path(r["image"]).stem) % 4)
 
     def test_rigid_rotation(self):
         transform = cv2.getRotationMatrix2D((80, 60), 0.7, 1)

@@ -1,0 +1,155 @@
+{
+  "method": "binary",
+  "threshold": 35.37674331665039,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "shape": [
+    240,
+    320
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "roi": [
+    0,
+    0,
+    320,
+    240
+  ],
+  "status": "HOLD",
+  "trials": [
+    {
+      "method": "binary",
+      "name": "Binary core",
+      "threshold": 35.37674331665039,
+      "validation": {
+        "tp": 6,
+        "fp": 1,
+        "tn": 39,
+        "fn": 26,
+        "recall": 0.1875,
+        "false_call": 0.025,
+        "p95_ms": 0.6742478,
+        "read_and_score_p95_ms": 1.7795270500000002
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "blur",
+      "name": "Smoothed difference",
+      "threshold": 178.80379486083984,
+      "validation": {
+        "tp": 6,
+        "fp": 2,
+        "tn": 38,
+        "fn": 26,
+        "recall": 0.1875,
+        "false_call": 0.05,
+        "p95_ms": 0.5207186,
+        "read_and_score_p95_ms": 1.61807035
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "tolerance",
+      "name": "Edge tolerance",
+      "threshold": 184.45999908447266,
+      "validation": {
+        "tp": 5,
+        "fp": 0,
+        "tn": 40,
+        "fn": 27,
+        "recall": 0.15625,
+        "false_call": 0.0,
+        "p95_ms": 0.67751915,
+        "read_and_score_p95_ms": 1.9724919
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "spot",
+      "name": "Dark spot",
+      "threshold": 36.16742706298828,
+      "validation": {
+        "tp": 5,
+        "fp": 0,
+        "tn": 40,
+        "fn": 27,
+        "recall": 0.15625,
+        "false_call": 0.0,
+        "p95_ms": 6.390432550000001,
+        "read_and_score_p95_ms": 7.483656
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "adaptive",
+      "name": "Variation map",
+      "threshold": 4.745157718658447,
+      "validation": {
+        "tp": 4,
+        "fp": 2,
+        "tn": 38,
+        "fn": 28,
+        "recall": 0.125,
+        "false_call": 0.05,
+        "p95_ms": 0.8255034,
+        "read_and_score_p95_ms": 1.95073995
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    {
+      "method": "memory",
+      "name": "Patch memory",
+      "threshold": 13.618205070495605,
+      "validation": {
+        "tp": 2,
+        "fp": 2,
+        "tn": 38,
+        "fn": 30,
+        "recall": 0.0625,
+        "false_call": 0.05,
+        "p95_ms": 6.8707873500000005,
+        "read_and_score_p95_ms": 8.03857225
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  ],
+  "test": {
+    "tp": 2,
+    "fp": 3,
+    "tn": 44,
+    "fn": 32,
+    "recall": 0.058823529411764705,
+    "false_call": 0.06382978723404255,
+    "p95_ms": 0.611144,
+    "read_and_score_p95_ms": 1.663046
+  },
+  "failed_test": [
+    "recall",
+    "false calls"
+  ],
+  "sizes": {
+    "fit": 70,
+    "validation": 72,
+    "test": 81
+  },
+  "dataset": "tiles",
+  "opencv": "5.0.0",
+  "numpy": "2.2.6"
+}

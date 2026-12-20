@@ -1,0 +1,15 @@
+{
+  "status": "BLOCKED_INPUT_GUARD",
+  "dataset": "DeepPCB",
+  "upstream_revision": "08e98c4db5922613fb97176eb3d6497d48260cb1",
+  "code_revision": "ee9c808",
+  "command": "python -m openinspect data/deeppcb --out benchmarks/open-data-2026-12-20/pcb",
+  "error": "fit/good/77000005_0_0.png: Saturated frame",
+  "capture_shape": [320, 320],
+  "pixels_at_or_above_247": 102306,
+  "pixel_count": 102400,
+  "fraction_at_or_above_247": 0.99908203125,
+  "detector_metrics": null,
+  "qualification": "Not evaluated; no detector candidate or test scores produced.",
+  "interpretation": "The input guard rejected a highly saturated-looking preprocessed crop. This does not establish physical overexposure."
+}

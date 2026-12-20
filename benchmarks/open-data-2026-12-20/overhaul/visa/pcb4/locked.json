@@ -1,0 +1,36 @@
+{
+  "method": "classical",
+  "threshold": -0.173775067386038,
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "training_protocol": {
+    "status": "TRAINED",
+    "algorithm": "class-balanced ridge classifier over handcrafted spatial-pyramid features",
+    "feature_version": "spatial-pyramid-8x8-v1",
+    "support_policy": "Per-label validation groups sorted by SHA-256 of 'openinspect-classical-support-v1:'; first half trains, remainder calibrates.",
+    "regularization": 1.0,
+    "fit_normal_cap": 128,
+    "fit_good": 128,
+    "support": 50,
+    "support_good": 25,
+    "support_defect": 25,
+    "training_good": 153,
+    "training_defect": 25
+  },
+  "shape": [
+    1104,
+    1358
+  ],
+  "paired": false,
+  "grouped": true,
+  "binary_cutoff": 127,
+  "roi": [
+    0,
+    0,
+    1358,
+    1104
+  ]
+}

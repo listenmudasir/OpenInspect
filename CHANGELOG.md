@@ -1,0 +1,18 @@
+# Changelog
+
+## Unreleased
+
+- Synced the package version exposed by `openinspect.__version__` with `pyproject.toml` (`0.2.0`).
+- Added an evidence-based product audit and status documents.
+- Classified the existing implementation as an offline, CPU-first recipe workflow with local shadow monitoring.
+- Recorded hardware, PLC and physical production validation as open blockers.
+- Added hardware-neutral camera acquisition adapters for UVC/OpenCV, image
+  directories, simulated devices, Basler/Pylon and generic GenICam/Harvesters.
+- Added `openinspect-camera discover` and bounded file-backed live shadow capture.
+- Added a supervised classical spatial-texture classifier with deterministic,
+  group-separated support and calibration splits; retained the existing
+  normal-only candidates and fail-closed qualification gates.
+- Added one-sided 95% exact Clopper–Pearson recall and false-call bounds to
+  independent-test export qualification.
+- Rebuilt the published connector runner and recorded post-overhaul public
+  dataset results, including the remaining HOLD and DeepPCB guard block.

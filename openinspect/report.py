@@ -48,7 +48,10 @@ def report(out, summary, rows, items, config, model):
             raise ValueError("Evidence differs from evaluation")
         base, _ = register(image, config, model)
         reference = crop(ref, config) if ref is not None else model["reference"]
-        normalized = (heat / max(score, 1e-6) * 255).clip(0, 255).astype(np.uint8)
+        evidence = np.maximum(heat, 0)
+        normalized = (
+            evidence / max(float(evidence.max()), 1e-6) * 255
+        ).clip(0, 255).astype(np.uint8)
         thermal = cv2.applyColorMap(normalized, cv2.COLORMAP_TURBO)
         blend = cv2.addWeighted(
             cv2.cvtColor(base, cv2.COLOR_GRAY2BGR), 0.40, thermal, 0.60, 0

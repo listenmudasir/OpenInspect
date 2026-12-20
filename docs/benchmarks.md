@@ -1,5 +1,11 @@
 # Reproduce the inspection studies
 
+The [open-dataset evaluation record](../benchmarks/open-data-2026-12-20/README.md)
+preserves the pre-overhaul baselines and links to the
+[post-overhaul comparative rerun](../benchmarks/open-data-2026-12-20/overhaul/README.md).
+The rerun improved PCB recall but all public-dataset studies remain on hold.
+Older studies below are historical and are not a substitute for those records.
+
 The recorded studies used a minimum recall of 90%, a maximum false-call rate of 5% and a p95 read, decode and score limit of 25 ms. The settings demonstrate the software. Actual production limits must come from the target use case.
 
 **Recorded environment** · Linux x86-64, Intel Core i9-10900E, Python 3.10, NumPy 2.2.6, OpenCV headless 4.12.0.88, one OpenCV thread. Scores may vary with numerical libraries. Latency varies with hardware and file caching. A fixed method order resolves ties within each eligibility class.

@@ -1,10 +1,29 @@
 {
   "method": "tolerance",
-  "threshold": 82.54000091552734,
+  "threshold": 81.44000053405762,
   "limits": {
     "min_recall": 0.9,
     "max_false": 0.05,
-    "max_ms": 25
+    "max_ms": 25.0
+  },
+  "qualification": {
+    "confidence": 0.95,
+    "sidedness": "one-sided",
+    "interval": "Clopper-Pearson exact binomial"
+  },
+  "training_protocol": {
+    "status": "TRAINED",
+    "algorithm": "class-balanced ridge classifier over handcrafted spatial-pyramid features",
+    "feature_version": "spatial-pyramid-8x8-v1",
+    "support_policy": "Per-label validation groups sorted by SHA-256 of 'openinspect-classical-support-v1:'; first half trains, remainder calibrates.",
+    "regularization": 1.0,
+    "fit_normal_cap": 128,
+    "fit_good": 24,
+    "support": 36,
+    "support_good": 18,
+    "support_defect": 18,
+    "training_good": 42,
+    "training_defect": 18
   },
   "shape": [
     308,
@@ -19,53 +38,62 @@
     512,
     308
   ],
-  "status": "QUALIFIED",
+  "status": "HOLD",
   "trials": [
     {
       "method": "tolerance",
       "name": "Edge tolerance",
-      "threshold": 82.54000091552734,
+      "threshold": 81.44000053405762,
       "validation": {
-        "tp": 36,
+        "tp": 18,
         "fp": 0,
-        "tn": 36,
+        "tn": 18,
         "fn": 0,
         "recall": 1.0,
         "false_call": 0.0,
-        "p95_ms": 0.9177307,
-        "read_and_score_p95_ms": 2.8709872
+        "confidence": 0.95,
+        "recall_lower_95": 0.8466824460427211,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 1.17558075,
+        "read_and_score_p95_ms": 3.02458925
       },
       "failed": []
     },
     {
       "method": "blur",
       "name": "Smoothed difference",
-      "threshold": 121.07197189331055,
+      "threshold": 120.92380905151367,
       "validation": {
-        "tp": 36,
+        "tp": 18,
         "fp": 0,
-        "tn": 36,
+        "tn": 18,
         "fn": 0,
         "recall": 1.0,
         "false_call": 0.0,
-        "p95_ms": 0.9334341000000002,
-        "read_and_score_p95_ms": 3.11856025
+        "confidence": 0.95,
+        "recall_lower_95": 0.8466824460427211,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 0.85863375,
+        "read_and_score_p95_ms": 2.7153155
       },
       "failed": []
     },
     {
       "method": "adaptive",
       "name": "Variation map",
-      "threshold": 8.331333041191101,
+      "threshold": 8.560312151908875,
       "validation": {
-        "tp": 36,
+        "tp": 18,
         "fp": 0,
-        "tn": 36,
+        "tn": 18,
         "fn": 0,
         "recall": 1.0,
         "false_call": 0.0,
-        "p95_ms": 1.4694871000000003,
-        "read_and_score_p95_ms": 3.445247600000001
+        "confidence": 0.95,
+        "recall_lower_95": 0.8466824460427211,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 1.5871602500000002,
+        "read_and_score_p95_ms": 3.5963914999999997
       },
       "failed": []
     },
@@ -74,30 +102,55 @@
       "name": "Patch memory",
       "threshold": 1.938317060470581,
       "validation": {
-        "tp": 36,
+        "tp": 18,
         "fp": 0,
-        "tn": 36,
+        "tn": 18,
         "fn": 0,
         "recall": 1.0,
         "false_call": 0.0,
-        "p95_ms": 7.234484550000001,
-        "read_and_score_p95_ms": 9.17564815
+        "confidence": 0.95,
+        "recall_lower_95": 0.8466824460427211,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 7.2366125,
+        "read_and_score_p95_ms": 9.067397999999999
+      },
+      "failed": []
+    },
+    {
+      "method": "classical",
+      "name": "Supervised spatial texture",
+      "threshold": -0.22557823673151278,
+      "validation": {
+        "tp": 18,
+        "fp": 0,
+        "tn": 18,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "confidence": 0.95,
+        "recall_lower_95": 0.8466824460427211,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 6.81994125,
+        "read_and_score_p95_ms": 8.89039325
       },
       "failed": []
     },
     {
       "method": "binary",
       "name": "Binary core",
-      "threshold": 4.098449945449829,
+      "threshold": 4.498449802398682,
       "validation": {
-        "tp": 33,
+        "tp": 17,
         "fp": 0,
-        "tn": 36,
-        "fn": 3,
-        "recall": 0.9166666666666666,
+        "tn": 18,
+        "fn": 1,
+        "recall": 0.9444444444444444,
         "false_call": 0.0,
-        "p95_ms": 0.7922319,
-        "read_and_score_p95_ms": 2.6889155000000002
+        "confidence": 0.95,
+        "recall_lower_95": 0.7623390849253597,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 1.086473,
+        "read_and_score_p95_ms": 3.379196
       },
       "failed": []
     },
@@ -106,14 +159,17 @@
       "name": "Dark spot",
       "threshold": 84.60652160644531,
       "validation": {
-        "tp": 12,
+        "tp": 7,
         "fp": 0,
-        "tn": 36,
-        "fn": 24,
-        "recall": 0.3333333333333333,
+        "tn": 18,
+        "fn": 11,
+        "recall": 0.3888888888888889,
         "false_call": 0.0,
-        "p95_ms": 13.1128785,
-        "read_and_score_p95_ms": 15.24158315
+        "confidence": 0.95,
+        "recall_lower_95": 0.19895329584249177,
+        "false_call_upper_95": 0.1533175539572782,
+        "p95_ms": 12.462344,
+        "read_and_score_p95_ms": 14.351253
       },
       "failed": [
         "recall"
@@ -127,16 +183,36 @@
     "fn": 0,
     "recall": 1.0,
     "false_call": 0.0,
-    "p95_ms": 1.18195675,
-    "read_and_score_p95_ms": 3.3085067500000003
+    "confidence": 0.95,
+    "recall_lower_95": 0.9394965906511017,
+    "false_call_upper_95": 0.060503409348894296,
+    "p95_ms": 0.8939395,
+    "read_and_score_p95_ms": 2.69499075
   },
-  "failed_test": [],
+  "failed_test": [
+    "false-call confidence"
+  ],
   "sizes": {
     "fit": 24,
     "validation": 72,
     "test": 96
   },
+  "calibration_size": 36,
+  "supervised_training": {
+    "status": "TRAINED",
+    "algorithm": "class-balanced ridge classifier over handcrafted spatial-pyramid features",
+    "feature_version": "spatial-pyramid-8x8-v1",
+    "support_policy": "Per-label validation groups sorted by SHA-256 of 'openinspect-classical-support-v1:'; first half trains, remainder calibrates.",
+    "regularization": 1.0,
+    "fit_normal_cap": 128,
+    "fit_good": 24,
+    "support": 36,
+    "support_good": 18,
+    "support_defect": 18,
+    "training_good": 42,
+    "training_defect": 18
+  },
   "dataset": "connectors",
-  "opencv": "4.12.0",
+  "opencv": "5.0.0",
   "numpy": "2.2.6"
 }

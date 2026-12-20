@@ -1,6 +1,6 @@
 # Run independently of OpenInspect
 
-When both validation and test meet the limits, the output includes `runner.zip` and an unpacked `runner/`. The runner uses Python, NumPy and OpenCV. It does not need the training repository or an internet connection to inspect images after installation.
+When the selected candidate meets validation limits and the locked test meets recall, false-call, latency and one-sided 95% exact Clopper–Pearson confidence bounds, the output includes `runner.zip` and an unpacked `runner/`. The bounds are image-level unless the study supplies physically independent groups. The runner uses Python, NumPy and OpenCV. It does not need the training repository or an internet connection to inspect images after installation.
 
 ## Inspect a folder
 

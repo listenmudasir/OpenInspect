@@ -8,20 +8,27 @@ The original code has an [MIT license](../LICENSE). [Registration](registration.
 
 ## 2. Detection and measurement
 
-The [ONNX patch memory baseline and tile audit](learned.md) are implemented. The learned run failed qualification. EfficientAD, broader family reporting and the remaining acceptance criteria are open.
+The target PCB-manufacturing portfolio is post-reflow PCBA AOI plus
+pre-placement solder-paste SPI. These are separate workflows: PCBA AOI needs
+component- and visible-solder-level checks, while SPI needs calibrated 3D
+paste measurements. Neither is implemented or qualified. The current grayscale
+anomaly pipeline and public PCB image results are not evidence for either
+workflow.
+
+The [ONNX patch memory baseline](learned.md), supervised classical spatial-texture classifier and [pre/post-overhaul public-dataset evaluations](../benchmarks/open-data-2026-12-20/README.md) are implemented. The latest PCB and tile runs still fail qualification; DeepPCB remains blocked by the input guard. EfficientAD, broader family reporting and the remaining acceptance criteria are open.
 
 | Deliverable | Acceptance test |
 | --- | --- |
-| PatchCore and EfficientAD CPU baselines | Record model source, terms, training images, preprocessing and artifact hashes. Use ONNX Runtime on CPU. Compare each exported score map with the original implementation within a declared tolerance. Use the same part splits, validation-only tuning, locked test and latency budget as classical candidates. Count preprocessing and nearest-neighbor search in latency. |
+| PatchCore and EfficientAD CPU baselines | Record model source, terms, training images, preprocessing and artifact hashes. Use ONNX Runtime on CPU. Compare each exported score map with the original implementation within a declared tolerance. Use the same part splits, validation-only support/calibration policy, locked test and latency budget as other candidates. Count preprocessing and nearest-neighbor search in latency. |
 | Multiple inspection regions | Freeze named regions, thresholds and minimum defect sizes. Test two simultaneous defects with different dispositions. Report every region and prevent a passing region from overriding a failed or invalid one. |
 | Calibrated defect geometry | Record scale and calibration uncertainty. Return connected components with positions, width, height and area in pixels and physical units. Verify a scratch length rule on traceable samples below, at and above 0.30 mm. Declare how length is measured and route uncertain boundary cases to review. |
 | Defect-family reporting | Report counts, misses, recall and intervals by defect family. Include a regression where strong aggregate performance hides zero detections in one required family. Missing family coverage must block qualification when required. |
 
-Run public comparisons on MVTec AD or VisA after checking the terms for the intended use. Keep upstream images and restricted weights out of the repository. Report split manifests and confounding factors, including misregistration.
+The VisA and Magnetic Tile evaluations are recorded, but reuse previously examined test cohorts and cannot support an independent-generalization claim. Next public comparisons should use a fresh, physically grouped holdout after checking dataset terms for the intended use. Keep upstream images and restricted weights out of the repository. Report split manifests and confounding factors, including misregistration.
 
 ## 3. QA evidence
 
-- **Confidence limits.** Predeclare confidence, sidedness and acceptable bounds. Gate recall on the exact Clopper–Pearson lower bound and false calls on the upper bound. Report independent part counts and minimum samples needed for a specified miss budget. Verify results against an independent implementation for zero, partial and perfect detection. Flag repeated captures of the same part.
+- **Confidence limits.** The locked test gate now applies one-sided 95% exact Clopper–Pearson bounds to recall and false calls and records the image denominators. Remaining work is independent, QA-labeled physical-part evidence, part-level confidence bounds, and a reviewed minimum sample plan; public image counts do not establish independent parts.
 - **Repeatability.** Capture the same identified parts repeatedly across shifts, operators and fixtures. Report CLEAR/REVIEW flips, error counts and score spread by part. Separate within-part repeatability from between-operator reproducibility. Reserve a full gauge R&R claim for an appropriate measurement study.
 - **Robustness.** Sweep brightness, blur, translation and rotation on validation data. Report the first decision change and first ERROR for each perturbation, including units, sample counts and worst affected family. Retain original images and random seeds.
 - **Cost-sensitive thresholds.** Accept miss and false-reject costs plus estimated deployment prevalence. Minimize expected validation cost within mandatory quality limits. Verify a small example by exhaustive enumeration. Lock the policy before opening test results.

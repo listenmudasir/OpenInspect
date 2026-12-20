@@ -1,8 +1,9 @@
-"""Fit on good images, rank on validation, and audit one locked recipe on test."""
+"""Fit normal recipes, train on validation support, calibrate, then audit on test."""
 
 from contextlib import contextmanager
 import csv
 from io import BytesIO
+from math import exp, fsum, lgamma, log, log1p
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 from hashlib import sha256
 import json
@@ -21,6 +22,7 @@ from .runtime import (
     NAMES,
     crop,
     grid,
+    classical_features,
     evaluate,
     decide,
     register,
@@ -28,6 +30,8 @@ from .runtime import (
 )
 
 LEARNED = {"patchcore": "Deep patch memory"}
+CLASSICAL_SUPPORT_PREFIX = "openinspect-classical-support-v1:"
+QUALIFICATION_CONFIDENCE = 0.95
 
 
 @contextmanager
@@ -85,10 +89,128 @@ def fit(items, config):
     )
 
 
+def partition_validation(items):
+    by_label = {label: {} for label in ("good", "defect")}
+    group_labels = {}
+    for item in items:
+        previous = group_labels.setdefault(item.group, item.label)
+        if previous != item.label:
+            raise ValueError(f"Group has conflicting labels: {item.group}")
+        by_label[item.label].setdefault(item.group, []).append(item)
+
+    support_groups, calibration_groups = set(), set()
+    for label, groups in by_label.items():
+        ordered = sorted(
+            groups,
+            key=lambda group: sha256(
+                (CLASSICAL_SUPPORT_PREFIX + group).encode()
+            ).hexdigest(),
+        )
+        if len(ordered) < 6:
+            return (
+                None,
+                None,
+                f"Need at least six independent validation groups per class; {label} has {len(ordered)}.",
+            )
+        midpoint = len(ordered) // 2
+        support_groups.update(ordered[:midpoint])
+        calibration_groups.update(ordered[midpoint:])
+
+    support = [item for item in items if item.group in support_groups]
+    calibration = [item for item in items if item.group in calibration_groups]
+    for label in ("good", "defect"):
+        if sum(item.label == label for item in support) < 3 or sum(
+            item.label == label for item in calibration
+        ) < 3:
+            return (
+                None,
+                None,
+                f"Group sizes leave fewer than three {label} images in support or calibration.",
+            )
+    return support, calibration, None
+
+
+def fit_classical(fit_items, support_items, config, model, max_fit_good=128):
+    fit_groups = {}
+    for item in fit_items:
+        fit_groups.setdefault(item.group, []).append(item)
+    ordered_groups = sorted(
+        fit_groups,
+        key=lambda group: sha256(("openinspect-classical-fit-v1:" + group).encode()).hexdigest(),
+    )
+    fit_good = [
+        min(fit_groups[group], key=lambda item: item.key)
+        for group in ordered_groups[:max_fit_good]
+    ]
+    training = [(item, -1, "fit") for item in fit_good]
+    training.extend(
+        (item, 1 if item.label == "defect" else -1, "validation")
+        for item in support_items
+    )
+    if not any(label > 0 for _, label, _ in training) or not any(
+        label < 0 for _, label, _ in training
+    ):
+        raise ValueError("Classical supervised model requires both training classes.")
+
+    rows = []
+    features = []
+    for item, label, source_split in training:
+        with capture_context(item):
+            image, _ = register(item.load()[0], config, model)
+            features.append(classical_features(image))
+        rows.append(
+            dict(
+                source_split=source_split,
+                image=item.key,
+                group=item.group,
+                truth="defect" if label > 0 else "good",
+                role="fit-normal" if source_split == "fit" else "validation-support",
+            )
+        )
+
+    x = np.vstack(features)
+    y = np.asarray([label for _, label, _ in training], dtype=np.float64)
+    positive = int(np.count_nonzero(y > 0))
+    negative = int(np.count_nonzero(y < 0))
+    sample_weights = np.where(y > 0, len(y) / (2 * positive), len(y) / (2 * negative))
+    center = x.mean(axis=0)
+    scale = np.maximum(x.std(axis=0), 1e-3)
+    z = (x - center) / scale
+    weighted = z * np.sqrt(sample_weights[:, None])
+    target = y * np.sqrt(sample_weights)
+    dual = np.linalg.solve(weighted @ weighted.T + np.eye(len(y)), target)
+    coefficients = weighted.T @ dual
+    bias = float(np.average(y - z @ coefficients, weights=sample_weights))
+    return (
+        dict(
+            classical_center=center,
+            classical_scale=scale,
+            classical_weights=coefficients,
+            classical_bias=np.asarray(bias),
+        ),
+        rows,
+        dict(
+            fit_good=len(fit_good),
+            support=len(support_items),
+            support_good=sum(item.label == "good" for item in support_items),
+            support_defect=sum(item.label == "defect" for item in support_items),
+            training_good=negative,
+            training_defect=positive,
+        ),
+    )
+
+
 def subset(method, model, paired):
     keys = {"adaptive": ["bias", "spread"], "memory": ["center", "scale", "bank"]}.get(
         method, []
     )
+    if method == "classical":
+        keys = [
+            "classical_center",
+            "classical_scale",
+            "classical_weights",
+            "classical_bias",
+        ]
     if method == "patchcore":
         keys = ["encoder", "session", "deep_bank"]
     if not paired:
@@ -114,11 +236,86 @@ def metrics(rows, threshold):
         fn=fn,
         recall=tp / (tp + fn),
         false_call=fp / (fp + tn),
+        confidence=QUALIFICATION_CONFIDENCE,
+        recall_lower_95=clopper_pearson_lower(
+            tp, tp + fn, QUALIFICATION_CONFIDENCE
+        ),
+        false_call_upper_95=clopper_pearson_upper(
+            fp, fp + tn, QUALIFICATION_CONFIDENCE
+        ),
         p95_ms=float(np.percentile([r["ms"] for r in rows], 95)),
         read_and_score_p95_ms=float(
             np.percentile([r["read_and_score_ms"] for r in rows], 95)
         ),
     )
+
+
+def _binomial_cdf(k, trials, probability):
+    if k < 0:
+        return 0.0
+    if k >= trials:
+        return 1.0
+    if probability <= 0:
+        return 1.0
+    if probability >= 1:
+        return 0.0
+    log_p = log(probability)
+    log_q = log1p(-probability)
+    terms = [
+        lgamma(trials + 1)
+        - lgamma(successes + 1)
+        - lgamma(trials - successes + 1)
+        + successes * log_p
+        + (trials - successes) * log_q
+        for successes in range(k + 1)
+    ]
+    peak = max(terms)
+    if peak < -745:
+        return 0.0
+    return exp(peak) * fsum(exp(term - peak) for term in terms)
+
+
+def _validate_binomial_counts(successes, trials, confidence):
+    if type(successes) is not int or type(trials) is not int:
+        raise ValueError("Successes and trials must be integers.")
+    if trials < 1 or not 0 <= successes <= trials:
+        raise ValueError("Require 0 <= successes <= trials and trials >= 1.")
+    if not 0 < confidence < 1:
+        raise ValueError("Confidence must be a fraction in (0, 1).")
+
+
+def clopper_pearson_lower(successes, trials, confidence=QUALIFICATION_CONFIDENCE):
+    """Return the one-sided exact binomial lower confidence bound."""
+    _validate_binomial_counts(successes, trials, confidence)
+    if successes == 0:
+        return 0.0
+    alpha = 1 - confidence
+    low, high = 0.0, 1.0
+    for _ in range(64):
+        middle = (low + high) / 2
+        tail = 1 - _binomial_cdf(successes - 1, trials, middle)
+        if tail < alpha:
+            low = middle
+        else:
+            high = middle
+    return (low + high) / 2
+
+
+def clopper_pearson_upper(successes, trials, confidence=QUALIFICATION_CONFIDENCE):
+    """Return the one-sided exact binomial upper confidence bound."""
+    _validate_binomial_counts(successes, trials, confidence)
+    if successes == trials:
+        return 1.0
+    alpha = 1 - confidence
+    low, high = 0.0, 1.0
+    for _ in range(64):
+        middle = (low + high) / 2
+        cdf = _binomial_cdf(successes, trials, middle)
+        if cdf > alpha:
+            low = middle
+        else:
+            high = middle
+    return (low + high) / 2
 
 
 def tune(rows, max_false):
@@ -144,6 +341,17 @@ def failures(m, limits):
         failed.append("recall")
     if m["false_call"] > limits["max_false"]:
         failed.append("false calls")
+    if m["read_and_score_p95_ms"] > limits["max_ms"]:
+        failed.append("latency")
+    return failed
+
+
+def qualification_failures(m, limits):
+    failed = []
+    if m["recall_lower_95"] < limits["min_recall"]:
+        failed.append("recall confidence")
+    if m["false_call_upper_95"] > limits["max_false"]:
+        failed.append("false-call confidence")
     if m["read_and_score_p95_ms"] > limits["max_ms"]:
         failed.append("latency")
     return failed
@@ -291,9 +499,9 @@ def run(
         for label in ("good", "defect"):
             if sum(s.label == label for s in splits[split]) < 3:
                 raise ValueError(f"At least three {label} images needed for {split}")
+    params = fit(splits["fit"], config)
     out.mkdir(parents=True)
     write(out / "manifest.json", manifest)
-    params = fit(splits["fit"], config)
     methods = dict(NAMES)
     if learned_only and encoder is None:
         raise ValueError("Learned-only evaluation requires --encoder")
@@ -308,7 +516,41 @@ def run(
             bank_size=len(params["deep_bank"]),
         )
         methods = LEARNED if learned_only else {**methods, **LEARNED}
-    scores = measure(splits["validation"], list(methods), config, params)
+    support, calibration = [], splits["validation"]
+    training_protocol = dict(status="NOT_USED")
+    if "classical" in methods:
+        support, calibration, reason = partition_validation(splits["validation"])
+        if reason:
+            methods.pop("classical")
+            support = []
+            calibration = splits["validation"]
+            training_protocol = dict(status="SKIPPED", reason=reason)
+        else:
+            learned_params, training_rows, training_counts = fit_classical(
+                splits["fit"], support, config, params
+            )
+            params.update(learned_params)
+            training_protocol = dict(
+                status="TRAINED",
+                algorithm="class-balanced ridge classifier over handcrafted spatial-pyramid features",
+                feature_version="spatial-pyramid-8x8-v1",
+                support_policy=(
+                    "Per-label validation groups sorted by SHA-256 of "
+                    f"{CLASSICAL_SUPPORT_PREFIX!r}; first half trains, remainder calibrates."
+                ),
+                regularization=1.0,
+                fit_normal_cap=128,
+                **training_counts,
+            )
+            with (out / "support.csv").open("w", newline="") as stream:
+                writer = csv.DictWriter(
+                    stream,
+                    fieldnames=["source_split", "image", "group", "truth", "role"],
+                    lineterminator="\n",
+                )
+                writer.writeheader()
+                writer.writerows(training_rows)
+    scores = measure(calibration, list(methods), config, params)
     trials = []
     for method, rows in scores.items():
         threshold = tune(rows, limits["max_false"])
@@ -326,12 +568,23 @@ def run(
     winner = trials[0]
     chosen = winner["method"]
     threshold = winner["threshold"]
-    lock = dict(method=chosen, threshold=threshold, limits=limits, **config)
+    lock = dict(
+        method=chosen,
+        threshold=threshold,
+        limits=limits,
+        qualification=dict(
+            confidence=QUALIFICATION_CONFIDENCE,
+            sidedness="one-sided",
+            interval="Clopper-Pearson exact binomial",
+        ),
+        training_protocol=training_protocol,
+        **config,
+    )
     write(out / "locked.json", lock)
     selected = subset(chosen, params, config["paired"])
     test = measure(splits["test"], [chosen], config, selected)[chosen]
     audit = metrics(test, threshold)
-    issues = failures(audit, limits)
+    issues = qualification_failures(audit, limits)
     status = "HOLD" if winner["failed"] or issues else "QUALIFIED"
     for r in test:
         r["decision"] = decide(r["score"], threshold)
@@ -342,6 +595,8 @@ def run(
         test=audit,
         failed_test=issues,
         sizes={k: len(v) for k, v in splits.items()},
+        calibration_size=len(calibration),
+        supervised_training=training_protocol,
         dataset=root.name,
         opencv=cv2.__version__,
         numpy=np.__version__,

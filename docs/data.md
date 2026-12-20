@@ -18,10 +18,10 @@ parts/
 Each leaf folder contains image files directly. Formats include PNG, JPEG, BMP and TIFF. Supply 8-bit images. The default mode requires identical resolution. The engine converts color to grayscale. Supply prealigned captures or use the [fiducial registration CLI](registration.md) for small rigid motions. Color-only defects can disappear during conversion.
 
 - Use **fit** for good examples. A median image is meaningful only when the geometry is consistent.
-- Use **validation** to select the method and threshold. Cover every important defect family.
+- Use **validation** to train the supervised classical candidate and calibrate/select methods. Cover every important defect family.
 - Reserve **test** before development. If you change a method, a crop or a limit after reviewing test results, use fresh test parts for the next claim.
 
-The software minimum is three examples in each required folder. Small sets only test the workflow. At a 5% false-call budget, a validation set of 19 good images allows zero observed false calls. A small passing set cannot establish a rare industrial failure rate.
+The software minimum is three examples in each required folder. The supervised candidate needs at least six independent groups per label in validation so support and calibration remain separate; otherwise it is skipped. Small sets only test the workflow. At a 5% false-call budget, 19 good calibration images allow zero observed false calls. A small passing set cannot establish a rare industrial failure rate.
 
 ### Preventing overlap
 
@@ -36,6 +36,13 @@ test/defect/board87.png,board87
 ```
 
 This is an excerpt. A supplied manifest must cover every input path once. OpenInspect rejects exact repeated grayscale captures, a declared group that crosses splits and a reference identical to an input. It cannot detect all near duplicates, wrong IDs or label errors. Group by production lot if the objective is transfer to a new lot.
+
+For the supervised classical candidate, validation groups are deterministically
+split per label by SHA-256: one half is training support and the other half is
+threshold calibration. All images in a declared group stay together. The
+classifier also uses up to 128 distinct known-good fit groups. Its exact
+support images are recorded in the run's `support.csv`. The test split is not
+used to fit or calibrate the classifier.
 
 ### Paired templates
 
