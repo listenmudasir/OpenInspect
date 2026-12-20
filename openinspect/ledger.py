@@ -60,6 +60,38 @@ def connect(path):
     return db
 
 
+def check_qualification(recipe):
+    from .search import (
+        clopper_pearson_lower,
+        clopper_pearson_upper,
+        QUALIFICATION_CONFIDENCE,
+    )
+
+    evidence = recipe.get("test_counts")
+    if (
+        not isinstance(evidence, dict)
+        or recipe.get("qualification", {}).get("confidence") != QUALIFICATION_CONFIDENCE
+    ):
+        raise ValueError(
+            "Missing current qualification evidence. Re-evaluate in a fresh study."
+        )
+    tp, fn, fp, tn = (evidence.get(k) for k in ("tp", "fn", "fp", "tn"))
+    if any(type(v) is not int or v < 0 for v in (tp, fn, fp, tn)):
+        raise ValueError("Invalid qualification counts")
+    limits = recipe["limits"]
+    if not (
+        0 < limits["min_recall"] <= 1
+        and 0 <= limits["max_false"] < 1
+        and 0 < limits["max_ms"] < float("inf")
+    ):
+        raise ValueError("Invalid qualification limits")
+    if (
+        clopper_pearson_lower(tp, tp + fn) < limits["min_recall"]
+        or clopper_pearson_upper(fp, fp + tn) > limits["max_false"]
+    ):
+        raise ValueError("Test counts fail the recipe confidence gates")
+
+
 def unpack(blob):
     with ZipFile(BytesIO(blob)) as z:
         if z.read("inspect_image.py").replace(b"\r\n", b"\n") != Path(
@@ -74,6 +106,7 @@ def unpack(blob):
         or sha256(weights).hexdigest() != recipe["sha256"]
     ):
         raise ValueError("Unqualified recipe or checksum mismatch")
+    check_qualification(recipe)
     if not math.isfinite(recipe["threshold"]) or recipe["threshold"] < 0:
         raise ValueError("Invalid threshold")
     with np.load(BytesIO(weights), allow_pickle=False) as arrays:

@@ -65,13 +65,17 @@ def fixture(rng, defect):
     ).astype("uint8")
 
 
-def generate(out):
+def generate(out, *, packaging=False):
     out.mkdir(parents=True, exist_ok=False)
     rng = np.random.default_rng(1207)
     with (out / "groups.csv").open("w", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["image", "group"])
         for split, n in [("fit", 24), ("validation", 36), ("test", 48)]:
+            if packaging and split == "test":
+                # Separate packaging cohort. Never replace the small HOLD regression.
+                rng = np.random.default_rng(20261220)
+                n = 120
             for i in range(n if split == "fit" else n * 2):
                 kind = "good" if i < n else ["missing", "bridge", "pit"][i % 3]
                 label = "good" if kind == "good" else "defect"
@@ -85,4 +89,10 @@ def generate(out):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("out", type=Path)
-    generate(cli.parse_args().out)
+    cli.add_argument(
+        "--packaging",
+        action="store_true",
+        help="Use a separate 120 good + 120 defective synthetic test cohort",
+    )
+    args = cli.parse_args()
+    generate(args.out, packaging=args.packaging)

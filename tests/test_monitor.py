@@ -103,6 +103,19 @@ class ShadowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Evidence changed"):
             verify(self.db)
 
+    def test_confidence_rechecked_at_approval(self):
+        from openinspect.ledger import check_qualification
+
+        with ZipFile(self.runner) as src:
+            recipe = json.loads(src.read("recipe.json"))
+        check_qualification(recipe)
+        recipe["test_counts"] = dict(tp=48, fn=0, fp=0, tn=48)
+        with self.assertRaisesRegex(ValueError, "confidence gates"):
+            check_qualification(recipe)
+        del recipe["test_counts"]
+        with self.assertRaisesRegex(ValueError, "Missing"):
+            check_qualification(recipe)
+
     def test_approval_and_integrity(self):
         with self.assertRaises(FileExistsError):
             initialize(self.path, self.runner, "operator")

@@ -4,7 +4,7 @@
   "limits": {
     "min_recall": 0.9,
     "max_false": 0.05,
-    "max_ms": 25.0
+    "max_ms": 25
   },
   "qualification": {
     "confidence": 0.95,
@@ -38,7 +38,7 @@
     512,
     308
   ],
-  "status": "HOLD",
+  "status": "QUALIFIED",
   "trials": [
     {
       "method": "tolerance",
@@ -54,8 +54,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.8466824460427211,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 1.17558075,
-        "read_and_score_p95_ms": 3.02458925
+        "p95_ms": 1.399244,
+        "read_and_score_p95_ms": 3.483935
       },
       "failed": []
     },
@@ -73,8 +73,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.8466824460427211,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 0.85863375,
-        "read_and_score_p95_ms": 2.7153155
+        "p95_ms": 1.15702,
+        "read_and_score_p95_ms": 2.9811455
       },
       "failed": []
     },
@@ -92,8 +92,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.8466824460427211,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 1.5871602500000002,
-        "read_and_score_p95_ms": 3.5963914999999997
+        "p95_ms": 1.81277825,
+        "read_and_score_p95_ms": 3.8617645
       },
       "failed": []
     },
@@ -111,8 +111,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.8466824460427211,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 7.2366125,
-        "read_and_score_p95_ms": 9.067397999999999
+        "p95_ms": 10.042266999999999,
+        "read_and_score_p95_ms": 12.338686
       },
       "failed": []
     },
@@ -130,8 +130,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.8466824460427211,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 6.81994125,
-        "read_and_score_p95_ms": 8.89039325
+        "p95_ms": 7.97971975,
+        "read_and_score_p95_ms": 9.902280000000001
       },
       "failed": []
     },
@@ -149,8 +149,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.7623390849253597,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 1.086473,
-        "read_and_score_p95_ms": 3.379196
+        "p95_ms": 1.0820835,
+        "read_and_score_p95_ms": 3.41399625
       },
       "failed": []
     },
@@ -168,8 +168,8 @@
         "confidence": 0.95,
         "recall_lower_95": 0.19895329584249177,
         "false_call_upper_95": 0.1533175539572782,
-        "p95_ms": 12.462344,
-        "read_and_score_p95_ms": 14.351253
+        "p95_ms": 14.552584,
+        "read_and_score_p95_ms": 16.8917015
       },
       "failed": [
         "recall"
@@ -177,25 +177,23 @@
     }
   ],
   "test": {
-    "tp": 48,
+    "tp": 120,
     "fp": 0,
-    "tn": 48,
+    "tn": 120,
     "fn": 0,
     "recall": 1.0,
     "false_call": 0.0,
     "confidence": 0.95,
-    "recall_lower_95": 0.9394965906511017,
-    "false_call_upper_95": 0.060503409348894296,
-    "p95_ms": 0.8939395,
-    "read_and_score_p95_ms": 2.69499075
+    "recall_lower_95": 0.975344598944333,
+    "false_call_upper_95": 0.024655401055656376,
+    "p95_ms": 1.2369744,
+    "read_and_score_p95_ms": 3.4673331499999995
   },
-  "failed_test": [
-    "false-call confidence"
-  ],
+  "failed_test": [],
   "sizes": {
     "fit": 24,
     "validation": 72,
-    "test": 96
+    "test": 240
   },
   "calibration_size": 36,
   "supervised_training": {
@@ -213,6 +211,6 @@
     "training_defect": 18
   },
   "dataset": "connectors",
-  "opencv": "5.0.0",
+  "opencv": "4.12.0",
   "numpy": "2.2.6"
 }

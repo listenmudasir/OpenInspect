@@ -62,7 +62,7 @@ cd OpenInspect
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python tools/connectors.py data/connectors
+python tools/connectors.py data/connectors --packaging
 python -m openinspect.studio data/connectors --out runs/first
 ```
 
@@ -122,7 +122,7 @@ installation. See
 
 ### Try the exported program
 
-The repository includes a [starter runner](docs/runner.zip) and five [sample captures](examples/images). The command below extracts it into a temporary directory and checks all five predictions in a separate Python process.
+The original 96-image connector study remains on hold. The [separate 240-image synthetic packaging test](docs/benchmarks.md#connector-fixture--software-regression) passed the same limits. The repository includes its [starter runner](docs/runner.zip) and five [sample captures](examples/images). The command below extracts it into a temporary directory and checks all five predictions in a separate Python process.
 
 ```sh
 python tools/check_demo.py
@@ -153,7 +153,8 @@ Each study required at least 90% recall, at most 5% false calls and a **25 ms p9
 | [VisA PCB2 · post-overhaul](benchmarks/open-data-2026-12-20/overhaul/visa/pcb2/results.json) | Supervised spatial texture | 36/50 · 72.0% | 0/50 · 0.0% | 14.75 ms | 24.20 ms | **Hold** |
 | [VisA PCB3 · post-overhaul](benchmarks/open-data-2026-12-20/overhaul/visa/pcb3/results.json) | Supervised spatial texture | 28/50 · 56.0% | 1/51 · 2.0% | 14.15 ms | 22.28 ms | **Hold** |
 | [VisA PCB4 · post-overhaul](benchmarks/open-data-2026-12-20/overhaul/visa/pcb4/results.json) | Supervised spatial texture | 44/50 · 88.0% | 3/51 · 5.9% | 14.07 ms | 22.08 ms | **Hold** |
-| [Generated connectors](docs/results.json) | Edge tolerance | 48/48 | 0/48 | 0.89 ms | 2.69 ms | **Hold** |
+| [Original synthetic connectors](benchmarks/connectors-held/results.json) | Edge tolerance | 48/48 | 0/48 | 1.05 ms | 2.87 ms | **Hold** |
+| [Separate synthetic packaging test](docs/results.json) | Edge tolerance | 120/120 | 0/120 | 1.24 ms | 3.47 ms | Yes |
 
 The historical connector and DeepPCB rows that say “Yes” were exported under the earlier point-estimate gate; they are not current statistical qualification evidence. The classical overhaul improved PCB recall but all four VisA categories still fail qualification; the tile result also remains poor. DeepPCB is still blocked by the input guard. Public-image reruns do not establish industrial generalization. [See the pre-overhaul baselines, post-overhaul results, splits and limitations](benchmarks/open-data-2026-12-20/README.md).
 

@@ -33,6 +33,8 @@ openinspect-monitor serve runs/cell.db
 
 Replace the example identity and deadline with site-specific values. Initialization refuses existing files, unqualified recipes, mismatched parameter checksums and a runner source different from the installed runtime. OpenInspect loads the embedded parameters with its installed code. Only load trusted archives. Checksums detect changes but do not authenticate a supplier. Back up the exact software version alongside the database.
 
+Station startup recomputes the two confidence bounds from the test counts embedded in the runner. A legacy archive without those counts cannot be approved or resumed with this release. Retain its original software and database for historical audit. Re-run the study using the current release and create a fresh station after approval. Do not edit a prior recipe to pass this check.
+
 A database holds one recipe, its ZIP, digest, approval name, approval time and operating settings. Use a new database for a new recipe. To revert, stop the producer, reconcile all outstanding IDs and restart against a previously approved database with its matching runtime. Never switch recipes while a producer is active. The local names are self-declared audit annotations. They are not authenticated signatures or enforced role separation.
 
 ## Feed a station from an acquisition process

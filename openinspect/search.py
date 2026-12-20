@@ -654,5 +654,6 @@ def run(
                     )
     report(out, summary, test, splits["test"], config, selected)
     if status == "QUALIFIED":
-        export_runner(out / "runner", dict(**lock, status=status), selected)
+        counts = {k: audit[k] for k in ("tp", "fn", "fp", "tn")}
+        export_runner(out / "runner", dict(**lock, status=status, test_counts=counts), selected)
     return summary

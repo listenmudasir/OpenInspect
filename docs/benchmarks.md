@@ -71,10 +71,17 @@ Within each category, order files by SHA-256. Use 70 good images for fitting, 40
 
 ## Connector fixture · software regression
 
-[Generator](../tools/connectors.py) · [Results](results.json) · [Interactive report](https://listenmudasir.github.io/OpenInspect/)
+The original [96-image test](../benchmarks/connectors-held/results.json) is a required HOLD regression. With 0 false calls on 48 good images, the one-sided 95% upper bound is 6.05%. This exceeds the 5% limit. The default generator preserves these inputs. The command exits 2 and no archive is written.
 
 ```sh
-python tools/connectors.py data/connectors
+python tools/connectors.py data/small
+python -m openinspect data/small --out runs/held
+```
+
+For the [starter archive](runner.zip), a separate [synthetic test cohort](results.json) uses seed 20261220, 120 good and 120 defective images. The original 24 fit and 72 validation captures, selection rules, threshold and qualification limits are unchanged. The normal and defective captures are generated from the same procedural fixture as the development data. This tests packaging and qualification logic only.
+
+```sh
+python tools/connectors.py data/connectors --packaging
 python -m openinspect data/connectors --out runs/a
 python -m openinspect data/connectors --out runs/b
 python tools/check_repeat.py runs/a runs/b
@@ -82,8 +89,6 @@ python tools/replay.py data/connectors runs/a
 python tools/check_demo.py
 ```
 
-Edge tolerance detected all 48 defective images with zero false calls on 48 good images. The previous smoothed difference run flagged one good image. Both studies use the same generated data.
-
-The synthetic fixture has eight contacts with simulated missing contacts, bridges and dark pits. It includes small pose, intensity, focus and noise changes. The seeded run uses 24 good fit images, 72 validation images and 96 test images. The exported program reproduced all 96 decisions and peak locations. Use this to test installation, interactive inspection and export. It supplies no evidence of real connector yield.
+Edge tolerance flagged 120/120 defects and 0/120 good images. The lower recall bound was 97.53% and the upper false-call bound was 2.47%. The standalone program reproduced all 240 decisions and peak locations. The [interactive report](https://listenmudasir.github.io/OpenInspect/) and published CSVs describe this cohort. The five original sample images remain as a separate installation check.
 
 [Return to the project](../README.md)

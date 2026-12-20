@@ -37,7 +37,13 @@ jobs:
       - run: python -m pip install .
       - name: Compare independent connector runs and replay the export
         run: |
-          python tools/connectors.py data/c
+          python tools/connectors.py data/small
+          status=0
+          python -m openinspect data/small --out runs/held || status=$?
+          test "$status" -eq 2
+          test ! -e runs/held/runner.zip
+          python -c "import json; r=json.load(open('runs/held/results.json')); assert 'false-call confidence' in r['failed_test']"
+          python tools/connectors.py data/c --packaging
           python -m openinspect data/c --out runs/a
           python -m openinspect data/c --out runs/b
           python tools/check_repeat.py runs/a runs/b
