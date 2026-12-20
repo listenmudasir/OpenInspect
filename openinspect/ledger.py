@@ -190,12 +190,14 @@ class Station:
             descriptor(crop, local, heat) if review else None,
         )
 
-    def process(self, event):
+    def process(self, event, *, acquired_at=None, camera_info=None, capture_error=None):
         record = validate(event, self.recipe["paired"])
         request = json.dumps(record, sort_keys=True)
-        started = perf_counter()
+        started = perf_counter() if acquired_at is None else acquired_at
         raw = ref = preview = vector = pattern = None
         try:
+            if capture_error:
+                raise ValueError(capture_error)
             raw = contents(self.root, record["image"])
             if self.recipe["paired"]:
                 ref = contents(self.root, record["reference"])
@@ -232,14 +234,18 @@ class Station:
                 if idx is not None:
                     pattern = groups[idx]["id"]
             ms = (perf_counter() - started) * 1000
-            if ms >= self.timeout:
+            if ms >= self.timeout and result["decision"] != "ERROR":
                 result = dict(decision="ERROR", error="Inspection timeout")
                 pattern = vector = None
-            if vector is not None and pattern is None:
+            new_pattern = vector is not None and pattern is None
+            if new_pattern:
                 pattern = self.db.execute(
                     "INSERT INTO patterns(vector) VALUES(?)",
                     (vector.astype("<f4").tobytes(),),
                 ).lastrowid
+            if camera_info is not None:
+                result["acquisition"] = camera_info
+                result["timeout_ms"] = self.timeout
             result.update(
                 part=record["part"],
                 recipe_id=self.identifier,
@@ -265,6 +271,28 @@ class Station:
                     ref,
                 ),
             )
+            # Account for a slow evidence insert before the transaction is visible.
+            if acquired_at is not None and result["decision"] != "ERROR":
+                elapsed = (perf_counter() - started) * 1000
+                if elapsed >= self.timeout:
+                    result = dict(
+                        decision="ERROR",
+                        error="Inspection timeout",
+                        part=record["part"],
+                        recipe_id=self.identifier,
+                        threshold=self.recipe["threshold"],
+                        pattern=None,
+                        processing_ms=round(elapsed, 3),
+                        reference_sha256=refhash,
+                        acquisition=camera_info,
+                        timeout_ms=self.timeout,
+                    )
+                    self.db.execute(
+                        "UPDATE events SET pattern=NULL,preview=NULL,result=? WHERE part=?",
+                        (json.dumps(result, allow_nan=False), record["part"]),
+                    )
+                    if new_pattern:
+                        self.db.execute("DELETE FROM patterns WHERE id=?", (pattern,))
         return result
 
 

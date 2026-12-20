@@ -111,6 +111,7 @@ async function detail(r){
  if(!r)return;
  if(scored(r)){$('picture').hidden=false;$('picture').src=preview(r)}
  const info=[['Line / lot',r.line+' · '+r.lot],['Capture UTC',r.capture.slice(0,19).replace('T',' ')]];
+ if(r.acquisition)info.push(['Camera',r.acquisition.adapter],['Attempt',String(r.acquisition.attempt)],['Frame ID',r.acquisition.frame_id??'Unavailable'],['Deadline',r.timeout_ms+' ms']);
  if(scored(r))info.push(['Score / limit',r.score.toFixed(3)+' / '+r.threshold.toFixed(3)],['Peak (px)',r.peak_xy.join(', ')],['Processing',r.processing_ms+' ms']);
  else info.push(['Error',r.error]);
  for(const [a,b] of info)$('facts').append(el('span',a),el('span',b));

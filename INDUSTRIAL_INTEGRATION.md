@@ -13,9 +13,9 @@ OpenInspect currently provides no direct machine control.
 
 ## Required adapters
 
-1. Camera acquisition abstraction.
+1. Physical qualification of existing camera adapters.
 2. Digital I/O and PLC handshake abstraction.
-3. Trigger reconciliation and duplicate/stale frame handling.
+3. Hardware trigger association beyond [software attempt checks](docs/reconciliation.md).
 4. Deadline and watchdog supervision.
 5. Bounded result queue and durable evidence sink.
 

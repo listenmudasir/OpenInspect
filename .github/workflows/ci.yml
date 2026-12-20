@@ -49,3 +49,10 @@ jobs:
           python -m openinspect.monitor verify runs/check.db
           python -m openinspect.monitor report runs/check.db > runs/report.json
           python -c "import json; r=json.load(open('runs/report.json')); assert r['total']==200 and r['lines']['Press A']['comparison']['rate_alert'] and r['lines']['Press B']['errors']==1"
+      - name: Reconcile the recorded camera stream with the planned roster
+        run: |
+          mkdir runs/frames
+          openinspect-monitor init runs/camera.db --runner docs/runner.zip --approved-by "CI fixture"
+          openinspect-camera run --adapter directory --camera examples/images --root runs/frames --db runs/camera.db --run-id J8 --frames 5 --fps 1000 --line A --lot A
+          openinspect-monitor reconcile runs/camera.db --expected examples/camera-roster.csv
+          openinspect-monitor verify runs/camera.db

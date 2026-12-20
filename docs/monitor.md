@@ -59,9 +59,9 @@ Omit `--input` to keep the process reading standard input. The model loads once.
 | Conflicting ID, malformed request or missing metadata | Return ERROR with `unrecorded: true`. Reconcile the producer log. No existing event is replaced. |
 | Storage failure, connection loss, silence or interrupted worker | Treat the outcome as unknown. Stop ingestion, reconcile the database and retry the exact input only after recovery. |
 
-Exit 1 signals at least one error or a stopped worker. Exit 0 means the input stream finished without errors and may include REVIEW. Inspect every result. A retry cannot clear a previous error. Assign a linked new capture ID for a physical reinspection. The station cannot detect an omitted trigger or distinguish two different IDs pointing to the same file.
+Exit 1 signals at least one error or a stopped worker. Exit 0 means the input stream finished without errors and may include REVIEW. Inspect every result. A retry cannot clear a previous error. Assign a linked new capture ID for a physical reinspection. Use [roster reconciliation](reconciliation.md) to identify absent expected records and byte-identical frames under different IDs. This depends on an independent record of what should have arrived.
 
-The deadline covers reading, scoring, preview generation, matching and waiting for the write lock, up to the pre-insert check. It excludes trigger handling, producer delay, final database writes, commit and response delivery. It cannot interrupt a hung call. Require an independent supervisor. Never wire this output directly to equipment.
+For file ingestion, the deadline covers reading, scoring, preview generation, matching and waiting for the write lock, up to the pre-insert check. It excludes trigger handling, producer delay, final database writes, commit and response delivery. It cannot interrupt a hung call. Require an independent supervisor. Never wire this output directly to equipment.
 
 ## Monitoring rules
 

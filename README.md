@@ -42,7 +42,7 @@ and plant QA validation remain untested. Use the product for offline studies
 and controlled non-actuating demos only; do not use it to control production
 equipment. See the [production-readiness assessment](PRODUCTION_READINESS.md).
 
-## Learned inspection on CPU
+## Learned inspection on CPU · historical comparison
 
 [Run the ONNX workflow](docs/learned.md) · [Review all seven validation results](benchmarks/tiles-learned/results.json)
 
@@ -71,6 +71,8 @@ On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell. Studio ope
 ![Local Studio displaying a good reference capture with a selectable inspection region and editable operating limits.](docs/assets/studio.webp)
 
 ## Hardware camera support
+
+[Run the five-frame reconciliation check](docs/reconciliation.md) before connecting equipment. It compares the entire station with an independent part roster and flags missing captures, conflicts, errors and repeated image bytes.
 
 OpenInspect exposes hardware through a hardware-neutral camera adapter:
 

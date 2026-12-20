@@ -35,8 +35,8 @@ physically grouped holdout are still required.
 
 ## Open blockers
 
-- Hardware camera acquisition.
-- Trigger reconciliation.
+- Physical qualification of the software camera adapters.
+- Hardware trigger association and reconciliation. [Software attempt reconciliation](docs/reconciliation.md) is available.
 - PLC/controller integration.
 - Deadline-bounded persistent runtime.
 - Access control and formal change control.

@@ -12,6 +12,7 @@ import sys
 import webbrowser
 from zipfile import BadZipFile
 
+from .reconcile import reconcile
 from .trends import compare_blocks
 from .ledger import Station, connect, initialize, review, verify
 
@@ -167,6 +168,7 @@ def main():
         "backup",
         "verify",
         "report",
+        "reconcile",
     ):
         cmd = sub.add_parser(action)
         cmd.add_argument("db", type=Path)
@@ -179,6 +181,13 @@ def main():
             cmd.add_argument("--root", type=Path, required=True)
             cmd.add_argument(
                 "--input", type=Path, help="JSONL manifest, defaults to stdin"
+            )
+        elif action == "reconcile":
+            cmd.add_argument(
+                "--expected",
+                type=Path,
+                required=True,
+                help="Independent CSV containing part,line,lot",
             )
         elif action == "serve":
             cmd.add_argument("--no-browser", action="store_true")
@@ -198,6 +207,11 @@ def main():
             )
             return 0
         with closing(connect(args.db)) as db:
+            if args.action == "reconcile":
+                with args.expected.open(encoding="utf-8-sig", newline="") as roster:
+                    report = reconcile(db, roster)
+                print(json.dumps(report, indent=2))
+                return 0 if report["status"] == "MATCH" else 2
             if args.action == "report":
                 db.execute("BEGIN")
                 records = summary(db)

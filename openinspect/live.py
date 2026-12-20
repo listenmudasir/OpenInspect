@@ -18,15 +18,26 @@ import time
 import math
 
 import cv2
-import numpy as np
+import re
+import sqlite3
 
 from .camera import CameraError, CameraSession, create_camera
-from .ledger import Station, connect, initialize
+from .ledger import Station, connect, field
 
 
-def run_stream(db_path: Path, root: Path, adapter: str, identifier: str,
-               frames: int, settings: dict, fps: float, timeout: float,
-               line: str, lot: str) -> int:
+def run_stream(
+    db_path: Path,
+    root: Path,
+    adapter: str,
+    identifier: str,
+    frames: int,
+    settings: dict,
+    fps: float,
+    timeout: float,
+    line: str,
+    lot: str,
+    run_id: str | None = None,
+) -> int:
     if frames < 1:
         raise ValueError("frames must be a positive integer")
     if not math.isfinite(fps) or fps <= 0:
@@ -37,63 +48,106 @@ def run_stream(db_path: Path, root: Path, adapter: str, identifier: str,
         raise ValueError("Capture root must be an existing directory")
     if not db_path.is_file():
         raise ValueError("Station database does not exist")
+    line, lot = field(line), field(lot)
+    if run_id is None:
+        run_id = secrets.token_hex(12)
+    if not re.fullmatch(r"[A-Za-z0-9_-]{1,48}", run_id):
+        raise ValueError("Run ID must use 1–48 letters, digits, hyphens or underscores")
+    if adapter == "directory" and Path(identifier).resolve() == root.resolve():
+        raise ValueError("Keep camera input and captured evidence separate")
+    # A missing frame cannot be replaced by a later trigger during a retry.
     camera = CameraSession(
-        lambda: create_camera(adapter, identifier, settings, fps=fps)
+        lambda: create_camera(adapter, identifier, settings, fps=fps), max_retries=1
     )
     try:
         with closing(connect(db_path)) as db:
             station = Station(db, root)
-            station.timeout = timeout * 1000
-            failures = 0
-            run_id = secrets.token_hex(6)
-            for index in range(frames):
-                started = time.monotonic()
+            if getattr(station, "recipe", {}).get("paired"):
+                raise ValueError("Use manifest ingestion for paired reference recipes")
+            station.timeout = min(station.timeout, timeout * 1000)
+            failed = False
+            seen = set()
+            last_stamp = None
+            for index in range(1, frames + 1):
+                part = f"{run_id}-{index:08}"
+                name = f"{adapter}-{part}.png"
+                event = dict(
+                    part=part,
+                    line=line,
+                    lot=lot,
+                    image=name,
+                    capture=datetime.now(timezone.utc).isoformat(),
+                )
+                info = dict(run_id=run_id, attempt=index, adapter=adapter)
+                started = time.perf_counter()
+                failure = None
                 try:
                     frame = camera.grab()
-                    camera_name = Path(identifier).name or adapter
-                    name = f"{camera_name}-{run_id}-{index + 1:08}.png"
-                    if not cv2.imwrite(str(root / name), frame.image):
-                        raise CameraError(f"Cannot save frame {frame.frame_id}")
-                    event = {
-                        "part": f"{lot}-{index + 1:08}",
-                        "capture": datetime.now(timezone.utc).isoformat(),
-                        "line": line,
-                        "lot": lot,
-                        "image": name,
-                    }
-                    record = station.process(event)
-                    decision = record["decision"]
-                    if decision == "ERROR":
-                        failures += 1
+                    event["capture"] = datetime.now(timezone.utc).isoformat()
+                    # Never include network credentials in JSON, filenames or the ledger.
+                    frame_id = str(frame.frame_id)
+                    for secret in (identifier, frame.camera):
+                        if secret and (
+                            "://" in secret or adapter in {"network", "ip", "rtsp"}
+                        ):
+                            frame_id = frame_id.replace(secret, "stream")
+                    info.update(
+                        frame_id=frame_id, host_monotonic_ns=int(frame.timestamp_ns)
+                    )
+                    if frame_id in seen or (
+                        last_stamp is not None and frame.timestamp_ns <= last_stamp
+                    ):
+                        raise CameraError("Duplicate frame ID or stale timestamp")
+                    seen.add(frame_id)
+                    last_stamp = frame.timestamp_ns
+                    if not frame.image.size or frame.image.dtype.name != "uint8":
+                        raise CameraError("Invalid capture format")
+                    ok, png = cv2.imencode(".png", frame.image)
+                    if not ok:
+                        raise CameraError("Failed to encode frame")
+                    with (root / name).open("xb") as file:
+                        file.write(png.tobytes())
                 except (CameraError, OSError, ValueError, cv2.error) as exc:
-                    failures += 1
-                    print(json.dumps({
-                        "decision": "ERROR",
-                        "frame": index + 1,
-                        "error": str(exc),
-                    }, allow_nan=False), flush=True)
-                    continue
-                elapsed = time.monotonic() - started
-                if elapsed >= timeout:
-                    decision = "ERROR"
-                    failures += 1
-                    print(json.dumps({
-                        "decision": decision,
-                        "frame": frame.frame_id,
-                        "error": "Acquisition and inspection timeout",
-                    }, allow_nan=False), flush=True)
-                else:
-                    print(json.dumps({
-                        "frame": frame.frame_id,
-                        "camera": frame.camera,
-                        "decision": decision,
-                        "error": record.get("error"),
-                        "processing_ms": record.get("processing_ms"),
-                        "elapsed_ms": round(elapsed * 1000, 3),
-                    }, allow_nan=False), flush=True)
-                    if decision == "ERROR":
-                        continue
-            return 1 if failures else 0
+                    failure = (
+                        str(exc)
+                        if adapter not in {"network", "ip", "rtsp", "uvc"}
+                        else "Camera acquisition failed"
+                    )
+                try:
+                    record = station.process(
+                        event,
+                        acquired_at=started,
+                        camera_info=info,
+                        capture_error=failure,
+                    )
+                except (ValueError, sqlite3.Error, OSError) as exc:
+                    print(
+                        json.dumps(
+                            dict(
+                                part=part,
+                                decision="ERROR",
+                                unrecorded=True,
+                                error=str(exc),
+                            )
+                        ),
+                        flush=True,
+                    )
+                    return 1
+                failed |= record["decision"] == "ERROR"
+                # Emit the committed verdict. Delivery latency is a separate observation.
+                print(
+                    json.dumps(
+                        dict(
+                            record,
+                            frame=info.get("frame_id"),
+                            camera=adapter,
+                            elapsed_ms=round((time.perf_counter() - started) * 1000, 3),
+                        ),
+                        allow_nan=False,
+                    ),
+                    flush=True,
+                )
+            return int(failed)
     finally:
         camera.close()
 
@@ -102,19 +156,31 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="action", required=True)
 
-    discover = sub.add_parser("discover")
+    sub.add_parser("discover")
 
     run = sub.add_parser("run")
     run.add_argument("--db", required=True, type=Path)
     run.add_argument("--root", required=True, type=Path)
-    run.add_argument("--adapter", required=True,
-                     choices=("uvc", "rtsp", "ip", "network", "directory",
-                              "simulated", "basler", "genicam"))
+    run.add_argument(
+        "--adapter",
+        required=True,
+        choices=(
+            "uvc",
+            "rtsp",
+            "ip",
+            "network",
+            "directory",
+            "simulated",
+            "basler",
+            "genicam",
+        ),
+    )
     run.add_argument("--camera", default="")
     run.add_argument("--frames", type=int, default=100)
     run.add_argument("--fps", type=float, default=10)
     run.add_argument("--timeout", type=float, default=1.0)
     run.add_argument("--line", default="A")
+    run.add_argument("--run-id", help="Unique prefix for reconciling attempts")
     run.add_argument("--lot", default="LIVE")
     run.add_argument("--exposure", type=float)
     run.add_argument("--gain", type=float)
@@ -133,11 +199,13 @@ def main() -> int:
     args = parser.parse_args()
     if args.action == "discover":
         from .camera import discover
+
         print(json.dumps([vars(item) for item in discover()], indent=2))
         return 0
 
     settings = {
-        name: value for name, value in (
+        name: value
+        for name, value in (
             ("exposure", args.exposure),
             ("gain", args.gain),
             ("width", args.width),
@@ -145,13 +213,23 @@ def main() -> int:
             ("trigger_mode", args.trigger_mode),
             ("trigger_source", args.trigger_source),
             ("pixel_format", args.pixel_format),
-        ) if value is not None
+        )
+        if value is not None
     }
     if args.cti_files:
         settings["cti_files"] = args.cti_files
     return run_stream(
-        args.db, args.root, args.adapter, args.camera, args.frames,
-        settings, args.fps, args.timeout, args.line, args.lot,
+        args.db,
+        args.root,
+        args.adapter,
+        args.camera,
+        args.frames,
+        settings,
+        args.fps,
+        args.timeout,
+        args.line,
+        args.lot,
+        args.run_id,
     )
 
 

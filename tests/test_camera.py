@@ -164,7 +164,7 @@ class CameraTests(unittest.TestCase):
                 def __init__(self, _db, _root):
                     pass
 
-                def process(self, _event):
+                def process(self, _event, **_capture_context):
                     return {"decision": "ERROR", "error": "bad frame"}
 
             output = StringIO()

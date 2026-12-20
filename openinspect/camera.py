@@ -14,7 +14,7 @@ import os
 import re
 import time
 from pathlib import Path
-from typing import Iterator, Iterable
+from typing import Iterable
 
 import cv2
 import numpy as np
@@ -82,7 +82,7 @@ class UVCCamera(Camera):
         index = int(self.identifier) if self.identifier.isdigit() else self.identifier
         self.capture = cv2.VideoCapture(index)
         if not self.capture.isOpened():
-            raise CameraError(f"Cannot open UVC camera {self.identifier}")
+            raise CameraError("Cannot open video capture")
         self.configure(self._settings)
 
     def configure(self, settings: dict) -> None:
@@ -109,7 +109,7 @@ class UVCCamera(Camera):
             raise CameraError("Camera is not open")
         ok, image = self.capture.read()
         if not ok or image is None:
-            raise CameraError(f"Frame read failed for UVC camera {self.identifier}")
+            raise CameraError("Video capture failed")
         if image.ndim == 3:
             image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
         self._frame += 1
@@ -143,7 +143,9 @@ class DirectoryCamera(Camera):
         if not self.path.is_dir():
             raise CameraError(f"Directory does not exist: {self.path}")
         self._paths = sorted(
-            p for p in self.path.iterdir() if p.is_file() and p.suffix.lower() in FORMATS
+            p
+            for p in self.path.iterdir()
+            if p.is_file() and p.suffix.lower() in FORMATS
         )
         if not self._paths:
             raise CameraError(f"No supported images in {self.path}")
@@ -157,12 +159,12 @@ class DirectoryCamera(Camera):
                 raise EndOfStream("End of directory stream")
             self._index = 0
         path = self._paths[self._index]
+        self._index += 1
         image = cv2.imdecode(np.fromfile(path, dtype=np.uint8), cv2.IMREAD_UNCHANGED)
         if image is None:
             raise CameraError(f"Cannot decode capture: {path}")
         if image.ndim == 3:
             image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
-        self._index += 1
         self._frame += 1
         time.sleep(1.0 / self.fps)
         return Frame(
@@ -177,8 +179,14 @@ class DirectoryCamera(Camera):
 class SimulatedCamera(Camera):
     adapter = "simulated"
 
-    def __init__(self, identifier: str = "simulation", width: int = 320,
-                 height: int = 240, fps: float = 10.0, defects: Iterable[int] = ()):
+    def __init__(
+        self,
+        identifier: str = "simulation",
+        width: int = 320,
+        height: int = 240,
+        fps: float = 10.0,
+        defects: Iterable[int] = (),
+    ):
         self.identifier = identifier or "simulated"
         self.width = width
         self.height = height
@@ -225,48 +233,82 @@ class PylonCamera(Camera):
         try:
             pylon = importlib.import_module("pypylon.pylon")
         except ImportError as exc:
-            raise CameraError("Install the Basler adapter with 'pip install pypylon'") from exc
+            raise CameraError(
+                "Install the Basler adapter with 'pip install pypylon'"
+            ) from exc
         factory = pylon.TlFactory.GetInstance()
         devices = factory.EnumerateDevices()
         if not devices:
             raise CameraError("No Basler cameras discovered")
         if self.identifier:
             devices = [
-                d for d in devices
-                if self.identifier in (d.GetSerialNumber(), d.GetDeviceInfo().GetFullName())
+                d
+                for d in devices
+                if self.identifier in (d.GetSerialNumber(), d.GetFullName())
             ]
             if not devices:
                 raise CameraError(f"Basler camera not found: {self.identifier}")
+        if len(devices) != 1:
+            raise CameraError("Specify one unique Basler camera serial")
+        self.identifier = devices[0].GetSerialNumber()
         self._camera = pylon.InstantCamera(factory.CreateDevice(devices[0]))
-        self._camera.Open()
-        for name in ("ExposureTime", "Gain", "Width", "Height"):
-            if name in self._settings:
-                getattr(self._camera, name).SetValue(float(self._settings[name]))
-        self._camera.StartGrabbing()
+        aliases = {
+            "exposure": "ExposureTime",
+            "gain": "Gain",
+            "width": "Width",
+            "height": "Height",
+            "trigger_mode": "TriggerMode",
+            "trigger_source": "TriggerSource",
+            "pixel_format": "PixelFormat",
+        }
+        try:
+            self._camera.Open()
+            for name, value in self._settings.items():
+                getattr(self._camera, aliases.get(name, name)).SetValue(value)
+            self._camera.StartGrabbing()
+        except Exception as exc:
+            self.close()
+            raise CameraError(f"Basler setup failed: {exc}") from exc
 
     def grab(self) -> Frame:
         if self._camera is None:
             raise CameraError("Camera is not open")
-        grab = self._camera.RetrieveResult(5000)
-        if not grab.GrabSucceeded():
-            raise CameraError(f"Basler frame failed: {grab.GetErrorDescription()}")
-        array = grab.Array
-        image = cv2.cvtColor(array, cv2.COLOR_BAYER_RG2GRAY) if array.ndim == 2 else cv2.cvtColor(array, cv2.COLOR_BGR2GRAY)
-        self._frame += 1
-        stamp = time.monotonic_ns()
+        try:
+            grab = self._camera.RetrieveResult(5000)
+            if grab is None:
+                raise CameraError("Basler capture timed out")
+            try:
+                if not grab.GrabSucceeded():
+                    raise CameraError(
+                        f"Basler frame failed: {grab.GetErrorDescription()}"
+                    )
+                fmt = str(self._camera.PixelFormat.GetValue())
+                image = genicam_to_gray(grab.Array, fmt).copy()
+                block = grab.GetBlockID()
+            finally:
+                grab.Release()
+        except Exception as exc:
+            raise CameraError(f"Basler acquisition failed: {exc}") from exc
         return Frame(
-            np.ascontiguousarray(image),
-            f"{self.identifier or 'basler'}:{grab.GetBlockID()}",
-            stamp,
-            self.identifier or "basler",
-            {"adapter": self.adapter, "timestamp_source": "camera"},
+            image,
+            f"{self.identifier}:{block}",
+            time.monotonic_ns(),
+            self.identifier,
+            {
+                "adapter": self.adapter,
+                "pixel_format": fmt,
+                "timestamp_source": "host_monotonic",
+            },
         )
 
     def close(self) -> None:
         if self._camera is not None:
-            self._camera.StopGrabbing()
-            self._camera.Close()
-            self._camera = None
+            camera, self._camera = self._camera, None
+            try:
+                if camera.IsGrabbing():
+                    camera.StopGrabbing()
+            finally:
+                camera.Close()
 
 
 class GenICamCamera(Camera):
@@ -284,7 +326,9 @@ class GenICamCamera(Camera):
         try:
             from harvesters.core import Harvester
         except ImportError as exc:
-            raise CameraError("Install GenICam support with 'pip install harvesters'") from exc
+            raise CameraError(
+                "Install GenICam support with 'pip install harvesters'"
+            ) from exc
         h = Harvester()
         try:
             cti_files = self._settings.get("cti_files")
@@ -325,13 +369,20 @@ class GenICamCamera(Camera):
         index = 0
         if self.identifier:
             matches = [
-                i for i, d in enumerate(devices)
-                if self.identifier in " ".join(str(getattr(d, k, "")) for k in ("serial_number", "model", "vendor"))
+                i
+                for i, d in enumerate(devices)
+                if self.identifier
+                in (str(getattr(d, k, "")) for k in ("serial_number", "model"))
             ]
-            if not matches:
+            if len(matches) != 1:
                 h.reset()
-                raise CameraError(f"GenICam camera not found: {self.identifier}")
+                raise CameraError(
+                    f"Expected one matching GenICam camera: {self.identifier}"
+                )
             index = matches[0]
+        elif len(devices) != 1:
+            h.reset()
+            raise CameraError("Specify a unique GenICam serial")
         try:
             self._camera = h.create(index)
             self._harvester = h
@@ -377,11 +428,14 @@ class GenICamCamera(Camera):
         try:
             with self._camera.fetch(timeout=5.0) as buffer:
                 component = buffer.payload.components[0]
-                image = np.asarray(component.data)
+                # Own the image before the transport can recycle this buffer.
+                image = np.array(component.data, copy=True)
                 pixel_format = str(component.data_format)
                 frame_id = getattr(buffer, "frame_id", None)
                 if image.ndim == 1:
-                    image = image.reshape(component.height, component.width)
+                    channels = 3 if pixel_format in ("RGB8", "BGR8") else 1
+                    shape = (component.height, component.width)
+                    image = image.reshape((*shape, 3) if channels == 3 else shape)
         except Exception as exc:
             raise CameraError(f"GenICam frame failed: {exc}") from exc
         image = genicam_to_gray(image, pixel_format)
@@ -411,30 +465,31 @@ class GenICamCamera(Camera):
 
 
 def genicam_to_gray(image: np.ndarray, pixel_format: str) -> np.ndarray:
-    if pixel_format.startswith("Bayer"):
-        pattern = pixel_format.removeprefix("Bayer")[:2]
-        conversions = {
-            "RG": cv2.COLOR_BayerRG2GRAY,
-            "GR": cv2.COLOR_BayerGR2GRAY,
-            "GB": cv2.COLOR_BayerGB2GRAY,
-            "BG": cv2.COLOR_BayerBG2GRAY,
+    if pixel_format in ("RGB8", "BGR8"):
+        if image.ndim != 3 or image.shape[2] != 3 or image.dtype != np.uint8:
+            raise CameraError("Invalid RGB or BGR frame layout")
+        return cv2.cvtColor(
+            image, cv2.COLOR_RGB2GRAY if pixel_format == "RGB8" else cv2.COLOR_BGR2GRAY
+        )
+    layout = re.fullmatch(r"(Mono|Bayer(RG|GR|GB|BG))(8|10|12|14|16)", pixel_format)
+    if not layout or image.ndim != 2:
+        raise CameraError(f"Unsupported camera format or layout: {pixel_format}")
+    depth = int(layout[3])
+    if (
+        image.dtype != (np.uint8 if depth == 8 else np.uint16)
+        or image.max() >= 2**depth
+    ):
+        raise CameraError(f"Invalid bit depth for {pixel_format}")
+    if layout[2]:
+        codes = {
+            "RG": cv2.COLOR_BayerRGGB2GRAY,
+            "GR": cv2.COLOR_BayerGRBG2GRAY,
+            "GB": cv2.COLOR_BayerGBRG2GRAY,
+            "BG": cv2.COLOR_BayerBGGR2GRAY,
         }
-        if pattern not in conversions:
-            raise CameraError(f"Unsupported Bayer pixel format: {pixel_format}")
-        image = cv2.cvtColor(image, conversions[pattern])
-    elif image.ndim == 3:
-        if pixel_format.startswith("RGB"):
-            image = cv2.cvtColor(image, cv2.COLOR_RGB2GRAY)
-        else:
-            image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+        image = cv2.cvtColor(image, codes[layout[2]])
     if image.dtype != np.uint8:
-        match = re.search(r"(?:Mono|Bayer[A-Z]{2})(\d+)", pixel_format)
-        if image.dtype != np.uint16 or not match:
-            raise CameraError(
-                f"Unsupported GenICam image type {image.dtype} ({pixel_format})"
-            )
-        bit_depth = min(int(match.group(1)), 16)
-        scale = 255.0 / ((1 << bit_depth) - 1)
+        scale = 255.0 / ((1 << depth) - 1)
         image = np.clip(np.rint(image.astype(np.float32) * scale), 0, 255).astype(
             np.uint8
         )
@@ -483,12 +538,16 @@ class CameraSession:
             except (CameraError, OSError, cv2.error) as exc:
                 last_error = exc
                 self.failures += 1
+                if attempt + 1 >= self.max_retries:
+                    break
                 time.sleep(self.reconnect_delay)
                 try:
                     self.camera.reconnect()
                 except (CameraError, OSError, cv2.error) as exc:
                     last_error = exc
-        raise CameraError(f"Camera unavailable after {self.max_retries} attempts: {last_error}")
+        raise CameraError(
+            f"Camera unavailable after {self.max_retries} attempts: {last_error}"
+        )
 
     def close(self) -> None:
         self.camera.close()
@@ -522,11 +581,14 @@ def load_adapter_plugins() -> None:
             if callable(factory):
                 factory(ADAPTERS)
         except Exception as exc:
-            raise CameraError(f"Cannot load camera adapter {entry.name}: {exc}") from exc
+            raise CameraError(
+                f"Cannot load camera adapter {entry.name}: {exc}"
+            ) from exc
 
 
-def create_camera(adapter: str, identifier: str = "", settings: dict | None = None,
-                  **kwargs) -> Camera:
+def create_camera(
+    adapter: str, identifier: str = "", settings: dict | None = None, **kwargs
+) -> Camera:
     load_adapter_plugins()
     name = adapter.lower().strip()
     if name not in ADAPTERS:
@@ -551,8 +613,9 @@ def create_camera(adapter: str, identifier: str = "", settings: dict | None = No
     return camera
 
 
-def open_camera(adapter: str, identifier: str = "", settings: dict | None = None,
-                **kwargs) -> Camera:
+def open_camera(
+    adapter: str, identifier: str = "", settings: dict | None = None, **kwargs
+) -> Camera:
     camera = create_camera(adapter, identifier, settings, **kwargs)
     camera.open()
     return camera
@@ -574,14 +637,16 @@ def discover() -> list[CameraInfo]:
         pylon = importlib.import_module("pypylon.pylon")
         factory = pylon.TlFactory.GetInstance()
         for device in factory.EnumerateDevices():
-            info = device.GetDeviceInfo()
-            found.append(CameraInfo(
-                "basler",
-                info.GetSerialNumber(),
-                info.GetModelName(),
-                vendor="Basler",
-                serial=info.GetSerialNumber(),
-            ))
+            info = device
+            found.append(
+                CameraInfo(
+                    "basler",
+                    info.GetSerialNumber(),
+                    info.GetModelName(),
+                    vendor="Basler",
+                    serial=info.GetSerialNumber(),
+                )
+            )
     except (ImportError, AttributeError):
         pass
     return found
