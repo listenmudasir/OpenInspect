@@ -30,11 +30,15 @@ separate models is 77%; Magnetic Tile recall is 14.7%; DeepPCB is blocked by
 the exposure guard. These are image-level retrospective results, not evidence
 of industrial generalization. See the [full benchmark record](benchmarks/open-data-2026-12-20/README.md).
 
-**Target product direction:** post-reflow PCBA AOI and pre-placement
-solder-paste SPI as separate workflows. The current image-level anomaly
-pipeline is not component-level AOI, and it has no calibrated 3D paste
-measurement or SPI sensor integration. Neither target workflow is qualified;
-see the [product requirements](PRODUCT_REQUIREMENTS.md).
+**Top-side PCB assembly inspection** now has a separate offline workflow.
+[Review 180 synthetic findings](https://listenmudasir.github.io/OpenInspect/pcba.html) · [Run it on a board design](docs/pcba.md)
+
+The inspector checks a BOM against placements or Gerber X3 component data,
+aligns captures using fiducials and reports missing, displaced, rotated,
+reversed and differently marked parts by designator. Three runs over 210
+generated nine-site boards measured **19.9–20.9 ms p95** for file input and
+inspection on one CPU. Physical panels, solder joints, 3D paste measurements
+and end-to-end line timing remain unqualified. See [product requirements](PRODUCT_REQUIREMENTS.md).
 
 File-based shadow monitoring and simulated/software camera adapters exist.
 Physical cameras, triggers, PLCs, line timing, recovery, production packaging

@@ -1,0 +1,96 @@
+{
+  "revision": "SYNTH-01",
+  "design_sha256": "dff3ab1ba4514111c3422a55049cb5a2a226a6aaaba86ce7b668091e43aa7fbd",
+  "px_per_mm": 16.0,
+  "aligned_origin_px": [
+    -16.0,
+    592.0
+  ],
+  "counts": {
+    "CLEAR": 30,
+    "REVIEW": 180,
+    "ERROR": 0
+  },
+  "p95_ms": 20.875202422030267,
+  "mode": "offline",
+  "evidence": {
+    "by_ref": {
+      "D1": {
+        "correct": 20,
+        "tested": 20,
+        "lower_95": 0.8608916593317346
+      },
+      "D2": {
+        "correct": 20,
+        "tested": 20,
+        "lower_95": 0.8608916593317346
+      },
+      "D3": {
+        "correct": 20,
+        "tested": 20,
+        "lower_95": 0.8608916593317346
+      },
+      "R1": {
+        "correct": 15,
+        "tested": 15,
+        "lower_95": 0.8189637274779145
+      },
+      "R2": {
+        "correct": 15,
+        "tested": 15,
+        "lower_95": 0.8189637274779145
+      },
+      "R3": {
+        "correct": 15,
+        "tested": 15,
+        "lower_95": 0.8189637274779145
+      },
+      "U1": {
+        "correct": 25,
+        "tested": 25,
+        "lower_95": 0.8870718549931553
+      },
+      "U2": {
+        "correct": 25,
+        "tested": 25,
+        "lower_95": 0.8870718549931553
+      },
+      "U3": {
+        "correct": 25,
+        "tested": 25,
+        "lower_95": 0.8870718549931553
+      }
+    },
+    "by_family": {
+      "missing": {
+        "correct": 45,
+        "tested": 45,
+        "lower_95": 0.9355957111922182
+      },
+      "displaced": {
+        "correct": 45,
+        "tested": 45,
+        "lower_95": 0.9355957111922182
+      },
+      "rotation": {
+        "correct": 45,
+        "tested": 45,
+        "lower_95": 0.9355957111922182
+      },
+      "polarity": {
+        "correct": 30,
+        "tested": 30,
+        "lower_95": 0.9049661471447012
+      },
+      "marking": {
+        "correct": 15,
+        "tested": 15,
+        "lower_95": 0.8189637274779145
+      }
+    },
+    "defective_clear": 0,
+    "good": 30,
+    "good_nonclear": 0,
+    "upper_95": 0.09503385285530411
+  }
+}

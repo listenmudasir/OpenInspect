@@ -12,6 +12,7 @@ requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5"]
 
 [project.optional-dependencies]
+gerber = ["gerbonara==1.5.0"]
 learned = ["onnxruntime>=1.20,<2"]
 cameras = [
   "pypylon>=3.0",
@@ -20,6 +21,7 @@ cameras = [
 uvc = ["opencv-python-headless>=4.9,<5"]
 
 [project.scripts]
+openinspect-pcba = "openinspect.pcba:main"
 openinspect = "openinspect.__main__:main"
 openinspect-monitor = "openinspect.monitor:main"
 openinspect-camera = "openinspect.live:main"

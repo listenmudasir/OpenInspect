@@ -4,10 +4,10 @@
 
 ## Detection qualification status
 
-The intended PCB-manufacturing portfolio now includes separate post-reflow
-PCBA AOI and pre-placement solder-paste SPI workflows. Neither is implemented
-or production-qualified; existing public PCB image results do not establish
-component-level inspection or paste metrology.
+[Offline top-side assembly checks](docs/pcba.md) have synthetic regression
+coverage only. No physical assembly study has qualified the workflow. Existing
+public PCB anomaly studies cannot establish component-level performance.
+Solder-paste SPI remains unimplemented.
 
 The qualification gate requires at least 90% recall, at most 5% false calls,
 25 ms p95 read/decode/score, and one-sided 95% exact Clopper–Pearson test
