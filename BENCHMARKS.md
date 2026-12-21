@@ -20,6 +20,8 @@ On 21 December 2026 we repeated the eleven image studies recorded at [448fe5a](h
 | [Small connectors](https://github.com/listenmudasir/OpenInspect/blob/448fe5a/benchmarks/connectors-held/test.csv) | 48/48 | 0/48 | 93.95 | 6.05 | 2.87 | 3.68 | 96/96 | HOLD |
 | [Packaging connectors](https://github.com/listenmudasir/OpenInspect/blob/448fe5a/docs/test.csv) | 120/120 | 0/120 | 97.53 | 2.47 | 3.47 | 2.78 | 240/240 | QUALIFIED |
 
+The [browser lead detector experiment](benchmarks/studio-pcb1/README.md) uses a different method and reports alignment errors explicitly. Its 100-image results are separate from the Python replay totals.
+
 ## What changed on replay
 
 - **Connectors.** Zero false calls among 48 good captures still permits a 6.05% upper bound. With zero false calls it takes at least 59 independent good examples to reach the 5% limit. The registered study exported under an earlier rule. The published packaging archive reproduced all 240 decisions and peaks on a separate synthetic test cohort.

@@ -50,9 +50,7 @@ Clopper–Pearson lower bound of at least 90% recall and upper bound of at most
 | VisA PCB4 | 77.7% | 14.5% | HOLD |
 | Magnetic Tile | 6.0% | 21.1% | HOLD |
 
-These are image-level intervals calculated from the saved test counts. VisA
-source images are not retained locally, so its intervals are a statistical
-recheck of the archived counts, not a new detector run. The public datasets
+These are image-level intervals calculated from the saved test counts. A [subsequent rerun](../../../BENCHMARKS.md) also reproduced the test decisions from the prepared VisA images. The public datasets
 do not establish independent physical-part counts; these bounds are not
 production qualification.
 

@@ -2,17 +2,19 @@
 
 **Automated optical inspection on a CPU.** Compare defect detectors on your own images, inspect the mistakes behind a score, and replay a qualified recipe alongside an existing quality process.
 
-[Explore benchmark evidence](https://listenmudasir.github.io/OpenInspect/explore.html) · [Compare detectors](https://listenmudasir.github.io/OpenInspect/) · [Review a shift](https://listenmudasir.github.io/OpenInspect/monitor.html) · [Inspect a PCB assembly](https://listenmudasir.github.io/OpenInspect/pcba.html)
+[Open inspection Studio](https://listenmudasir.github.io/OpenInspect/) · [Explore benchmark evidence](https://listenmudasir.github.io/OpenInspect/explore.html) · [Review a shift](https://listenmudasir.github.io/OpenInspect/monitor.html) · [Inspect a PCB assembly](https://listenmudasir.github.io/OpenInspect/pcba.html)
 
-[![VisA PCB1 inspection study showing the locked threshold, four missed defects, eight false calls and confidence bounds](docs/assets/explorer.png)](https://listenmudasir.github.io/OpenInspect/explore.html)
+[![OpenInspect Studio marking changes on the connector leads of a real VisA printed circuit board](docs/assets/web-studio.png)](https://listenmudasir.github.io/OpenInspect/)
 
-**Why did 92% recall fail?** On VisA PCB1, the detector found 46 of 50 defective images. The one-sided 95% lower bound was 82.62%, below the required 90%. It also flagged eight good images. Open the explorer and select **Missed defects** or **False calls** to see exactly which images crossed the threshold.
+**Try a bent pin.** Select region #1 on `013.JPG`, then switch between Capture, Reference, Response and Ground truth. Open `075.JPG` to see a defect the selected region misses. The photographs and masks are from [VisA by Zou et al.](NOTICE.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**Inspect your own images.** Import a known-good reference and up to 50 captures. Draw an ROI, measure a known distance, inspect the batch and export the evidence. The browser processes files locally. [Studio guide](docs/studio.md) · [100-image failure analysis](benchmarks/studio-pcb1/README.md)
 
 > **Scope** · Offline evaluation and shadow monitoring. No public real-image study meets the current qualification rule. Keep production decisions with the existing QA process. [Readiness assessment](PRODUCTION_READINESS.md)
 
 ## Quick start
 
-Use Python 3.10–3.13 in a virtual environment. The starter example runs locally without a GPU, camera or dataset download.
+The [browser Studio](https://listenmudasir.github.io/OpenInspect/) needs no installation. For the separate Python comparison and qualification workflow, use Python 3.10–3.13 in a virtual environment. The starter example runs locally without a GPU, camera or dataset download.
 
 ```sh
 git clone https://github.com/listenmudasir/OpenInspect.git
@@ -59,6 +61,8 @@ For your own parts, [prepare separate fit, validation and test groups](docs/data
 In the synthetic shift, reviews on Press A rose from **4 to 21 per 50**. Choose group **G03** to see a recurring missing contact. To try operator review locally, run `python -m tools.shadow_demo runs/shift --serve`.
 
 ## What worked and what failed
+
+The browser lead detector flagged 11 of 50 defective boards on the previously examined PCB1 test split. It examines a small region and cannot establish whole-board quality. The table below covers the separate Python studies.
 
 The [benchmark audit](BENCHMARKS.md) reproduced all 1,464 recorded decisions across eleven studies. Some studies reuse images. The only passing study uses generated connectors to test software packaging.
 

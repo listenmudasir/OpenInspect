@@ -93,6 +93,6 @@ python tools/replay.py data/connectors runs/a
 python tools/check_demo.py
 ```
 
-Edge tolerance flagged 120/120 defects and 0/120 good images. The lower recall bound was 97.53% and the upper false-call bound was 2.47%. The standalone program reproduced all 240 decisions and peak locations. The [interactive report](https://listenmudasir.github.io/OpenInspect/) and published CSVs describe this cohort. The five original sample images remain as a separate installation check.
+Edge tolerance flagged 120/120 defects and 0/120 good images. The lower recall bound was 97.53% and the upper false-call bound was 2.47%. The standalone program reproduced all 240 decisions and peak locations. The [interactive report](https://listenmudasir.github.io/OpenInspect/connector.html) and published CSVs describe this cohort. The five original sample images remain as a separate installation check.
 
 [Return to the project](../README.md)

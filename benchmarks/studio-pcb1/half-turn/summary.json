@@ -1,0 +1,28 @@
+{
+  "engine_sha256": "4a6a40c4b7b2a1c8e9aadb9f18e40680017d484c8c326443fbcd9f04129d1876",
+  "chromium": "153.0.8010.52",
+  "reference": "0687.JPG",
+  "settings": {
+    "roi": {
+      "x": 443,
+      "y": 763,
+      "width": 440,
+      "height": 174
+    },
+    "threshold": 65,
+    "minimum": 135,
+    "radius": 6,
+    "allowHalfTurn": true
+  },
+  "good": {
+    "CLEAR": 36,
+    "REVIEW": 3,
+    "ERROR": 11
+  },
+  "defect": {
+    "CLEAR": 31,
+    "REVIEW": 11,
+    "ERROR": 8
+  },
+  "defects_with_mask_overlap": 10
+}

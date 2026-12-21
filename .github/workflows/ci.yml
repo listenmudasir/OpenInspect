@@ -28,6 +28,18 @@ jobs:
           done
           cmp /tmp/runner/inspect_image.py openinspect/runtime.py
           python tools/check_demo.py
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python tools/studio_samples.py
+      - run: node tests/studio.test.js
+      - run: python -m pip install "playwright>=1.50,<2"
+      - run: python tools/check_studio.py --chrome /usr/bin/google-chrome
   determinism:
     runs-on: ubuntu-latest
     timeout-minutes: 12

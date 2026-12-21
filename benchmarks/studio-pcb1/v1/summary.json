@@ -1,0 +1,27 @@
+{
+  "engine_sha256": "9c180589af58f19ba18f41b45aaa65acf8c2c019d099ded571487d52f87d122a",
+  "chromium": "153.0.8010.52",
+  "reference": "0687.JPG",
+  "settings": {
+    "roi": {
+      "x": 443,
+      "y": 763,
+      "width": 440,
+      "height": 174
+    },
+    "threshold": 65,
+    "minimum": 135,
+    "radius": 6
+  },
+  "good": {
+    "CLEAR": 15,
+    "REVIEW": 1,
+    "ERROR": 34
+  },
+  "defect": {
+    "CLEAR": 31,
+    "REVIEW": 11,
+    "ERROR": 8
+  },
+  "defects_with_mask_overlap": 10
+}

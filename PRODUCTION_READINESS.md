@@ -1,6 +1,6 @@
 # Production Readiness
 
-**Overall status (2026-12-20): Not production-ready.**
+**Overall status (2026-12-21): Not production-ready.**
 
 ## Detection qualification status
 
@@ -11,12 +11,10 @@ Solder-paste SPI remains unimplemented.
 
 The qualification gate requires at least 90% recall, at most 5% false calls,
 25 ms p95 read/decode/score, and one-sided 95% exact Clopper–Pearson test
-bounds. **No evaluated public dataset qualifies.** The latest VisA PCB run
+bounds. **No evaluated public dataset qualifies.** The Python VisA PCB study
 detects 154/200 defects across four separately fitted models (77.0% pooled
 recall); Magnetic Tile detects 5/34 (14.7%); DeepPCB is blocked by the
-exposure guard. The VisA images were not retained locally, so its confidence
-bounds are recalculated from archived counts rather than from a new detector
-run; 12/202 good images were flagged (5.9%). Public image-level results do not
+exposure guard. The [replay audit](BENCHMARKS.md) confirmed 12/202 good images flagged (5.9%). The separate [browser lead detector](benchmarks/studio-pcb1/README.md) flagged only 11/50 defective boards on PCB1. Public image-level results do not
 establish independent physical-part performance. See the
 [evaluation record](benchmarks/open-data-2026-12-20/README.md).
 

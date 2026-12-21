@@ -1,0 +1,101 @@
+file,label,decision,regions,correlation,iou,overlap_px,error
+test/defect/8872680cfa44.jpg,defect,CLEAR,0,0.8679195376442604,0,0,
+test/defect/8f14cc6060d0.jpg,defect,CLEAR,0,0.9029715786503785,0,0,
+test/defect/8ff052ff473a.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.739
+test/defect/926e45a9ebab.jpg,defect,CLEAR,0,0.8854023567746456,0,0,
+test/defect/94aeb2bc7858.jpg,defect,CLEAR,0,0.9021310367771107,0,0,
+test/defect/980a30ebcda5.jpg,defect,REVIEW,1,0.8797792939740688,0.305835734870317,849,
+test/defect/98ee3874d067.jpg,defect,CLEAR,0,0.8847184739565975,0,0,
+test/defect/994631e91c61.jpg,defect,REVIEW,2,0.8527771975842591,0.3486931268151017,1801,
+test/defect/a25fdc0f32db.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.740
+test/defect/a36eb863e8c7.jpg,defect,CLEAR,0,0.8764206020704107,0,0,
+test/defect/a42888534f95.jpg,defect,REVIEW,2,0.8420634430375714,0.29904362024725917,1282,
+test/defect/a48bf2ea45b1.jpg,defect,CLEAR,0,0.8461852781625923,0,0,
+test/defect/a49b5e40e0be.jpg,defect,CLEAR,0,0.8765076025535629,0,0,
+test/defect/a5a1a890c9b1.jpg,defect,CLEAR,0,0.8473860802196119,0,0,
+test/defect/a7a30828d8dc.jpg,defect,REVIEW,1,0.8944011710787222,0.10225921521997622,258,
+test/defect/ab061514bd56.jpg,defect,CLEAR,0,0.8783052971699573,0,0,
+test/defect/ae3534747e50.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.709
+test/defect/ae581cb83c11.jpg,defect,CLEAR,0,0.8522836581662537,0,0,
+test/defect/af09bbca4f29.jpg,defect,CLEAR,0,0.8543644176411649,0,0,
+test/defect/b2a5aba46c47.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.696
+test/defect/b89c1d7d5f27.jpg,defect,CLEAR,0,0.7930314383329261,0,0,
+test/defect/b9647074c3e9.jpg,defect,CLEAR,0,0.8231019699301391,0,0,
+test/defect/ba604710240c.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.570
+test/defect/bae41b713477.jpg,defect,CLEAR,0,0.8786941221773951,0,0,
+test/defect/c40cf4325c80.jpg,defect,REVIEW,1,0.8914810345567888,0.11869871043376319,405,
+test/defect/c412cefba189.jpg,defect,REVIEW,1,0.8468481508381779,0.16,244,
+test/defect/c74b84560921.jpg,defect,CLEAR,0,0.9060849339915297,0,0,
+test/defect/c8f8311e9cb3.jpg,defect,CLEAR,0,0.8813317568043516,0,0,
+test/defect/c947cc0db3bc.jpg,defect,CLEAR,0,0.8052000015154066,0,0,
+test/defect/c9980b4e03b5.jpg,defect,CLEAR,0,0.8249394381714877,0,0,
+test/defect/cb9bb323b00a.jpg,defect,CLEAR,0,0.8087644666174244,0,0,
+test/defect/d1c56c21bccf.jpg,defect,CLEAR,0,0.8311215115411337,0,0,
+test/defect/d70dbe58a450.jpg,defect,REVIEW,2,0.8714541518524017,0.38887319966111267,1377,
+test/defect/da361cbe1fc8.jpg,defect,CLEAR,0,0.8657330210576989,0,0,
+test/defect/da7254a3b856.jpg,defect,CLEAR,0,0.8560768653757173,0,0,
+test/defect/dbffb1e43097.jpg,defect,CLEAR,0,0.8874756327795336,0,0,
+test/defect/dc300031a0ac.jpg,defect,REVIEW,4,0.7876360392442593,0,0,
+test/defect/e06f6c1531d9.jpg,defect,ERROR,,,,,Ambiguous alignment · repeated texture
+test/defect/e08d23069bc5.jpg,defect,CLEAR,0,0.7919672762875714,0,0,
+test/defect/e22d2b440d4d.jpg,defect,CLEAR,0,0.8939548444340133,0,0,
+test/defect/e55030265e86.jpg,defect,CLEAR,0,0.8826125525838296,0,0,
+test/defect/e58d778ed414.jpg,defect,CLEAR,0,0.8643039263326946,0,0,
+test/defect/e66095a7a40e.jpg,defect,REVIEW,1,0.844620027077431,0.6266375545851528,861,
+test/defect/e86dd7eea4ec.jpg,defect,REVIEW,2,0.8737229410121109,0.3134240094618569,530,
+test/defect/e8d466570c2f.jpg,defect,REVIEW,2,0.8267908271916111,0.6587215601300108,1216,
+test/defect/ec551a1565f4.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.627
+test/defect/f022528ab016.jpg,defect,CLEAR,0,0.8162490490392513,0,0,
+test/defect/f03dc359b4fa.jpg,defect,CLEAR,0,0.8626382977646951,0,0,
+test/defect/f546efd149ae.jpg,defect,CLEAR,0,0.8967883881322769,0,0,
+test/defect/f7863ddf1adc.jpg,defect,ERROR,,,,,Weak alignment · correlation 0.656
+test/good/7259435defe5.jpg,good,ERROR,,,,,Weak alignment · correlation 0.426
+test/good/76baf6621572.jpg,good,ERROR,,,,,Weak alignment · correlation 0.408
+test/good/799c037fd6ae.jpg,good,ERROR,,,,,Weak alignment · correlation 0.354
+test/good/7ac78791af80.jpg,good,CLEAR,0,0.8450171197286068,,,
+test/good/7b16e35645e3.jpg,good,ERROR,,,,,Weak alignment · correlation 0.390
+test/good/7b221d4a1ba9.jpg,good,ERROR,,,,,Weak alignment · correlation 0.432
+test/good/7ce7b24acb7b.jpg,good,CLEAR,0,0.8974507019425256,,,
+test/good/7e289399b841.jpg,good,CLEAR,0,0.8875128201821806,,,
+test/good/815fa70b3227.jpg,good,ERROR,,,,,Weak alignment · correlation 0.402
+test/good/82bdbddb8cc2.jpg,good,ERROR,,,,,Weak alignment · correlation 0.382
+test/good/83e3726be2e7.jpg,good,ERROR,,,,,Weak alignment · correlation 0.374
+test/good/8595776179f6.jpg,good,ERROR,,,,,Ambiguous alignment · repeated texture
+test/good/8dbc6943d251.jpg,good,CLEAR,0,0.8718268165323672,,,
+test/good/9347fde7ed97.jpg,good,ERROR,,,,,Weak alignment · correlation 0.416
+test/good/97f5252c8178.jpg,good,ERROR,,,,,Weak alignment · correlation 0.437
+test/good/9e3ab89c9cf2.jpg,good,ERROR,,,,,Weak alignment · correlation 0.449
+test/good/a0229d674fd0.jpg,good,ERROR,,,,,Weak alignment · correlation 0.403
+test/good/a058df35b355.jpg,good,ERROR,,,,,Weak alignment · correlation 0.420
+test/good/a13128b53ce1.jpg,good,ERROR,,,,,Weak alignment · correlation 0.377
+test/good/a5c1315669f6.jpg,good,CLEAR,0,0.9104230522754262,,,
+test/good/a6b06d2da883.jpg,good,CLEAR,0,0.8971308306865776,,,
+test/good/a74be271d7c2.jpg,good,ERROR,,,,,Weak alignment · correlation 0.444
+test/good/aec8bc0616dd.jpg,good,ERROR,,,,,Weak alignment · correlation 0.419
+test/good/b0da55580f36.jpg,good,ERROR,,,,,Weak alignment · correlation 0.382
+test/good/b32f6518c373.jpg,good,CLEAR,0,0.9225380111477041,,,
+test/good/b681f6e3e9df.jpg,good,ERROR,,,,,Weak alignment · correlation 0.408
+test/good/b84419ecd20e.jpg,good,ERROR,,,,,Weak alignment · correlation 0.408
+test/good/bb0e682b268e.jpg,good,CLEAR,0,0.8669218757269773,,,
+test/good/bb843f553456.jpg,good,ERROR,,,,,Weak alignment · correlation 0.419
+test/good/bc77267e804b.jpg,good,ERROR,,,,,Weak alignment · correlation 0.401
+test/good/be6c2c8fbec7.jpg,good,ERROR,,,,,Weak alignment · correlation 0.445
+test/good/c65cb602e93e.jpg,good,ERROR,,,,,Weak alignment · correlation 0.397
+test/good/c7a72b3592d2.jpg,good,CLEAR,0,0.881294046582321,,,
+test/good/cb6169f0b24c.jpg,good,CLEAR,0,0.8951244431411252,,,
+test/good/cdcf07696db3.jpg,good,ERROR,,,,,Weak alignment · correlation 0.421
+test/good/d0d723170af4.jpg,good,CLEAR,0,0.8980207404710814,,,
+test/good/d582ff982620.jpg,good,ERROR,,,,,Weak alignment · correlation 0.414
+test/good/d67c97fe3493.jpg,good,CLEAR,0,0.9119498666053425,,,
+test/good/d6a571eb47ae.jpg,good,CLEAR,0,0.9243489622692985,,,
+test/good/d7cadb0055dd.jpg,good,ERROR,,,,,Weak alignment · correlation 0.406
+test/good/ddbbaccf3224.jpg,good,ERROR,,,,,Weak alignment · correlation 0.429
+test/good/e5f98dc7dd20.jpg,good,REVIEW,2,0.8764878784851622,,,
+test/good/e76074887f87.jpg,good,ERROR,,,,,Weak alignment · correlation 0.392
+test/good/e8d7f38af644.jpg,good,ERROR,,,,,Weak alignment · correlation 0.394
+test/good/ee8c3aae7806.jpg,good,CLEAR,0,0.890172177450119,,,
+test/good/efeb138beed8.jpg,good,ERROR,,,,,Weak alignment · correlation 0.419
+test/good/f24d5e7d7500.jpg,good,ERROR,,,,,Weak alignment · correlation 0.409
+test/good/f369b10cf6d3.jpg,good,ERROR,,,,,Weak alignment · correlation 0.408
+test/good/f548275c08cd.jpg,good,ERROR,,,,,Weak alignment · correlation 0.396
+test/good/f643352cc1fa.jpg,good,CLEAR,0,0.8800321336490458,,,

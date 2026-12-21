@@ -9,8 +9,7 @@ VisA was released by Yang Zou, Jongheon Jeong, Latha Pemula, Dongqing Zhang
 and Onkar Dabeer with their ECCV 2022 work, [SPot-the-Difference Self-Supervised
 Pre-training for Anomaly Detection and Segmentation](https://github.com/amazon-science/spot-diff).
 The official `LICENSE-DATASET` identifies the dataset as CC BY 4.0. Attribution
-is required. The downloaded archive is retained in the local cache only; this
-repository contains no source images.
+is required. The downloaded archive is retained in the local cache only; the separate [Studio samples](../../../docs/studio/samples/manifest.json) contain attributed training and validation examples.
 
 - Archive SHA-256: `2eb8690c803ab37de0324772964100169ec8ba1fa3f7e94291c9ca673f40f362`
 - Official split CSV: `split_csv/1cls.csv`

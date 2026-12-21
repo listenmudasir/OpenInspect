@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the browser inspection Studio, with local batch input, rigid registration, pixel masks, ROI measurements and reference-bound settings. Published the 100-image PCB1 evaluation including failures. The synthetic connector report moved to `connector.html`.
+
 - Added an offline evidence explorer with locked scores, error filters and confidence checks across eleven archived studies. CI verifies the explorer against the source CSVs.
 - Added top-side assembly inspection with BOM, placement and optional Gerber X3 input, taught markings and per-site review crops. Evaluation is synthetic.
 
