@@ -11,9 +11,7 @@ The original code has an [MIT license](../LICENSE). [Registration](registration.
 The target PCB-manufacturing portfolio is post-reflow PCBA AOI plus
 pre-placement solder-paste SPI. These are separate workflows: PCBA AOI needs
 component- and visible-solder-level checks, while SPI needs calibrated 3D
-paste measurements. Neither is implemented or qualified. The current grayscale
-anomaly pipeline and public PCB image results are not evidence for either
-workflow.
+paste measurements. The [top-side assembly workflow](pcba.md) checks placement and markings on generated boards. Physical panel qualification, solder inspection and SPI measurements remain open.
 
 The [ONNX patch memory baseline](learned.md), supervised classical spatial-texture classifier and [pre/post-overhaul public-dataset evaluations](../benchmarks/open-data-2026-12-20/README.md) are implemented. The latest PCB and tile runs still fail qualification; DeepPCB remains blocked by the input guard. EfficientAD, broader family reporting and the remaining acceptance criteria are open.
 

@@ -6,9 +6,11 @@ preserves the pre-overhaul baselines and links to the
 The rerun improved PCB recall but all public-dataset studies remain on hold.
 Older studies below are historical and are not a substitute for those records.
 
+[Explore test scores](https://listenmudasir.github.io/OpenInspect/explore.html) · [Archived and repeated timings](../BENCHMARKS.md)
+
 The recorded studies used a minimum recall of 90%, a maximum false-call rate of 5% and a p95 read, decode and score limit of 25 ms. The settings demonstrate the software. Actual production limits must come from the target use case.
 
-**Recorded environment** · Linux x86-64, Intel Core i9-10900E, Python 3.10, NumPy 2.2.6, OpenCV headless 4.12.0.88, one OpenCV thread. Scores may vary with numerical libraries. Latency varies with hardware and file caching. A fixed method order resolves ties within each eligibility class.
+**Historical environment** · Linux x86-64, Intel Core i9-10900E, Python 3.10, NumPy 2.2.6, OpenCV headless 4.12.0.88, one OpenCV thread. Scores may vary with numerical libraries. Latency varies with hardware and file caching. A fixed method order resolves ties within each eligibility class.
 
 ## DeepPCB · paired inspection
 
@@ -63,7 +65,9 @@ python tools/prepare.py tiles ../tiles data/tiles
 python -m openinspect data/tiles --out runs/tiles
 ```
 
-The final command should return 2. Open `runs/tiles/index.html`. Binary core detected **2 of 34** defective images and flagged 3 of 47 good images. It missed 32 defects. The [previous run](https://github.com/listenmudasir/OpenInspect/blob/96b0181/benchmarks/tiles/test.csv) detected 3 of 34. The score of 35.18 for `exp3_num_105826.png` falls between the old cutoff of 34.96 and the new midpoint of 35.38. This change cost one detection while preserving validation decisions. Both runs failed qualification. No runner exists to replay. The peak check requires DeepPCB box annotations.
+The final command should return 2. Open `runs/tiles/index.html`. The [current study](../benchmarks/open-data-2026-12-20/overhaul/tiles/results.json) selected Variation map, which detected 5/34 defective images and flagged 5/47 good images.
+
+**Historical baseline at `f4c706a`.** Binary core detected **2 of 34** defective images and flagged 3 of 47 good images. It missed 32 defects. The [previous run](https://github.com/listenmudasir/OpenInspect/blob/96b0181/benchmarks/tiles/test.csv) detected 3 of 34. The score of 35.18 for `exp3_num_105826.png` falls between the old cutoff of 34.96 and the new midpoint of 35.38. This change cost one detection while preserving validation decisions. Both runs failed qualification. No runner exists to replay. The peak check requires DeepPCB box annotations.
 
 **Protocol limitation.** We retained the original exp3 preprocessing for comparability. Direct resizing to 320 × 240 distorts aspect ratios. The fit median combines unregistered images, so corresponding pixels can represent different structures. This violates the assumptions of the reference-based methods. Binary core also used the default intensity split of 127 on grayscale surfaces. The hold describes this configuration and cannot establish general performance on magnetic tiles. An aligned evaluation with aspect-preserving crops would require a separate study.
 

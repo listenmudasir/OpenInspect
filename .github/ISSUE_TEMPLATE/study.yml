@@ -1,0 +1,17 @@
+name: Propose a validation study
+description: Suggest a new benchmark, detector comparison or hardware test.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What decision should the study inform?
+      description: Describe the part, visible defect family and the proposed baseline.
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Evidence and acceptance criteria
+      description: Describe the data source and reuse rights, independent grouping, QA labels, sample counts and proposed limits. Do not upload private production data.
+    validations:
+      required: true

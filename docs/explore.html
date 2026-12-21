@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenInspect · Inspection evidence</title>
+<meta name="description" content="Audit inspection scores, false calls and confidence limits across PCB, magnetic tile and synthetic connector studies.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142c39;--quiet:#506572;--edge:#d4dfe2;--green:#006954;--red:#ae4129;--blue:#2458ad;--paper:white}
+body{margin:0;background:#f2f5f6;color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,nav{max-width:1160px;margin:auto;padding:0 26px}
+header{background:#102937;color:white}
+nav,.bar,.links,.filters,.key{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav{min-height:68px;gap:24px}
+nav a{font-size:14px;color:#e1ebef;text-decoration:none}
+.logo{font-weight:680;letter-spacing:-.6px;font-size:21px;display:flex;align-items:center;gap:10px;margin-right:auto;color:white}
+a{color:var(--green);text-underline-offset:3px}
+a:hover{text-decoration:underline}
+main{padding-top:32px;padding-bottom:58px}
+.bar{justify-content:space-between}
+h1,h2,p{margin:0}
+h1{font-size:clamp(29px,4vw,40px);letter-spacing:-1.7px;line-height:1.2}
+h2{font-size:19px;letter-spacing:-.5px}
+p,footer,.key,.sub{color:var(--quiet);font-size:14px}
+p{margin-top:5px}
+small,label,.label{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--quiet)}
+select,input,button{font:inherit;color:inherit;border:1px solid #bccbd0;background:white;border-radius:7px;padding:9px 12px;max-width:100%}
+select,button{cursor:pointer}
+select{min-width:min(286px,100%);font-weight:600;display:block;margin-top:4px}
+:focus-visible{outline:3px solid #219fb5;outline-offset:2px}
+.panel,.metrics>div{background:white;border:1px solid var(--edge);border-radius:12px}
+.panel{margin-top:16px;padding:20px 24px}
+.summary{margin-top:24px;padding:17px 23px;background:#fff5e9;border-color:#ebd4b5}
+.summary.pass{background:#e7f6f1;border-color:#b4d9cb}
+#state{display:inline-block;letter-spacing:1px;font:bold 13px ui-monospace,monospace;color:#893e14;margin-right:12px}
+.pass #state{color:var(--green)}
+#why{font-size:15px;font-weight:600}
+#note{font-size:13px;color:#534a41}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.metrics>div{padding:17px 22px}
+.value{font-size:32px;font-weight:650;letter-spacing:-1px;display:flex;align-items:baseline;gap:12px}
+.value span{font-size:14px;letter-spacing:0;font-weight:450;color:var(--quiet)}
+.fail{color:var(--red)}
+.ok{color:var(--green)}
+.bound{font-size:14px;font-weight:550}
+.key{gap:15px;font-size:13px}
+.key span:before{content:"";width:10px;height:10px;border-radius:50%;display:inline-block;background:var(--k);margin-right:6px}
+.key span:last-child:before{border-radius:1px;transform:rotate(45deg)}
+#plot{display:block;width:100%;margin:4px 0}
+#plot text{font:12px ui-monospace,monospace;fill:#4c6270}
+#plot .caption{font:600 13px system-ui,sans-serif;fill:var(--ink)}
+.filters{gap:7px;margin:18px 0}
+button{font-size:14px;padding:7px 12px}
+button:hover{background:#eff7f6}
+button[aria-pressed=true]{color:white;background:#173b49;border-color:#173b49}
+input{margin-left:auto;font-size:14px;padding:7px 11px}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+th,td{border-bottom:1px solid #e2eaec;padding:10px 12px;text-align:right}
+th{font-size:13px;background:#f0f5f6;position:sticky;top:0}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font:13px ui-monospace,monospace}
+.scroll{max-height:380px;overflow:auto}
+.links{font-size:14px}
+footer{margin-top:22px}
+footer p{max-width:86ch}
+[hidden]{display:none!important}
+@media(max-width:740px){
+nav,main{padding-left:15px;padding-right:15px}
+nav{gap:12px;padding-block:14px;min-height:0}
+.logo{width:100%}
+nav a{font-size:13px}
+main{padding-top:22px}
+.panel,.metrics>div{padding:15px}
+.metrics{grid-template-columns:1fr;gap:8px}
+.metrics>div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px}
+.value{font-size:24px;grid-area:1 / 2 / 3 / 3;display:block;text-align:right}
+.value span{display:block}
+.bound{font-size:13px}
+.picker,select,input{width:100%}
+input{margin:4px 0 0}
+.key{gap:10px}
+}
+</style>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="https://github.com/listenmudasir/OpenInspect"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 12V3H12M20 3H29V12M3 20V29H12M20 29H29V20" fill="none" stroke="#7fe3c8" stroke-width="3"/><circle cx="16" cy="16" r="6" fill="#7fe3c8"/></svg>OpenInspect</a>
+<a href="https://listenmudasir.github.io/OpenInspect/">Workbench</a>
+<a href="https://listenmudasir.github.io/OpenInspect/monitor.html">Shift monitor</a>
+<a href="https://listenmudasir.github.io/OpenInspect/pcba.html">PCB assembly</a>
+<a href="https://github.com/listenmudasir/OpenInspect">GitHub ↗</a>
+</nav></header>
+<main>
+<div class="bar">
+<div><h1 id="title">Inspection evidence</h1><p id="subtitle"></p></div>
+<div class="picker"><label for="study">Inspection study</label><select id="study"></select></div>
+</div>
+<noscript>Enable JavaScript to view the scores or read the <a href="https://github.com/listenmudasir/OpenInspect/blob/main/BENCHMARKS.md">benchmark table</a>.</noscript>
+<div aria-live="polite" class="panel summary" id="summary">
+<span id="state"></span><span id="why"></span><p id="note"></p>
+</div>
+<div class="metrics" id="metrics"></div>
+<section class="panel">
+<div class="bar"><h2>Locked test scores</h2>
+<div class="key"><span style="--k:#177969">Good</span><span style="--k:#3465be">Defect</span><span style="--k:#c44b2b">Incorrect call</span></div></div>
+<svg id="plot" role="img" aria-label="Test scores by true label, with a vertical line at the locked threshold"></svg>
+<p id="caption"></p>
+</section>
+<section class="panel">
+<div class="bar"><h2>Individual decisions</h2><div id="files" class="links"></div></div>
+<div class="filters" id="filters">
+<button type="button">All</button><button type="button">Missed defects</button><button type="button">False calls</button><button type="button">Correct</button>
+<input type="search" id="search" placeholder="Find a filename" aria-label="Filter by filename">
+</div>
+<div class="scroll" tabindex="0" aria-label="Test records"><table>
+<thead><tr><th>Test image</th><th>Label</th><th>Decision</th><th>Score</th><th>Read + score</th></tr></thead>
+<tbody id="records"></tbody></table></div>
+<p id="count" aria-live="polite"></p>
+</section>
+<footer>
+<strong>How to read these results</strong>
+<p>Each observation is one image or crop. The current rule uses validation point estimates, one-sided 95% exact test bounds and the 95th percentile of file read, decode and scoring time. Repeated views of a part can violate the independence assumption. A passing study gives no approval for line control.</p>
+<p id="provenance"></p>
+<p><a href="https://github.com/listenmudasir/OpenInspect/blob/main/BENCHMARKS.md">Study protocols and limitations</a> · <a href="https://github.com/listenmudasir/OpenInspect#quick-start">Run locally</a></p>
+</footer>
+</main>
+<script src="assets/studies.js"></script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const pct=v=>(v*100).toFixed(2).replace(/\.?0+$/,"")+"%";
+const num=v=>String(Number(v.toPrecision(5)));
+const picker=el("study"), buttons=[...document.querySelectorAll("#filters button")];
+const labels=buttons.map(b=>b.textContent);
+let current, rows, filter;
+function element(tag,text,cls){
+  const node=document.createElement(tag);node.textContent=text;
+  if(cls)node.className=cls;
+  return node;
+}
+function metric(name,value,extra,detail,pass){
+  const block=element("div","");
+  const number=element("div",value,"value");
+  number.append(element("span",extra));
+  block.append(element("small",name),number,element("div",detail,"bound "+(pass?"ok":"fail")));
+  el("metrics").append(block);
+}
+function draw(){
+  const plot=el("plot"),width=plot.clientWidth;
+  if(!width || !current)return;
+  const x0=width<460?12:94,x1=width-15,dy=width<460?15:0;
+  const cut=current.threshold;
+  let low=cut,high=cut;
+  for(const {score} of rows){low=Math.min(low,score);high=Math.max(high,score)}
+  const pad=(high-low)*.045||1;
+  const x=v=>x0+(x1-x0)*(v-low+pad)/(high-low+2*pad);
+  const height=213+dy*2;
+  plot.setAttribute("height",height);
+  plot.replaceChildren();
+  function add(tag,attrs,text){
+    const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+    if(text!==undefined)node.textContent=text;
+    plot.append(node);return node;
+  }
+  for(let i=0;i<2;i++){
+    const cy=70+dy+i*(74+dy);
+    add("rect",{x:x0,y:cy-31,width:x1-x0,height:62,rx:6,fill:"#f2f6f7"});
+    add("text",{x:dy?2:0,y:dy?cy-35:cy+4,class:"caption"},i?"Defect":"Good");
+    const last=new Map();
+    for(const row of rows.filter(r=>r.defect===!!i).sort((a,b)=>a.score-b.score)){
+      const cx=x(row.score);
+      let off=0;
+      for(let j=0;j<9;j++){
+        off=Math.ceil(j/2)*6.6*(j%2?1:-1);
+        if(!last.has(off)||cx-last.get(off)>=6.6)break;
+      }
+      last.set(off,cx);
+      const cy2=cy+off;
+      const node=row.type===3?add("circle",{cx,cy:cy2,r:3.25,fill:i?"#3465be":"#177969",opacity:.8}):
+        add("rect",{x:cx-3.6,y:cy2-3.6,width:7.2,height:7.2,transform:"rotate(45 "+cx+" "+cy2+")",fill:"#c44b2b"});
+      const tip=document.createElementNS(plot.namespaceURI,"title");
+      tip.textContent=row.file+" · "+row.score+" · "+row.call;
+      node.append(tip);
+    }
+  }
+  const cx=x(cut);
+  add("line",{x1:cx,y1:26,x2:cx,y2:182+dy*2,stroke:"#132e42","stroke-dasharray":"4 3","stroke-width":1.5});
+  add("text",{x:Math.max(75,Math.min(width-75,cx)),y:17,"text-anchor":"middle",class:"caption"},"Cutoff "+num(cut));
+  for(const [v,pos,anchor] of [[low,x0,"start"],[high,x1,"end"]])add("text",{x:pos,y:height-8,"text-anchor":anchor},num(v));
+  if(width>380)add("text",{x:(x0+x1)/2,y:height-8,"text-anchor":"middle"},"Higher score →");
+}
+function display(){
+  const search=el("search").value.toLowerCase();
+  const selected=rows.filter(r=>(!filter||r.type===filter)&&r.file.toLowerCase().includes(search));
+  const body=el("records");body.replaceChildren();
+  for(const r of selected){
+    const tr=element("tr","");
+    for(const val of [r.file,r.defect?"Defect":"Good",r.call,num(r.score),r.time.toFixed(2)+" ms"])tr.append(element("td",val));
+    tr.children[2].className=r.type===3?"ok":"fail";
+    tr.children[3].title=String(r.score);
+    body.append(tr);
+  }
+  buttons.forEach((b,i)=>{
+    b.textContent=labels[i]+" · "+rows.filter(r=>!i||r.type===i).length;
+    b.setAttribute("aria-pressed",i===filter);
+  });
+  el("count").textContent=selected.length+" of "+rows.length+" test records · Grouped by outcome, then distance from cutoff. The plot always shows the full test set.";
+  body.parentElement.parentElement.scrollTop=0;
+}
+function show(){
+  current=studies[picker.selectedIndex];
+  const s=current,t=s.test,l=s.limits;
+  rows=s.rows.map(([file,truth,score,time])=>{
+    const defect=truth==="defect",hit=score>s.threshold;
+    return {file,defect,score,time,call:hit?"REVIEW":"CLEAR",type:hit===defect?3:defect?1:2};
+  }).sort((a,b)=>a.type-b.type||Math.abs(a.score-s.threshold)-Math.abs(b.score-s.threshold));
+  el("title").textContent=s.title;
+  el("subtitle").textContent=s.method+"  ·  "+rows.length+" test images  ·  "+s.kind+" study";
+  el("summary").classList.toggle("pass",s.status==="QUALIFIED");
+  el("state").textContent=s.status;
+  const failed=[];
+  if(s.validation.length)failed.push("Validation failed on "+s.validation.join(", ")+".");
+  const reasons={"recall confidence":"Recall lower bound falls below target.","false-call confidence":"False-call upper bound exceeds budget.","latency":"Read and score time exceeds the limit."};
+  s.issues.forEach(reason=>failed.push(reasons[reason]||reason));
+  el("why").textContent=failed.join(" ")||"This study meets the recorded limits under the current rule.";
+  const message=s.source==="benchmarks/pcb"?"Current DeepPCB input is blocked by the exposure guard. These are archived scores. ":
+    s.kind==="Synthetic"?"Generated connector images test software behavior only. ":"";
+  el("note").textContent=message+(s.original!==s.status?"The earlier export used point estimates. The current confidence check blocks export.":"Limits apply to this study. Timing excludes the camera and controller.");
+  el("metrics").replaceChildren();
+  metric("Defect recall",pct(t.recall),t.tp+" / "+(t.tp+t.fn),"Lower "+pct(t.recall_lower_95)+" · need ≥ "+pct(l.min_recall),t.recall_lower_95>=l.min_recall);
+  metric("False calls",pct(t.false_call),t.fp+" / "+(t.fp+t.tn),"Upper "+pct(t.false_call_upper_95)+" · need ≤ "+pct(l.max_false),t.false_call_upper_95<=l.max_false);
+  metric("Read + score · p95",t.read_and_score_p95_ms.toFixed(2)+" ms","","Limit ≤ "+l.max_ms+" ms · scoring "+t.p95_ms.toFixed(2)+" ms",t.read_and_score_p95_ms<=l.max_ms);
+  el("caption").textContent="Scores above the locked cutoff trigger REVIEW. "+t.fn+" defective images cleared and "+t.fp+" good images flagged. Points can overlap.";
+  el("files").replaceChildren();
+  if(s.source)for(const [label,path] of [["Test CSV","test.csv"],["Study JSON","results.json"]]){
+    const a=element("a",label+" ↗");a.href="https://github.com/listenmudasir/OpenInspect/blob/main/"+s.source+"/"+path;el("files").append(a);
+  }
+  el("provenance").textContent=s.source?"Computed from archived scores and recorded timings. Historical decisions are reassessed against the current confidence rule.":"Local snapshot. This file contains your test filenames and scores. Keep it private.";
+  filter=0;el("search").value="";draw();display();
+}
+studies.forEach((s,i)=>picker.add(new Option(s.title,i)));
+el("search").addEventListener("input",display);
+buttons.forEach((b,i)=>b.onclick=()=>{filter=i;display()});
+picker.onchange=show;
+window.addEventListener("resize",draw);
+show();
+</script>
+</body>
+</html>

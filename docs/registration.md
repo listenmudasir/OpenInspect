@@ -7,16 +7,15 @@ Use this CLI workflow when a planar part moves slightly in the image. Registrati
 From the repository root after the [quick start](../README.md#quick-start), use the upper-left and lower-right holes as marks and inspect the central contact field.
 
 ```sh
-python -m openinspect data/connectors --out runs/registered \
+python tools/connectors.py data/registration
+python -m openinspect data/registration --out runs/registered \
   --fiducial 23 30 40 40 --fiducial 449 238 40 40 \
   --roi 70 75 370 160 --max-shift 8 --min-quality 0.85
-python tools/replay.py data/connectors runs/registered
-python runs/registered/runner/inspect_image.py examples/images/J8-t001.png
 ```
 
 [Measured results](../benchmarks/registered/results.json) · [Per-image alignment and score](../benchmarks/registered/test.csv) · [Locked configuration](../benchmarks/registered/locked.json)
 
-The registered run flagged 48 of 48 synthetic defects and cleared all 48 synthetic good images. The exported runner reproduced every decision and peak. This example uses a smaller inspection region than the full-frame demo, so their difference cannot isolate the effect of alignment.
+**Expect HOLD and exit 2.** Open `runs/registered/index.html`. The registered run flagged 48 of 48 synthetic defects and cleared all 48 good images. The one-sided 95% upper bound on false calls is 6.05%, above the 5% limit. The archived study exported under the earlier rule. Current code withholds the runner. For a replayable example, use the [separate packaging study](benchmarks.md#connector-fixture--software-regression). This example uses a smaller inspection region than the full-frame demo, so their difference cannot isolate the effect of alignment.
 
 ## Define the coordinate system
 

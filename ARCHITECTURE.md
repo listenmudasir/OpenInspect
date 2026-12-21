@@ -8,6 +8,8 @@
 - `openinspect.report` / `openinspect.studio`: study reports and local workbench.
 - `openinspect.ledger` / `openinspect.monitor`: approved shadow station and evidence review.
 - `openinspect.trends` / `openinspect.discovery`: descriptive grouping and trend summaries.
+- `openinspect.board_design` / `openinspect.pcba` / `openinspect.pcba_report` read assembly designs, score sites and render paired review crops independently of the recipe workflow.
+- `tools.audit_benchmarks` recomputes validation and test metrics from saved recipe study records. It generates the public evidence view or a private HTML snapshot.
 
 ## Execution boundaries
 

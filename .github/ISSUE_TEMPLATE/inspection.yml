@@ -1,0 +1,25 @@
+name: Inspection or reproducibility issue
+description: Report a missed defect, a false call, an input error or a mismatch on replay.
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic or explicitly shareable data. Omit credentials, customer identifiers, proprietary designs and private images.
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed outcome
+      description: Include the inspection stage, expected decision and observed decision or error.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the command, minimal fixture, image dimensions, bit depth and any registration settings.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the commit, OS, Python, NumPy, OpenCV and any camera or ONNX dependencies.

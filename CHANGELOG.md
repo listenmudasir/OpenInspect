@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added an offline evidence explorer with locked scores, error filters and confidence checks across eleven archived studies. CI verifies the explorer against the source CSVs.
+- Added top-side assembly inspection with BOM, placement and optional Gerber X3 input, taught markings and per-site review crops. Evaluation is synthetic.
+
 - Synced the package version exposed by `openinspect.__version__` with `pyproject.toml` (`0.2.0`).
 - Added an evidence-based product audit and status documents.
 - Classified the existing implementation as an offline, CPU-first recipe workflow with local shadow monitoring.
