@@ -1,5 +1,7 @@
 # Learned patch inspection on CPU
 
+For the separate MobileNetV3 comparison with mask supervision, see [CPU localization](localize.md). This page describes the ResNet-18 recipe.
+
 **Can a model fitted to normal texture find defects that pixel comparison misses?** On the previously studied magnetic tile split, the learned method flagged 17 defective images. Binary core flagged two. The learned model missed half the defects, doubled the false calls and exceeded the latency limit. **Export remained blocked.**
 
 [Validation leaderboard](../benchmarks/tiles-learned/results.json) · [Frozen recipe settings](../benchmarks/tiles-learned/locked.json) · [All test scores](../benchmarks/tiles-learned/test.csv) · [Audit script](../tools/tile_audit.py)
@@ -16,7 +18,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python -m openinspect data/parts --encoder runs/encoder.onnx --out runs/comparison
 ```
 
-Use the [same folder structure](data.md) as a classical study. The CLI compares seven candidates on validation, locks one and evaluates it on test. Use `--learned-only` to evaluate the deep method independently. Without `--encoder` the original six methods run without ONNX. Studio retains the classical workflow.
+Use the [same folder structure](data.md) as a classical study. The CLI compares up to eight candidates on validation, locks one and evaluates it on test. Use `--learned-only` to evaluate the deep method independently. Without `--encoder` the six normal-only methods and, where eligible, the supervised texture classifier run without ONNX.
 
 Open `runs/comparison/index.html` even on exit 2. A HOLD includes the reference, input, response map and CSV evidence. If the learned recipe qualifies, its [standalone runner](deployment.md) embeds the ONNX graph and normal memory in the checksummed parameter archive. Install the runner's requirements. PyTorch is only needed for graph export. The exported model contains part-derived information and pretrained weights. Review both before sharing.
 

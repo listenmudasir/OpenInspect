@@ -20,6 +20,8 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Recompute archived metrics and check explorer data
         run: python -m tools.audit_benchmarks
+      - name: Verify paired inspection results and replay totals
+        run: python -m tools.dense_benchmarks
       - name: Verify packaged starter runner
         run: |
           unzip -q docs/runner.zip -d /tmp/runner

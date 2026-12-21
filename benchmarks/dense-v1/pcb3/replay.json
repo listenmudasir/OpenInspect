@@ -1,0 +1,22 @@
+{
+  "study_id": "5af9d6502a4022482e9c1cf40e68ffee94f1a634b2aeb07102c506522caf2a96",
+  "study_status": "HOLD",
+  "method": "masked",
+  "threshold": 1.1784505248069763,
+  "zones": {
+    "frame": [
+      0,
+      0,
+      1562,
+      960
+    ]
+  },
+  "px_per_mm": null,
+  "mode": "replay",
+  "errors": 0,
+  "counts": {
+    "REVIEW": 15,
+    "NO_SIGNAL": 86,
+    "ERROR": 0
+  }
+}

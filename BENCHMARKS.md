@@ -1,5 +1,13 @@
 # OpenInspect benchmark audit
 
+## Dense CPU comparison
+
+[Six studies and two annotated PCB examples](benchmarks/dense-v1/README.md) · [All 1,689 method decisions summarized](benchmarks/dense-v1/scorecard.md) · [Reproduction](docs/localize.md)
+
+Run `python -m tools.dense_benchmarks` to audit the three methods on 563 images. The dense studies reuse several earlier cohorts. Keep their results separate from the recipe study counts below.
+
+## Recipe studies
+
 [Explore the scores](https://listenmudasir.github.io/OpenInspect/explore.html) · [Reproduce the studies](docs/benchmarks.md) · [Splits and sources](benchmarks/open-data-2026-12-20/README.md)
 
 On 21 December 2026 we repeated the eleven image studies recorded at [448fe5a](https://github.com/listenmudasir/OpenInspect/tree/448fe5a), using historical code where indicated. All 1,464 test records matched on filename, label and decision. Multiple studies share images. The count measures reproducibility across runs, not the number of independent manufactured parts.

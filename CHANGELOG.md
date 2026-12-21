@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added CPU patch localization with optional defect masks, paired comparison and workload estimates, offline batch review, and test replay. Published the [six-study evaluation](benchmarks/dense-v1/README.md), including failed operating points.
+
 - Added the browser inspection Studio, with local batch input, rigid registration, pixel masks, ROI measurements and reference-bound settings. Published the 100-image PCB1 evaluation including failures. The synthetic connector report moved to `connector.html`.
 
 - Added an offline evidence explorer with locked scores, error filters and confidence checks across eleven archived studies. CI verifies the explorer against the source CSVs.

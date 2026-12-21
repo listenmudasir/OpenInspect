@@ -1,0 +1,205 @@
+{
+  "test_masks": {
+    "test/defect/exp3_num_105826.png": "36d32564ce0b4de48f11b49022eb32db6d119f99f9b3bd39dee7dcbeb850b619",
+    "test/defect/exp3_num_116541.png": "31a53f892656b61099cbbe3e330e4abed96e192fa791c80187a1f4e9001837f8",
+    "test/defect/exp3_num_116981.png": "e4e6c691c0e4dd5e52bbe0ec32148c7c983521737e81a3b3db7e486158264902",
+    "test/defect/exp3_num_135593.png": "989092e19cc4fc98fab58511f4a69697ced867b8bd7df6ebfaaa24bc4f1e2219",
+    "test/defect/exp3_num_136351.png": "b3db85ba893d5365013d12e1d33ba367f63e6f9ce0b09bad4d1ff746120a9f5a",
+    "test/defect/exp3_num_148977.png": "bb608bc5353c4d7b2eb0d10c23c7ecc01c893c34c5ce5e9be23473301bccd46a",
+    "test/defect/exp3_num_155360.png": "6abbca438ad8f59ed876266c8938f60bdc66d7d6a9b607ccd5a09613a857f0d1",
+    "test/defect/exp3_num_172286.png": "8fbf909d720ba970b113ef2aa3114eec79e56089df7071ae9e5e10cbc36841ea",
+    "test/defect/exp3_num_186885.png": "3d8e77d5e7197b0220c1bdb53b6cadc7d9b319207acd669fc39b26e52c818926",
+    "test/defect/exp3_num_249637.png": "5df1cf368a442410f755a7b579b4eb1f5693e4315e05c5ddb52dfd40adeee09a",
+    "test/defect/exp3_num_262601.png": "2d2f5675d6bd95543abb7c23c2dd244a9b06fc772c0f10ba906be4b5c9f5a8dc",
+    "test/defect/exp3_num_28373.png": "8b079b156fb25c9b0a23ed30a8a57e83c64eaecd68f962e6859fa088ba6b26e2",
+    "test/defect/exp3_num_284520.png": "81b73dc71cf5dc17e7f6a3e4cae235b3dfb268b685b942088de4642a3d597ee3",
+    "test/defect/exp3_num_308061.png": "aa01a01e9aae2735b5af4b612eeaed9ffb521da3c44aaaab041bc3ca4cb01197",
+    "test/defect/exp3_num_313507.png": "43551013e2ff502346cab18cdcf4f704492c5cd0d1f48ed943aa4528762c2326",
+    "test/defect/exp3_num_317526.png": "3ff727fcf04626c98fc566a51db4ca238dab4ed269040373e1dcac185d5bbb70",
+    "test/defect/exp3_num_320689.png": "da2b347699875b57802e619284b819bb6b689aa48857418c4306184301c8c180",
+    "test/defect/exp3_num_32171.png": "aed49d2d95afd3970718c373726145817505a52fbd7ec10df11c1b1452f85864",
+    "test/defect/exp3_num_322643.png": "9848fcfed6dff9b3c556b272f18d6b5029b6187455ed10ef358137b3d85cbfe3",
+    "test/defect/exp3_num_33395.png": "0b1f7291b1a8d074e54b2b4f96da4a36587970386d73c64748646e5d4293cb14",
+    "test/defect/exp3_num_342176.png": "244d3d26d662e620fd96cb62e6b88ded27038649f2ff845aa1cda8a81465ccca",
+    "test/defect/exp3_num_348661.png": "3cbd68cff86ddbeeb17b34f2aa33fe2367b01062b9221d0d13654e920d70dd0e",
+    "test/defect/exp3_num_352516.png": "440c72cdfb20c93b025ab138de98e2249f9fcebbf3b990bacc420d4f75d04aba",
+    "test/defect/exp3_num_356756.png": "2159ef8fc2c5493b93edded5beafeb098e9ee4619b4370034a42141e51660954",
+    "test/defect/exp3_num_36246.png": "c687f0946d1139141c24ca62f0b4117d4bc90b64e8278547fc2151d7d650c284",
+    "test/defect/exp3_num_3710.png": "3f85b19dc19b1f1039850cdf1c169b4f11f8bbf90ad57bcfad357ae1e3c8c575",
+    "test/defect/exp3_num_45042.png": "7426657c52e16a74637c3b2de74cfee96dfee744e586866cef8cae1b355a1a69",
+    "test/defect/exp3_num_4978.png": "d332552fb44979ab282423c5293c23eac7c88e82d5655a3129cb4fa78f95413b",
+    "test/defect/exp3_num_51711.png": "dfca9b1f3891247a8113614407c5e0039506235e3a9ab578557f9a488cbdc741",
+    "test/defect/exp3_num_557.png": "aa2bc018eded07a1635af2d1014f5649e71caad18809848f5f8a5ee4d12d8577",
+    "test/defect/exp3_num_7023.png": "c3cbd9b81424ceeca5b929e503fc713db130e37f78815679c4f6727d9e5e3cf1",
+    "test/defect/exp3_num_85897.png": "09a4d9b2d54ae146c6edd0c6aa00c0d2d1f302bd0645a6ec3f69ccd08dd990c2",
+    "test/defect/exp3_num_9508.png": "64ccd74f1afac814f01f4274aabfcfb3cc8f7b459864f79b7428e2abda992678",
+    "test/defect/exp3_num_98116.png": "f3977af5ebd1c0f2b4455ef0ad238728816b56131846473b23f51cd546cc8bae"
+  },
+  "test_sha256": "9496febb26aa91f84be4d58c7e3761baa6c396c9b91ce761a19124119df3d02b",
+  "status": "HOLD",
+  "primary": "masked",
+  "locked_sha256": "961d8f56f5676f93dd0b1ee692adf952ca94300a96670c1a63063cf4492755be",
+  "test": {
+    "classical": {
+      "metrics": {
+        "tp": 2,
+        "fp": 2,
+        "tn": 45,
+        "fn": 32,
+        "recall": 0.058823529411764705,
+        "false_call": 0.0425531914893617,
+        "confidence": 0.95,
+        "recall_lower_95": 0.010553049708684141,
+        "false_call_upper_95": 0.12796053954565023,
+        "read_and_score_p95_ms": 5.848750006407499,
+        "auroc": 0.6664580725907384,
+        "masks": 33,
+        "localized_reviews": 1,
+        "families": {
+          "Break": {
+            "defects": 8,
+            "flagged": 0,
+            "annotated": 8,
+            "localized": 0
+          },
+          "Crack": {
+            "defects": 5,
+            "flagged": 0,
+            "annotated": 5,
+            "localized": 0
+          },
+          "Fray": {
+            "defects": 2,
+            "flagged": 0,
+            "annotated": 2,
+            "localized": 0
+          },
+          "Uneven": {
+            "defects": 9,
+            "flagged": 1,
+            "annotated": 8,
+            "localized": 1
+          },
+          "Blowhole": {
+            "defects": 10,
+            "flagged": 1,
+            "annotated": 10,
+            "localized": 0
+          }
+        }
+      },
+      "failed": [
+        "recall confidence",
+        "false-call confidence"
+      ]
+    },
+    "memory": {
+      "metrics": {
+        "tp": 17,
+        "fp": 4,
+        "tn": 43,
+        "fn": 17,
+        "recall": 0.5,
+        "false_call": 0.0851063829787234,
+        "confidence": 0.95,
+        "recall_lower_95": 0.34893765802109833,
+        "false_call_upper_95": 0.1842649852735258,
+        "read_and_score_p95_ms": 15.725118108093739,
+        "auroc": 0.8147684605757197,
+        "masks": 33,
+        "localized_reviews": 8,
+        "mean_iou": 0.05355851831335291,
+        "families": {
+          "Break": {
+            "defects": 8,
+            "flagged": 7,
+            "annotated": 8,
+            "localized": 2
+          },
+          "Crack": {
+            "defects": 5,
+            "flagged": 4,
+            "annotated": 5,
+            "localized": 3
+          },
+          "Fray": {
+            "defects": 2,
+            "flagged": 1,
+            "annotated": 2,
+            "localized": 1
+          },
+          "Uneven": {
+            "defects": 9,
+            "flagged": 1,
+            "annotated": 8,
+            "localized": 0
+          },
+          "Blowhole": {
+            "defects": 10,
+            "flagged": 4,
+            "annotated": 10,
+            "localized": 2
+          }
+        }
+      },
+      "failed": [
+        "recall confidence",
+        "false-call confidence"
+      ]
+    },
+    "masked": {
+      "metrics": {
+        "tp": 27,
+        "fp": 9,
+        "tn": 38,
+        "fn": 7,
+        "recall": 0.7941176470588235,
+        "false_call": 0.19148936170212766,
+        "confidence": 0.95,
+        "recall_lower_95": 0.6478387830138184,
+        "false_call_upper_95": 0.3103715296892926,
+        "read_and_score_p95_ms": 11.373222107067704,
+        "auroc": 0.853566958698373,
+        "masks": 33,
+        "localized_reviews": 17,
+        "mean_iou": 0.1238049193992081,
+        "families": {
+          "Break": {
+            "defects": 8,
+            "flagged": 8,
+            "annotated": 8,
+            "localized": 2
+          },
+          "Crack": {
+            "defects": 5,
+            "flagged": 4,
+            "annotated": 5,
+            "localized": 3
+          },
+          "Fray": {
+            "defects": 2,
+            "flagged": 2,
+            "annotated": 2,
+            "localized": 2
+          },
+          "Uneven": {
+            "defects": 9,
+            "flagged": 4,
+            "annotated": 8,
+            "localized": 3
+          },
+          "Blowhole": {
+            "defects": 10,
+            "flagged": 9,
+            "annotated": 10,
+            "localized": 7
+          }
+        }
+      },
+      "failed": [
+        "recall confidence",
+        "false-call confidence"
+      ]
+    }
+  }
+}

@@ -1,6 +1,23 @@
 # OpenInspect
 
-**Automated optical inspection on a CPU.** Compare defect detectors on your own images, inspect the mistakes behind a score, and replay a qualified recipe alongside an existing quality process.
+**CPU-based optical inspection for PCBs and manufactured surfaces.** Train on your captures, freeze thresholds, inspect new batches and trace each review to a score and location.
+
+[Run on your images](docs/localize.md) · [Compare all 18 results](benchmarks/dense-v1/scorecard.md) · [Inspect a correct and a misplaced response](benchmarks/dense-v1/README.md) · [Architecture](ARCHITECTURE.md)
+
+## Why OpenInspect?
+
+**Does the extra labeling work pay off on this product?** OpenInspect compares a texture classifier, a normal patch memory and a model trained with defect masks. Each sees the same calibration and test images. You can identify which defects each method alone catches, how many good images go to review, and whether the response actually overlaps the defect.
+
+| Locked test set | Texture classifier | Normal memory | Mask supervision |
+| --- | ---: | ---: | ---: |
+| PCB1 · defects found / 50 | 46 | 21 | 40 |
+| PCB1 · good images flagged / 50 | 8 | 3 | 2 |
+| Magnetic tiles · defects found / 34 | 2 | 17 | 27 |
+| Magnetic tiles · good images flagged / 47 | 2 | 4 | 9 |
+
+On PCB1, masks reduced false calls but cost six detections versus the classifier. On tiles they recovered many missed defects at a high review cost. **All six masked studies remain on HOLD.** See the [evidence and limitations](benchmarks/dense-v1/README.md) before choosing a detector. For component-specific checks against a board design use the [assembly workflow](docs/pcba.md).
+
+## Browser inspection
 
 [Open inspection Studio](https://listenmudasir.github.io/OpenInspect/) · [Explore benchmark evidence](https://listenmudasir.github.io/OpenInspect/explore.html) · [Review a shift](https://listenmudasir.github.io/OpenInspect/monitor.html) · [Inspect a PCB assembly](https://listenmudasir.github.io/OpenInspect/pcba.html)
 
@@ -22,8 +39,12 @@ cd OpenInspect
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install .
+python -m tools.dense_benchmarks
+openinspect-compare benchmarks/dense-v1/pcb1 --volume 10000 --defects 100
 python tools/check_demo.py
 ```
+
+The comparison recomputes the saved decisions and projects the review load for 100 defects among 10,000 images. If PCB1 rates transferred unchanged, the masked model would generate 476 reviews and miss 20 defects. The classifier would generate 1,676 reviews and miss eight. Treat this as a planning scenario. [Fit a model and inspect your own batch](docs/localize.md).
 
 On Windows create the environment with `py -m venv .venv` and use `.\.venv\Scripts\Activate.ps1` in PowerShell for activation. The check runs the [published inspection program](docs/runner.zip) on [five synthetic captures](examples/images). Expect **two CLEAR and three REVIEW** decisions.
 
@@ -51,6 +72,7 @@ For your own parts, [prepare separate fit, validation and test groups](docs/data
 
 | Engineering question | What to try |
 | --- | --- |
+| Where is the response and does it overlap the labeled defect? | [Train and replay a CPU localizer](docs/localize.md) with mask overlays, connected regions, reporting zones and a paired error audit. |
 | Which detector misses fewer defects at my false-call budget? | [Compare six normal-only methods and a supervised texture classifier](docs/methods.md). Add [ONNX patch memory](docs/learned.md) for a learned baseline. |
 | Is a component missing, displaced or reversed? | [Check a top-side assembly](docs/pcba.md) using a BOM, placements or Gerber X3, fiducials and taught board images. Review offsets in mm and visual marking matches. Synthetic evaluation only. |
 | Why did reviews rise on one line? | [Run the shadow station](docs/monitor.md). Filter by lot, compare repeated appearances and record QA assessments with the original decisions intact. |
@@ -62,7 +84,7 @@ In the synthetic shift, reviews on Press A rose from **4 to 21 per 50**. Choose 
 
 ## What worked and what failed
 
-The browser lead detector flagged 11 of 50 defective boards on the previously examined PCB1 test split. It examines a small region and cannot establish whole-board quality. The table below covers the separate Python studies.
+The browser lead detector flagged 11 of 50 defective boards on the previously examined PCB1 test split. It examines a small region and cannot establish whole-board quality. The table below covers the original recipe workflow. See the [separate dense comparison](benchmarks/dense-v1/scorecard.md) for all six localizer studies.
 
 The [benchmark audit](BENCHMARKS.md) reproduced all 1,464 recorded decisions across eleven studies. Some studies reuse images. The only passing study uses generated connectors to test software packaging.
 

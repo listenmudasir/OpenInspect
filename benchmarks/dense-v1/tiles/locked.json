@@ -1,0 +1,90 @@
+{
+  "inputs_sha256": "f8f54ad4ea9dc415360d120aaaf5b80307d050ada8d8885189fa4689f0bbd216",
+  "training_sha256": "605a06723109881aefa8cba62becb3984c6277f6449562549f77b4836e0084bc",
+  "calibration_sha256": "cf9259c3e836600c6803924a8e0cdbaf4cc6c77471894b21a518a10b6515ce57",
+  "version": "dense-v1",
+  "config": {
+    "shape": [
+      240,
+      320
+    ],
+    "paired": false,
+    "grouped": true,
+    "roi": [
+      0,
+      0,
+      320,
+      240
+    ]
+  },
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "primary": "masked",
+  "methods": {
+    "classical": {
+      "threshold": 0.11909460849019349,
+      "metrics": {
+        "tp": 1,
+        "fp": 1,
+        "tn": 19,
+        "fn": 15,
+        "recall": 0.0625,
+        "false_call": 0.05,
+        "confidence": 0.95,
+        "recall_lower_95": 0.0032006977101884954,
+        "false_call_upper_95": 0.21610616420684725,
+        "read_and_score_p95_ms": 6.678921345155686,
+        "auroc": 0.571875
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    "memory": {
+      "threshold": 1.9710552096366882,
+      "metrics": {
+        "tp": 7,
+        "fp": 1,
+        "tn": 19,
+        "fn": 9,
+        "recall": 0.4375,
+        "false_call": 0.05,
+        "confidence": 0.95,
+        "recall_lower_95": 0.22669156846628757,
+        "false_call_upper_95": 0.21610616420684725,
+        "read_and_score_p95_ms": 16.295639565214515,
+        "auroc": 0.71875
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    "masked": {
+      "threshold": 0.5270374417304993,
+      "metrics": {
+        "tp": 8,
+        "fp": 1,
+        "tn": 19,
+        "fn": 8,
+        "recall": 0.5,
+        "false_call": 0.05,
+        "confidence": 0.95,
+        "recall_lower_95": 0.27860268550217027,
+        "false_call_upper_95": 0.21610616420684725,
+        "read_and_score_p95_ms": 11.724124022293836,
+        "auroc": 0.871875
+      },
+      "failed": [
+        "recall"
+      ]
+    }
+  },
+  "model_sha256": "1c1a706c6ad17f9d56921fc4b4e93a708944ec375354a35891a69437d0e76b7e",
+  "encoder_sha256": "77dc3e09db5bb5396fc35acbb56895f88389aca2bb468f3a3d0f9f6d09bae432",
+  "numpy": "2.2.6",
+  "opencv": "4.12.0",
+  "onnxruntime": "1.23.2"
+}

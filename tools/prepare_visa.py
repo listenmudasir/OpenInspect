@@ -175,7 +175,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset", type=Path, help="Extracted VisA root directory")
     parser.add_argument("split_file", type=Path, help="Official split_csv/1cls.csv")
-    parser.add_argument("category", choices=("pcb1", "pcb2", "pcb3", "pcb4"))
+    parser.add_argument("category", choices=("pcb1", "pcb2", "pcb3", "pcb4", "capsules"))
     parser.add_argument("out", type=Path, help="New output dataset directory")
     args = parser.parse_args()
     try:

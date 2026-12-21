@@ -1,0 +1,3512 @@
+{
+  "fit/good/016c30372c1a.jpg": [
+    "671e71724e284907ba298b0d029059eca12e58035237f55273ed43870a4e96ea",
+    null,
+    "capsules/Data/Images/Normal/021.JPG"
+  ],
+  "fit/good/02520c651b48.jpg": [
+    "5fc3f20748df205ba9e16de6c0f64f70a783f558371eae83c4c3c254ad688fae",
+    null,
+    "capsules/Data/Images/Normal/399.JPG"
+  ],
+  "fit/good/0268d21b8f72.jpg": [
+    "85708742f121c3724c15896870466f169d8823a64387e3ad3b60d9306c6b2a7e",
+    null,
+    "capsules/Data/Images/Normal/468.JPG"
+  ],
+  "fit/good/030efc657d37.jpg": [
+    "e13be13736a8c4695be917b0017fd09214ddaf1f207194e5f503ed06ecbdc910",
+    null,
+    "capsules/Data/Images/Normal/153.JPG"
+  ],
+  "fit/good/031e75c04715.jpg": [
+    "982bc8a0c1c50a21a070125bf4ebc738252d901fb1467a28001f9e53fb6de5a3",
+    null,
+    "capsules/Data/Images/Normal/585.JPG"
+  ],
+  "fit/good/038dd51aa649.jpg": [
+    "b2dbcf53f65d0e9de70d0d1833de1b8ac3c6cc0f345de10b1fa2bbe6f47deb21",
+    null,
+    "capsules/Data/Images/Normal/349.JPG"
+  ],
+  "fit/good/0397313270cf.jpg": [
+    "6c877051c4bf119f445efd97267c2baf4f9f88103060923a36bc8a3f79abd85f",
+    null,
+    "capsules/Data/Images/Normal/065.JPG"
+  ],
+  "fit/good/040430c1bb4f.jpg": [
+    "de3e7e12aa8f6dc884f30c68f8e5262f90cbc588f0cd3b4059a29c2659f752e5",
+    null,
+    "capsules/Data/Images/Normal/502.JPG"
+  ],
+  "fit/good/04519785079f.jpg": [
+    "09f120e8a147e8e17b8902ab4ca6ca7e1e3db0b8dac9cef3afdf4d7bc651281f",
+    null,
+    "capsules/Data/Images/Normal/119.JPG"
+  ],
+  "fit/good/05c28e77cd31.jpg": [
+    "567cb04457371b7f075010bb2843a2555ba3c06800e876bf814c664f740fa4ec",
+    null,
+    "capsules/Data/Images/Normal/544.JPG"
+  ],
+  "fit/good/0679ab756667.jpg": [
+    "350f6d57d754836c9b115072af1653d54a2febb34a57540667e6ec092074a8d7",
+    null,
+    "capsules/Data/Images/Normal/001.JPG"
+  ],
+  "fit/good/06a5ca64f9c4.jpg": [
+    "df21cd87e708b2795828dc59827b02f54791bff11ffdc99be7fb768bd3dc4bd4",
+    null,
+    "capsules/Data/Images/Normal/075.JPG"
+  ],
+  "fit/good/07799fef7fe4.jpg": [
+    "abab38dda926ba4edcbee4348f46c93af5b629cc41aa82c9bd9bccfcb85bd410",
+    null,
+    "capsules/Data/Images/Normal/465.JPG"
+  ],
+  "fit/good/07baf831ff0e.jpg": [
+    "b20b48e29eaf291d1ca3610b70062d1541221047897706d3c25589bb56930ead",
+    null,
+    "capsules/Data/Images/Normal/555.JPG"
+  ],
+  "fit/good/07e320926e4b.jpg": [
+    "b29e22722683e6d93ff1af84a4f919d60787646d37f73f8431b03b48d6722889",
+    null,
+    "capsules/Data/Images/Normal/124.JPG"
+  ],
+  "fit/good/07e4264f4d16.jpg": [
+    "d789553d39c581b7952c47f29afa8064383227c73b6d4f65b1538228ec1c6870",
+    null,
+    "capsules/Data/Images/Normal/045.JPG"
+  ],
+  "fit/good/08b87a486a95.jpg": [
+    "7a434a58d55e8d764cf520426bffe35b0b535044089384731e128d7fa9619667",
+    null,
+    "capsules/Data/Images/Normal/203.JPG"
+  ],
+  "fit/good/09a128567fa1.jpg": [
+    "84dec03b76620a4a1f6156f6817f34a74504e5bbe2a1a9b3f70bdd47246a0bb1",
+    null,
+    "capsules/Data/Images/Normal/205.JPG"
+  ],
+  "fit/good/09adac95198b.jpg": [
+    "1043c7717b6be62d5474714026af141bfd61f0f44ccc0b4cae459ba4dbb6a97c",
+    null,
+    "capsules/Data/Images/Normal/129.JPG"
+  ],
+  "fit/good/09f71a7935e9.jpg": [
+    "df135a760aa18b0ff42dd479c0821ccb9a9367bc55ea0fe770d3918a8bb6e96c",
+    null,
+    "capsules/Data/Images/Normal/173.JPG"
+  ],
+  "fit/good/0aa348357e5d.jpg": [
+    "559c12d997ba8fcfba8dc0f4996c719c8982670197c948a3662d09a342a77185",
+    null,
+    "capsules/Data/Images/Normal/076.JPG"
+  ],
+  "fit/good/0d188036dd8f.jpg": [
+    "3278e4aca94e78af17f2ee83092f94fef8c7e21c97246bd359068ae76960bd23",
+    null,
+    "capsules/Data/Images/Normal/247.JPG"
+  ],
+  "fit/good/0d2212844b25.jpg": [
+    "494ce72b9abd831bc18c63bb96e836edc37a8e55b546952c9d53dc94632a16c8",
+    null,
+    "capsules/Data/Images/Normal/347.JPG"
+  ],
+  "fit/good/0d6433c24435.jpg": [
+    "2764950be99f29fbb194a070e88af6cd8d09b57d9594609daa0613b500912675",
+    null,
+    "capsules/Data/Images/Normal/115.JPG"
+  ],
+  "fit/good/0d87d4c03ef1.jpg": [
+    "3c652e114ce1371454caf28ff1b90dc78f980871ed2cae93231b0a7cb4e1fe9f",
+    null,
+    "capsules/Data/Images/Normal/304.JPG"
+  ],
+  "fit/good/0db7d290a7e4.jpg": [
+    "038df8a8c3bc8f18a41dfc1766acaab5477a5eacc904680fcdd0d62eece9ba5a",
+    null,
+    "capsules/Data/Images/Normal/186.JPG"
+  ],
+  "fit/good/0e337171303e.jpg": [
+    "429815cfb3e1a61648936d44ebc6da1bdc2188549cabbb0c27456b0757c428ed",
+    null,
+    "capsules/Data/Images/Normal/229.JPG"
+  ],
+  "fit/good/0f4b2f3c0329.jpg": [
+    "314c4ebc23a39b08f99e1c35802be8a252e96b4c805acdfc74b1c08526c844ae",
+    null,
+    "capsules/Data/Images/Normal/591.JPG"
+  ],
+  "fit/good/0f985d6bb252.jpg": [
+    "01259db253ca93b6c5081ae2fa49d8b36f892910fae0d2251648d36c37631859",
+    null,
+    "capsules/Data/Images/Normal/472.JPG"
+  ],
+  "fit/good/0fbabb66b059.jpg": [
+    "35c53f0baa5259a8700aa9901e971e654fa8dfdbff15b8d0aa6162c00bce02f9",
+    null,
+    "capsules/Data/Images/Normal/136.JPG"
+  ],
+  "fit/good/1025d1694f22.jpg": [
+    "32bfdaebea72b61c84d55b3614d83d2f15462d27a6f45f5301b49f322a46fb32",
+    null,
+    "capsules/Data/Images/Normal/293.JPG"
+  ],
+  "fit/good/10afda2d2344.jpg": [
+    "3eb17ccbec614b163928180b1caef2261092e42a42d696af976cd3227a5f73d3",
+    null,
+    "capsules/Data/Images/Normal/332.JPG"
+  ],
+  "fit/good/1138c8b27300.jpg": [
+    "ca9c51ce444ac88d81ba020bcb671b7dffdcf63ed5c3a5b073da9f4c970a70c0",
+    null,
+    "capsules/Data/Images/Normal/318.JPG"
+  ],
+  "fit/good/12c8e5ca41f5.jpg": [
+    "2da89ccc3c667c610614932befe4950f80e35c75c37a5b579bee52118b457505",
+    null,
+    "capsules/Data/Images/Normal/338.JPG"
+  ],
+  "fit/good/1312e95b2cb2.jpg": [
+    "f6e6ef1997504b035e9cd6cb50adce23f8fda56395168b784fba97fcb46cdd97",
+    null,
+    "capsules/Data/Images/Normal/541.JPG"
+  ],
+  "fit/good/13f7a27bfb4a.jpg": [
+    "0769ae5bdf13335052e07a918421c681964d229cc9b6a3096b1ae393c3e1f9e5",
+    null,
+    "capsules/Data/Images/Normal/006.JPG"
+  ],
+  "fit/good/140064237ae3.jpg": [
+    "773784461b6f2fb134ddc6282d5b1255b3238c3e6f8752f24d0901eff939fbf3",
+    null,
+    "capsules/Data/Images/Normal/497.JPG"
+  ],
+  "fit/good/144f927a63ff.jpg": [
+    "a18eae78c18c8508b15dcc8321ae24b84dfe693e275a68bcfc2d514cec797df1",
+    null,
+    "capsules/Data/Images/Normal/543.JPG"
+  ],
+  "fit/good/14a7bbdd78e1.jpg": [
+    "faca51abff96bec8297758a36103aa4c3a34ce6b39221bcdebd864780ff4a98b",
+    null,
+    "capsules/Data/Images/Normal/221.JPG"
+  ],
+  "fit/good/14ae7400dd00.jpg": [
+    "d1df886f770a30f5377b6e02543e6bf2baf992ac187a55c7f405389d04a083c9",
+    null,
+    "capsules/Data/Images/Normal/066.JPG"
+  ],
+  "fit/good/154cfcf464bf.jpg": [
+    "d4c5ef5d0d84895e8122661463f9150f7e5f9faa3aff743ae5f99cd8af2d63ae",
+    null,
+    "capsules/Data/Images/Normal/464.JPG"
+  ],
+  "fit/good/15c7d5b68d62.jpg": [
+    "572cd3c0fdd0c83f33485fc4adfa128cc3dbcd11318d3ec9b4488c0845709d3f",
+    null,
+    "capsules/Data/Images/Normal/117.JPG"
+  ],
+  "fit/good/15ca760dfbfb.jpg": [
+    "7cf643ca875fd930da3a8fd5c6ec8940b10f35b8842bf808b8474505dec71855",
+    null,
+    "capsules/Data/Images/Normal/051.JPG"
+  ],
+  "fit/good/15d1ec4e29c3.jpg": [
+    "8b65172a78dba356176fe5bec5e3bd3d85ef0c3e58d2864231b29e2a7b5d918a",
+    null,
+    "capsules/Data/Images/Normal/577.JPG"
+  ],
+  "fit/good/160237cc98d1.jpg": [
+    "d5fd62721ba7e5b01d83eff4e369e2421594cd457c0e8af7aadd71b8f915861a",
+    null,
+    "capsules/Data/Images/Normal/285.JPG"
+  ],
+  "fit/good/169668c7398a.jpg": [
+    "8e80faf2943a579d9c2cc6a4fea8ad48de618e23cbcad3a0af095f4745e34780",
+    null,
+    "capsules/Data/Images/Normal/151.JPG"
+  ],
+  "fit/good/1796c01eb4be.jpg": [
+    "15cad2e13c48689f361ffef60247c12b44d4081694974265db77618011c6cec0",
+    null,
+    "capsules/Data/Images/Normal/357.JPG"
+  ],
+  "fit/good/17b996d627ea.jpg": [
+    "0e71f7ca2fca8345c0a5d0bdf97062828ce756b5c5bee648239fe7d12960c292",
+    null,
+    "capsules/Data/Images/Normal/313.JPG"
+  ],
+  "fit/good/17bdbd013128.jpg": [
+    "11192f532036c7a3f292202643aacbb736bd5273b2ed47a101614463868eb356",
+    null,
+    "capsules/Data/Images/Normal/361.JPG"
+  ],
+  "fit/good/17d410df117b.jpg": [
+    "789ee133da8b808ebc52148b5c889922039c465f991e1f0ea31c962a6b6df900",
+    null,
+    "capsules/Data/Images/Normal/343.JPG"
+  ],
+  "fit/good/18221347ee5c.jpg": [
+    "a2b36ddfd2b3c8b6b13be2d5c168d4dbbf57a4da083b8bbcc4b98bb5fa299994",
+    null,
+    "capsules/Data/Images/Normal/385.JPG"
+  ],
+  "fit/good/1869ae20ae9e.jpg": [
+    "4df6d74a97b46271d91e8e846eff41bd7dacac0c64b09142c17dac6d4683d133",
+    null,
+    "capsules/Data/Images/Normal/155.JPG"
+  ],
+  "fit/good/18af4e1cf3a2.jpg": [
+    "47deb7ad13baa94bba3f01dcb96444bbe3c8fb169bb6f3fdc16de54cd278a76e",
+    null,
+    "capsules/Data/Images/Normal/470.JPG"
+  ],
+  "fit/good/18ec054c7046.jpg": [
+    "44696e78b69464fc2beb12bd6c6577ca8b0c4171b1aa1afcf80f06c98133cac4",
+    null,
+    "capsules/Data/Images/Normal/331.JPG"
+  ],
+  "fit/good/1976b6d03514.jpg": [
+    "c2c4af92f1b2c2e75d9d3800ff8b4ed48ea4358d4b7e3540df3b59e00f66618c",
+    null,
+    "capsules/Data/Images/Normal/131.JPG"
+  ],
+  "fit/good/19e45f3d88ba.jpg": [
+    "bfab3bc74e4fce7c4fc37359f2eba66f17fda8bfea80dfb1d1e4a5136be710bd",
+    null,
+    "capsules/Data/Images/Normal/393.JPG"
+  ],
+  "fit/good/1a2cc84cb501.jpg": [
+    "69c673431f0e044d248fdc493dfd631e88e7ef46c9feb18abb0971a20af2ee6f",
+    null,
+    "capsules/Data/Images/Normal/094.JPG"
+  ],
+  "fit/good/1a9efd7f6fd0.jpg": [
+    "ef78710bc2db8fdac4c8205875a34988130c275a4aa69645dcdcb857731428c4",
+    null,
+    "capsules/Data/Images/Normal/442.JPG"
+  ],
+  "fit/good/1b4355b194b6.jpg": [
+    "fc12a2f9c7f9c8851452a3eee791877147e315c82759d2c1d8f85624d77a5192",
+    null,
+    "capsules/Data/Images/Normal/198.JPG"
+  ],
+  "fit/good/1bd1ff1023cb.jpg": [
+    "5091aedd6caa1ed35701bb3c438120fbd5360da0d7f883c3a543e0e609c08872",
+    null,
+    "capsules/Data/Images/Normal/547.JPG"
+  ],
+  "fit/good/1c21678e2421.jpg": [
+    "e7a66d795bdbe3aaa5a2b21bf48226abc63dc5a297445531d5e014dec62eca0a",
+    null,
+    "capsules/Data/Images/Normal/125.JPG"
+  ],
+  "fit/good/1d037b8427a6.jpg": [
+    "acd9c52df2129297f0645a95d73bb130e77a1945f2512f1f041ea343c5887a7c",
+    null,
+    "capsules/Data/Images/Normal/095.JPG"
+  ],
+  "fit/good/1d86bd2107ff.jpg": [
+    "e7a9deb772c30d73b4e6ca45da5429f5d0c09422432494095af943853f32bfd4",
+    null,
+    "capsules/Data/Images/Normal/061.JPG"
+  ],
+  "fit/good/1da0c4ccde8a.jpg": [
+    "30d9cec41a14acfa98afb33a109628860e2581dac30946f72fdf688c7e56b10c",
+    null,
+    "capsules/Data/Images/Normal/028.JPG"
+  ],
+  "fit/good/1dc3d439e513.jpg": [
+    "6e5126220fd0fdc2bbb9080d601d7c761dc96cc8b2995e642fc2b47f61e62d2a",
+    null,
+    "capsules/Data/Images/Normal/307.JPG"
+  ],
+  "fit/good/1dccf94654b8.jpg": [
+    "82aad9ebb74d2f5a259397cf6fcca463011933d6c73758555dedb42e4aef16ed",
+    null,
+    "capsules/Data/Images/Normal/405.JPG"
+  ],
+  "fit/good/1e1dc3bdfca2.jpg": [
+    "c9d23af9d6ce5c9da05c27a2a937ce503230b0c2cff0123a258c29d98ffc4961",
+    null,
+    "capsules/Data/Images/Normal/043.JPG"
+  ],
+  "fit/good/1e9508d68550.jpg": [
+    "68c7fadc8714a60e5296e7b3dd98c2c80ec059b549c6ef2d7d3050f1e1c97b2f",
+    null,
+    "capsules/Data/Images/Normal/199.JPG"
+  ],
+  "fit/good/1ec8494265cc.jpg": [
+    "4a9b88ec7e6e3be53395f5d613954727ac05d5208854b7180dc7dc23f2893289",
+    null,
+    "capsules/Data/Images/Normal/243.JPG"
+  ],
+  "fit/good/1f0c7974a02d.jpg": [
+    "8c634b59eb71d5db8c16660fc7d2113ae20f40218056c093734368653519e064",
+    null,
+    "capsules/Data/Images/Normal/542.JPG"
+  ],
+  "fit/good/20167305553a.jpg": [
+    "986ede9e90e4eb8af08c2f8e28b8e39e2eae799f749984f1f4b2775fc8bbca5c",
+    null,
+    "capsules/Data/Images/Normal/192.JPG"
+  ],
+  "fit/good/203f75bc79b7.jpg": [
+    "6eb6d4ffc31f79e2c9793d76898b3d4963817ba021b7b814ef1cf94e37718d3d",
+    null,
+    "capsules/Data/Images/Normal/376.JPG"
+  ],
+  "fit/good/2063c8f2fe5f.jpg": [
+    "7acae93cf7c5ac653cd7c16a481d0d685deb576a34df12a67ade17f117facd03",
+    null,
+    "capsules/Data/Images/Normal/200.JPG"
+  ],
+  "fit/good/217ef7bc6fcb.jpg": [
+    "94705a1e0e3c42f66c3d6acea8512645a08387b777a10bc74569c376afee83bf",
+    null,
+    "capsules/Data/Images/Normal/362.JPG"
+  ],
+  "fit/good/2218d9539a3d.jpg": [
+    "d438a2ad7548d536f7e18353e0ab10417dcf24514841c53a9da5f6ec1a1b58bc",
+    null,
+    "capsules/Data/Images/Normal/549.JPG"
+  ],
+  "fit/good/2272f50633fb.jpg": [
+    "5df781cebc8c688123afb681bb9a07a8ac3fccc14b71a6f92c971ebbc1df8fba",
+    null,
+    "capsules/Data/Images/Normal/082.JPG"
+  ],
+  "fit/good/22cbd1671336.jpg": [
+    "4b48654f059d47ab2ef09ad01b0459bf99b025b63cfddce0a15a3ef92b69ebc7",
+    null,
+    "capsules/Data/Images/Normal/032.JPG"
+  ],
+  "fit/good/232c28544694.jpg": [
+    "680c1cc08c4413b94e698b80d1570f3aa4fb960a3ecc3dd9affb777bcae6925d",
+    null,
+    "capsules/Data/Images/Normal/213.JPG"
+  ],
+  "fit/good/24d6668223f2.jpg": [
+    "78a93195be678e8aaacf2923d79fc90f1cc88926094f82ab160413ff470b1710",
+    null,
+    "capsules/Data/Images/Normal/438.JPG"
+  ],
+  "fit/good/24e6a502e7ec.jpg": [
+    "77546f125213fd797222a278ac02bdc1e1b6499e2347569f8fd30d2a850f2a8d",
+    null,
+    "capsules/Data/Images/Normal/127.JPG"
+  ],
+  "fit/good/25cbee0cbde7.jpg": [
+    "462c6b1e4d1849ac72dc6893e4f9394c6bbbe7aa739f182bc5eccd71372693d3",
+    null,
+    "capsules/Data/Images/Normal/230.JPG"
+  ],
+  "fit/good/25cd0a9b88be.jpg": [
+    "86676f538f7df1423b913fb48e1353ba42882b833a93202718433a63ba9e1753",
+    null,
+    "capsules/Data/Images/Normal/144.JPG"
+  ],
+  "fit/good/26185e149ff7.jpg": [
+    "1b3e41e6b9089bcc20243935cb2f6f7837803a0c77b0f8c5b54d184c8aea5a9a",
+    null,
+    "capsules/Data/Images/Normal/241.JPG"
+  ],
+  "fit/good/26458b1da415.jpg": [
+    "46d5e177f6cd654194749120b11b8e60e0cb2de286bfcb9d9a91ca9f1d9a71ac",
+    null,
+    "capsules/Data/Images/Normal/123.JPG"
+  ],
+  "fit/good/26ab5753b6cd.jpg": [
+    "25f92fbf9dc22888d88052bd2e839244e2502f22d7a176aa21afd9a1009162aa",
+    null,
+    "capsules/Data/Images/Normal/589.JPG"
+  ],
+  "fit/good/27007a0f0e3b.jpg": [
+    "d9e0dbe892baa49da114ce3a1c22f3a04a4644cdbfb823d9dfa9246dcf854f73",
+    null,
+    "capsules/Data/Images/Normal/269.JPG"
+  ],
+  "fit/good/272404d2160d.jpg": [
+    "be79c071b83489d5ef905d3f3060de0799aefbb0e3ee6963dddc99c31c42b855",
+    null,
+    "capsules/Data/Images/Normal/412.JPG"
+  ],
+  "fit/good/275687c3f069.jpg": [
+    "e331e5acc1a9ceed770a3fc4509de02abfa7e3560cc9f38f5221907541fc2b1c",
+    null,
+    "capsules/Data/Images/Normal/367.JPG"
+  ],
+  "fit/good/2788b266aa10.jpg": [
+    "8d81a6f55bea4b4df2824f17fdc55801ceb689e7ef10782276cc366e5609dbb5",
+    null,
+    "capsules/Data/Images/Normal/553.JPG"
+  ],
+  "fit/good/27a457b2723c.jpg": [
+    "eba2670e1581860883297a21478d6df608eb4f4a219dc5f37e7ead1e0fc1abf3",
+    null,
+    "capsules/Data/Images/Normal/074.JPG"
+  ],
+  "fit/good/27b98091ad63.jpg": [
+    "ee173ad77138fc1ed3a6833d3f8a8ad3e32f18c4df563d2fa1073b1d99fdca68",
+    null,
+    "capsules/Data/Images/Normal/592.JPG"
+  ],
+  "fit/good/27c1c07c8bb9.jpg": [
+    "1a4800676978d844186a95f904fe428f24139dfec4cd3e012718a90ec6ace68e",
+    null,
+    "capsules/Data/Images/Normal/004.JPG"
+  ],
+  "fit/good/2800212366e9.jpg": [
+    "235bc6bf28d037f14837ae681d285520781179debc9438c2b91ad0c82327c7eb",
+    null,
+    "capsules/Data/Images/Normal/494.JPG"
+  ],
+  "fit/good/287d548289e2.jpg": [
+    "09e06254073894a35b366b3a393d559ff69d1305901fa190f0506aa9382f88ac",
+    null,
+    "capsules/Data/Images/Normal/378.JPG"
+  ],
+  "fit/good/292c0195c1f1.jpg": [
+    "55427a11acd72b0ae6bdb47cdd0c028aeb70daf6815c7d9bc9c4af6bbaed3b5c",
+    null,
+    "capsules/Data/Images/Normal/305.JPG"
+  ],
+  "fit/good/29f5652e3478.jpg": [
+    "64ff8beb10ebe48b066763db7ff9d4c01d10d9279effde4432ccefd479535197",
+    null,
+    "capsules/Data/Images/Normal/381.JPG"
+  ],
+  "fit/good/2a35196358e2.jpg": [
+    "8933ac5971816cf5f60bfa32f9ba12886a0f7ccd61402991a98809ba24cdf485",
+    null,
+    "capsules/Data/Images/Normal/143.JPG"
+  ],
+  "fit/good/2b9786360edd.jpg": [
+    "6976cf0d09bc8d14de70f16255d1eb1b80550b0fecdefebe66af5e30c2f04492",
+    null,
+    "capsules/Data/Images/Normal/037.JPG"
+  ],
+  "fit/good/2cafd3bd9d1b.jpg": [
+    "12b4ccd6fb588113d905a16fa5f11c2a0a6b182934a18f2cd598dc28ced1e911",
+    null,
+    "capsules/Data/Images/Normal/057.JPG"
+  ],
+  "fit/good/2cc1b81a9964.jpg": [
+    "6a1e234b7c6f266d66d2e870df6de06dc3bd71e6657f963856c84ee9d0f11791",
+    null,
+    "capsules/Data/Images/Normal/455.JPG"
+  ],
+  "fit/good/2e7bf6c64c80.jpg": [
+    "819480c0c6d00d01865eaa8233e7c5f478d219c6b6c6073fdb1511d743090192",
+    null,
+    "capsules/Data/Images/Normal/598.JPG"
+  ],
+  "fit/good/2ea5049f0a8f.jpg": [
+    "75ee8aea8c411f46a5f66de06aa74600a830568d200a1d7ed931d99cd171c96c",
+    null,
+    "capsules/Data/Images/Normal/447.JPG"
+  ],
+  "fit/good/305067fc59e7.jpg": [
+    "49cb4cc5c0e30b3ee9f953a260198f8e8cfb28f3f9453eb751e2d7b530d7d712",
+    null,
+    "capsules/Data/Images/Normal/096.JPG"
+  ],
+  "fit/good/30eb15771754.jpg": [
+    "ebcc43b5a49a841c08157d787eee96139a8f5eace287a1f5af58924ba4c91594",
+    null,
+    "capsules/Data/Images/Normal/253.JPG"
+  ],
+  "fit/good/3172816195ae.jpg": [
+    "a573816575e861fbd0639f5095ed7e720896ade49383aea4b547e0e35f5dac21",
+    null,
+    "capsules/Data/Images/Normal/529.JPG"
+  ],
+  "fit/good/318232a95212.jpg": [
+    "862017807979451e1e39d3cc28a237c9a367bebe3401da1b222eb8fffdf32100",
+    null,
+    "capsules/Data/Images/Normal/507.JPG"
+  ],
+  "fit/good/328c9fc6a877.jpg": [
+    "984707d46d7dda88112bc1d3eb33f338059ac868860c285f4dbcc278a14be96e",
+    null,
+    "capsules/Data/Images/Normal/040.JPG"
+  ],
+  "fit/good/32d33ae0ef0e.jpg": [
+    "33a2c83f1a1b7ec30e7d556b90a5db6d1a18cf6706e348ae9d76b6ec314828dd",
+    null,
+    "capsules/Data/Images/Normal/031.JPG"
+  ],
+  "fit/good/336b3cbc492f.jpg": [
+    "4123aff3e682ab795e8e6aa77b2bebf08e412c514d05e1f94d017bdbd7d8a1f6",
+    null,
+    "capsules/Data/Images/Normal/217.JPG"
+  ],
+  "fit/good/367dd59dd77f.jpg": [
+    "21eb873645fdc98a3d3b76f82c113b6ab5c46f01a43b1a2d42d10cacbbf70d2a",
+    null,
+    "capsules/Data/Images/Normal/354.JPG"
+  ],
+  "fit/good/36b540751c6a.jpg": [
+    "095b18d3a00e44f99c7b12c33db0768efaa24b8450f8c7e3256d63078d04c323",
+    null,
+    "capsules/Data/Images/Normal/522.JPG"
+  ],
+  "fit/good/36f0f8afec2a.jpg": [
+    "e1ada7f569f6e2cfde0f7b16114f986df81b03ea842191e56c708497174a5bcb",
+    null,
+    "capsules/Data/Images/Normal/056.JPG"
+  ],
+  "fit/good/37180f00b116.jpg": [
+    "8cc0ad83b8c4146b703898494de2f162dec6fd39a30d85346d7e96743379cfd1",
+    null,
+    "capsules/Data/Images/Normal/413.JPG"
+  ],
+  "fit/good/374f0e655925.jpg": [
+    "b7d0d6a22f4fbb95a6bcd8b5a5dbd106879d9a05868369c59b69e294cb565174",
+    null,
+    "capsules/Data/Images/Normal/258.JPG"
+  ],
+  "fit/good/38c6e9fe56ed.jpg": [
+    "a11cad42f802b6d293b645d95169fadb0b7f3bb34d83a75afb8933df0d0fa0fe",
+    null,
+    "capsules/Data/Images/Normal/079.JPG"
+  ],
+  "fit/good/3a9eb9b40290.jpg": [
+    "bc6b7d15d814543fd8545c250f883ff51c9a51043b108c628234895ee8e52839",
+    null,
+    "capsules/Data/Images/Normal/110.JPG"
+  ],
+  "fit/good/3b2f6cde089b.jpg": [
+    "01cf9af37a8e4abb2aa836142afac335d4d33fe53e6867b94eb35fe56fcc98f3",
+    null,
+    "capsules/Data/Images/Normal/098.JPG"
+  ],
+  "fit/good/3b3847a6fcf0.jpg": [
+    "35e3f4c7a9095c86bf63ecc5cc9ff327ed5dbb54ec768ededecd80a46ff9fb1a",
+    null,
+    "capsules/Data/Images/Normal/482.JPG"
+  ],
+  "fit/good/3b867ed41d78.jpg": [
+    "e22f9629b06de18b5345a1f2b06f4359961ff8a38bfb70ee70fb82a840e6d41f",
+    null,
+    "capsules/Data/Images/Normal/441.JPG"
+  ],
+  "fit/good/3baea07c6b06.jpg": [
+    "9b7797b6fdfe2911888cfd20e7323a726cb77cd717dd2d374e8076c15cb4f359",
+    null,
+    "capsules/Data/Images/Normal/530.JPG"
+  ],
+  "fit/good/3cbb4116cc72.jpg": [
+    "5f82d999f25d33f3eaa713a38ebce527bcdfe85b56e358ed2c548c2faddb9390",
+    null,
+    "capsules/Data/Images/Normal/139.JPG"
+  ],
+  "fit/good/3cfa2a7f882e.jpg": [
+    "f4de5a2287236cc918f18539edc1ab1dbda24f8227782bef9780c7ff2da13274",
+    null,
+    "capsules/Data/Images/Normal/132.JPG"
+  ],
+  "fit/good/3d5ad00af907.jpg": [
+    "bd0d73ac5d2de01e2d2afa43d9bb5152d491051cd656f8dd7d4b612bd1e33fe1",
+    null,
+    "capsules/Data/Images/Normal/560.JPG"
+  ],
+  "fit/good/3d621489555e.jpg": [
+    "5641782d7aab1a2460bfc32d490781f7d55d70c9d389a336433960b2961cacfc",
+    null,
+    "capsules/Data/Images/Normal/267.JPG"
+  ],
+  "fit/good/3dc25826528c.jpg": [
+    "2cedbf114a6066b2891adce27c16ec9b69e8f2a62903ebfb0bd45d59dc499463",
+    null,
+    "capsules/Data/Images/Normal/054.JPG"
+  ],
+  "fit/good/3e0e2256d08d.jpg": [
+    "82ac42a36b9830674242b3b22b944cbc500d9a308b12ca31d1828624cc9b9630",
+    null,
+    "capsules/Data/Images/Normal/436.JPG"
+  ],
+  "fit/good/3e6a165df3e6.jpg": [
+    "7079edb8c669ef31ae13b4fb4647842970da943c072fe1184a868f75769c12ad",
+    null,
+    "capsules/Data/Images/Normal/295.JPG"
+  ],
+  "fit/good/3f5054c05027.jpg": [
+    "6991fe6bf429440c0f4537c7d1df808367e2b506ab5804a5c3a4eddc43ae4fe7",
+    null,
+    "capsules/Data/Images/Normal/254.JPG"
+  ],
+  "fit/good/40bc2f90a69c.jpg": [
+    "3968aaa0f83f6aa24686c06597be6ca392b9c6a94203be401351d4997fc1c34f",
+    null,
+    "capsules/Data/Images/Normal/467.JPG"
+  ],
+  "fit/good/40d30afa4389.jpg": [
+    "5779b41b111692262af8b79c14a5d544ac734d6f0ce0ae3521b55fe7ee57cbce",
+    null,
+    "capsules/Data/Images/Normal/049.JPG"
+  ],
+  "fit/good/41217eeff74b.jpg": [
+    "d28255144959a0da9395a86f67c7500043cc67fad4694ba1f3d472f3e918648a",
+    null,
+    "capsules/Data/Images/Normal/568.JPG"
+  ],
+  "fit/good/4140e644a7b2.jpg": [
+    "131632ec8d6c2c3118220d02173a1dcbabc5b26c5eac028dbf63a3df8f0e6245",
+    null,
+    "capsules/Data/Images/Normal/146.JPG"
+  ],
+  "fit/good/43658925a938.jpg": [
+    "c4e2a5d5ab438c1a30ae2bbe22fb91705d9ee07cd26aebc9af921c677ce5fe3b",
+    null,
+    "capsules/Data/Images/Normal/396.JPG"
+  ],
+  "fit/good/445f761b5078.jpg": [
+    "7b21d54a247b4f0254c75a7baeb175defb163b5e628419c0a85d5782e8127cc1",
+    null,
+    "capsules/Data/Images/Normal/180.JPG"
+  ],
+  "fit/good/44a9933bce62.jpg": [
+    "3c6dea1355aa9998d4b07b76ffee0de445ecc340bb7f744988168e1d62c0663e",
+    null,
+    "capsules/Data/Images/Normal/348.JPG"
+  ],
+  "fit/good/45f8296592e6.jpg": [
+    "590e43e3586fdcc9f7eeb37eff9c562286534322b0d8398290bae25e8f9fed4f",
+    null,
+    "capsules/Data/Images/Normal/316.JPG"
+  ],
+  "fit/good/468f7600e2e2.jpg": [
+    "4311a109d1f00840e419bfdbf568d5666bc656e6b66d4411ec5c27718dbb0216",
+    null,
+    "capsules/Data/Images/Normal/025.JPG"
+  ],
+  "fit/good/4692e7f8d992.jpg": [
+    "43483104bdf5ad49f738a6e69a10de4228f61bee4b5a72857535a8ed8899ff32",
+    null,
+    "capsules/Data/Images/Normal/496.JPG"
+  ],
+  "fit/good/46c408468027.jpg": [
+    "9aab670d31d55fc2312c4655695d89caea6b832cb13e211feb6d7a48dffb846c",
+    null,
+    "capsules/Data/Images/Normal/504.JPG"
+  ],
+  "fit/good/47253ec9574d.jpg": [
+    "cc86259803dbd5fb10c503090db2536a71eac7fc87b2d29499e75891a6f51330",
+    null,
+    "capsules/Data/Images/Normal/566.JPG"
+  ],
+  "fit/good/477cc74a8f70.jpg": [
+    "065edb6eb0563a99f8de1d45e53b024741c97971c6cb534f5c7b9ee391f827be",
+    null,
+    "capsules/Data/Images/Normal/090.JPG"
+  ],
+  "fit/good/47b77cc466a1.jpg": [
+    "ac16ae3c1283213c4112211348f8c70727af33c9c7c2e54161825ef711ecfb06",
+    null,
+    "capsules/Data/Images/Normal/562.JPG"
+  ],
+  "fit/good/481ea3268591.jpg": [
+    "0996c0702d0220ffa8c9f5093ff31aac19fb0a94025ddbcc96e1bbe8de3a352e",
+    null,
+    "capsules/Data/Images/Normal/301.JPG"
+  ],
+  "fit/good/48b7783fa043.jpg": [
+    "0efc9c5288ecb44a4fe3f2d7062a8c8bae38d0ef633ef353764dd289c7a1f745",
+    null,
+    "capsules/Data/Images/Normal/055.JPG"
+  ],
+  "fit/good/49679ca12070.jpg": [
+    "a106523ebffbbd74ea188b12fb9149a96d2262fb9a225427ddc17f32555d14e8",
+    null,
+    "capsules/Data/Images/Normal/299.JPG"
+  ],
+  "fit/good/49e2aa529810.jpg": [
+    "f3e44843ce30b19339363efde4f6cc0ee5ce4259efa49c80d9480ab7666f6877",
+    null,
+    "capsules/Data/Images/Normal/593.JPG"
+  ],
+  "fit/good/4aed6bea2686.jpg": [
+    "c3ef831697c9f08baf69efb7bf5909e5d9e819102fcb05963b42569a661a68cd",
+    null,
+    "capsules/Data/Images/Normal/093.JPG"
+  ],
+  "fit/good/4b8c8ad45035.jpg": [
+    "9bf1e4ab2fcb906653841e0251ba8c776c6eeb6348f6c30368b080424475a436",
+    null,
+    "capsules/Data/Images/Normal/443.JPG"
+  ],
+  "fit/good/4bf7e72330c5.jpg": [
+    "3a45101ac0c1a06bedc930f1beeb7f6417ad2a7dd34a65bca1fed392653ae301",
+    null,
+    "capsules/Data/Images/Normal/433.JPG"
+  ],
+  "fit/good/4c8dd566647e.jpg": [
+    "f5b1b7b8454ba9fd5805f8b6e499d950a8472a6baba5c57b1a302243ef327584",
+    null,
+    "capsules/Data/Images/Normal/583.JPG"
+  ],
+  "fit/good/4d461ea37293.jpg": [
+    "aba29d5b6c3984a8f7ddf0d70548d2a5a756ac9c24511486c941500644478f5e",
+    null,
+    "capsules/Data/Images/Normal/415.JPG"
+  ],
+  "fit/good/4d50308c989f.jpg": [
+    "b22f6ccb095ce3e03d723c0cc28b3eac4672219caa2171591939018e24d57dc1",
+    null,
+    "capsules/Data/Images/Normal/439.JPG"
+  ],
+  "fit/good/4dee84087e9c.jpg": [
+    "30e6e5615500abc54d42e3bc3ee0b708b7c29325e56e80c207fdfd04376f7157",
+    null,
+    "capsules/Data/Images/Normal/248.JPG"
+  ],
+  "fit/good/4e2b82c4394e.jpg": [
+    "7b83c56778d79be093b2c6ed54169f6cbda9a5989143e78c77adb24ccc68951e",
+    null,
+    "capsules/Data/Images/Normal/517.JPG"
+  ],
+  "fit/good/4e2cc7ab6f8f.jpg": [
+    "4bbdadb8cbcbc93fd2e0ad97cc2df66d1634c7f168f3449236ae96800fdecf76",
+    null,
+    "capsules/Data/Images/Normal/462.JPG"
+  ],
+  "fit/good/4e7c28a901c8.jpg": [
+    "493b8cd89fd1ea5c76ab165e319e8c132cbe7f5e54913ca7e3fa6fe67af3729f",
+    null,
+    "capsules/Data/Images/Normal/454.JPG"
+  ],
+  "fit/good/4faca71e77db.jpg": [
+    "5f3fc4069855a4bec33618765b92dee40e49b540e1a93779d78e940da204d28e",
+    null,
+    "capsules/Data/Images/Normal/515.JPG"
+  ],
+  "fit/good/4fedf811185a.jpg": [
+    "280d76754ec3b9e47074a4654d5e1dd788da6cf77616047a596fbc70225766da",
+    null,
+    "capsules/Data/Images/Normal/474.JPG"
+  ],
+  "fit/good/509845a69f0a.jpg": [
+    "b0951408666808dec89aea7df0175c78c4c878a7a5c9525cb0d9d92fc2edf829",
+    null,
+    "capsules/Data/Images/Normal/225.JPG"
+  ],
+  "fit/good/509a2e2d7f0b.jpg": [
+    "48d438d474538319b6144ec88dd137cdf90f9c420aaf2de27824ff6101b5c6fb",
+    null,
+    "capsules/Data/Images/Normal/506.JPG"
+  ],
+  "fit/good/51321f40ed8e.jpg": [
+    "76eb1e6cb7af9ec3471e22ac479cab0f9cdbfc8042f6e62889ee149b8902841d",
+    null,
+    "capsules/Data/Images/Normal/384.JPG"
+  ],
+  "fit/good/51506d27b9d7.jpg": [
+    "812c382bf36916347b161f012e627f7de982f38fd080e46fea6bc1814a670373",
+    null,
+    "capsules/Data/Images/Normal/312.JPG"
+  ],
+  "fit/good/51d9298ce471.jpg": [
+    "c5731b21181882bae32f89b44b5105a0735597cf0ee87c08ca25329c9a417252",
+    null,
+    "capsules/Data/Images/Normal/512.JPG"
+  ],
+  "fit/good/51e45484501b.jpg": [
+    "cbd9cbf5cf059fe6cd7a5b4d68a4e77e9714a3112411faa0bcdde553cf6236ce",
+    null,
+    "capsules/Data/Images/Normal/183.JPG"
+  ],
+  "fit/good/528510a31552.jpg": [
+    "b02aea75e6b9d0687bdf47d22093f2b05d2059a8163f666b465c2cfec8c38b30",
+    null,
+    "capsules/Data/Images/Normal/481.JPG"
+  ],
+  "fit/good/5306c6e13b3f.jpg": [
+    "ab7e5762d36cc6d47ae413d94d43910024acfa89d703df7a05efd54c909b492b",
+    null,
+    "capsules/Data/Images/Normal/141.JPG"
+  ],
+  "fit/good/53649f7c29a6.jpg": [
+    "b45fe97f2d419ce22d6355deef43dcacf5022371e87846c10f7b4d5b66847cb5",
+    null,
+    "capsules/Data/Images/Normal/473.JPG"
+  ],
+  "fit/good/53eb0e6a2494.jpg": [
+    "5a89733c53c5e526d2dae022243689eca4fc2ecced8740099721d1456ba0625b",
+    null,
+    "capsules/Data/Images/Normal/263.JPG"
+  ],
+  "fit/good/55f83a925438.jpg": [
+    "e326d9c5c08f8ddd9ef7c08af281204acfc27a440b310dfb9f12376abed2ab84",
+    null,
+    "capsules/Data/Images/Normal/463.JPG"
+  ],
+  "fit/good/5633862cf19c.jpg": [
+    "037592232dd10ed869b470f77ef0f8577611b15a64fdf63721be88a6d9f6d0f4",
+    null,
+    "capsules/Data/Images/Normal/002.JPG"
+  ],
+  "fit/good/563f117e94c6.jpg": [
+    "9512bddaca9404a6307f66364004e4c23bcae813a5184a8e7c858046894cc5c0",
+    null,
+    "capsules/Data/Images/Normal/371.JPG"
+  ],
+  "fit/good/5704ad12116d.jpg": [
+    "769411aa94657c973a6a02910633b992c71f2a7f8169e272323fe353c1c280fc",
+    null,
+    "capsules/Data/Images/Normal/558.JPG"
+  ],
+  "fit/good/570e70af31a1.jpg": [
+    "eb665673f02422209c67b4d4cd9fb4b1851b56f719e07fcaa0c4b850a3ed9a80",
+    null,
+    "capsules/Data/Images/Normal/233.JPG"
+  ],
+  "fit/good/58989cf68d7f.jpg": [
+    "bd9ae00386cf2f670af230155f42364e1bcb3b7edad6b1ddc02dbb4a78d447bb",
+    null,
+    "capsules/Data/Images/Normal/414.JPG"
+  ],
+  "fit/good/59077fb40b63.jpg": [
+    "6b17a2b1be393e895e7f49aefcd586a3d9562ab29f2e04893aed8345454444be",
+    null,
+    "capsules/Data/Images/Normal/086.JPG"
+  ],
+  "fit/good/592d2d6a3ca6.jpg": [
+    "9858930dfbef9529e830e1db1175dc7e09fb5e160fe2e9b5a3ea61196024dc6c",
+    null,
+    "capsules/Data/Images/Normal/326.JPG"
+  ],
+  "fit/good/5a8d629924e8.jpg": [
+    "0bec8a384e4793f7d62a71d07fa928c087cdcfa95860855d9d951543e2581717",
+    null,
+    "capsules/Data/Images/Normal/425.JPG"
+  ],
+  "fit/good/5b33eb8b7b1d.jpg": [
+    "3047d916905006b92d5cfcb95f16d5cc54caf86bfb2018b9601c5aad9a7ccf4b",
+    null,
+    "capsules/Data/Images/Normal/435.JPG"
+  ],
+  "fit/good/5b908d827e47.jpg": [
+    "b23d430399147eda38fd99803988377e55abe2d3a6a125f74cef02b2bd1102b5",
+    null,
+    "capsules/Data/Images/Normal/103.JPG"
+  ],
+  "fit/good/5bde6b897a23.jpg": [
+    "db9eec769f3e4f113b44c6a1aae04e428fcfbc340f44db1249801430307b10e8",
+    null,
+    "capsules/Data/Images/Normal/008.JPG"
+  ],
+  "fit/good/5cf5f9298d51.jpg": [
+    "f2273874f665d1a9634bb85de68bca95b85087b13817a2c73c9f4d961b0cf814",
+    null,
+    "capsules/Data/Images/Normal/489.JPG"
+  ],
+  "fit/good/5d66d9e24817.jpg": [
+    "d37a1311969d493759bbbc17903a814c21be035f6cc4f4d6036aca9a4d4ab64f",
+    null,
+    "capsules/Data/Images/Normal/344.JPG"
+  ],
+  "fit/good/5db5bd9e2f69.jpg": [
+    "d4af4644ea5c4f20fa04aa56e262edf14094a76dc6befafb1340b6d315a09dc1",
+    null,
+    "capsules/Data/Images/Normal/380.JPG"
+  ],
+  "fit/good/5dd7a9613c81.jpg": [
+    "49871091a3fcd4153a189b5f42d23e557a9b8e3a4355e82cac315d912fc25589",
+    null,
+    "capsules/Data/Images/Normal/291.JPG"
+  ],
+  "fit/good/5ee71d9ce196.jpg": [
+    "147795ec17ff3e66d37523eb3eea724dcd48f4d56657a204f5d62d8cb88e7266",
+    null,
+    "capsules/Data/Images/Normal/232.JPG"
+  ],
+  "fit/good/5ef2e1e33270.jpg": [
+    "9a2e871a8dfaba0941f539962c1811f15b888b55cc4fc7cf1f428eed5016ac8b",
+    null,
+    "capsules/Data/Images/Normal/218.JPG"
+  ],
+  "fit/good/5f1cab40db7a.jpg": [
+    "bd1a4d562981a23569cde84f77ed667308c0a5cfaba422a7b80e811be996ad18",
+    null,
+    "capsules/Data/Images/Normal/458.JPG"
+  ],
+  "fit/good/5f4adaba1853.jpg": [
+    "6b8d5cfd89c92cf4a9232a1f8319f8bac01ba534a89c926a32440c6675c9130e",
+    null,
+    "capsules/Data/Images/Normal/041.JPG"
+  ],
+  "fit/good/5fba21bcb328.jpg": [
+    "c9107f7dd0678cf8d9630848d558249b6423a940abe96835a4fee4cd2c0ef2a5",
+    null,
+    "capsules/Data/Images/Normal/256.JPG"
+  ],
+  "fit/good/60d2ffd1a47c.jpg": [
+    "ee8d568c0baa3fbbceb0662b4ef8ca1489f6be6fd3a5eca0e886bf0a81050d76",
+    null,
+    "capsules/Data/Images/Normal/317.JPG"
+  ],
+  "fit/good/6118265f8dc7.jpg": [
+    "4567924c01e419d372caa6a7939ea000b85e4e69095a829f30a3a3bf1865dc1e",
+    null,
+    "capsules/Data/Images/Normal/047.JPG"
+  ],
+  "fit/good/611ff7dab8fc.jpg": [
+    "56d868dd440ef498994808aee077968eda43db286e055a5a4af68dfe89885597",
+    null,
+    "capsules/Data/Images/Normal/224.JPG"
+  ],
+  "fit/good/6210955ebe8a.jpg": [
+    "1ae1ef8ae51c7795a807a7834f615c0a2f0c3e12149329a513abe68c1c777a00",
+    null,
+    "capsules/Data/Images/Normal/336.JPG"
+  ],
+  "fit/good/622f0156f29d.jpg": [
+    "7b6f5ee2d3cc8abeb7560934e8c40190870f242c8e45480f914d57cc0071b169",
+    null,
+    "capsules/Data/Images/Normal/087.JPG"
+  ],
+  "fit/good/62f20c8aa97d.jpg": [
+    "3c6daf321082c95029ce459f65c51c897697c67f0315d0d468793689e7d190fd",
+    null,
+    "capsules/Data/Images/Normal/355.JPG"
+  ],
+  "fit/good/630d0a68403d.jpg": [
+    "8b9ce3d83f41eaa810fd1c607d5a73aa281877b48e5658918dc4bb62d7d74062",
+    null,
+    "capsules/Data/Images/Normal/206.JPG"
+  ],
+  "fit/good/6320fc241331.jpg": [
+    "f24cf76e527a1f8b84ca19b45f2d1896a81dda85dbaa631d7ef5e3442883194c",
+    null,
+    "capsules/Data/Images/Normal/493.JPG"
+  ],
+  "fit/good/636a185f9d3f.jpg": [
+    "1596069886f38264514d1b5f3751e76c387e706951a15b204ccaf989b107e481",
+    null,
+    "capsules/Data/Images/Normal/235.JPG"
+  ],
+  "fit/good/65070ccd7327.jpg": [
+    "4a3717107d5fe41427fec8874894962967c2ca619b4a741c43a6a19f206587f8",
+    null,
+    "capsules/Data/Images/Normal/551.JPG"
+  ],
+  "fit/good/6551dd23d8e4.jpg": [
+    "53da847e7a869f8c6b75dc60d9b87dc4f6f869f4899b072769ee8aed79bb2e4c",
+    null,
+    "capsules/Data/Images/Normal/104.JPG"
+  ],
+  "fit/good/65552dd04c25.jpg": [
+    "d6618967b13ce5937ab1a63805402ec08dd551b7f45b9a29b876ee8665915856",
+    null,
+    "capsules/Data/Images/Normal/337.JPG"
+  ],
+  "fit/good/655f72501165.jpg": [
+    "410bf1a3881575509c7f06c2bec1d3b4191116578538e9a850d784b4e2ecee3d",
+    null,
+    "capsules/Data/Images/Normal/503.JPG"
+  ],
+  "fit/good/657dc37d5028.jpg": [
+    "a13d4f7996b03b2b218fb7a5e9f050acd54ffef75474fdc6065530b13a5e4c25",
+    null,
+    "capsules/Data/Images/Normal/500.JPG"
+  ],
+  "fit/good/65b67a327d2c.jpg": [
+    "bb56d5a7a910af5586bacc4d67f2012c3fcdf2643e62b5d0669c5df6c506d2fe",
+    null,
+    "capsules/Data/Images/Normal/272.JPG"
+  ],
+  "fit/good/65f87193279d.jpg": [
+    "d26b4e2bda7afd18e483932d158126f181cea509d18f933ff4cea68aa312fe56",
+    null,
+    "capsules/Data/Images/Normal/114.JPG"
+  ],
+  "fit/good/660c5b0f0d28.jpg": [
+    "7db99df1d0c9c406ae9fb763fb2c627c61084ceb30347123ad0d748f5b00558a",
+    null,
+    "capsules/Data/Images/Normal/003.JPG"
+  ],
+  "fit/good/6690043a9127.jpg": [
+    "7662926201096ad3e4c0d325901ec374572749f200e5f6348740928ad4caedd1",
+    null,
+    "capsules/Data/Images/Normal/280.JPG"
+  ],
+  "fit/good/6715526c54e5.jpg": [
+    "55fd5cb723e38de496a5d4480818347e9b9c7022ca288bd6fdd28d8245962239",
+    null,
+    "capsules/Data/Images/Normal/524.JPG"
+  ],
+  "fit/good/675c84f5e9d7.jpg": [
+    "2a8240072bdc84b3273a569300fc726e2b33f8bca4a2fc12baf5cc2c7fae669c",
+    null,
+    "capsules/Data/Images/Normal/575.JPG"
+  ],
+  "fit/good/6816126b41ab.jpg": [
+    "e4cc316d8ae55f1fe2d027555cb6177a8f184d0993f709d62a58138afec0480e",
+    null,
+    "capsules/Data/Images/Normal/298.JPG"
+  ],
+  "fit/good/6835e0fbf7d3.jpg": [
+    "617da5f88c0c55d34ba56cf16d1f899a3a259497d041d40b11e49b8a5b14eb37",
+    null,
+    "capsules/Data/Images/Normal/451.JPG"
+  ],
+  "fit/good/68418d27b450.jpg": [
+    "b691f614b1cca1ed8d9917eca22931161ef0787cf56ef8b55501b03da31598e7",
+    null,
+    "capsules/Data/Images/Normal/084.JPG"
+  ],
+  "fit/good/68590419ee9f.jpg": [
+    "d479eada69da394ba7977bf2f3202ee5c50a0ccaca628bebba673e681b096550",
+    null,
+    "capsules/Data/Images/Normal/546.JPG"
+  ],
+  "fit/good/685ca6f5d242.jpg": [
+    "ccf18b2d94efec8bda69606258346fa6f3abd19f57d8acf85a92fa17566071a0",
+    null,
+    "capsules/Data/Images/Normal/386.JPG"
+  ],
+  "fit/good/68cd095fca80.jpg": [
+    "58a91e4d60f3817d2e2176d27aa281b795ce70378cb69e6e8cfab9b985197441",
+    null,
+    "capsules/Data/Images/Normal/222.JPG"
+  ],
+  "fit/good/6a2bf9c808ff.jpg": [
+    "946585dc3bf245e8ab584e460d8fac20ef5dc8b33e1e88ec40964b36c5da53f2",
+    null,
+    "capsules/Data/Images/Normal/340.JPG"
+  ],
+  "fit/good/6aff67dbccce.jpg": [
+    "5d8d329561fe4751f2b9030ede1d8bb8cf05fcdbbf29031f9d97a6c0c1afc6fd",
+    null,
+    "capsules/Data/Images/Normal/308.JPG"
+  ],
+  "fit/good/6ba3deb85958.jpg": [
+    "e00b13f26bca8b641c53d0427b40e00cefd804af98097e80ed760dee1f925aee",
+    null,
+    "capsules/Data/Images/Normal/375.JPG"
+  ],
+  "fit/good/6be13fb7c34c.jpg": [
+    "94eff738daf3d12e63b30071cfa57cff42838d8a64c1eab61c9b8806d978f706",
+    null,
+    "capsules/Data/Images/Normal/273.JPG"
+  ],
+  "fit/good/6c7f78d4bc28.jpg": [
+    "f42ec7ea4f84cf69a3cfcab54105f297c8af5146e0119b71c83a233cbcf99d4a",
+    null,
+    "capsules/Data/Images/Normal/586.JPG"
+  ],
+  "fit/good/6c813952bcdd.jpg": [
+    "1de8cf70686bb4901ee0dbe5d7b2ac4bedf2838b2c9c9d0f2ee763688575b714",
+    null,
+    "capsules/Data/Images/Normal/491.JPG"
+  ],
+  "fit/good/6da75169af0f.jpg": [
+    "c5d6f387996f578de1de6443c1f89be4d30f9d07b981a1043a162c1657b0f247",
+    null,
+    "capsules/Data/Images/Normal/078.JPG"
+  ],
+  "fit/good/6dadc444b6a2.jpg": [
+    "ad20025ba4db86d3b50af90152921fda377f97eeb45c0174e5cacaf240a4e803",
+    null,
+    "capsules/Data/Images/Normal/531.JPG"
+  ],
+  "fit/good/6dcc77bdd2aa.jpg": [
+    "d0bf923050d4610a25d656f3e62d2ebc181ccacdd9d511ba6d06420020c8b700",
+    null,
+    "capsules/Data/Images/Normal/275.JPG"
+  ],
+  "fit/good/6dce67fb6c95.jpg": [
+    "debe163e129ca3b08869b4eecd48776dc0e5652a6512ee12ddb96669c2c57f67",
+    null,
+    "capsules/Data/Images/Normal/485.JPG"
+  ],
+  "fit/good/6f47b0b8f475.jpg": [
+    "9134766635055066081bab6848369a90dd2daf39494885d78c26191cc8be66bb",
+    null,
+    "capsules/Data/Images/Normal/166.JPG"
+  ],
+  "fit/good/6fa906af7c38.jpg": [
+    "67ec5790dd843bc2c206e61d058364b5b0721a942f09600b843fb59b9f6c9366",
+    null,
+    "capsules/Data/Images/Normal/245.JPG"
+  ],
+  "fit/good/6faa90ec7980.jpg": [
+    "de1d03ecc3d9aa889b6d39ceda190bf0d98c15b34c13eaa9f0f99e2de80c9c31",
+    null,
+    "capsules/Data/Images/Normal/339.JPG"
+  ],
+  "fit/good/6faca0af527d.jpg": [
+    "a631cf0a1895a622ee0fa4cdd55fadad5ea05a73849b626ae37cdab3a235457f",
+    null,
+    "capsules/Data/Images/Normal/142.JPG"
+  ],
+  "fit/good/6fe43eac90fc.jpg": [
+    "6edf31aae5421367151e872363ecd31f6ee696f8d4162c96ea7531bccf3b6c14",
+    null,
+    "capsules/Data/Images/Normal/365.JPG"
+  ],
+  "fit/good/70007e47ba61.jpg": [
+    "0caabefded4f2b1843e078d7667974239ca4e88bcca5fef2a080e058e2a673c1",
+    null,
+    "capsules/Data/Images/Normal/430.JPG"
+  ],
+  "fit/good/704cb8471989.jpg": [
+    "f97d6e633ad1c3636445e6f78ba6f6ab0446dafb98e30306bb7ef0e043e3b0fe",
+    null,
+    "capsules/Data/Images/Normal/477.JPG"
+  ],
+  "fit/good/706874662e26.jpg": [
+    "b2ec6a2fa3702c4906ee0fbf9bbb91eb4cb4c853e57f0a698e55724e53c0cef0",
+    null,
+    "capsules/Data/Images/Normal/268.JPG"
+  ],
+  "fit/good/706a50fc240d.jpg": [
+    "8583b0cef3b6ad4c985be6ced2f6104161fa1648f33ebae3dfb7736a4d2a341b",
+    null,
+    "capsules/Data/Images/Normal/111.JPG"
+  ],
+  "fit/good/70713f6e302e.jpg": [
+    "665b1cdb60bfeec259c6068f6c718638b057907705e08b4ca1173e61521fc1b3",
+    null,
+    "capsules/Data/Images/Normal/599.JPG"
+  ],
+  "fit/good/71026401036c.jpg": [
+    "5c8590aa018cba5d18e431c069e16f383a752ae1d9b08caa2bfc47ec472ffe15",
+    null,
+    "capsules/Data/Images/Normal/219.JPG"
+  ],
+  "fit/good/7141dee2f2b1.jpg": [
+    "8a5ed429aba507c0b5f353bf81fd0524830e9bca3e50f8bbf506295f8c8fb97e",
+    null,
+    "capsules/Data/Images/Normal/523.JPG"
+  ],
+  "fit/good/718a9bd5d51a.jpg": [
+    "142625aca98c145558db41e31d7e7bdc5e42617c61bdc8a1bf2ce5788635d524",
+    null,
+    "capsules/Data/Images/Normal/034.JPG"
+  ],
+  "fit/good/718bc1473f3b.jpg": [
+    "780b7d82699ed8cbb9b2cd76cf6b4f76d2c8ea2f6bee51ec7e11fc02bdc909e9",
+    null,
+    "capsules/Data/Images/Normal/373.JPG"
+  ],
+  "fit/good/71c805be93ec.jpg": [
+    "d5d3c8411d5f17f1f643a6da5ad3529b199ebac1229f1c0f895ccba75dd1692c",
+    null,
+    "capsules/Data/Images/Normal/418.JPG"
+  ],
+  "fit/good/71cdbebdcabf.jpg": [
+    "8edf85065c54d2805000036ea5e41e7d065c76a7538d4acf7ee92077a586e110",
+    null,
+    "capsules/Data/Images/Normal/368.JPG"
+  ],
+  "fit/good/72cee15bca8d.jpg": [
+    "53219e7c0af8e54c23c6082eb7e02f682305438599b06ed8c9c8f8bfb6fdbfcf",
+    null,
+    "capsules/Data/Images/Normal/201.JPG"
+  ],
+  "fit/good/7383113a1277.jpg": [
+    "c4649da286bb03ed5d32b26617cae3c9f4ea6286bdba892b06800e0e855fd59c",
+    null,
+    "capsules/Data/Images/Normal/445.JPG"
+  ],
+  "fit/good/73d552e91265.jpg": [
+    "e6f8e330a3b1bafe97ea02a3137937bb4b4bd15e60c761f53db3e92699aa21c9",
+    null,
+    "capsules/Data/Images/Normal/121.JPG"
+  ],
+  "fit/good/743caafb8e08.jpg": [
+    "99935d6cd5dd3b74ea408a4d84eab43bf556b8359fb29a7eaf5ddbe5811c8ca1",
+    null,
+    "capsules/Data/Images/Normal/450.JPG"
+  ],
+  "fit/good/74b380c81fe9.jpg": [
+    "3da53f4d6148564939716f76cbaded2c12bca3548b51ab00d56d122b141930a3",
+    null,
+    "capsules/Data/Images/Normal/328.JPG"
+  ],
+  "fit/good/7519b7a9525f.jpg": [
+    "f1c544c7821db0a41dd0b5c2c357c6c522044ec6cfbf60f31fa7a95298883e90",
+    null,
+    "capsules/Data/Images/Normal/300.JPG"
+  ],
+  "fit/good/757573576cf8.jpg": [
+    "5ee6238ec2748e25c7d38ca3af30ea6d5e7a0826b1bddd6ffd1c1e95e13a49cf",
+    null,
+    "capsules/Data/Images/Normal/277.JPG"
+  ],
+  "fit/good/764dd123cac6.jpg": [
+    "391767d08b0d3fecbd402c70442c662118632cbe1d6313157a5137afc3259bd1",
+    null,
+    "capsules/Data/Images/Normal/358.JPG"
+  ],
+  "fit/good/767e9196a0a0.jpg": [
+    "3d2bd2c596e8015a17226dbfc1d0e3a52b7d9c8686d1366b7776925b7e426c62",
+    null,
+    "capsules/Data/Images/Normal/330.JPG"
+  ],
+  "fit/good/7778197105cb.jpg": [
+    "0b74f3ad50a8e9127b151c77f1393869f3b5f58a3f72149cd28d433095367ed5",
+    null,
+    "capsules/Data/Images/Normal/005.JPG"
+  ],
+  "fit/good/779404861adb.jpg": [
+    "3f2b440d4e7d0e6be4b0bdb509eb54446d023b016750e1a9d0c63a51f599d948",
+    null,
+    "capsules/Data/Images/Normal/475.JPG"
+  ],
+  "fit/good/77cbb0afffb6.jpg": [
+    "baadee8f33ebdcafbdee3d2d3dda88612b843e798cc49e4ce7d4e66202abd9e0",
+    null,
+    "capsules/Data/Images/Normal/228.JPG"
+  ],
+  "fit/good/7931560d1f50.jpg": [
+    "cdf002b739c8d8fbcd3de1891e58572637b35a85bbfacd1ca9dbb89bb3524087",
+    null,
+    "capsules/Data/Images/Normal/403.JPG"
+  ],
+  "fit/good/79492d678f7c.jpg": [
+    "ddac5d826ca72bf25dd517318fbd3dc08480cfc856dcfc6a5241df97fd93868b",
+    null,
+    "capsules/Data/Images/Normal/194.JPG"
+  ],
+  "fit/good/79744e8f9272.jpg": [
+    "f9d2c317cc352b7775c3f996415e3af12a027a593f51f56f6f3ab18f477983a8",
+    null,
+    "capsules/Data/Images/Normal/356.JPG"
+  ],
+  "fit/good/799782b3ff57.jpg": [
+    "69989490e60aa2e8fb53050aae8442337b97f18984c427451851d8f30d8d976d",
+    null,
+    "capsules/Data/Images/Normal/017.JPG"
+  ],
+  "fit/good/79f7e146c63c.jpg": [
+    "66bfb28536f0cc94d0d59f13cabd00d93f5c58d1edf774238bddbec51b3233e8",
+    null,
+    "capsules/Data/Images/Normal/401.JPG"
+  ],
+  "fit/good/7a707f832fb5.jpg": [
+    "d0d6d6af4069ef868d9e086b61c2e1189da38cac8b80f4dd00b9878da50a3fb8",
+    null,
+    "capsules/Data/Images/Normal/407.JPG"
+  ],
+  "fit/good/7aa917db4498.jpg": [
+    "6f8a8b7978c9aa765b56d9447ca24899363688be5e5f607383559c91b613aa94",
+    null,
+    "capsules/Data/Images/Normal/289.JPG"
+  ],
+  "fit/good/7aea97d1eead.jpg": [
+    "c4afd71ed3881a58dabc1ccd7882c74137080e6b69b9fcfd8789fe7550894ef7",
+    null,
+    "capsules/Data/Images/Normal/519.JPG"
+  ],
+  "fit/good/7bc397165573.jpg": [
+    "08fa4191b4a37f9e78c82c939999b527fe555cb63f9b626e98680cf0f2dafc5c",
+    null,
+    "capsules/Data/Images/Normal/397.JPG"
+  ],
+  "fit/good/7c05c6317d25.jpg": [
+    "2d68e7bd541f376d23436cf98cffd9419dd5cb27bf38168d00babefb4b54787c",
+    null,
+    "capsules/Data/Images/Normal/533.JPG"
+  ],
+  "fit/good/7c2119f2ec1f.jpg": [
+    "976d18578909e792cd4187e6be7ec16746ed8bd7034949f565c3a3abb9aa75cc",
+    null,
+    "capsules/Data/Images/Normal/321.JPG"
+  ],
+  "fit/good/7d23795b8208.jpg": [
+    "3e9014da10269765592090bf3bd6c4e6602f9a1e7ea6303b09468873e0e019b6",
+    null,
+    "capsules/Data/Images/Normal/036.JPG"
+  ],
+  "fit/good/7d78126d89e6.jpg": [
+    "e528a332c7235c3e739eb0eec2bd6192c36eeb38e80759ef253f6ffa24f70980",
+    null,
+    "capsules/Data/Images/Normal/231.JPG"
+  ],
+  "fit/good/7e1018237152.jpg": [
+    "989c610b8c02423f32532cf84f2f8f2c60a732ca99ce2496d9a11ea4a691fb1e",
+    null,
+    "capsules/Data/Images/Normal/128.JPG"
+  ],
+  "fit/good/7e195fccd5d4.jpg": [
+    "ccf1411d08ae46cc7787b6379b0d9e2de66315017ef421c894cf163e283e7949",
+    null,
+    "capsules/Data/Images/Normal/077.JPG"
+  ],
+  "fit/good/7ed854401701.jpg": [
+    "7e0a97d7a3d853d22cb546bf78411ec4987a0f2312fd6f8d2535dcbf2a42d8b7",
+    null,
+    "capsules/Data/Images/Normal/223.JPG"
+  ],
+  "fit/good/7f395f6baa2c.jpg": [
+    "bf677e257791945727c20c4b27ecd38eb290dc058b469cb21a089736aaea426a",
+    null,
+    "capsules/Data/Images/Normal/097.JPG"
+  ],
+  "fit/good/80ed2bf81ee7.jpg": [
+    "c1cb62e775bbb3d969a3142fa0fd30554848b4c79529e3afea456b470db7af84",
+    null,
+    "capsules/Data/Images/Normal/164.JPG"
+  ],
+  "fit/good/81670eadf66c.jpg": [
+    "6364589fb39294efabb388a9071090b91fad8494989edc45d18e1ed0c0811db1",
+    null,
+    "capsules/Data/Images/Normal/281.JPG"
+  ],
+  "fit/good/81cbea05f31f.jpg": [
+    "56d87ab170e6c9c9691c8b7dc30c5446de0c2898ab492c75306684c6c7caf351",
+    null,
+    "capsules/Data/Images/Normal/154.JPG"
+  ],
+  "fit/good/81f7ee891929.jpg": [
+    "2c103049b7b5db5a705447d480d85c8c1188568bff0811346cf5fd98af08e212",
+    null,
+    "capsules/Data/Images/Normal/587.JPG"
+  ],
+  "fit/good/8326aa9faef8.jpg": [
+    "73d248280e4526061456345ef95e1dfd801405c1ca1a9200b232bdc21e938b7a",
+    null,
+    "capsules/Data/Images/Normal/353.JPG"
+  ],
+  "fit/good/83e3f1360f74.jpg": [
+    "a2c9ed7533628c92f28b79070d43c556f879829a817fff2c2a5dfb61fb522217",
+    null,
+    "capsules/Data/Images/Normal/431.JPG"
+  ],
+  "fit/good/83eef10b38a5.jpg": [
+    "f960cf55f6a1b201786add187a78de1b9a9f31b8a2dca0cc3b15d80ccd13d809",
+    null,
+    "capsules/Data/Images/Normal/508.JPG"
+  ],
+  "fit/good/8409815386af.jpg": [
+    "82564a2c9fac39f3f99ccccc0023540525511c92aa5acd3b4504ea0195cf5d04",
+    null,
+    "capsules/Data/Images/Normal/446.JPG"
+  ],
+  "fit/good/84ccf219be56.jpg": [
+    "ed8336d22d480867e3fbfd27b65e2b1d2101479806e477bd11a317e1c768f0c3",
+    null,
+    "capsules/Data/Images/Normal/018.JPG"
+  ],
+  "fit/good/855cd664e131.jpg": [
+    "8103e73b941957d29061e12321d6867acb197ed4fc8b2094979fb206731ebc1d",
+    null,
+    "capsules/Data/Images/Normal/387.JPG"
+  ],
+  "fit/good/865d7aa302d9.jpg": [
+    "9a897cc66297beeafd45e5b9b8b5378159a83dd9c0e654461403c1106c300e0e",
+    null,
+    "capsules/Data/Images/Normal/081.JPG"
+  ],
+  "fit/good/8792db878ad5.jpg": [
+    "2afee4931dda83d97a72d84b942068d0907a4c87684406e70a9e3b54753083b8",
+    null,
+    "capsules/Data/Images/Normal/528.JPG"
+  ],
+  "fit/good/87c604627a8d.jpg": [
+    "6cd1f8ba90652249e11cf5b83b9effcc4067564acdc4c3dcf0e67ebb5d44445a",
+    null,
+    "capsules/Data/Images/Normal/315.JPG"
+  ],
+  "fit/good/888543417dba.jpg": [
+    "4013cb00519e96f59766ef937a8b343d107da8015be3ec0608c1bbbbc661b8f8",
+    null,
+    "capsules/Data/Images/Normal/106.JPG"
+  ],
+  "fit/good/88984a069d27.jpg": [
+    "166bdf3291f1a206123cf53453bdd657a2e6ccefaffa9e9f3ea3470ec906ceba",
+    null,
+    "capsules/Data/Images/Normal/597.JPG"
+  ],
+  "fit/good/88eacffca0ab.jpg": [
+    "271e0bbbcd36a6b1f7f68298f7146d18c6515ea616d439a7d2fc3e30876cbbf5",
+    null,
+    "capsules/Data/Images/Normal/574.JPG"
+  ],
+  "fit/good/899a53680a03.jpg": [
+    "b808b5cbb88cd7c91e6fe0a5f09a2401bf951b3a65ff882cc34e5548073d13c3",
+    null,
+    "capsules/Data/Images/Normal/471.JPG"
+  ],
+  "fit/good/8ab94232a8f9.jpg": [
+    "a5e353627b8d8d93ff2b5b25014778728ae477ec8775b6dfc9cc0973862ebbfe",
+    null,
+    "capsules/Data/Images/Normal/382.JPG"
+  ],
+  "fit/good/8ae8086f1534.jpg": [
+    "549a86acbed4fd34c19d1335a50ffa6a944e7cfeda46947ff26805cf64d7ccdf",
+    null,
+    "capsules/Data/Images/Normal/287.JPG"
+  ],
+  "fit/good/8b120fb72682.jpg": [
+    "fafb35de599519a4317afe967add585b7942879c6b2daf2b2831c8a15b2feef7",
+    null,
+    "capsules/Data/Images/Normal/302.JPG"
+  ],
+  "fit/good/8b709f4859f0.jpg": [
+    "dd399e47ecc1325b0d19bbf583a9b7154d0e40eb45b1a32846b5cfff0d2f698d",
+    null,
+    "capsules/Data/Images/Normal/209.JPG"
+  ],
+  "fit/good/8d6b57264360.jpg": [
+    "038fe4d2f1daaa75bfa44509b5bea183a40adc24e90c25670d77d77b01706b3b",
+    null,
+    "capsules/Data/Images/Normal/480.JPG"
+  ],
+  "fit/good/8e475c670427.jpg": [
+    "73260f3a2e236238afb38e56af38a0da7866b5fdc0de22787236f69f8c9fb7a6",
+    null,
+    "capsules/Data/Images/Normal/366.JPG"
+  ],
+  "fit/good/8ef4640a1612.jpg": [
+    "98234067a38dbc0624a142278baf0aad59bc2e3d008447e722da3439170703d1",
+    null,
+    "capsules/Data/Images/Normal/080.JPG"
+  ],
+  "fit/good/8f39429ff05e.jpg": [
+    "f52ed29be231d04fad3bbed1efdd5e22190ba70ffc0e5289eab4bbd4dc8c433b",
+    null,
+    "capsules/Data/Images/Normal/238.JPG"
+  ],
+  "fit/good/8f4e92938b3b.jpg": [
+    "cba2ca7611b48f0e4f7f011419f1aa3aa1bdbdf8b5af967622318e2643c96442",
+    null,
+    "capsules/Data/Images/Normal/290.JPG"
+  ],
+  "fit/good/8f7bf4e9c7cb.jpg": [
+    "9c4b7ee3bbc5109746b28c4d5b65c2936696a138ece79273a5d648735a12033f",
+    null,
+    "capsules/Data/Images/Normal/212.JPG"
+  ],
+  "fit/good/90220da28da9.jpg": [
+    "b03ed7b363fbc37afa038a38dfde1551ece1946446985d2b0c9413197635acfe",
+    null,
+    "capsules/Data/Images/Normal/282.JPG"
+  ],
+  "fit/good/910add5160da.jpg": [
+    "0e778ff184a5132df3c0db1e06d0d1ecee6a42fbbaafed3d931fcb5ca77441ad",
+    null,
+    "capsules/Data/Images/Normal/177.JPG"
+  ],
+  "fit/good/913949f2fdef.jpg": [
+    "c485f51ac9e4d267c73525e64c9b8c6b054187f4c8ce8805b3885c37efb1b634",
+    null,
+    "capsules/Data/Images/Normal/073.JPG"
+  ],
+  "fit/good/914de4a8dab4.jpg": [
+    "8db905afdf6f6904120e64d342f7042707c2d1cb6620eb3b7828ededfce745e3",
+    null,
+    "capsules/Data/Images/Normal/038.JPG"
+  ],
+  "fit/good/917fea50e59e.jpg": [
+    "6daf3a7d467996dbb512194db9f99507fbc296b705146769d61f88334a658f07",
+    null,
+    "capsules/Data/Images/Normal/429.JPG"
+  ],
+  "fit/good/91a4bf1e5cff.jpg": [
+    "c1b1758880abe51638442471674feb1127cd7814796219520a324dd53dd9e7d5",
+    null,
+    "capsules/Data/Images/Normal/567.JPG"
+  ],
+  "fit/good/91c24f3bd2ce.jpg": [
+    "0f23036a07c619a171f5044a0ce1389ba7cb2794064cb062cd0f73831a837a37",
+    null,
+    "capsules/Data/Images/Normal/020.JPG"
+  ],
+  "fit/good/928af928f420.jpg": [
+    "92fcb94bbaf1deb15f5f26af3bf66f21c7d463bdfd109ac1adb29fe4ad811b93",
+    null,
+    "capsules/Data/Images/Normal/410.JPG"
+  ],
+  "fit/good/929413a167c4.jpg": [
+    "649dbd94268605118e97eb102f57f44a599f2d4f33954ac3655eb5ac822b6622",
+    null,
+    "capsules/Data/Images/Normal/120.JPG"
+  ],
+  "fit/good/929fdfc8b8c4.jpg": [
+    "330fad90b9c10c9aa8b888e8fe4bdb97a76c596d795ebcff43c5cf69844bf0e2",
+    null,
+    "capsules/Data/Images/Normal/053.JPG"
+  ],
+  "fit/good/92f996686269.jpg": [
+    "170eede4d829afbb89657cbe22751d22ff27ecd334a2364f4739ffee7a005f9d",
+    null,
+    "capsules/Data/Images/Normal/271.JPG"
+  ],
+  "fit/good/93d5e0042993.jpg": [
+    "2085d57fc8af7cdb9b6dc62f3aa26a8798e071c6d0089c1e8b8102a2e57b92d2",
+    null,
+    "capsules/Data/Images/Normal/182.JPG"
+  ],
+  "fit/good/93fa8403bcb8.jpg": [
+    "603c37ac8b6a6db39c9d7385c91e11f46c7d011541b78c750f569c9e9ca38e61",
+    null,
+    "capsules/Data/Images/Normal/406.JPG"
+  ],
+  "fit/good/9442bfd12c41.jpg": [
+    "921db6c6c2fb1c0ddf7f53565692b54c19a1d94418219f36e755d4a177de4886",
+    null,
+    "capsules/Data/Images/Normal/210.JPG"
+  ],
+  "fit/good/945713c82c51.jpg": [
+    "f53f4c7a07094a6db928c4686bf4d29ecd869df9c480b64b32f004a3301d24fc",
+    null,
+    "capsules/Data/Images/Normal/165.JPG"
+  ],
+  "fit/good/9494bc8472c2.jpg": [
+    "55cb6a686e6f41432da6e7f741c6c82bc6118ca05f84d548895c765480c83675",
+    null,
+    "capsules/Data/Images/Normal/092.JPG"
+  ],
+  "fit/good/94dfc0741119.jpg": [
+    "338f6c3ba6f94dca1de8697c06312e9be3a23702c1e14f4f92ee1ef41bf74ea1",
+    null,
+    "capsules/Data/Images/Normal/175.JPG"
+  ],
+  "fit/good/952b8ce68567.jpg": [
+    "df4712c5d19d8b4a5809998811e8b8365206b3b5211936c834c5abdd66010c6d",
+    null,
+    "capsules/Data/Images/Normal/160.JPG"
+  ],
+  "fit/good/9587fa427dc0.jpg": [
+    "2d5aa5daa9cdb75c5fc0393c50e8424816ef8a247b45625a70bfdb7f6fe005b4",
+    null,
+    "capsules/Data/Images/Normal/487.JPG"
+  ],
+  "fit/good/95ddf8c83203.jpg": [
+    "d86f539d66b94714b944275e29ae2ad87ec93fb0210ddb06439e354ecf918c12",
+    null,
+    "capsules/Data/Images/Normal/578.JPG"
+  ],
+  "fit/good/961ead842de0.jpg": [
+    "95e7de037d77402a86b3459618c1e808852e6109d34df960748c9fbd591090be",
+    null,
+    "capsules/Data/Images/Normal/432.JPG"
+  ],
+  "fit/good/966d9a7618ae.jpg": [
+    "6251a4d49ccfb74a10e2cbd27a9a0849b8c67b4406b69091876780bea812ac00",
+    null,
+    "capsules/Data/Images/Normal/058.JPG"
+  ],
+  "fit/good/978110a5906b.jpg": [
+    "e892f2e73d1d994e19ccee3fdd351c7bf1a041367c19010b530b2ce83b146428",
+    null,
+    "capsules/Data/Images/Normal/134.JPG"
+  ],
+  "fit/good/97e24e94476e.jpg": [
+    "9f0047de55181619099b7e8b82b7bbca6a15adc5d0c8c3f17bc3dd06f32ae91b",
+    null,
+    "capsules/Data/Images/Normal/072.JPG"
+  ],
+  "fit/good/98977d7700d3.jpg": [
+    "3e82b2eefbde9d009504551327801b402491b76255f4073cc0b00ea015994864",
+    null,
+    "capsules/Data/Images/Normal/478.JPG"
+  ],
+  "fit/good/98c38febf44a.jpg": [
+    "14b0da77d12fd974309144c55f1f384936aba2803c9d8a750c440b5f18663f14",
+    null,
+    "capsules/Data/Images/Normal/157.JPG"
+  ],
+  "fit/good/996e775dec69.jpg": [
+    "e3be0e3dd35cc55c9772ff337b3b279430ad6d6a6b6207868b3afca865524607",
+    null,
+    "capsules/Data/Images/Normal/411.JPG"
+  ],
+  "fit/good/997648e7eb0f.jpg": [
+    "d5ca8bc08a361ebfaf8483b066f07a495a364adb030e81eb538291467b778915",
+    null,
+    "capsules/Data/Images/Normal/019.JPG"
+  ],
+  "fit/good/99d65885e4cf.jpg": [
+    "0ea650dd93d019e3af1185f2ecb21f650b1a2061f23c78a191a399536a6d4c0e",
+    null,
+    "capsules/Data/Images/Normal/184.JPG"
+  ],
+  "fit/good/9a01b346dc0c.jpg": [
+    "36ef277c973a421e993c01e2cb40b674f053a30be0e8f9b7478f03d2e4562f1f",
+    null,
+    "capsules/Data/Images/Normal/390.JPG"
+  ],
+  "fit/good/9a25368ae63a.jpg": [
+    "d6c3e795f14041ff2662ed96a252410cb52cca3cb1c246daee6a6bf0180dbe50",
+    null,
+    "capsules/Data/Images/Normal/249.JPG"
+  ],
+  "fit/good/9a6853cdaf56.jpg": [
+    "db82dbf113676a90481dcc9ea6dad3fafc9c0baab778ec924c1e744f6e52c655",
+    null,
+    "capsules/Data/Images/Normal/350.JPG"
+  ],
+  "fit/good/9ac90fe3a2a4.jpg": [
+    "ec92e171ad2a0ba0687dc0a1b1c8edc22bd1fdd7f5c425985414a6d9afc0f3cf",
+    null,
+    "capsules/Data/Images/Normal/211.JPG"
+  ],
+  "fit/good/9b5f51b73303.jpg": [
+    "d2397d8226d46a789eb15668048111b2ac0c2b7433d07d3a181adc7fbd47ddc5",
+    null,
+    "capsules/Data/Images/Normal/274.JPG"
+  ],
+  "fit/good/9c1c15db4aaa.jpg": [
+    "de4e40f6dca53da5adf8fc9bd176f874a6ce88ae83bb22f797477e1f67f00244",
+    null,
+    "capsules/Data/Images/Normal/581.JPG"
+  ],
+  "fit/good/9c48c23a5cff.jpg": [
+    "44c7c39106b8a0a2a1d36fb033d278d87dec30e1170722cf872a4c2d24b1dddf",
+    null,
+    "capsules/Data/Images/Normal/595.JPG"
+  ],
+  "fit/good/9c98940f49c7.jpg": [
+    "f8c5533c4c4193d0e3282015aee7e1f85b276bdf3328e1b01d5279cc60e8ade3",
+    null,
+    "capsules/Data/Images/Normal/550.JPG"
+  ],
+  "fit/good/9cf49fdd5576.jpg": [
+    "73275627edb3a18201a9eb84a87245c62aad8a29a93aba5c54f13b251ae11750",
+    null,
+    "capsules/Data/Images/Normal/573.JPG"
+  ],
+  "fit/good/9dd435b2b98d.jpg": [
+    "9019d35a9c896a660183df99fe4cc8bafea12ca517ead48c2aa8024c96befa53",
+    null,
+    "capsules/Data/Images/Normal/181.JPG"
+  ],
+  "fit/good/9e03e2048a0d.jpg": [
+    "da7726ce51492aa816d0b49c0685249b74a6518e19b65886348e8d5bbd832003",
+    null,
+    "capsules/Data/Images/Normal/105.JPG"
+  ],
+  "fit/good/9e7ed35a1132.jpg": [
+    "cadd2830849772689215fb881a6bb430ef6f6e12f2a9b9b9d7e606271b8ac25d",
+    null,
+    "capsules/Data/Images/Normal/064.JPG"
+  ],
+  "fit/good/a044118de5cd.jpg": [
+    "746de5d7c702a63b2e4470ad17d772501f7366f647e40dd7bfce45a1a6766d99",
+    null,
+    "capsules/Data/Images/Normal/257.JPG"
+  ],
+  "fit/good/a0eddf5545c2.jpg": [
+    "f2769909b5a2b7a21e55415f18a8d5d3a4e7e3641a158a6b9a944e3de1454835",
+    null,
+    "capsules/Data/Images/Normal/359.JPG"
+  ],
+  "fit/good/a1d8af880452.jpg": [
+    "c8b815016eca5f47c150c0cdbc9fc23aa3a6fe965f61c59e25f8ebf8a6f7daf6",
+    null,
+    "capsules/Data/Images/Normal/091.JPG"
+  ],
+  "fit/good/a29af78ad80a.jpg": [
+    "26d8bacb6244492bbf45f2b55e75136edea34389c4a252ef03a17dc7b7eb476b",
+    null,
+    "capsules/Data/Images/Normal/398.JPG"
+  ],
+  "fit/good/a2b6fb0140c7.jpg": [
+    "881abec227c3b6d3daefb833deebe25b0001ee5beda6acee987768fefd433ef9",
+    null,
+    "capsules/Data/Images/Normal/202.JPG"
+  ],
+  "fit/good/a2d74abe4488.jpg": [
+    "8839949953a75a0307d65421d6cec198859065b45950aecea80b7e1967e06600",
+    null,
+    "capsules/Data/Images/Normal/118.JPG"
+  ],
+  "fit/good/a30443229ec3.jpg": [
+    "6186dcefeb8972f1a8a6c77a63638ec01d5e8278ea42879cd066146685a83371",
+    null,
+    "capsules/Data/Images/Normal/444.JPG"
+  ],
+  "fit/good/a3a2feee2d44.jpg": [
+    "1bf5822416904aae4b0be5761c2dd18c00ad3a4b867550ccfc7d812338d8e09a",
+    null,
+    "capsules/Data/Images/Normal/579.JPG"
+  ],
+  "fit/good/a3be4ab7c1d1.jpg": [
+    "4e48f7995f908c1f42e6df60026cd35381cab7ce0ebe670d81eed356a57e746e",
+    null,
+    "capsules/Data/Images/Normal/404.JPG"
+  ],
+  "fit/good/a4f86767f618.jpg": [
+    "a5d60f588efb7a8bbef862ee663c4b1905a499059d21108ead2c3e5adde00f01",
+    null,
+    "capsules/Data/Images/Normal/023.JPG"
+  ],
+  "fit/good/a5d273d4b910.jpg": [
+    "db786a7824dfb4f5150dc3db01a0eb07660a940856115d14de4918822500e6fe",
+    null,
+    "capsules/Data/Images/Normal/534.JPG"
+  ],
+  "fit/good/a6be13786363.jpg": [
+    "d07b5a66771772c61cda1584ae7ed360fd16871dcdae8214bdaf22e354b039cd",
+    null,
+    "capsules/Data/Images/Normal/527.JPG"
+  ],
+  "fit/good/a6c3c1c2bfee.jpg": [
+    "e2fcc1f7b4a64731c45239da791afbf54d2a4558673a579b912553a1e56f4690",
+    null,
+    "capsules/Data/Images/Normal/264.JPG"
+  ],
+  "fit/good/a6ec1bd41f3f.jpg": [
+    "0ad369d9bc19be63eb0b7ce061d377257a95a1d3a275d0a6cc9acfb4f31a1671",
+    null,
+    "capsules/Data/Images/Normal/456.JPG"
+  ],
+  "fit/good/a837370ac406.jpg": [
+    "c0525ecf354ec7bcab7740b19a9ca8f18d19a9456d5baefbb93bbb275c427252",
+    null,
+    "capsules/Data/Images/Normal/239.JPG"
+  ],
+  "fit/good/a86ab4b9ac9a.jpg": [
+    "3814878bb8a39c15d3cdc89b110ed3d89b3dfdadd8503d33af58ac87d747b7c9",
+    null,
+    "capsules/Data/Images/Normal/279.JPG"
+  ],
+  "fit/good/a8f6c743e3d9.jpg": [
+    "3be9d1f8df1098bfdf9f5ff2df8e236b906b56ec984ca9c9930e97a15ff02f0d",
+    null,
+    "capsules/Data/Images/Normal/284.JPG"
+  ],
+  "fit/good/a940802bb5d7.jpg": [
+    "0dfb134eaa984a7e98ee7d8ce8dc073956096b67fed644454ac661a178f5d5f2",
+    null,
+    "capsules/Data/Images/Normal/083.JPG"
+  ],
+  "fit/good/a952f0c11d85.jpg": [
+    "b37cad5b1a3ddb6da621b0ffade1237072257c2dcd49b3d4c4460fea4776ccaf",
+    null,
+    "capsules/Data/Images/Normal/564.JPG"
+  ],
+  "fit/good/a9cff0a26f34.jpg": [
+    "14b8c9712e89c8fe2fd3837eb2c3f044e232ebb9cf9d41bf8c1cb181aa73eb35",
+    null,
+    "capsules/Data/Images/Normal/060.JPG"
+  ],
+  "fit/good/aa2a26ab06a0.jpg": [
+    "f35b64be535fb9fe1a1fc8d8e050dbbe56655a3ad778e602d42b846d47a3f3ea",
+    null,
+    "capsules/Data/Images/Normal/565.JPG"
+  ],
+  "fit/good/aaec3557d179.jpg": [
+    "0a217ffdf31fdec2b4a5fc719e9a7335a2dac62b2456c0166fb9239a87f18a06",
+    null,
+    "capsules/Data/Images/Normal/185.JPG"
+  ],
+  "fit/good/ab0c99bb5a03.jpg": [
+    "2fe45828db4e3758b9c266e8e2ae69fbc48267bda8a6af2b9816190e4901bdd4",
+    null,
+    "capsules/Data/Images/Normal/538.JPG"
+  ],
+  "fit/good/abde00f3ae43.jpg": [
+    "f01634384e446e41c93f9e989238fe2ee35bc40b73146995a09703b9b0b6ed78",
+    null,
+    "capsules/Data/Images/Normal/150.JPG"
+  ],
+  "fit/good/ac8658d630a6.jpg": [
+    "ac0f9495e09fe3d6fde6784e0d299de18f2e7f9ee849de458259c456d4ab9942",
+    null,
+    "capsules/Data/Images/Normal/346.JPG"
+  ],
+  "fit/good/acf61fc901c1.jpg": [
+    "1e4d975fa1766586d582f37ba5a1dc73d4ef80f350cbed0348050f0ed4320dda",
+    null,
+    "capsules/Data/Images/Normal/126.JPG"
+  ],
+  "fit/good/ad10fdfa351b.jpg": [
+    "5414370f0051e9ee1000b648c349b2f2d3fe12b1f6996e3153e3c17f51a32743",
+    null,
+    "capsules/Data/Images/Normal/329.JPG"
+  ],
+  "fit/good/ad4fde412b41.jpg": [
+    "1fe8e8ff67059a5d50a81c323c2611078378b6465332607e1fa1626f581dab59",
+    null,
+    "capsules/Data/Images/Normal/085.JPG"
+  ],
+  "fit/good/adb65cc7895a.jpg": [
+    "0448b1c209aefcdf19afbef6c8b31852df6b0485e1f259200f1154f691694b06",
+    null,
+    "capsules/Data/Images/Normal/461.JPG"
+  ],
+  "fit/good/adf4bcb257fa.jpg": [
+    "ba60d62184acbe014165fd2d87b182b6c871afb889747da63e01aceda4da1d9d",
+    null,
+    "capsules/Data/Images/Normal/265.JPG"
+  ],
+  "fit/good/af2f0bc1068f.jpg": [
+    "788b2399b54fec2a5da36cbabe09ce69fb3c49cd38b9cead9b78cd4bf3b0f31a",
+    null,
+    "capsules/Data/Images/Normal/311.JPG"
+  ],
+  "fit/good/af53e0cb9df2.jpg": [
+    "38cc4df3a742b5265f301b5b8ed96593adc42d2d492c6ba707a50869a82c36a7",
+    null,
+    "capsules/Data/Images/Normal/266.JPG"
+  ],
+  "fit/good/af7f0a9cdac4.jpg": [
+    "9d3b4558fc92a5ca54e511fe5c332e466e53bd808dbad0cf1ec0e92074a2f27f",
+    null,
+    "capsules/Data/Images/Normal/191.JPG"
+  ],
+  "fit/good/af848ae873d7.jpg": [
+    "4edf34322841e7908be58de2dbf30ee0fba50e342e83459677205e4008007e0e",
+    null,
+    "capsules/Data/Images/Normal/140.JPG"
+  ],
+  "fit/good/afea15505924.jpg": [
+    "928803f455ca9ca13f384c3d27f9d5e9ba363a38e9470340d833a7cdd01df510",
+    null,
+    "capsules/Data/Images/Normal/162.JPG"
+  ],
+  "fit/good/b0da2a5ce523.jpg": [
+    "1141812b45c39751d20b7afa779417fc96b1cad7ade3fb78504d8a501eb948bb",
+    null,
+    "capsules/Data/Images/Normal/158.JPG"
+  ],
+  "fit/good/b19721a35027.jpg": [
+    "b32a123aad1c5ad45554b1c4a11bc3ffb3e2485147cd95618c5647bc7dbd4ee3",
+    null,
+    "capsules/Data/Images/Normal/559.JPG"
+  ],
+  "fit/good/b1c1f0c8da81.jpg": [
+    "6972f1a768e2884fd0bd6085de8c4dd27e788369d5c9b5383e04cdaa977a5401",
+    null,
+    "capsules/Data/Images/Normal/352.JPG"
+  ],
+  "fit/good/b229bcfdfb75.jpg": [
+    "a5a19e083e12eecdd12e85d7f02ab86d7ec4d3062f9b710b1004f6fec5ecdaec",
+    null,
+    "capsules/Data/Images/Normal/372.JPG"
+  ],
+  "fit/good/b2416ab62e3b.jpg": [
+    "da782b2ae1953b1cb1c3dc639f484104abd943bbf2bcd4e4f470e536d2178d29",
+    null,
+    "capsules/Data/Images/Normal/255.JPG"
+  ],
+  "fit/good/b245a595b30b.jpg": [
+    "3ccdba56135039023b360699cb4f7b5eddf4115c5d1a5c9b7d26a5246eb66a98",
+    null,
+    "capsules/Data/Images/Normal/532.JPG"
+  ],
+  "fit/good/b2a65bd15886.jpg": [
+    "bdbd3b83e06785c569b3b850e52beb8275b19e4fc962edebd32710fb44d51d8f",
+    null,
+    "capsules/Data/Images/Normal/236.JPG"
+  ],
+  "fit/good/b31860952fec.jpg": [
+    "bbc2fa3086bfe233dc6e4988fd318cbf862230d10957619728b169b35c8819b7",
+    null,
+    "capsules/Data/Images/Normal/327.JPG"
+  ],
+  "fit/good/b38449627a9e.jpg": [
+    "0c093ce1621f75467642ef15ce7bbacc9a5bb28138031b43a0b9e2a953c9734c",
+    null,
+    "capsules/Data/Images/Normal/145.JPG"
+  ],
+  "fit/good/b455bb59045c.jpg": [
+    "2ecb363fe6f0c7f12794b308367afc0472204a545f4c1ea3601d1b697c6ed504",
+    null,
+    "capsules/Data/Images/Normal/554.JPG"
+  ],
+  "fit/good/b5914743b338.jpg": [
+    "51c0d4d37259a96fe39e34d2697c3556c1251426991adcc542943c1eaba52632",
+    null,
+    "capsules/Data/Images/Normal/319.JPG"
+  ],
+  "fit/good/b69cdbc006ca.jpg": [
+    "3064ab0de5c27db0a86b7f80340c6ef62451c1fc13361bde4b9d4c7175062e86",
+    null,
+    "capsules/Data/Images/Normal/135.JPG"
+  ],
+  "fit/good/b757189d47cf.jpg": [
+    "a04e7bc2adf1f6e6b33e1c7274c3ef0a920dc0b16a99fe1f00509a484a49cd59",
+    null,
+    "capsules/Data/Images/Normal/601.JPG"
+  ],
+  "fit/good/b7641df1da6f.jpg": [
+    "c671c7401468d8591fbca59c84ddc14d96b7bfd929127930bfde9245461e36a2",
+    null,
+    "capsules/Data/Images/Normal/190.JPG"
+  ],
+  "fit/good/b86351544741.jpg": [
+    "b77f0ea6fc3014c1ec63b23aa6777e9b742a8f3cad78bf3b4a5a2e7a9a362888",
+    null,
+    "capsules/Data/Images/Normal/148.JPG"
+  ],
+  "fit/good/b9e9d637485f.jpg": [
+    "923aafedc2974635b236aadce55f313262554adb7c11e779266bc8af0192b203",
+    null,
+    "capsules/Data/Images/Normal/422.JPG"
+  ],
+  "fit/good/baa2f79bde15.jpg": [
+    "26e0dda7da8b87ce6ed2c164114d9d81a5ffa105f08eff590ae9e8b0fbc0889c",
+    null,
+    "capsules/Data/Images/Normal/251.JPG"
+  ],
+  "fit/good/bbc63f7f9bd5.jpg": [
+    "8be64f83bd073cfa18a850ce37838ecdf68b325d3aa07c9ce13f27ef3edd9dc2",
+    null,
+    "capsules/Data/Images/Normal/486.JPG"
+  ],
+  "fit/good/bbce7ffb4593.jpg": [
+    "c4aa2263182217d31335c2b9db9b3147c6b52bfb03ee48d0a476279109dff40a",
+    null,
+    "capsules/Data/Images/Normal/314.JPG"
+  ],
+  "fit/good/bc2890877124.jpg": [
+    "c1407aa8056bfd6965f6a5567fbf62b4979e4433d0c595ce4430bc154b45c7dc",
+    null,
+    "capsules/Data/Images/Normal/325.JPG"
+  ],
+  "fit/good/bc46b7535bf6.jpg": [
+    "664bf5e66c1123d761db0fe671cecddbf206af9ef31337a0034111d04f9226de",
+    null,
+    "capsules/Data/Images/Normal/426.JPG"
+  ],
+  "fit/good/bd7e39c9cb9e.jpg": [
+    "ede9139460934947e2f3356eb01f8a4b5ad41135349162a8815e2d258f81135a",
+    null,
+    "capsules/Data/Images/Normal/572.JPG"
+  ],
+  "fit/good/bdd6a37656f6.jpg": [
+    "e1d486f6b7180bbcfa657ac261f811595c268f4faab13ef0c72eb519017a5fd7",
+    null,
+    "capsules/Data/Images/Normal/421.JPG"
+  ],
+  "fit/good/bdec3f774bfb.jpg": [
+    "53a7a704e63449b714f8de5de414ba0dee9b0d073675f1cfb3d0e9b258d6f6e3",
+    null,
+    "capsules/Data/Images/Normal/197.JPG"
+  ],
+  "fit/good/bdf4fe9c3aee.jpg": [
+    "b5ab3485b1caed821450e430c869a94297577c2b740098f078553a16839a97d3",
+    null,
+    "capsules/Data/Images/Normal/428.JPG"
+  ],
+  "fit/good/bdfcbca572c5.jpg": [
+    "3bdba71557b1586a7c1e2838d153d872f88608067b78379c4f86dc119dc51fb5",
+    null,
+    "capsules/Data/Images/Normal/582.JPG"
+  ],
+  "fit/good/be1276ee9df8.jpg": [
+    "773b570e93f486a6ba945bc972b1e00127469108340f5e64630326bec8d19a9f",
+    null,
+    "capsules/Data/Images/Normal/059.JPG"
+  ],
+  "fit/good/be3aa7a2bfb6.jpg": [
+    "49f5b4758b3949bc27564620eb534f592fa9e2119eb71440d06ae1f3110ae363",
+    null,
+    "capsules/Data/Images/Normal/460.JPG"
+  ],
+  "fit/good/be81fe64f147.jpg": [
+    "008be0ffc687de77ac7a08bfc0ea67d24261824436e8fce829f070e475d92155",
+    null,
+    "capsules/Data/Images/Normal/296.JPG"
+  ],
+  "fit/good/bebb65b32f36.jpg": [
+    "bc4ae3b501ce804e8bb1e8ed2a2a2a2da6f4eb906baa734a14307d7337011947",
+    null,
+    "capsules/Data/Images/Normal/099.JPG"
+  ],
+  "fit/good/bee3672d10dd.jpg": [
+    "7679177d68633b8b811d80746e5c2f6838b4a50c1451ba53c61985c218ac6c7c",
+    null,
+    "capsules/Data/Images/Normal/292.JPG"
+  ],
+  "fit/good/bf1d55a75c69.jpg": [
+    "13a9a9ac9624ee00bbd4492e1eabb840c2845af7083ebde75bb9ac614aef5c48",
+    null,
+    "capsules/Data/Images/Normal/419.JPG"
+  ],
+  "fit/good/bf862346ecd1.jpg": [
+    "b7fa40650712489c72864047f9855746f5407608472e28b185e5e38a7787ae9b",
+    null,
+    "capsules/Data/Images/Normal/521.JPG"
+  ],
+  "fit/good/bfb395b32059.jpg": [
+    "f896196e83284648c876dc34f96d9e3b6ccc565d56647958723e52918bc89f1a",
+    null,
+    "capsules/Data/Images/Normal/050.JPG"
+  ],
+  "fit/good/c11c58a79d7d.jpg": [
+    "673261e6c41ccb5d5efe29e59f289e340e76b1f16b0977734d9f5719eb062d88",
+    null,
+    "capsules/Data/Images/Normal/345.JPG"
+  ],
+  "fit/good/c1e35afdff2a.jpg": [
+    "77a64171891c3c08c60b4151c552086c0023b1f9d3221c9099049b060683068b",
+    null,
+    "capsules/Data/Images/Normal/112.JPG"
+  ],
+  "fit/good/c221eefb1ea6.jpg": [
+    "09fe5e02a08a8e4d8682c45397dab7f515cc2328659b12bda33177d5de328df0",
+    null,
+    "capsules/Data/Images/Normal/466.JPG"
+  ],
+  "fit/good/c26b66a201ce.jpg": [
+    "a26df160951d9a5823bfd38f55314a376aa8883c3865766898600c41e2d85c03",
+    null,
+    "capsules/Data/Images/Normal/044.JPG"
+  ],
+  "fit/good/c28602610d1d.jpg": [
+    "3bd9019a92a4b628f23c3da1adfa4456abbfca004817db3759b397027004f5c0",
+    null,
+    "capsules/Data/Images/Normal/513.JPG"
+  ],
+  "fit/good/c2a5efa05151.jpg": [
+    "0133e763e251da05f46dabb5da6a2ac9449b2b6e5d10b5c0378487b783917a1f",
+    null,
+    "capsules/Data/Images/Normal/351.JPG"
+  ],
+  "fit/good/c2c1859b11d1.jpg": [
+    "fef12d9d149d5e2d057d25953cfcc860763098b230d3a6c30b744b99d3ca5795",
+    null,
+    "capsules/Data/Images/Normal/369.JPG"
+  ],
+  "fit/good/c3bdd3a9afc9.jpg": [
+    "944886d218082fec47727ad0086e2e7ae386d0b86ad20d097f32d864a2cfef3b",
+    null,
+    "capsules/Data/Images/Normal/063.JPG"
+  ],
+  "fit/good/c50c2751ea99.jpg": [
+    "5985030104111db1032402bdda1c161b478545dc775a9631a3c7df5bfe292d24",
+    null,
+    "capsules/Data/Images/Normal/207.JPG"
+  ],
+  "fit/good/c52fb1c2de88.jpg": [
+    "7ba03262197b786394d53c512bc04868d6f821e3f005348c6be3eff4d4253bc0",
+    null,
+    "capsules/Data/Images/Normal/108.JPG"
+  ],
+  "fit/good/c5a0e7c838ae.jpg": [
+    "3bbe12a45072ac3549e4b5217539f7b53e0b5909d718bb3fa00e4e3e1c6eb96e",
+    null,
+    "capsules/Data/Images/Normal/374.JPG"
+  ],
+  "fit/good/c7143979f7cb.jpg": [
+    "d620fd823e1f3da7252d34f41f75b5827119389f237dd55a01f02c80fc3a9c32",
+    null,
+    "capsules/Data/Images/Normal/535.JPG"
+  ],
+  "fit/good/c720c9ac11a4.jpg": [
+    "43bb8fb5eb2a65e65cc0e52e0952075f4e0e204346a4370b2da8c7e36580d78a",
+    null,
+    "capsules/Data/Images/Normal/007.JPG"
+  ],
+  "fit/good/c7331b7acff9.jpg": [
+    "31b0d371550892b1f3902077d49560da2d93dc24a14a90b8367dc2917fc903dc",
+    null,
+    "capsules/Data/Images/Normal/379.JPG"
+  ],
+  "fit/good/c7605c795715.jpg": [
+    "993355babc33f8ef9e12351f4a463688fa2883bfc534911d0518a407d0ed12ed",
+    null,
+    "capsules/Data/Images/Normal/392.JPG"
+  ],
+  "fit/good/c786f2b0341a.jpg": [
+    "7bd2d2df95d337d0fb386c2444cb6ab06a77bb875d5b4d7d20c0f6ee04275873",
+    null,
+    "capsules/Data/Images/Normal/342.JPG"
+  ],
+  "fit/good/c7b29b30b8ea.jpg": [
+    "bc0c09551df8f2457c13deff3b59c49e4fde6e78f717b515649a3a54d9d3eb23",
+    null,
+    "capsules/Data/Images/Normal/416.JPG"
+  ],
+  "fit/good/c94a60e9406c.jpg": [
+    "d14f5fe7922f3212b3ced4b112f04b115d2cfb69110a2b70169fe85badab5c53",
+    null,
+    "capsules/Data/Images/Normal/452.JPG"
+  ],
+  "fit/good/c9507cfafce2.jpg": [
+    "a6aba3cc2d3cefbe4c6313bf7fe9fd073b290d752d256d369bc9dfbf92c36ef2",
+    null,
+    "capsules/Data/Images/Normal/283.JPG"
+  ],
+  "fit/good/c96304c61639.jpg": [
+    "eac0f044b607363e1c59747abe4ac58453054dffccf51622d2dea3b848ac7304",
+    null,
+    "capsules/Data/Images/Normal/492.JPG"
+  ],
+  "fit/good/c982861c7cd2.jpg": [
+    "cff71924f060a33eb9b976f836900655cb3c81c537c50ca803328067d17d7cfc",
+    null,
+    "capsules/Data/Images/Normal/133.JPG"
+  ],
+  "fit/good/c98fe49ab600.jpg": [
+    "3ed13e45a7f4ddfb5c4ba2797bbe77cd50998e3e06fac6201341c4e2bde6ca4e",
+    null,
+    "capsules/Data/Images/Normal/389.JPG"
+  ],
+  "fit/good/ca1336999615.jpg": [
+    "b29e4d866dcbfb2b34fc3f55d16a9b1b2a1d08aeafe7fb14a83b9b6e5a0f2a61",
+    null,
+    "capsules/Data/Images/Normal/169.JPG"
+  ],
+  "fit/good/caadb093a47c.jpg": [
+    "38506ad2bb489e3db1221f75f75fe323d04995ced99222a891cc9cbfab08abe7",
+    null,
+    "capsules/Data/Images/Normal/440.JPG"
+  ],
+  "fit/good/cad2d3c545a0.jpg": [
+    "da7035fd5810302a3564958b8cfbc41ce411aae380bd94979352c24f51629129",
+    null,
+    "capsules/Data/Images/Normal/204.JPG"
+  ],
+  "fit/good/cc0ed0b273d3.jpg": [
+    "d07c1a162f73d8761b66c8b64a17fd09df2e8933e1d17439b35b01ce4a884ac1",
+    null,
+    "capsules/Data/Images/Normal/453.JPG"
+  ],
+  "fit/good/cc110a32e066.jpg": [
+    "15dbdc7fc62973910cc8b390e579c083c0d13070137d0726ca5ebf7f1bf96359",
+    null,
+    "capsules/Data/Images/Normal/252.JPG"
+  ],
+  "fit/good/cc2c634d9d4d.jpg": [
+    "f85e35c43b6c37458bb021fec7d28ebfdf7875df2f75ea533b61833a0548b677",
+    null,
+    "capsules/Data/Images/Normal/570.JPG"
+  ],
+  "fit/good/cc6db1644b41.jpg": [
+    "51f1ea2f7df28f548e1669386a19109989e0128d1ebe717844a65aa1074cc1ed",
+    null,
+    "capsules/Data/Images/Normal/370.JPG"
+  ],
+  "fit/good/cc9c67b75489.jpg": [
+    "04a998a1cd015cec36aeddac8995175509390d4b7da1fd52833b03cfa5bf0295",
+    null,
+    "capsules/Data/Images/Normal/548.JPG"
+  ],
+  "fit/good/cd1a164a72ae.jpg": [
+    "d45b6d49e5c0d8cd590cc58ad4a3df0122869034067801604dd5ca1b20fff2ff",
+    null,
+    "capsules/Data/Images/Normal/244.JPG"
+  ],
+  "fit/good/cdfc811cf934.jpg": [
+    "3d55033e0e4f3aed59f57cce5c3b727f6a3c3a380162239717cdaf04be79c33c",
+    null,
+    "capsules/Data/Images/Normal/262.JPG"
+  ],
+  "fit/good/ce006d73b9d2.jpg": [
+    "b5f80fe80e903a8767addc3b3cb16f303b6badf916947ea52595ee0b2773b3bf",
+    null,
+    "capsules/Data/Images/Normal/015.JPG"
+  ],
+  "fit/good/ce0dc0130c26.jpg": [
+    "c534718c8e6c5fa40d6121c6c3e75c685be7c59246a00043ec7c253af6e03b04",
+    null,
+    "capsules/Data/Images/Normal/246.JPG"
+  ],
+  "fit/good/ce9e5bce6e07.jpg": [
+    "f18bfa41b9f733279641e167bd5b84c2fab61c6f7cab7b277a4fb15730cfd93a",
+    null,
+    "capsules/Data/Images/Normal/088.JPG"
+  ],
+  "fit/good/cedbcd03535e.jpg": [
+    "89ee4f074d2085fd8c7fc9cbfa09c19a6b7839df117fe96fa0e3862797ded8ce",
+    null,
+    "capsules/Data/Images/Normal/584.JPG"
+  ],
+  "fit/good/cf110e34e81c.jpg": [
+    "ad7ce13da6055d6a0d00efecb01e8fc0418ec590a6e7d4f42dfb0e6f6c5b2d9a",
+    null,
+    "capsules/Data/Images/Normal/270.JPG"
+  ],
+  "fit/good/cf5af6744e12.jpg": [
+    "71cfc66cc86411a43a74a7a7605185ffbbc6f667d50395e5c5d239e4dd5d947e",
+    null,
+    "capsules/Data/Images/Normal/259.JPG"
+  ],
+  "fit/good/cf67d3a1e2f6.jpg": [
+    "995044a25c3dd6e8b27f191249cf1bb5c18948d4929a459fb8aa09753d45aa0b",
+    null,
+    "capsules/Data/Images/Normal/068.JPG"
+  ],
+  "fit/good/cf6951cd6d68.jpg": [
+    "821a6fdf11b8bfd9fae838e1f81b2696e9fff7441ab6546b411ac774cd72e39b",
+    null,
+    "capsules/Data/Images/Normal/561.JPG"
+  ],
+  "fit/good/cffc296804a8.jpg": [
+    "73053fb561f12d622cf930bf5adeb7343c5ced7c0d89d1f7286c64a2c18083e1",
+    null,
+    "capsules/Data/Images/Normal/163.JPG"
+  ],
+  "fit/good/d04da102e752.jpg": [
+    "e0c8f235264b2eeefaad82b2e95a00c1a2583b79e8cf3a8db7c0f58ec28faba4",
+    null,
+    "capsules/Data/Images/Normal/334.JPG"
+  ],
+  "fit/good/d0911ae04e14.jpg": [
+    "4e313f8318e755401297cdcd224122109ec801579cf8d20bc2059b7bdc7fb1f7",
+    null,
+    "capsules/Data/Images/Normal/033.JPG"
+  ],
+  "fit/good/d1b1974d29b1.jpg": [
+    "5728341dfd7bbab9dfc5980347d9bdaf83778d73d249a50b55cb52c0715d4196",
+    null,
+    "capsules/Data/Images/Normal/161.JPG"
+  ],
+  "fit/good/d1daaf34422b.jpg": [
+    "382c83723acade5ba0e2aea7fc90c022c024dfcc442276319869a73e9b48a949",
+    null,
+    "capsules/Data/Images/Normal/437.JPG"
+  ],
+  "fit/good/d202a49c81ee.jpg": [
+    "c7f57a1d1ac0640dcaa55d0ab0ce535c5fe1c60add017765eb88f296fcfba029",
+    null,
+    "capsules/Data/Images/Normal/113.JPG"
+  ],
+  "fit/good/d2b4e3ce4b7b.jpg": [
+    "a4ab0c5ba76d026271d07b835e032041a9a13ad05f253947708c3c62cc887d80",
+    null,
+    "capsules/Data/Images/Normal/102.JPG"
+  ],
+  "fit/good/d3222aa38b23.jpg": [
+    "7a3581b0d573be6c045ec0fb7ebbac2526063197e89e2be74634a3f91c7a3267",
+    null,
+    "capsules/Data/Images/Normal/409.JPG"
+  ],
+  "fit/good/d3964c61042f.jpg": [
+    "a484e144be1a6de0e49bc98312ef2ac9b2d78c48fffd84283f99d074f7198977",
+    null,
+    "capsules/Data/Images/Normal/109.JPG"
+  ],
+  "fit/good/d48729409eaf.jpg": [
+    "f6f3a9a5156c44b7805cda0bffe2262ec86cd72e06210c7f1623478c87c5c6a3",
+    null,
+    "capsules/Data/Images/Normal/071.JPG"
+  ],
+  "fit/good/d4cff0e6d2e9.jpg": [
+    "eafbaf420c5b6cf00e3e517215aa72be10a903e4be000714af6893adbd36a01a",
+    null,
+    "capsules/Data/Images/Normal/216.JPG"
+  ],
+  "fit/good/d4f233cbdc04.jpg": [
+    "7beb2b9389f0faed032d8cd6342cc5b3ae0bc6ff692c5c13f5ddc78f95f1c0a5",
+    null,
+    "capsules/Data/Images/Normal/009.JPG"
+  ],
+  "fit/good/d4f5498af8a1.jpg": [
+    "438c5e1a8a84fd17983a6cc0852e0d6cb8289b9f4361a5f98c2bb9b01f3227d6",
+    null,
+    "capsules/Data/Images/Normal/495.JPG"
+  ],
+  "fit/good/d4fc2b9ad85e.jpg": [
+    "f3e6651fea7319f63718a9d3217947c8bdbcc7b0b119915580ad3b33f3b6a699",
+    null,
+    "capsules/Data/Images/Normal/156.JPG"
+  ],
+  "fit/good/d527ed961582.jpg": [
+    "f7d62ca8c28c36e753755445a9687d83d180a9eb7219a4f604417adbc0f86182",
+    null,
+    "capsules/Data/Images/Normal/310.JPG"
+  ],
+  "fit/good/d56a67a51fff.jpg": [
+    "441b8e683dc365f60fd777adc654f5869439df27e9978c741794030ecb757adb",
+    null,
+    "capsules/Data/Images/Normal/590.JPG"
+  ],
+  "fit/good/d5b94e6434b3.jpg": [
+    "cd67270b46a64fc88d22533bd704980af4d0f38d1d0ab1189a33c20cda90de7b",
+    null,
+    "capsules/Data/Images/Normal/000.JPG"
+  ],
+  "fit/good/d63beab4af1d.jpg": [
+    "051a7579e2a4aa9eae22a139c8eea690a52d692f7a69f4994b67fcf76975639f",
+    null,
+    "capsules/Data/Images/Normal/242.JPG"
+  ],
+  "fit/good/d6a78cc0fd2d.jpg": [
+    "d9e3ad0f390e78d8a484396bd1996244942c0103c8a0a1e8a2b2db74016c6c79",
+    null,
+    "capsules/Data/Images/Normal/116.JPG"
+  ],
+  "fit/good/d704602b51ca.jpg": [
+    "acc02c9ed94fd59340f2aef523df5f2cb2399738ac1f350f29948f9f5729e6c7",
+    null,
+    "capsules/Data/Images/Normal/383.JPG"
+  ],
+  "fit/good/d72a4243685f.jpg": [
+    "023fb5bc9c2a222477451bacaeac12ac42afbdc2fb0736337c61120cb4fffe5d",
+    null,
+    "capsules/Data/Images/Normal/167.JPG"
+  ],
+  "fit/good/d7dab8c1ebca.jpg": [
+    "6743b3729706a8fb46306b0ddb37aa36f6c993613a6e2713144ab43d140d56ed",
+    null,
+    "capsules/Data/Images/Normal/563.JPG"
+  ],
+  "fit/good/d8f266cb0570.jpg": [
+    "2877dcf6d9c2a4c4f9cd8a725b5762db4f7d3a48955cb8a3d3699b33b7d4cd6b",
+    null,
+    "capsules/Data/Images/Normal/130.JPG"
+  ],
+  "fit/good/daf8361dc6ea.jpg": [
+    "9f180ef4b6a83ec094930400fdd5f08793aaa0dce0351ec80b2ca114aafce496",
+    null,
+    "capsules/Data/Images/Normal/335.JPG"
+  ],
+  "fit/good/db0ca6367a16.jpg": [
+    "e1747c30232073b49973705f641ebab064e545ad66ccddab1f87f3bd095310d2",
+    null,
+    "capsules/Data/Images/Normal/195.JPG"
+  ],
+  "fit/good/db132d8368a1.jpg": [
+    "9bc229b873e1f1942aacabc773b1f63abef1cfc1c7e7ad8295d4db3e6f1fa160",
+    null,
+    "capsules/Data/Images/Normal/539.JPG"
+  ],
+  "fit/good/db2049389d29.jpg": [
+    "e90854775b81eab536a8f8b782cbf8a517cfe8c51f0df9d1c646914b5a67ea1c",
+    null,
+    "capsules/Data/Images/Normal/395.JPG"
+  ],
+  "fit/good/db3a6b5351b0.jpg": [
+    "58ae0d1e195bbe924ff8e070d62d1253eb7d6ac8fd32c5262ea840f849becf73",
+    null,
+    "capsules/Data/Images/Normal/030.JPG"
+  ],
+  "fit/good/db523a5cfc66.jpg": [
+    "1a95b629c9e6ac69efa5fbaae669ea227b1571dddec7e0fad7c29638d9614f0e",
+    null,
+    "capsules/Data/Images/Normal/101.JPG"
+  ],
+  "fit/good/db9ffff78209.jpg": [
+    "3fe13fbb9dea22e64a87168bc25c9d9c6d4f2f5b6de26b9a1762c579407d74d7",
+    null,
+    "capsules/Data/Images/Normal/511.JPG"
+  ],
+  "fit/good/dbeb42555a1f.jpg": [
+    "af8fd5135579e6fa94bc6e8d9f3ad4cc1561a35640ccb72afa6cdde63c0741b4",
+    null,
+    "capsules/Data/Images/Normal/501.JPG"
+  ],
+  "fit/good/dcbe1236d486.jpg": [
+    "0a628797d26d4961bb6bfafc2c901800451ae7a4230d982c5ac852e4c3b85078",
+    null,
+    "capsules/Data/Images/Normal/537.JPG"
+  ],
+  "fit/good/dd30d5f5c7bf.jpg": [
+    "420f41f7981199e41c782b5bfa5129d48be102c123e58fbdd168d6139c59999c",
+    null,
+    "capsules/Data/Images/Normal/176.JPG"
+  ],
+  "fit/good/dd74c1c684be.jpg": [
+    "7a1e2ba8c37cd1b538bf215de3f4e2b010d575d42666aa5c76e91eda4e90d73d",
+    null,
+    "capsules/Data/Images/Normal/420.JPG"
+  ],
+  "fit/good/ddd2e977ecd9.jpg": [
+    "d5857348a91d39244d345b76160c33457a4bd3aa971d1ba069f4391683316d31",
+    null,
+    "capsules/Data/Images/Normal/278.JPG"
+  ],
+  "fit/good/ddf3f9085a65.jpg": [
+    "3bb50be981f35a86db7ce6f68738e6ce878605a46e85dd2006aed34ae8ce1e99",
+    null,
+    "capsules/Data/Images/Normal/052.JPG"
+  ],
+  "fit/good/de41ac9bf752.jpg": [
+    "6bb7ba187c5a564788408da59caa49085d0786b97b83b35f28af83429b442b05",
+    null,
+    "capsules/Data/Images/Normal/067.JPG"
+  ],
+  "fit/good/debe6bdb01fe.jpg": [
+    "5f2cda907f6a87b9e9f3be53dba04e1144dc5a42b5e0189a2535087ec2cd706a",
+    null,
+    "capsules/Data/Images/Normal/388.JPG"
+  ],
+  "fit/good/dfa8514d56cf.jpg": [
+    "63c11ad579230517557fb58544f8c251f3f776967803747625272d1af1f3c886",
+    null,
+    "capsules/Data/Images/Normal/147.JPG"
+  ],
+  "fit/good/e15ecca7c8b5.jpg": [
+    "88eeaf85b182f6222ff92f944ab0e381a97d10cfb1f6a19cec459270aa1764df",
+    null,
+    "capsules/Data/Images/Normal/322.JPG"
+  ],
+  "fit/good/e1b05199a013.jpg": [
+    "02ac63f6ef590ed7c16d36fa9f93b9068f3e86c68d8bd63e8d961b5d3d1de0af",
+    null,
+    "capsules/Data/Images/Normal/309.JPG"
+  ],
+  "fit/good/e1d6edf637a2.jpg": [
+    "406629bc963e2e43d7cfccdb9cb15d1576e7fb9b69958d791f6f727151aa1595",
+    null,
+    "capsules/Data/Images/Normal/596.JPG"
+  ],
+  "fit/good/e219965afc28.jpg": [
+    "8b4a6aae328237448d571e45d23522f08cb8d1f6d80fda281286852331e0efa2",
+    null,
+    "capsules/Data/Images/Normal/408.JPG"
+  ],
+  "fit/good/e29439517f3b.jpg": [
+    "2abb7c6f7780f352ac22c36120bfd4a74eb2b2c87c1024f63c192675e4714b30",
+    null,
+    "capsules/Data/Images/Normal/137.JPG"
+  ],
+  "fit/good/e2e281f40539.jpg": [
+    "9df6efbf6eef3df534cd885973fafc39f9e111f23f3bd2b1de17559e82d2c956",
+    null,
+    "capsules/Data/Images/Normal/459.JPG"
+  ],
+  "fit/good/e360f8bd8c5b.jpg": [
+    "83c20c2e2dd6fc2bdfcb8d6eb424f915917361e3da826d3749b7990d12dcce73",
+    null,
+    "capsules/Data/Images/Normal/014.JPG"
+  ],
+  "fit/good/e37ca48e6aac.jpg": [
+    "3a9ccd41ddcf9ff3f677187de3025c6b722ae0ce60a415a89ff67bb4f9e00e29",
+    null,
+    "capsules/Data/Images/Normal/039.JPG"
+  ],
+  "fit/good/e3bdc02fc3d1.jpg": [
+    "7edc4c92e4438511630c83a1cc4ec8e854c79572fbdef3ff47849ef49769b538",
+    null,
+    "capsules/Data/Images/Normal/089.JPG"
+  ],
+  "fit/good/e3f2145716cf.jpg": [
+    "709d457d2abb1f44f56ecdd4cacbe214e1670da589210ff09924b86243394585",
+    null,
+    "capsules/Data/Images/Normal/122.JPG"
+  ],
+  "fit/good/e45b131ebc53.jpg": [
+    "0519a1b9f46ed4ab7e9ebe4a6f8a5d5d3dfb0787ea4df13b455c8785f4f38461",
+    null,
+    "capsules/Data/Images/Normal/022.JPG"
+  ],
+  "fit/good/e47e4a00657d.jpg": [
+    "be4baadc35bbab99dbab7b2910c5f76208aa73c6d9c64ae639c1e8f167683afd",
+    null,
+    "capsules/Data/Images/Normal/149.JPG"
+  ],
+  "fit/good/e503fb815a8d.jpg": [
+    "f98e42416a53e263999aba29fd2ae8e67c5d2d1834c03a3f0c41f5597966f832",
+    null,
+    "capsules/Data/Images/Normal/226.JPG"
+  ],
+  "fit/good/e53c518a14e1.jpg": [
+    "8a65e66f9d68ccc87e94097f35afb0d8a45bc95b39d8ec347af90dfc37aeaca2",
+    null,
+    "capsules/Data/Images/Normal/516.JPG"
+  ],
+  "fit/good/e786d8daf2d1.jpg": [
+    "c3331be63c704f585b9926083c5685f73818475e0396e57ddcf90a969141fa86",
+    null,
+    "capsules/Data/Images/Normal/499.JPG"
+  ],
+  "fit/good/e796b1f0fd6a.jpg": [
+    "a0112afe7eb98c2ddbee66d077c0c79f049ee325e534fdc6e09a831574928291",
+    null,
+    "capsules/Data/Images/Normal/029.JPG"
+  ],
+  "fit/good/e899f45649e8.jpg": [
+    "2e09a966e3439ba8c08c56718c7bc713418d62cd1106793ac5791312e93a7c5d",
+    null,
+    "capsules/Data/Images/Normal/588.JPG"
+  ],
+  "fit/good/e970c2d8fe18.jpg": [
+    "1fb3c5f3242af1761846d709f8964a8e47006c0e3a3329c249e7f82844e4349b",
+    null,
+    "capsules/Data/Images/Normal/526.JPG"
+  ],
+  "fit/good/e99342f774c1.jpg": [
+    "53430ecb9b23765c2321d6d8a1d20150f38ba60fe364761197ef4795db44f108",
+    null,
+    "capsules/Data/Images/Normal/505.JPG"
+  ],
+  "fit/good/ea30e06c31a9.jpg": [
+    "ea18862c451715549141d4b943e804442d8e4aeb4934fb1301be610598466654",
+    null,
+    "capsules/Data/Images/Normal/360.JPG"
+  ],
+  "fit/good/ead5518f801f.jpg": [
+    "2f47073495dd597c5e2403714bdd8bd380cdee22947c5434ddc52c8586de8455",
+    null,
+    "capsules/Data/Images/Normal/138.JPG"
+  ],
+  "fit/good/eba617a6ee5e.jpg": [
+    "5503b39a6b4f418ea60e22dc948a4897729471257e52709ddd58d2ef36bfcb57",
+    null,
+    "capsules/Data/Images/Normal/449.JPG"
+  ],
+  "fit/good/ec940dbc68b5.jpg": [
+    "8dd1a6b1d10828872d66b3d81be0569a148d52f826b8bf939ec6e9b112523014",
+    null,
+    "capsules/Data/Images/Normal/571.JPG"
+  ],
+  "fit/good/ecb4b67efa02.jpg": [
+    "d15cde9ec047ce16aa1047a7d6bcba400b332a99c1c5e39cc9d96d57a263780e",
+    null,
+    "capsules/Data/Images/Normal/260.JPG"
+  ],
+  "fit/good/eccd2c980cb9.jpg": [
+    "07ad69b265cb3b486d9ed219809e1924701895d78465b5ed3b3922492562e1ff",
+    null,
+    "capsules/Data/Images/Normal/540.JPG"
+  ],
+  "fit/good/ed31e39b334f.jpg": [
+    "bda391da7d727ee2f4b7a0345dcac045ad7df6e13085334edb907d78ff1f5523",
+    null,
+    "capsules/Data/Images/Normal/323.JPG"
+  ],
+  "fit/good/ef2f8997549a.jpg": [
+    "9477d76ec4932e9e74749261f1ce560bd0de2134d9b70ba66267944b7b14d61a",
+    null,
+    "capsules/Data/Images/Normal/509.JPG"
+  ],
+  "fit/good/f181b9aa1c45.jpg": [
+    "4b36d75ff09ed8d8c6619dfd13885b4a5f31314f1fdfaea02139a1da0cd0667d",
+    null,
+    "capsules/Data/Images/Normal/042.JPG"
+  ],
+  "fit/good/f23f9ff2d70b.jpg": [
+    "c1f0428b1ad3ec4f0ed74c8e41246917bd262628d1b0ea679c6541318d764b63",
+    null,
+    "capsules/Data/Images/Normal/424.JPG"
+  ],
+  "fit/good/f2ff4931ebc5.jpg": [
+    "350a425f5ed7eedd0b4b4fd8c477b386a1aaa4af5ba9cd8600f537237646ab53",
+    null,
+    "capsules/Data/Images/Normal/391.JPG"
+  ],
+  "fit/good/f42ef69ee075.jpg": [
+    "323693595183b66ff9895f6fa94191df3c04a68379d5d1a33e0a812787291eb3",
+    null,
+    "capsules/Data/Images/Normal/341.JPG"
+  ],
+  "fit/good/f42f377a0c9b.jpg": [
+    "228c87752ce4445246269ede4c718e06f1d882da8a5a6827a4c472d75dca1d15",
+    null,
+    "capsules/Data/Images/Normal/476.JPG"
+  ],
+  "fit/good/f43eabd4895a.jpg": [
+    "291bea0dbb9c0b696edf39986dffa5a82ce541c80f6140ad406b140cf841c00a",
+    null,
+    "capsules/Data/Images/Normal/448.JPG"
+  ],
+  "fit/good/f47d9348e358.jpg": [
+    "a4610a7d14623cb21d469117d4c8ba1614013402a345dc7e27dc089ea874c8be",
+    null,
+    "capsules/Data/Images/Normal/276.JPG"
+  ],
+  "fit/good/f59bbd3e3b42.jpg": [
+    "c5409fa4ffaeed87ea3a71eb266a960a92918e4332d944e015b3116d9243174c",
+    null,
+    "capsules/Data/Images/Normal/070.JPG"
+  ],
+  "fit/good/f5acb8577507.jpg": [
+    "38c0134a243369d3d33fad33bb46de589b566cf0c0d66261e19d745e52e32554",
+    null,
+    "capsules/Data/Images/Normal/012.JPG"
+  ],
+  "fit/good/f5c780285c91.jpg": [
+    "a3fd0dc2566415b75edb007c5d01399cddbe5694543767a6f58328c84c57a642",
+    null,
+    "capsules/Data/Images/Normal/193.JPG"
+  ],
+  "fit/good/f615f6ca558d.jpg": [
+    "630542ccb122d33a82a8c51c2abc9a752c0abe0e36de61943275db981abb76fe",
+    null,
+    "capsules/Data/Images/Normal/220.JPG"
+  ],
+  "fit/good/f66983d84da4.jpg": [
+    "5e73190f7a7a07f13c795d7cbb70e854447def469543b679be9f31416de94397",
+    null,
+    "capsules/Data/Images/Normal/171.JPG"
+  ],
+  "fit/good/f6d0db8afba0.jpg": [
+    "325caffc284371950587553517026f39486edd9b01a4ad9f72fe1a67a2d1b14c",
+    null,
+    "capsules/Data/Images/Normal/557.JPG"
+  ],
+  "fit/good/f767581b994c.jpg": [
+    "03a537035092fff01d2b369c0194f26b4ac292e7981f83fbdbfef520bc2f9b15",
+    null,
+    "capsules/Data/Images/Normal/510.JPG"
+  ],
+  "fit/good/f790d33a5cad.jpg": [
+    "6ff97dd1fab9d2c03b0da87383a6403f3af977a68385dd17ea3d253dc1b0655a",
+    null,
+    "capsules/Data/Images/Normal/069.JPG"
+  ],
+  "fit/good/f79578121fa9.jpg": [
+    "b99893a3606f0bb8cd5e22ad5057952d389c71194a3c6b3dcf60d2dda641b4e9",
+    null,
+    "capsules/Data/Images/Normal/189.JPG"
+  ],
+  "fit/good/f7e87224b1b6.jpg": [
+    "5b965fc867aa3e0beac6d8b59f0b81ed1a5e876d34f3abdcf0a98eb8dc0c76b4",
+    null,
+    "capsules/Data/Images/Normal/364.JPG"
+  ],
+  "fit/good/f84d10bb32ca.jpg": [
+    "130497dde1adf594f9d4b7d45b18a654ca11c6a00d3991ffc9970485bb2baf71",
+    null,
+    "capsules/Data/Images/Normal/227.JPG"
+  ],
+  "fit/good/f896af7bba95.jpg": [
+    "b7c231db5c43a0343e8054fba6a5628244b4a62fe64589aa41b2f9dba7807d27",
+    null,
+    "capsules/Data/Images/Normal/010.JPG"
+  ],
+  "fit/good/f8bb9b95b2c6.jpg": [
+    "14855d6053841c075c149040f6379878c5649932642a0b2c5aa398b9533d7452",
+    null,
+    "capsules/Data/Images/Normal/035.JPG"
+  ],
+  "fit/good/f9ca27d8531a.jpg": [
+    "18c4c4ddb0c589313b015a101a6658c7cd3faed2367f9830f3d088a7ea2d62c9",
+    null,
+    "capsules/Data/Images/Normal/048.JPG"
+  ],
+  "fit/good/f9d3d343ee10.jpg": [
+    "086a6c4bf835fcce3d8e9f9368b327f295a92d79307405f040b2a9d755e3a5d0",
+    null,
+    "capsules/Data/Images/Normal/600.JPG"
+  ],
+  "fit/good/fa7863d84992.jpg": [
+    "5553709416e07409ee99e50ea12fe077e4d695bb94e91d883fc049c5011923af",
+    null,
+    "capsules/Data/Images/Normal/536.JPG"
+  ],
+  "fit/good/fa8184851f45.jpg": [
+    "4623271751c74f6ab780c67f00815b0f03000d038ec2e2abda0f7882f321f282",
+    null,
+    "capsules/Data/Images/Normal/556.JPG"
+  ],
+  "fit/good/fd2345536b41.jpg": [
+    "5b72561383626509d8bbe4caeffe8a887e90939bfb9f8806bd4178d2b63a6faf",
+    null,
+    "capsules/Data/Images/Normal/234.JPG"
+  ],
+  "fit/good/fdbe9c3f79b5.jpg": [
+    "01dea0adb15dc66550763c3329ea4c63b4aaccaddd47ebcee9ce30efe451500c",
+    null,
+    "capsules/Data/Images/Normal/434.JPG"
+  ],
+  "fit/good/fe7ba9ce1c23.jpg": [
+    "467642cf1a6703e930fb9e20417da407085d6dad012b5eb34444f2a763d054c7",
+    null,
+    "capsules/Data/Images/Normal/188.JPG"
+  ],
+  "fit/good/ff7d1452517b.jpg": [
+    "6e78d27dbf71460d79e4b8fa3915c6e725a51f2a0fc86a52ebfb34a99d7ff11c",
+    null,
+    "capsules/Data/Images/Normal/498.JPG"
+  ],
+  "fit/good/fff89be920a1.jpg": [
+    "87204dd6ce3198fc6a3e7cf17a02fb31f72e0f4becdfa991fe8115971ce9a6fe",
+    null,
+    "capsules/Data/Images/Normal/250.JPG"
+  ],
+  "validation/good/0211f9fad05c.jpg": [
+    "c8a856275fd52a4c955b550310746114bc7c6ed34ed258dea181b8be3f854364",
+    null,
+    "capsules/Data/Images/Normal/457.JPG"
+  ],
+  "validation/good/0d1689badd41.jpg": [
+    "ac496858080828e1ab7fe0570ea89e9196a519db627a4f429d9fd2698266faee",
+    null,
+    "capsules/Data/Images/Normal/552.JPG"
+  ],
+  "validation/good/0fb1fa46666a.jpg": [
+    "896dfcfbbe81cba3924feb6a8eb1e267e6d99dab1db668dbb0313dc4604df6ed",
+    null,
+    "capsules/Data/Images/Normal/423.JPG"
+  ],
+  "validation/good/154b0f25d82c.jpg": [
+    "46d2c4eb9a620f50dc9e16b5aa5e32dc4a1020d5fa3c46a4a7ebc7617fadd1e2",
+    null,
+    "capsules/Data/Images/Normal/490.JPG"
+  ],
+  "validation/good/172b05248417.jpg": [
+    "d7da80c45ac34ae0deb71dd79a8f15b7ee3aa021a88a3b1dbc11aa5f153059c2",
+    null,
+    "capsules/Data/Images/Normal/488.JPG"
+  ],
+  "validation/good/18866051d812.jpg": [
+    "aa6c982bfad64153453611a42cd2fb34e50914a850c6b2bfb5804713d3ba5153",
+    null,
+    "capsules/Data/Images/Normal/179.JPG"
+  ],
+  "validation/good/1910a8da94ab.jpg": [
+    "fa722fa44086aaa0c53a34b316885e8933d153a583d584ec87ed5a48f0bf897e",
+    null,
+    "capsules/Data/Images/Normal/394.JPG"
+  ],
+  "validation/good/21c0fd74eb86.jpg": [
+    "928494fb2bd7aa6d1bbfc179174e88598b9f04335fa190b6653f6bc6cc82564d",
+    null,
+    "capsules/Data/Images/Normal/208.JPG"
+  ],
+  "validation/good/239437e67308.jpg": [
+    "e29912c32ba2d3d9299c9307b71b3a6677bb092703921e548778be3829c716b2",
+    null,
+    "capsules/Data/Images/Normal/178.JPG"
+  ],
+  "validation/good/2466c896c4cf.jpg": [
+    "9a0f2f4690b66a13843c8d83b5797ab8f64396d2ca94be649a1e84e8e8b95f63",
+    null,
+    "capsules/Data/Images/Normal/240.JPG"
+  ],
+  "validation/good/2519e8682e97.jpg": [
+    "649fded828d1a702e7ddb44721bbfc8e61fcb402317c427cfeed830689883b40",
+    null,
+    "capsules/Data/Images/Normal/261.JPG"
+  ],
+  "validation/good/26a592a47169.jpg": [
+    "4abc1bcf9ff4f8e7ab7f26586e80fd28fb9a377462a3ab42df3d59823af31b73",
+    null,
+    "capsules/Data/Images/Normal/484.JPG"
+  ],
+  "validation/good/299a17091a8e.jpg": [
+    "be385af588920c8ef2396ce7e32bb5e83606c6a081314ae7c4e5ad590ea5c20f",
+    null,
+    "capsules/Data/Images/Normal/525.JPG"
+  ],
+  "validation/good/32114b2d1ede.jpg": [
+    "87888d21cdb0bf1a9076caacb97a856604bc25f96aeb59e11eead8c94d6da40b",
+    null,
+    "capsules/Data/Images/Normal/174.JPG"
+  ],
+  "validation/good/32762007af94.jpg": [
+    "95ca29e24f4086e5c8b3c66150f9996648e1bb848b1ee12e024bad6106908518",
+    null,
+    "capsules/Data/Images/Normal/024.JPG"
+  ],
+  "validation/good/38ca40250f36.jpg": [
+    "2af138b17b2d89637f6da12a1861a512054329760c6d95487e878a945d688be2",
+    null,
+    "capsules/Data/Images/Normal/172.JPG"
+  ],
+  "validation/good/3d0c4e5fe021.jpg": [
+    "6c6b66017480cd08f4b80e8987eab0fda743d7e7fa25aa60522a34b85866397d",
+    null,
+    "capsules/Data/Images/Normal/303.JPG"
+  ],
+  "validation/good/4425401318f1.jpg": [
+    "a64cce91f6a83feb03c4bd47892fefc4ec5711eb97c94aae4ebd8c07eac13f90",
+    null,
+    "capsules/Data/Images/Normal/214.JPG"
+  ],
+  "validation/good/449b0974fc15.jpg": [
+    "88b608c809a82ecd1cbefa6fb631aa13db25e6ece29260d568bcdd76254b2b6d",
+    null,
+    "capsules/Data/Images/Normal/237.JPG"
+  ],
+  "validation/good/46d66563025b.jpg": [
+    "3750ca3ad5914149cc06f3bd1e689192dc22a5a0d4df80306b5555b176edd398",
+    null,
+    "capsules/Data/Images/Normal/400.JPG"
+  ],
+  "validation/good/47bd121cd5f7.jpg": [
+    "e1ea3847a1e304ede57612990143369216af21fb8502e6c00ac9cfdcc29a9b8e",
+    null,
+    "capsules/Data/Images/Normal/215.JPG"
+  ],
+  "validation/good/498fa007d9b3.jpg": [
+    "63d8663a2bea6d49b16857e2d9c338ddb51747a40cd947b1dd47525fa5c7eeb5",
+    null,
+    "capsules/Data/Images/Normal/320.JPG"
+  ],
+  "validation/good/4c5ea2433b09.jpg": [
+    "4e09930f335abce771656507908dc027c7bc50c08ce257e8068e7fe9a5af6e67",
+    null,
+    "capsules/Data/Images/Normal/016.JPG"
+  ],
+  "validation/good/600b63dafae0.jpg": [
+    "bfe63ea8b2e9711e24f51010c216aa0d4d132b63eebf22b2d5c5b20ac025e268",
+    null,
+    "capsules/Data/Images/Normal/026.JPG"
+  ],
+  "validation/good/65eeba638db2.jpg": [
+    "d8f214838dd78a6ae266e707b9c50db2d0c8dbd6a78c4c6cb6759703ece01110",
+    null,
+    "capsules/Data/Images/Normal/294.JPG"
+  ],
+  "validation/good/691c8530780e.jpg": [
+    "380fe872d6d43c8743a9d602f318bf9e74170dd4c7c57290c625962103d88863",
+    null,
+    "capsules/Data/Images/Normal/187.JPG"
+  ],
+  "validation/good/6949be3d6260.jpg": [
+    "b61d2d268ff389e7278859574a83c6f6b73c5960743d805e7935cd44268eba3c",
+    null,
+    "capsules/Data/Images/Normal/520.JPG"
+  ],
+  "validation/good/6a71ce8a6df3.jpg": [
+    "6fcc7d83475ea381441984ef330302e3f89b71c88356c95cc27ffc92e64e0175",
+    null,
+    "capsules/Data/Images/Normal/377.JPG"
+  ],
+  "validation/good/6af6ecfd5fc0.jpg": [
+    "6733a718ee3c1dd89cb60b9927e0b289d00b32839a3ded7cbf2a3b968783f913",
+    null,
+    "capsules/Data/Images/Normal/333.JPG"
+  ],
+  "validation/good/6c0d29b92666.jpg": [
+    "162e3d0a08a60eda441aac964e98e7a83f30d879a94b7545c3d646f27f52ca18",
+    null,
+    "capsules/Data/Images/Normal/196.JPG"
+  ],
+  "validation/defect/0209731ed191.jpg": [
+    "1f2df7c2d030b4a46f683881d7c2c38ee0e1b9f84dbb629d7bb1a583f6a399bd",
+    null,
+    "capsules/Data/Images/Anomaly/038.JPG"
+  ],
+  "validation/defect/0337466c4330.jpg": [
+    "7a8700a24dfecab9ee0bbc21d2bb7df45e1368b92317478f6799fc0708600e41",
+    null,
+    "capsules/Data/Images/Anomaly/011.JPG"
+  ],
+  "validation/defect/061e771597e4.jpg": [
+    "9cef58d60be0b0160d81d0fe89d9ccfbb0b26d464ad0147fd8d3550525858ab2",
+    null,
+    "capsules/Data/Images/Anomaly/080.JPG"
+  ],
+  "validation/defect/08fd91272f45.jpg": [
+    "2ec22b862241ebc471d4277b540186a5b01d6ed3c80bb8e169ce7b3d61d758a8",
+    null,
+    "capsules/Data/Images/Anomaly/025.JPG"
+  ],
+  "validation/defect/178abc339b3f.jpg": [
+    "36838aa893dc60f046c2aafb08690c78c86887745ebf31556bb5b2235eb0bc34",
+    null,
+    "capsules/Data/Images/Anomaly/092.JPG"
+  ],
+  "validation/defect/17948ceed992.jpg": [
+    "1a1308b287b8bdba385cafd7a8f03454eac32b1d57e8adb2974bd31d63ea2018",
+    null,
+    "capsules/Data/Images/Anomaly/004.JPG"
+  ],
+  "validation/defect/193fa721a2c8.jpg": [
+    "2d5215b146325324ed1ae6cb5b504246eb836961e14ccd8f5791f95b04937174",
+    null,
+    "capsules/Data/Images/Anomaly/072.JPG"
+  ],
+  "validation/defect/198127467278.jpg": [
+    "61be570e0e9657c488fdeecaf59c1d9ca1812d509617b75f5eeffda49936c6fc",
+    null,
+    "capsules/Data/Images/Anomaly/089.JPG"
+  ],
+  "validation/defect/1d13f3246417.jpg": [
+    "854c2f405e6053dd3d76709afe32c0922000064bfb70e38ffe5f6a5d4b574cfb",
+    null,
+    "capsules/Data/Images/Anomaly/056.JPG"
+  ],
+  "validation/defect/1f28800f8333.jpg": [
+    "dd99aaa7becab7d191301495c40f7eef1edc4c55a63044e4f733b9cd039dc55b",
+    null,
+    "capsules/Data/Images/Anomaly/007.JPG"
+  ],
+  "validation/defect/249dee5cff03.jpg": [
+    "ebded48545b34465783f40a63daa8a5d6f6e591aabb8d7fb27e31446884b98fe",
+    null,
+    "capsules/Data/Images/Anomaly/031.JPG"
+  ],
+  "validation/defect/260c5795c6ad.jpg": [
+    "25e622aa9613a2c8014b4aa23b6dff3d674235b8c1bdbe3dbc2b5206a6b4b242",
+    null,
+    "capsules/Data/Images/Anomaly/027.JPG"
+  ],
+  "validation/defect/27b69c7aed47.jpg": [
+    "c85ecd2e83d16e0fb09eccf18ec4d64a60b430d22929a0c5f83c44e23300a251",
+    null,
+    "capsules/Data/Images/Anomaly/069.JPG"
+  ],
+  "validation/defect/27ed7ae8475e.jpg": [
+    "d7f7c9c8c08cc165fe26e774ed08a0eff56dd7aba8c0469db8cd15786fbe581a",
+    null,
+    "capsules/Data/Images/Anomaly/051.JPG"
+  ],
+  "validation/defect/27f38c8b5127.jpg": [
+    "3d3090bc69e6eb7520dee19a52fb82b46d0df9c87b707f2e8b6c089a06ae8a4c",
+    null,
+    "capsules/Data/Images/Anomaly/079.JPG"
+  ],
+  "validation/defect/29e87b935a9f.jpg": [
+    "d00edd4648f01ec7287f9130f3054efb4c74d8c2c46076bb2218ea87f5731e86",
+    null,
+    "capsules/Data/Images/Anomaly/037.JPG"
+  ],
+  "validation/defect/2bbb233dd575.jpg": [
+    "62c2d4cada46ee6df1bcbeae885f5a8078a277a9b66a625e00efad53920ee469",
+    null,
+    "capsules/Data/Images/Anomaly/047.JPG"
+  ],
+  "validation/defect/2f0c898c3955.jpg": [
+    "e8ae9646eb3eb8d80d90f76b5790cd2e412a4260adb58d0f91f4a51e093618f9",
+    null,
+    "capsules/Data/Images/Anomaly/030.JPG"
+  ],
+  "validation/defect/300c2b9da541.jpg": [
+    "ef81eb09cc2b2d5ab9c83b4bfb471642915ebbaa726e86837c6476f069c198cc",
+    null,
+    "capsules/Data/Images/Anomaly/042.JPG"
+  ],
+  "validation/defect/32dcef87c49b.jpg": [
+    "3e86213d38018e27329db20767082462a05fcd9050a500bb5b84fff9b917c184",
+    null,
+    "capsules/Data/Images/Anomaly/048.JPG"
+  ],
+  "validation/defect/33718221c32a.jpg": [
+    "39d3fc9ecb2f2b16c1dcc68763aeed5b3e5b46183060e4c61ed301d46ed9a23c",
+    null,
+    "capsules/Data/Images/Anomaly/029.JPG"
+  ],
+  "validation/defect/34868ecbe8c0.jpg": [
+    "b637a51c09fde9021cb3300637b230ef2be1587dfc522ab01bb6c1f1435150d2",
+    null,
+    "capsules/Data/Images/Anomaly/093.JPG"
+  ],
+  "validation/defect/3648412a5f3f.jpg": [
+    "4fe666b3b8435f2dbf947f1e747708e12cac41344f905f8c5b40bff01b5c6f91",
+    null,
+    "capsules/Data/Images/Anomaly/070.JPG"
+  ],
+  "validation/defect/3d40484ef82a.jpg": [
+    "079bad0dd4868569f1c4e6b2b32cccaccad5c4eb13da4258f260a3c8de74adb1",
+    null,
+    "capsules/Data/Images/Anomaly/063.JPG"
+  ],
+  "validation/defect/420019392379.jpg": [
+    "8d8cc24150e90f19ce126aa35818ac77cf6d704e9bc6edaef4cc7243ced57c67",
+    null,
+    "capsules/Data/Images/Anomaly/074.JPG"
+  ],
+  "validation/defect/4645fee48c1e.jpg": [
+    "b9ed2987cca49e3c0c1af0ff8fccbe77c30399cb437a6400335dcc20a6cc1dcc",
+    null,
+    "capsules/Data/Images/Anomaly/003.JPG"
+  ],
+  "validation/defect/49c398b85119.jpg": [
+    "eea4efea3c52bcd2ca70f0e45b8481ef8e221fd570f5522f3c5e05ba1c6bf1fe",
+    null,
+    "capsules/Data/Images/Anomaly/068.JPG"
+  ],
+  "validation/defect/4c0861626387.jpg": [
+    "06ef43cd414a4fa4186c60945fae61f5d3e8180cbd8cf029969aabf4d41c4829",
+    null,
+    "capsules/Data/Images/Anomaly/095.JPG"
+  ],
+  "validation/defect/4d1863708e90.jpg": [
+    "24a0b60b3243ea2a59d3cb0f40ba052c2f1906b879d4158b8e442e1ece8a13c4",
+    null,
+    "capsules/Data/Images/Anomaly/097.JPG"
+  ],
+  "validation/defect/534d7d75937d.jpg": [
+    "7b996ff067802a71cc64b58d2c5b24466b69fdf9cced43b0ba0fae80f917ab2f",
+    null,
+    "capsules/Data/Images/Anomaly/066.JPG"
+  ],
+  "validation/defect/5442766a1950.jpg": [
+    "ec006da05bcd480f74a5ba78ded735922d52071cd23895d211d99dd844a3d997",
+    null,
+    "capsules/Data/Images/Anomaly/098.JPG"
+  ],
+  "validation/defect/552c93b6f2ac.jpg": [
+    "dde7bd9bf2e1fad6bf2f870a590787f0d1415941d2449e0eb6b60a7d1f9033e5",
+    null,
+    "capsules/Data/Images/Anomaly/094.JPG"
+  ],
+  "validation/defect/590da83e7bd1.jpg": [
+    "8cd3bb3bd7ba547b9657cb29cb294fad7a84748e958beae22e41ab445c3cf6ea",
+    null,
+    "capsules/Data/Images/Anomaly/055.JPG"
+  ],
+  "validation/defect/5e471f8430dc.jpg": [
+    "96a2719dfc8848be8b599292d54e7722527bcb605f88d35edb3dafa7c291fa40",
+    null,
+    "capsules/Data/Images/Anomaly/061.JPG"
+  ],
+  "validation/defect/5efa1bd65790.jpg": [
+    "31b2655950df390aef9c28d8a281e5856e9a5fbddd1fd70c29e0f7378c01ff6b",
+    null,
+    "capsules/Data/Images/Anomaly/026.JPG"
+  ],
+  "validation/defect/60ae93523c8f.jpg": [
+    "b19cbb22e17ad56f89f06565b767b6f02952e60948ae02d9fa17a3ed2bb15395",
+    null,
+    "capsules/Data/Images/Anomaly/052.JPG"
+  ],
+  "validation/defect/661871d5b7e7.jpg": [
+    "0231f0666627797dce80cad24bc07c936b42ce049eedd5ce02b729fac25011eb",
+    null,
+    "capsules/Data/Images/Anomaly/062.JPG"
+  ],
+  "validation/defect/66a7d86f7698.jpg": [
+    "b4b277b7ff315114f58229c3019ec67c77ed6726c849b6df64df33968f8a57ed",
+    null,
+    "capsules/Data/Images/Anomaly/020.JPG"
+  ],
+  "validation/defect/685e81fe84e1.jpg": [
+    "824182f89edc86a845afc1051109647da8215fb042f319138357d1ddea650753",
+    null,
+    "capsules/Data/Images/Anomaly/036.JPG"
+  ],
+  "validation/defect/69f640fdca0f.jpg": [
+    "4983726dedf4065781f8afbb42877a12ead69bccc39a4a98dbc004a245c7ef7c",
+    null,
+    "capsules/Data/Images/Anomaly/035.JPG"
+  ],
+  "validation/defect/6b6ff6b388ae.jpg": [
+    "4c153ece0caab93c81255cefa5fd0beff8a67829da3d68bfcc54a52ecb9b27d6",
+    null,
+    "capsules/Data/Images/Anomaly/057.JPG"
+  ],
+  "validation/defect/6c519075472b.jpg": [
+    "477d3ee41bcc1388518fa2a6d2e88a151e8ed065f675fe917791d82da188cb45",
+    null,
+    "capsules/Data/Images/Anomaly/034.JPG"
+  ],
+  "validation/defect/6d1983dff832.jpg": [
+    "1466a73e7bd28dfe1d6f4d20e5e6ba6a3c6b26872450847acc01fa38f187d693",
+    null,
+    "capsules/Data/Images/Anomaly/084.JPG"
+  ],
+  "validation/defect/6e99b9133a00.jpg": [
+    "b2761f576ce44102ad3ab7451e62c318450f73df6b7e71d6d2d732907a2cc5e9",
+    null,
+    "capsules/Data/Images/Anomaly/053.JPG"
+  ],
+  "validation/defect/761d12a46836.jpg": [
+    "9a50a28ac498f4e44315b9c532907683e89625d9240b7b4684f36a5384c37352",
+    null,
+    "capsules/Data/Images/Anomaly/082.JPG"
+  ],
+  "validation/defect/7670113c1be2.jpg": [
+    "c74443da481e4832d2f3e4093f7799792c4c36386734a987b753bf529fb7f33e",
+    null,
+    "capsules/Data/Images/Anomaly/002.JPG"
+  ],
+  "validation/defect/7aa94b4310c3.jpg": [
+    "d63231d49c17fa7942360cda9f079e36a60b97e938f672e24c3fb8513d1fb043",
+    null,
+    "capsules/Data/Images/Anomaly/014.JPG"
+  ],
+  "validation/defect/7eec6b86f4bf.jpg": [
+    "2a599f594db10a8cc88d88b4ceea9a2046b48fee4a62ce48d5b9548ca0e94fcf",
+    null,
+    "capsules/Data/Images/Anomaly/077.JPG"
+  ],
+  "validation/defect/80f77b4726ef.jpg": [
+    "6c53bd153e54a89597cb7fae72932eaf0c5b075508d22064f2394b9a2ccbd2ca",
+    null,
+    "capsules/Data/Images/Anomaly/086.JPG"
+  ],
+  "validation/defect/82846d546528.jpg": [
+    "027ebe2d21cf2b0b09ec5e6b690e2e7e8f14d18089d2d09878b0c4587b57d3f2",
+    null,
+    "capsules/Data/Images/Anomaly/023.JPG"
+  ],
+  "test/good/762c616b16d0.jpg": [
+    "f09b3af4b7237a0ca05e89ae58db33aafa22c7a207f0f23b88b592cb4d7ffc24",
+    null,
+    "capsules/Data/Images/Normal/288.JPG"
+  ],
+  "test/good/78e52285a01f.jpg": [
+    "c8d6723643ee7263f45b8f30661cc35b880fcb8d3c13d92eee3b23aaa96c8ce4",
+    null,
+    "capsules/Data/Images/Normal/594.JPG"
+  ],
+  "test/good/7aaaa31b5665.jpg": [
+    "61dc0bb115079776d0af6df13a04a4c54f8a8f6b23413a8f42110b6fe4ca5b03",
+    null,
+    "capsules/Data/Images/Normal/580.JPG"
+  ],
+  "test/good/803dce48f7c0.jpg": [
+    "36a42ae9f7e854a2bd4af3d11d758c7e8b47bc487895497d7b93f64250044efd",
+    null,
+    "capsules/Data/Images/Normal/402.JPG"
+  ],
+  "test/good/83fe730d5d3a.jpg": [
+    "9dda747ecd3c7df5faaca482342a7adb3dc3d41d952d25cc4e697d3d5295e9b5",
+    null,
+    "capsules/Data/Images/Normal/159.JPG"
+  ],
+  "test/good/8e68305c6b41.jpg": [
+    "575d54e68fec57e4891fcb567539a91fdf4cc5ecfc4fdf62c0fd201a5f7dbd6d",
+    null,
+    "capsules/Data/Images/Normal/483.JPG"
+  ],
+  "test/good/91ae24edd505.jpg": [
+    "8375d07ac412cf70ab15d5939b5c620676e29cdd96cc8315778b55bca6d78397",
+    null,
+    "capsules/Data/Images/Normal/514.JPG"
+  ],
+  "test/good/93e25398cbed.jpg": [
+    "2e66bec54809540dc3f4604670736cf6ec1dd8c6e8aa16c34ffa43e9ae9db7c0",
+    null,
+    "capsules/Data/Images/Normal/297.JPG"
+  ],
+  "test/good/9e0633bc8e18.jpg": [
+    "dc20b874660ea59375d3817e56b7976aa2fc5b2cfe8a1ae878a333fcb42886de",
+    null,
+    "capsules/Data/Images/Normal/324.JPG"
+  ],
+  "test/good/b087b17855f0.jpg": [
+    "26385bcdc6be046f50083924e7d37d188c859cffdfec53ec01a48a346748d4eb",
+    null,
+    "capsules/Data/Images/Normal/100.JPG"
+  ],
+  "test/good/c0c5d35c207e.jpg": [
+    "18a4bbcb05a5b4c6d99090f56e561cab09b5013108df44654ec5c217c3a6796a",
+    null,
+    "capsules/Data/Images/Normal/027.JPG"
+  ],
+  "test/good/c445f675a921.jpg": [
+    "bb311881e2be00893d94970ffe3fbd1f0c4a710caab1ffd06dccd1fc5689dfda",
+    null,
+    "capsules/Data/Images/Normal/569.JPG"
+  ],
+  "test/good/c46640d95684.jpg": [
+    "a6e2bcc662e11d34f94cde4b51bee82371cb70acad58aaeade50a32f9d9bbf8b",
+    null,
+    "capsules/Data/Images/Normal/427.JPG"
+  ],
+  "test/good/c8a5513e196d.jpg": [
+    "995e75260aa9baa1c07591617d6c07fd09dfc1343836e2319bfe9ed9e5ec05f9",
+    null,
+    "capsules/Data/Images/Normal/152.JPG"
+  ],
+  "test/good/cd49a2cb9da1.jpg": [
+    "64c45bdf9c1dba7862c5e72b29bc9b14948897a2e27c22d1829a5758db91e52e",
+    null,
+    "capsules/Data/Images/Normal/576.JPG"
+  ],
+  "test/good/d7107eaa5ee3.jpg": [
+    "9e668a702d51c9bde66e12036ee4203e918de9572e856ab585aaad963ab90614",
+    null,
+    "capsules/Data/Images/Normal/170.JPG"
+  ],
+  "test/good/d7eb7b72bb8c.jpg": [
+    "eb259e184bb3444fc1694c1fd7ffd62d976718ba001fd4cfc51e384b61997369",
+    null,
+    "capsules/Data/Images/Normal/363.JPG"
+  ],
+  "test/good/d837fffa9fed.jpg": [
+    "d94689bd9152a718b3f57a8d851d4afa668ae044f46a52b4c278d1430b21f4d8",
+    null,
+    "capsules/Data/Images/Normal/417.JPG"
+  ],
+  "test/good/d9ad4978034d.jpg": [
+    "5208bc2d0b7dd25aad3a209996ca7cd6ce829fa7cb157ecbcc08981d5153d8cc",
+    null,
+    "capsules/Data/Images/Normal/011.JPG"
+  ],
+  "test/good/ddebd600ac19.jpg": [
+    "7dd2b7a7f83a4ebf10cef136e040daac02a0ed107f8c4b3a29f02d713a31d0da",
+    null,
+    "capsules/Data/Images/Normal/046.JPG"
+  ],
+  "test/good/e072550b6099.jpg": [
+    "2501d321ac4cd8cf864a796de5c5d6065b0ef09d316bee9f1ff5274f236c3bcf",
+    null,
+    "capsules/Data/Images/Normal/306.JPG"
+  ],
+  "test/good/e08b3205af17.jpg": [
+    "ddafcbb8bf2cc718737fb3e9f53d3be67d8b6e5d66078ae30a787ec25ce4f66d",
+    null,
+    "capsules/Data/Images/Normal/168.JPG"
+  ],
+  "test/good/e0f539d10bd7.jpg": [
+    "f8e0bbf770950c7267c8763207f1e2b2f7584dd69bd7c1a3fd2bc1c6ea715366",
+    null,
+    "capsules/Data/Images/Normal/013.JPG"
+  ],
+  "test/good/ec7b1767048d.jpg": [
+    "16e50ee58080a26ed04cda5bc8f638c7767ef040e9d4d9592332be25e3f9bd8f",
+    null,
+    "capsules/Data/Images/Normal/545.JPG"
+  ],
+  "test/good/eea930833410.jpg": [
+    "b959ae8a9be3523400804a1d1c5eca221b03f153f671b764811f1d63a8e9ea30",
+    null,
+    "capsules/Data/Images/Normal/469.JPG"
+  ],
+  "test/good/ef834d5c5568.jpg": [
+    "2f1ba2384c2a78b47c558e2b1dca7777bd58f90fc202911838349b80e117bd9e",
+    null,
+    "capsules/Data/Images/Normal/518.JPG"
+  ],
+  "test/good/f36aec79d6ad.jpg": [
+    "da7fe508604e01f2582fb849e7e0d3ecfe5c6e6fd7f8cacd544588511b619001",
+    null,
+    "capsules/Data/Images/Normal/107.JPG"
+  ],
+  "test/good/f9ce75944776.jpg": [
+    "d504aaeeb39ff6cd1cea8c1491b68feb0910405e076c9c2282d965fc159a6635",
+    null,
+    "capsules/Data/Images/Normal/479.JPG"
+  ],
+  "test/good/fabb8d29e0d8.jpg": [
+    "00b9730fa9bfa7455392700e18ec3816ad25e99aa652e5b62158ed0e6321ad7d",
+    null,
+    "capsules/Data/Images/Normal/062.JPG"
+  ],
+  "test/good/fb08728b8066.jpg": [
+    "7cd658c80909e1254234aa29ca7a5ba0cc26eb0ae9ea9866c57c5a43c985997c",
+    null,
+    "capsules/Data/Images/Normal/286.JPG"
+  ],
+  "test/defect/867ecbc91e37.jpg": [
+    "6ae9de06a4b04c0cac24055c4ac4d41f527fb84461cfcce82f78743b4249748d",
+    null,
+    "capsules/Data/Images/Anomaly/017.JPG"
+  ],
+  "test/defect/875f2356c72e.jpg": [
+    "2f498f6317beb6bcc500c8346158b0bf946f7935efdf2ce741bb85982736e79d",
+    null,
+    "capsules/Data/Images/Anomaly/001.JPG"
+  ],
+  "test/defect/88d0f5f56ec6.jpg": [
+    "9e08569c2e17f34d23e87b080fa4c1d15c3436e9b54a273e2c2a367d0b7ead67",
+    null,
+    "capsules/Data/Images/Anomaly/018.JPG"
+  ],
+  "test/defect/8ac1ec046abe.jpg": [
+    "cf8f94bf33dee1db3e65fe33c044bd588ca32cf806020e4981403a4267e54958",
+    null,
+    "capsules/Data/Images/Anomaly/073.JPG"
+  ],
+  "test/defect/8eaffb47498f.jpg": [
+    "204079a6db01e36e3e1ab42eedebef52ffc711a5b3b41e909fcb9483b8e7e17e",
+    null,
+    "capsules/Data/Images/Anomaly/088.JPG"
+  ],
+  "test/defect/913fb67a9ec4.jpg": [
+    "8bf0415277f027b9538b1c2823a5a4d20b6a26c2c240651f1d31af061153e566",
+    null,
+    "capsules/Data/Images/Anomaly/005.JPG"
+  ],
+  "test/defect/929f586e6fd3.jpg": [
+    "920f268b027affed59062f6b6b51e3befae9ecbce7e7afe58a97954b707faaca",
+    null,
+    "capsules/Data/Images/Anomaly/032.JPG"
+  ],
+  "test/defect/94680f0b7d62.jpg": [
+    "4ab5b49babb4a9ca0e08603085d5be3f4ea1b235f68df9e58e08aafd1e4d1e65",
+    null,
+    "capsules/Data/Images/Anomaly/078.JPG"
+  ],
+  "test/defect/9635579cdfa2.jpg": [
+    "347141b297f140479a60442a3db700cf7074e23d712b183050aa622ff3e91a0c",
+    null,
+    "capsules/Data/Images/Anomaly/009.JPG"
+  ],
+  "test/defect/9bbb84658c19.jpg": [
+    "532a98d0aa17eeaa66ffc3e7c2b742a55544ecc5a23b972d92250dc2a929875d",
+    null,
+    "capsules/Data/Images/Anomaly/054.JPG"
+  ],
+  "test/defect/9c3a4d1e76a4.jpg": [
+    "f5d382363d848d1c05aac565436ea578f7486cdc57fec744fd7ecaa6d6d896fe",
+    null,
+    "capsules/Data/Images/Anomaly/059.JPG"
+  ],
+  "test/defect/9de40dfff372.jpg": [
+    "ed84358a5cb6435cc007de137e9af87d41339cbb2bbdaceb75d816804e04c775",
+    null,
+    "capsules/Data/Images/Anomaly/044.JPG"
+  ],
+  "test/defect/a109b72f3e93.jpg": [
+    "773dd09652f55e6638b07cb94e834e1cce3dc87db0f4af6bd7ff6001ddaaec04",
+    null,
+    "capsules/Data/Images/Anomaly/010.JPG"
+  ],
+  "test/defect/a1ed3461c998.jpg": [
+    "56cb2715a4f9a25345ca18207b6f5a0201dd2571596057f9a5735f7f63941d46",
+    null,
+    "capsules/Data/Images/Anomaly/060.JPG"
+  ],
+  "test/defect/a3c4302768db.jpg": [
+    "8811a1c8286355b61bf4453389b41d71491a9c8eb1e19cbb816d6ad7a79450c0",
+    null,
+    "capsules/Data/Images/Anomaly/090.JPG"
+  ],
+  "test/defect/a769d532c340.jpg": [
+    "3b708f519b6bb99bda22cd1286e8133a2bdd3acd65e32e147b4e9f788c41c5cc",
+    null,
+    "capsules/Data/Images/Anomaly/049.JPG"
+  ],
+  "test/defect/aa3f4b5896b2.jpg": [
+    "4adb5e12bafe86bc2c1d5a28e9ec036a5d59c8023f5656763cf810eef71ec854",
+    null,
+    "capsules/Data/Images/Anomaly/022.JPG"
+  ],
+  "test/defect/aa93501e66d0.jpg": [
+    "128abbeb46f7eaf1a9029c3dd09f30cb3039536da427602eb24ef24ece3034c8",
+    null,
+    "capsules/Data/Images/Anomaly/085.JPG"
+  ],
+  "test/defect/aefd47f74df3.jpg": [
+    "8d9b5ce00c577de232c8e5a01f7d182807915bf00d03c5f2a1fa228b2bb10bbb",
+    null,
+    "capsules/Data/Images/Anomaly/013.JPG"
+  ],
+  "test/defect/afbf687dacf6.jpg": [
+    "5845af86f1f7900f67ea3ea6f2c9376159851b4df52e5039b32b2037aaa5f29b",
+    null,
+    "capsules/Data/Images/Anomaly/099.JPG"
+  ],
+  "test/defect/afd28cf51ae0.jpg": [
+    "79d23fdbd0d89f44a563b7470f3cad3314e96646b8aada70ae75ce33da164158",
+    null,
+    "capsules/Data/Images/Anomaly/046.JPG"
+  ],
+  "test/defect/b39dc55d43cf.jpg": [
+    "b9c01389f0594e9ed77b6916b383c1dc3b7562ced8e38dca47f399ed6e3a1f77",
+    null,
+    "capsules/Data/Images/Anomaly/075.JPG"
+  ],
+  "test/defect/b4a10292ba09.jpg": [
+    "11eac38263b50479239545689d04afa6aba9a0b3f4ab46e89cc775e6dd38cab7",
+    null,
+    "capsules/Data/Images/Anomaly/083.JPG"
+  ],
+  "test/defect/b6992a8d8dcf.jpg": [
+    "f5c46f10b2c18e3a20c34fc2c219103af7aacf5458efe0f153274117182edf00",
+    null,
+    "capsules/Data/Images/Anomaly/021.JPG"
+  ],
+  "test/defect/bbe19a287211.jpg": [
+    "d66f071358136dcce1f3de1e439ec3786a312b9ee28bf7d4493ad3c440f038f5",
+    null,
+    "capsules/Data/Images/Anomaly/087.JPG"
+  ],
+  "test/defect/bc45cf4bc5d1.jpg": [
+    "8ba182f71c5033f2bb49d8f3950a9c2937fe5d98aabed3c5fbe212cf7e5aec13",
+    null,
+    "capsules/Data/Images/Anomaly/050.JPG"
+  ],
+  "test/defect/bee86aa1224a.jpg": [
+    "0dd37f21abeb0aac4145d068bf6253d02e01006f02c70b58388c43b2f61a8e76",
+    null,
+    "capsules/Data/Images/Anomaly/024.JPG"
+  ],
+  "test/defect/c2a61cee3df3.jpg": [
+    "47907e5d2ebcb7799a8460e6c8968c946b6d4052f31faf1a3a2990292649e863",
+    null,
+    "capsules/Data/Images/Anomaly/091.JPG"
+  ],
+  "test/defect/c42fd4eb7aaf.jpg": [
+    "99b4823c28a05d67fbb10faedbaf7f4af68be0ceef4cc221e7cbff1bdf9ba381",
+    null,
+    "capsules/Data/Images/Anomaly/041.JPG"
+  ],
+  "test/defect/c5bb64f25721.jpg": [
+    "b3b3ec7f42669a03c68d0cd103b28693b69e718b7bb6aaa9db4b73791ec9b9b1",
+    null,
+    "capsules/Data/Images/Anomaly/015.JPG"
+  ],
+  "test/defect/c6a3aa99f497.jpg": [
+    "42149d0cd8f986a0b20ff176febce5c8093022935000bab422951bab9c301647",
+    null,
+    "capsules/Data/Images/Anomaly/067.JPG"
+  ],
+  "test/defect/c9b20cb1da1f.jpg": [
+    "2fd90ec88dad0c75227c360325b92ec44cb70c8fca25d5625359414d0b572a6f",
+    null,
+    "capsules/Data/Images/Anomaly/045.JPG"
+  ],
+  "test/defect/ca6f44dca920.jpg": [
+    "2136ac7e37a3b1075d30843bd7903601beaf200ddea0f1a1d90e6cc6bc646ae1",
+    null,
+    "capsules/Data/Images/Anomaly/039.JPG"
+  ],
+  "test/defect/cba4fcc74562.jpg": [
+    "f0e2ceda62ced0ec1b0490dc44506d0c0d1ff3283b1381e9fd1fabd82e3b88c0",
+    null,
+    "capsules/Data/Images/Anomaly/008.JPG"
+  ],
+  "test/defect/ccc65b1ea3dc.jpg": [
+    "929e0320184243fee66e137cc5c0ec62d11755198bf9bd2e70ca1e20d7ff4777",
+    null,
+    "capsules/Data/Images/Anomaly/043.JPG"
+  ],
+  "test/defect/cd730c901c7d.jpg": [
+    "c22fdea7bc746ea980e64ed531d56033096200a3accd9613c4e7cdbc00b6b3d3",
+    null,
+    "capsules/Data/Images/Anomaly/040.JPG"
+  ],
+  "test/defect/cd921da335ec.jpg": [
+    "684bb1329e2c7ff6a2fc12593fbf36fc05a6adedfc8bb2e3ad34b7ccc56bd92b",
+    null,
+    "capsules/Data/Images/Anomaly/012.JPG"
+  ],
+  "test/defect/d5ddaceb8e8c.jpg": [
+    "6f516e484d4673228da3b6b091f95129db8de75fb12591d56b380e4b7c5e1a1a",
+    null,
+    "capsules/Data/Images/Anomaly/058.JPG"
+  ],
+  "test/defect/dbf37b62ed6d.jpg": [
+    "0cb4695dbf296914483a68825792f323068a81c004bee4caa934d50490180efe",
+    null,
+    "capsules/Data/Images/Anomaly/081.JPG"
+  ],
+  "test/defect/ddc0181ebab8.jpg": [
+    "25da770d157b22e69a795b713fa6825e473cebccf4987c0a8b2e10ff0ad45fab",
+    null,
+    "capsules/Data/Images/Anomaly/028.JPG"
+  ],
+  "test/defect/e02c1521fb47.jpg": [
+    "922049746157190f3c652682edd6b347e7f57fabd68a9b8d0a44f533d92097ee",
+    null,
+    "capsules/Data/Images/Anomaly/000.JPG"
+  ],
+  "test/defect/e5ff7b7be2ae.jpg": [
+    "e385c632cc2b2c1b39839114ab3d9543c367040a9ac66ac0b94527718ca22e1f",
+    null,
+    "capsules/Data/Images/Anomaly/076.JPG"
+  ],
+  "test/defect/e77c65dc5337.jpg": [
+    "b9f79dd4f821f61fd362710e43cdc41b927d9085c1bffd4fed720021860bdc42",
+    null,
+    "capsules/Data/Images/Anomaly/033.JPG"
+  ],
+  "test/defect/ee20e1581114.jpg": [
+    "b52fd87d22f2fbd714c203f0580e49bea71b33346eb39049514943f05c8eb01b",
+    null,
+    "capsules/Data/Images/Anomaly/016.JPG"
+  ],
+  "test/defect/ee225812daa9.jpg": [
+    "5b8f63f9c9f52c7920803749eb872d9ebfb236738ba26302cd05dad848ee14a0",
+    null,
+    "capsules/Data/Images/Anomaly/064.JPG"
+  ],
+  "test/defect/f071f319e8a8.jpg": [
+    "83b548ab468989f88a59c796bd237c12096b978b69c2cbe1948319ce3e6f22ca",
+    null,
+    "capsules/Data/Images/Anomaly/065.JPG"
+  ],
+  "test/defect/f59507c3a31c.jpg": [
+    "f9f6e20ce3ff13219bbca92f793d1858559fac68c706d8cb151882e7a7005e60",
+    null,
+    "capsules/Data/Images/Anomaly/096.JPG"
+  ],
+  "test/defect/f783b1fa0972.jpg": [
+    "e5b3481d4e323e64df2f0f500e8a7e8ef922a155cc9482f50fdf149dedf9a03c",
+    null,
+    "capsules/Data/Images/Anomaly/006.JPG"
+  ],
+  "test/defect/f967f4eae4b2.jpg": [
+    "5e4f0736154afc2e79e567ebfd1ff61216cdd5429951151522ce9c4ad9ca4047",
+    null,
+    "capsules/Data/Images/Anomaly/071.JPG"
+  ],
+  "test/defect/fc8870c92954.jpg": [
+    "ae0e251057b4cd08235f998b952945352176f1ef19fe9b2aa97793cf061ad3bc",
+    null,
+    "capsules/Data/Images/Anomaly/019.JPG"
+  ]
+}

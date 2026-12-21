@@ -12,3 +12,7 @@ NumPy and OpenCV are installed separately and retain their own licenses. No inst
 The [MIT license](LICENSE) covers the original OpenInspect software, including the exported Python runner. Third-party datasets, model weights and dependencies retain their own terms.
 
 The optional learned method adapts [PatchCore](https://arxiv.org/abs/2106.08265) by Roth et al. and uses [TorchVision ResNet-18](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html) ImageNet weights. The original authors and dataset providers retain their rights. The MIT license for this repository does not grant rights to third-party weights. Check the applicable terms before deployment or redistribution.
+
+The [dense comparison](benchmarks/dense-v1/README.md) includes two modified VisA PCB1 examples from Zou et al., cited above. Files `pcb1-hit.png` and `pcb1-wrong-location.png` combine the original anomaly photographs 027.JPG and 010.JPG with their corresponding mask contours, predicted regions, peak markers and frame boundaries. These examples retain [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The dense descriptor uses [TorchVision MobileNetV3 Small](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html) with ImageNet-1K V1 weights. The feature memory is inspired by Roth et al. The exporter downloads third-party weights separately. No weights or fitted model parameters from the dense studies are redistributed.

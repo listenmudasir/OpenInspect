@@ -1,0 +1,92 @@
+{
+  "inputs_sha256": "854abcb7d267b8bf67f18a667bfdc9f352a45ddb933c8a01f7172e347d1bde62",
+  "training_sha256": "ffed84e468ed8eed7a4060d4cda7e4d510e53e69f285b4a15c58abe8f0d387f2",
+  "calibration_sha256": "895c26e36d41c48e63633f7ee378b2aa1c4a1a23d4d5c7dd22ca8ad3178df8fe",
+  "version": "dense-v1",
+  "config": {
+    "shape": [
+      1070,
+      1404
+    ],
+    "paired": false,
+    "grouped": true,
+    "roi": [
+      0,
+      0,
+      1404,
+      1070
+    ]
+  },
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "primary": "masked",
+  "methods": {
+    "classical": {
+      "threshold": -0.02655676142592886,
+      "metrics": {
+        "tp": 21,
+        "fp": 0,
+        "tn": 25,
+        "fn": 4,
+        "recall": 0.84,
+        "false_call": 0.0,
+        "confidence": 0.95,
+        "recall_lower_95": 0.6703917019344094,
+        "false_call_upper_95": 0.1129281450068432,
+        "read_and_score_p95_ms": 18.311950063798577,
+        "auroc": 0.9536
+      },
+      "failed": [
+        "recall"
+      ]
+    },
+    "memory": {
+      "threshold": 1.7406755089759827,
+      "metrics": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 24,
+        "fn": 14,
+        "recall": 0.44,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.26985305870624643,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 35.127270268276334,
+        "auroc": 0.7168000000000001
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    },
+    "masked": {
+      "threshold": 1.0831838250160217,
+      "metrics": {
+        "tp": 11,
+        "fp": 1,
+        "tn": 24,
+        "fn": 14,
+        "recall": 0.44,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.26985305870624643,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 30.084555526264012,
+        "auroc": 0.9184
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    }
+  },
+  "model_sha256": "880086cafdef2f2f01222ab9dbc06436b597d202b1a16f7d1db011bc081402b7",
+  "encoder_sha256": "77dc3e09db5bb5396fc35acbb56895f88389aca2bb468f3a3d0f9f6d09bae432",
+  "numpy": "2.2.6",
+  "opencv": "4.12.0",
+  "onnxruntime": "1.23.2"
+}

@@ -1,0 +1,150 @@
+{
+  "test_masks": {
+    "test/defect/9729ecda8772.jpg": "0e459c5c421b1b9c037900b87e3d24ff14e237b0e9589ad51f2f9f1e3609060f",
+    "test/defect/97327c49e6bd.jpg": "91ec8c56446851d4d5e3f46635bb385d3ef7c268236753f776d10bfd69553e1a",
+    "test/defect/980cb9f4c0c5.jpg": "dbdf767c50abaafd61e0c02051e27b706c5329cfcbc45ecf37fd93c8985f40ff",
+    "test/defect/996bdce1063e.jpg": "462c140c0932c2da7f10d9ab825739239bce2cc17a2b226587b20a7a1d50229b",
+    "test/defect/99d2017c5e19.jpg": "1decad312462528b4ba6dd02a219cf9b4cafa49013ce56dd59aae1306f6234cf",
+    "test/defect/9aa494262a72.jpg": "68cbcaeb7b1598ddc7bbd726ca8ac1aa8608138d6f4d751918d884f82625bba0",
+    "test/defect/9f4946192dc5.jpg": "778326b7fc2ce9e9c4980e1c0545d547f56decc93f5db1f8d8591400ef41c8b9",
+    "test/defect/9fb5dfabf6da.jpg": "cead9fcb32e91b97ba3b5e763904bf7203eee109b1fcabd9c291779e7123947c",
+    "test/defect/ad1815b1a290.jpg": "2d0c5ff2bd00a5438f5a5735b9589fc8b7b23428f8ea1166b54982ea008130cf",
+    "test/defect/af79e861992e.jpg": "345795ef45f08c5954e540c47c40e6e693b46513c7d3e7101d1b81a81b988ac9",
+    "test/defect/b031c4178b85.jpg": "c1e92776b6c4f24a5209ea0e81ebc8095b0a61e280efa22d6c1cb8e14553e018",
+    "test/defect/b7818cb018d9.jpg": "006b576f85990178dbbb23228e0c318e382a3fc7c4cb2f9c8588fbf313746319",
+    "test/defect/b7fd834d76c6.jpg": "15cb78f85b535bd555c442e8af87682f33bcc2f779a85382bf8e90059b4d1c63",
+    "test/defect/bc8b18b60375.jpg": "4c9c12679b34fa0f320779aae7515e0cd53916839065ac89bc186d7c59141734",
+    "test/defect/be20aa4bcf06.jpg": "4007b7c4979c830427940254c0037e76c80797d1edc6f91e79d9ee1568b39e8f",
+    "test/defect/beb6d2fcb88f.jpg": "8b329a22a55839407415ee5c276e941daf6e4b18462f5949904f3196866079e6",
+    "test/defect/bfcf3d848a3f.jpg": "b4f4edb460d58fc6b56e06841ce69014b3e290d512fd3abdb4742c538183351e",
+    "test/defect/c09ad221a83d.jpg": "1870e7484bbbde98712d4c99c07f3024b101a856908593d2e0ab9083b8347790",
+    "test/defect/c0a210bc7635.jpg": "2d35b52b1d80be3d1f9e0094d90681af6767ff863bf24f14ef687b44c108b52a",
+    "test/defect/c2b375afaa97.jpg": "83095d09f222242d563b1ff352bcce92dcc4e731eb6fd1b39dbc1a7d55feb322",
+    "test/defect/c3806db96d34.jpg": "90d986aaa370bb5f4d1700d906141a6ab3d7645d9c0112bcc0a2ef615197f745",
+    "test/defect/c5599b7b3b97.jpg": "4e492361a358622aa959e1386e417f32994ad916afacc1dee7c498a2f515d5f8",
+    "test/defect/ca34f14be346.jpg": "5fb0c84cc6b5f597dc606d839b980b5cc61624a97e0e89868e15126fb2af2a2a",
+    "test/defect/ccaf9c9c1331.jpg": "f15c5437da23b5e1d08475f7fceff4f9b2eed5e24392ed6e5dac78ab933c7852",
+    "test/defect/cf05186e0a65.jpg": "2a0703b87a9f16860633ed7f5f6501bab9afb0cb85f2ef6b07c0e3ed0af67a34",
+    "test/defect/d1a04d8d8f5b.jpg": "ffdaf3ddea9c16c4152ec019080fc0840cd83edc05d99d104c4def6b17f02aff",
+    "test/defect/d337307afa25.jpg": "3930585e7c93cd9cdbb1a0e01dfcfb7c4d425b2e9eb3e05a66cba1d29b68bfa8",
+    "test/defect/d5adda9d20fb.jpg": "05565a6d3156a0c16c6a24afa1e46dcc850fde0420880f8b7b8912feabf3b9bc",
+    "test/defect/d87a884c4660.jpg": "36e10fe405158757dff0f22994affb1124b74f7d9ab589a4515ee20db675a68c",
+    "test/defect/da08bc4a45df.jpg": "d97dc22ca9b163e96e82c3bdf5b8712e35a6ba0b03e82c2a9d0116ddcaae01ca",
+    "test/defect/dd2544ea32e1.jpg": "e036175ba2f863465c420930119ec27c682e5723e3efd20607db62f368f73fe7",
+    "test/defect/dd9966cb357c.jpg": "9092ed9a8713fb61bdbe7cc002b3b43553cc406a76d97ae49a4dace47a9c0981",
+    "test/defect/de45d8e4c59d.jpg": "ca1fdb51e55be5dcd2e089b773e18d9af56953d017af35dc7ab157ccb1682a4d",
+    "test/defect/de56b314950d.jpg": "9eef54f835972a6fe390c34fcb65c7ef05738cf215729f6dd6b9dc3cefce4d77",
+    "test/defect/df648cf56d2b.jpg": "c48de6aa40cfe15227b061376d86301829dd34b3d87cc9bad848428bdbe3acbb",
+    "test/defect/e10f44859815.jpg": "064407d115d96fadf8139f6f3022f8ea05de9f4dcab3db07f5fb1561f4d98381",
+    "test/defect/e435479f4fe3.jpg": "36dd4ff2f3d824083d786749459f9a04280a8c5b403bbdec642b3e66f8c4a4f4",
+    "test/defect/e4cada5b3ec4.jpg": "46df5b49d7f4cb051c0e371288036d73e109334f917aafa67e83e4e226b8dba4",
+    "test/defect/e530ff70a0bd.jpg": "a4a93af1732bf9d3df1491ac89f212e4727354b885df67c5c2c41410b5c90d7d",
+    "test/defect/e5e7a9f06b48.jpg": "8ad3fa58ba33218264c9470d2e1883ecba5b58416dfaf853b18b9d15a7de2a87",
+    "test/defect/e756bd9dc575.jpg": "7472825ed6d8c5a6900f66f63f4b59f8442d3bbc940d6bb0a44fa8786ba9bcfc",
+    "test/defect/e7c5a2cb9763.jpg": "330a710840388f66fea820950c016a7ad518451fb981d320bcbb07f94f8a0702",
+    "test/defect/edcbc34357b1.jpg": "32ad837f976d06106f95f810a24d18c141c7ef5892e88b0ea9f165237d10f034",
+    "test/defect/f0259c0fbe2f.jpg": "fa25d31477f3f0fa7c646d30c1d972bd919876400ecc91000c889176f5263b1f",
+    "test/defect/f06272bf28eb.jpg": "4c21655ed7200f51698d14b2b43f72e20a009ce7be273ea1e946eb77b115b40b",
+    "test/defect/f29a0cd10315.jpg": "105115f5d8f3c67d6e2024d974fce9ca0505bd2c6aec72ae8ed74afda5f52b2a",
+    "test/defect/f72776201b2e.jpg": "6f490c923af5c22316822d014f6edfd98cfc8e69bbc1bb1e74705e5fda479332",
+    "test/defect/f74d17ee3a19.jpg": "0c8dcb20df952a2fcf18c56180211b99ec9e93c77847a64308813bc3021ec1e4",
+    "test/defect/f85ac65ed36b.jpg": "5a91bf85d73ffdb65f58a725b15ca21539680e732f413e356db049b0c967e6b1",
+    "test/defect/ff11f7c44dc3.jpg": "873e21c815832da29b9714a7233e60de90e9c7b3d1c42293111ae35753e8aa82"
+  },
+  "test_sha256": "7f1d0fdbfc0e49d8bf850a308c82960e64577e6f28d543a330097c0519f9f70c",
+  "status": "HOLD",
+  "primary": "masked",
+  "locked_sha256": "5af9d6502a4022482e9c1cf40e68ffee94f1a634b2aeb07102c506522caf2a96",
+  "test": {
+    "classical": {
+      "metrics": {
+        "tp": 28,
+        "fp": 1,
+        "tn": 50,
+        "fn": 22,
+        "recall": 0.56,
+        "false_call": 0.0196078431372549,
+        "confidence": 0.95,
+        "recall_lower_95": 0.43428237310806217,
+        "false_call_upper_95": 0.08967153829142743,
+        "read_and_score_p95_ms": 16.723073087632656,
+        "auroc": 0.9474509803921569,
+        "masks": 50,
+        "localized_reviews": 0,
+        "families": {
+          "pcb3": {
+            "defects": 50,
+            "flagged": 28,
+            "annotated": 50,
+            "localized": 0
+          }
+        }
+      },
+      "failed": [
+        "recall confidence",
+        "false-call confidence"
+      ]
+    },
+    "memory": {
+      "metrics": {
+        "tp": 16,
+        "fp": 4,
+        "tn": 47,
+        "fn": 34,
+        "recall": 0.32,
+        "false_call": 0.0784313725490196,
+        "confidence": 0.95,
+        "recall_lower_95": 0.21210409790461426,
+        "false_call_upper_95": 0.17055902294011582,
+        "read_and_score_p95_ms": 28.753082966431975,
+        "auroc": 0.7364705882352942,
+        "masks": 50,
+        "localized_reviews": 7,
+        "mean_iou": 0.04459107443990074,
+        "families": {
+          "pcb3": {
+            "defects": 50,
+            "flagged": 16,
+            "annotated": 50,
+            "localized": 7
+          }
+        }
+      },
+      "failed": [
+        "recall confidence",
+        "false-call confidence",
+        "latency"
+      ]
+    },
+    "masked": {
+      "metrics": {
+        "tp": 11,
+        "fp": 4,
+        "tn": 47,
+        "fn": 39,
+        "recall": 0.22,
+        "false_call": 0.0784313725490196,
+        "confidence": 0.95,
+        "recall_lower_95": 0.12855737888034646,
+        "false_call_upper_95": 0.17055902294011582,
+        "read_and_score_p95_ms": 24.42571590654552,
+        "auroc": 0.7290196078431372,
+        "masks": 50,
+        "localized_reviews": 6,
+        "mean_iou": 0.017360311573975183,
+        "families": {
+          "pcb3": {
+            "defects": 50,
+            "flagged": 11,
+            "annotated": 50,
+            "localized": 6
+          }
+        }
+      },
+      "failed": [
+        "recall confidence",
+        "false-call confidence"
+      ]
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "inputs_sha256": "c915bd32799352f9afb7dc2f7da48eca7a542e43cbb7a63f47364964851efc97",
+  "training_sha256": "22b27932be515255a63c77ba5d22c0edbea8754b03055a0187d9b00eb7cfcda6",
+  "calibration_sha256": "0180133d3ee8220ba4f0cf75e87315e1a70ddc5b2cd848b925ea322e5a3d53ea",
+  "version": "dense-v1",
+  "config": {
+    "shape": [
+      1070,
+      1404
+    ],
+    "paired": false,
+    "grouped": true,
+    "roi": [
+      0,
+      0,
+      1404,
+      1070
+    ]
+  },
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "primary": "masked",
+  "methods": {
+    "classical": {
+      "threshold": -0.23774762845537328,
+      "metrics": {
+        "tp": 24,
+        "fp": 1,
+        "tn": 24,
+        "fn": 1,
+        "recall": 0.96,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.8238792893954803,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 19.578179763630033,
+        "auroc": 0.9887999999999999
+      },
+      "failed": []
+    },
+    "memory": {
+      "threshold": 1.8687233328819275,
+      "metrics": {
+        "tp": 13,
+        "fp": 1,
+        "tn": 24,
+        "fn": 12,
+        "recall": 0.52,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.34138866342907526,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 39.839906641282134,
+        "auroc": 0.8512000000000001
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    },
+    "masked": {
+      "threshold": 0.8417554795742035,
+      "metrics": {
+        "tp": 20,
+        "fp": 1,
+        "tn": 24,
+        "fn": 5,
+        "recall": 0.8,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.624594864875121,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 29.12491348106414,
+        "auroc": 0.9392
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    }
+  },
+  "model_sha256": "18fc8f72e78273f8436c2aed360545c00a64ae623d3b255f6bea62727080b5c1",
+  "encoder_sha256": "77dc3e09db5bb5396fc35acbb56895f88389aca2bb468f3a3d0f9f6d09bae432",
+  "numpy": "2.2.6",
+  "opencv": "4.12.0",
+  "onnxruntime": "1.23.2"
+}

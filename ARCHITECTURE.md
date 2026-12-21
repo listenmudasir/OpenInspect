@@ -1,5 +1,27 @@
 # OpenInspect Architecture
 
+## Dense inspection path
+
+The [localization workflow](docs/localize.md) shares dataset validation, the supervised split, the classical comparator, threshold calibration and exact confidence bounds with recipe search. It keeps its own model format and decision vocabulary.
+
+```text
+images + group IDs ──► split validation by group ──► support + fit normals
+                                                          │
+support masks ──────────────────────────────► masked head │
+normal patches ─────────────────────────────► memory bank ├─► model.npz
+image labels ───────────────────────────────► classifier  │
+                                                          ▼
+calibration ──► cutoff per method ──► locked.json ──► score test once per method
+                                                          │
+test masks ──► point hits and overlap ◄───────────────────┘
+```
+
+- [localize.py](openinspect/localize.py) builds the three predictors. Without support masks it omits the masked head. The primary is fixed by this choice. Test masks enter after the lock.
+- [compare.py](openinspect/compare.py) reconstructs each calibration cutoff and decision from saved scores. It verifies rosters, metrics and gate outcomes, then counts paired disagreements and optional workload projections.
+- [local_review.py](openinspect/local_review.py) checks the evidence and model hashes, opens one CPU session, and replays the primary or scores an unlabeled directory. The batch includes its study ID and per-file hashes. Checksums detect mismatches within a trusted archive. Sign and control access to approved artifacts separately.
+
+The dense path cannot export a standalone runner, write to the shadow station or authorize line disposition. A study directory includes private image names and fitted model parameters. Restrict access to reports and overlays.
+
 ## Packages
 
 - `openinspect.data`: dataset discovery, split and integrity checks.

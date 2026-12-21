@@ -1,0 +1,90 @@
+{
+  "inputs_sha256": "298b818590593279e0e7e116d5220a5f85a0987221fbf9815868fffa497fb02f",
+  "training_sha256": "2884083de21e443e7d39d325a012c96150bad962a407f9bda1dfdc55243d7a4d",
+  "calibration_sha256": "8fdc8831d058e108b561be66fabd7acd69a216d63616ab175ccfd218ed206fb9",
+  "version": "dense-v1",
+  "config": {
+    "shape": [
+      1104,
+      1358
+    ],
+    "paired": false,
+    "grouped": true,
+    "roi": [
+      0,
+      0,
+      1358,
+      1104
+    ]
+  },
+  "limits": {
+    "min_recall": 0.9,
+    "max_false": 0.05,
+    "max_ms": 25
+  },
+  "primary": "masked",
+  "methods": {
+    "classical": {
+      "threshold": -0.173775067386038,
+      "metrics": {
+        "tp": 25,
+        "fp": 0,
+        "tn": 25,
+        "fn": 0,
+        "recall": 1.0,
+        "false_call": 0.0,
+        "confidence": 0.95,
+        "recall_lower_95": 0.8870718549931553,
+        "false_call_upper_95": 0.1129281450068432,
+        "read_and_score_p95_ms": 18.018158292397857,
+        "auroc": 1.0
+      },
+      "failed": []
+    },
+    "memory": {
+      "threshold": 1.7041550278663635,
+      "metrics": {
+        "tp": 17,
+        "fp": 1,
+        "tn": 24,
+        "fn": 8,
+        "recall": 0.68,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.49635843762049703,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 30.581061297561973,
+        "auroc": 0.8448
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    },
+    "masked": {
+      "threshold": 0.7623371481895447,
+      "metrics": {
+        "tp": 21,
+        "fp": 1,
+        "tn": 24,
+        "fn": 4,
+        "recall": 0.84,
+        "false_call": 0.04,
+        "confidence": 0.95,
+        "recall_lower_95": 0.6703917019344094,
+        "false_call_upper_95": 0.17612071060451795,
+        "read_and_score_p95_ms": 30.167755810543895,
+        "auroc": 0.9728
+      },
+      "failed": [
+        "recall",
+        "latency"
+      ]
+    }
+  },
+  "model_sha256": "18b30046177719a4e724187247f8705c2424d0df19e157968dc1eb61354e957b",
+  "encoder_sha256": "77dc3e09db5bb5396fc35acbb56895f88389aca2bb468f3a3d0f9f6d09bae432",
+  "numpy": "2.2.6",
+  "opencv": "4.12.0",
+  "onnxruntime": "1.23.2"
+}

@@ -21,6 +21,8 @@ cameras = [
 uvc = ["opencv-python-headless>=4.9,<5"]
 
 [project.scripts]
+openinspect-localize = "openinspect.localize:main"
+openinspect-compare = "openinspect.compare:main"
 openinspect-pcba = "openinspect.pcba:main"
 openinspect = "openinspect.__main__:main"
 openinspect-monitor = "openinspect.monitor:main"
