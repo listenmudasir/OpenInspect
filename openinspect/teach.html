@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenInspect · Local inspection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f5;color:#152c3f;font:14px/1.45 system-ui,sans-serif}header,main,footer{padding:0 max(3vw,calc((100vw - 1520px)/2))}header{height:66px;background:#102234;color:white;display:flex;align-items:center;gap:14px}header strong{font-size:20px;letter-spacing:-.7px}header span{color:#aec0cd;border-left:1px solid #415263;padding-left:16px}header small{margin-left:auto;color:#78e7ce}small,.mono,dt{font:12px/1.5 ui-monospace,monospace;letter-spacing:.035em}.intro,.between{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.intro{margin:25px 0 18px}h1,h2,h3,p{margin:0}h1{font-size:25px;letter-spacing:-.75px}h2{font-size:16px}h3{font-size:14px}p,footer,dt{color:#52697a}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #cad4dd;border-radius:6px;min-width:0;padding:9px 12px}button{white-space:nowrap}button,select{cursor:pointer;font-weight:550}input,select{width:100%}button:hover,select:hover{border-color:#058477;color:#06796d}button:disabled,fieldset:disabled{opacity:.55;cursor:default}button.primary{background:#006f62;color:white;border-color:#006f62}button.primary:hover{background:#005e52}button.primary:disabled{opacity:.5}label{display:block;font-size:13px;font-weight:600;margin:15px 0 6px}input[type=file]{position:absolute;width:1px;height:1px;opacity:0;padding:0}input[type=file]:focus+label{outline:2px solid #088}fieldset{border:0;min-width:0;margin:0;padding:0}.layout{display:grid;grid-template-columns:304px minmax(0,1fr);gap:18px;align-items:start}section,aside{background:white;border:1px solid #d6dfe6;box-shadow:0 2px 4px #1c425307;border-radius:10px;overflow:hidden}aside{padding:20px}hr{margin:20px 0;border:0;border-top:1px solid #dae2ea}.upload{border:1px dashed #9eb4bf;padding:13px;cursor:pointer;background:#f7fafc;border-radius:7px;display:flex;justify-content:space-between;align-items:center;gap:10px}.upload:hover{border-color:#00897b}.upload b{color:#007363;font-size:17px}.hint{font-size:12px}.grow{flex:1}.row{display:flex;gap:8px;align-items:center}.wide{width:100%;margin-top:15px}.content{display:grid;gap:16px;min-width:0}.bar{padding:14px 18px}.tabs{display:flex;gap:3px;background:#eef2f6;padding:3px;border-radius:6px}.tabs button{padding:6px 11px;font-size:12px;border:none;background:transparent}.tabs button.active{color:#006b62;background:white;box-shadow:0 1px 4px #001f351c}.viewer{display:grid;place-items:center;position:relative;min-height:355px;background-color:#101c27;background-image:radial-gradient(#2c3e4e .75px,transparent .75px);background-size:16px 16px;padding:18px;color:white}#image{display:block;max-width:100%;max-height:58vh;touch-action:none;cursor:crosshair}#blank{text-align:center;max-width:390px}#blank p{color:#b4c7d9;margin:6px 0}#blank h2{margin-top:16px;font-size:18px}#message{font-size:13px;overflow-wrap:anywhere}.status{padding:5px 10px;border-radius:5px;background:#e7edf3;color:#4d6273;font:600 12px monospace}.REVIEW{color:#904300;background:#fff1d7}.ERROR,.error{color:#a42133;background:#ffebeb}.NO_SIGNAL{background:#e1f2f7;color:#215570}#readings{margin:0;display:grid;grid-template-columns:repeat(4,1fr);padding:15px 18px;gap:12px}dd{margin:3px 0 0;font:600 17px monospace}#queue{overflow:auto;max-height:330px}#queue button{border:none;border-top:1px solid #e3e8ef;border-radius:0;width:100%;display:grid;grid-template-columns:1fr 105px 88px;align-items:center;text-align:left;gap:10px;padding:11px 18px}#queue button.selected{background:#e9f8f4;box-shadow:inset 3px 0 #078577}#queue button span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}footer{padding-block:18px;font-size:12px}.activeLabel{color:#006f62}#name{overflow-wrap:anywhere}#mark{width:30px}#summary{color:#41576a}#alert{padding:10px 14px;border-radius:6px;margin-bottom:12px;overflow-wrap:anywhere}#library{max-width:240px}#info{overflow-wrap:anywhere}#key{color:#147363}#inspectLabel{background:#006f62;color:white;border:0}#inspectLabel b{color:white}#camera{margin-top:6px}#notice{color:#e9c788}#zoom{font-size:12px}#viewer.zoomed{display:block;overflow:auto;max-height:70vh}#viewer.zoomed canvas{max-height:none;max-width:none;width:180%}[hidden]{display:none!important}
+@media(max-width:860px){.layout{grid-template-columns:1fr}header span{display:none}.viewer{min-height:230px}.intro{margin-top:14px}#readings{grid-template-columns:repeat(2,1fr)}header small{font-size:10px}#queue button{grid-template-columns:1fr 95px 54px}.tabs button{padding:6px}#library{max-width:55vw}}
+</style>
+<header><svg id="mark" viewBox="0 0 32 32" fill="none" stroke="#61dec1" stroke-width="2.7"><path d="M3 12V3h9m8 0h9v9m0 8v9h-9m-8 0H3v-9"/><circle cx="16" cy="16" r="6"/></svg><strong>OpenInspect</strong><span>Inspection workspace</span><small>● LOCAL ONLY</small><small id="notice">OFFLINE REVIEW</small></header>
+<main>
+<div class="intro"><div><h1 id="name">Teach a new product</h1><p id="subtitle">Learn normal variation from verified good parts.</p></div><div class="row"><select id="library" aria-label="Saved model"><option value="">Saved models</option></select><button id="new">New model</button></div></div>
+<div id="alert" class="error" hidden role="alert"></div>
+<div class="layout">
+<aside><fieldset id="form">
+<div id="setup">
+<h2>01 &nbsp; Teaching set</h2>
+<label for="product">Product and revision</label><input id="product" maxlength="72" placeholder="e.g. Controller · Rev C">
+<input type="file" id="fit" accept="image/*" multiple><label class="upload" for="fit"><span id="fitCount">Choose good images</span><b>+</b></label>
+<p class="hint">Use 3–64 different good parts. The first image defines the reference view.</p>
+<hr><h2>02 &nbsp; Calibration</h2>
+<input type="file" id="cal" accept="image/*" multiple><label class="upload" for="cal"><span id="calCount">Choose separate good images</span><b>+</b></label>
+<p class="hint" id="minimum">Use 19–200 other good parts.</p>
+<label for="budget">Target false-call rate</label><select id="budget"><option value="0.01">1% · 99 minimum</option><option selected value="0.05">5% · 19 minimum</option><option value="0.1">10% · 9 minimum</option></select>
+<hr><h2>03 &nbsp; Inspection area</h2><p style="margin-top:8px">Drag on the reference to change the cyan box. Leave room for alignment.</p>
+<button id="default" class="wide">Reset area</button>
+<button id="train" class="primary wide" disabled>Teach and save model</button></div>
+<div id="batch" hidden><h2>Inspect captures</h2><p style="margin-top:8px">Use the same product, optics and illumination.</p>
+<input type="file" id="files" accept="image/*" multiple><label for="files" id="inspectLabel" class="upload"><span>Inspect images</span><b>+</b></label>
+<div id="capture" hidden><label for="serial">Planned capture ID</label><input id="serial" maxlength="96" placeholder="e.g. J8-105-01"><button id="camera" class="wide">Acquire frame</button></div>
+<hr><h3>Active model</h3><p class="mono" id="key"></p><p id="info"></p>
+<hr><h3>Review guidance</h3><p style="margin-top:8px">Orange marks a response above the cutoff. Yellow marks its highest point. The cyan box limits inspection.</p><p style="margin-top:12px">An error requires investigation. No signal does not establish that a part is good.</p>
+</div>
+</fieldset></aside>
+<div class="content">
+<section><div class="bar between"><div class="row"><span class="status" id="status">SETUP</span><button id="zoom">Zoom</button></div><nav class="tabs"><button data-mode="view">Response</button><button data-mode="aligned">Aligned</button><button class="active" data-mode="reference">Reference</button></nav></div>
+<div class="viewer" id="viewer"><canvas id="image" hidden></canvas><div id="blank"><svg width="92" viewBox="0 0 100 78" stroke="#6ab7b7" stroke-width="2" fill="none"><path d="M2 22V3h21m54 0h21v19M2 56v19h21m54 0h21V56"/><rect x="19" y="16" width="62" height="46" rx="3"/><path d="M27 26h23l9 9h15M27 41h13l9 9h19M25 53h9"/><g fill="#6ab7b7"><circle cx="27" cy="26" r="2"/><circle cx="74" cy="35" r="2"/><circle cx="68" cy="50" r="2"/></g></svg><h2>Start with a good part</h2><p>Choose teaching images or load a saved model to inspect a batch.</p><button id="example" class="wide" hidden>Run VisA PCB1 example</button></div></div>
+<dl id="readings"><div><dt>Score</dt><dd id="score">—</dd></div><div><dt>Cutoff</dt><dd id="cut">—</dd></div><div><dt>Alignment</dt><dd id="quality">—</dd></div><div><dt>Decode + score</dt><dd id="ms">—</dd></div></dl>
+<div id="message" role="status" class="bar" style="border-top:1px solid #e6ebf0">Images stay on this computer.</div></section>
+<section><div class="bar between"><div><h2>Batch results</h2><p id="summary">No captures inspected</p></div><div class="row"><select id="filter" aria-label="Filter results"><option value="">All</option><option>REVIEW</option><option>ERROR</option><option>NO_SIGNAL</option></select><button id="export" disabled>Export JSON</button></div></div><div id="queue"></div></section>
+</div></div>
+</main><footer>OpenInspect · Shadow inspection only. Keep independent QA in control of every part. Only use trusted local captures.</footer>
+<script>
+const $=id=>document.getElementById(id), txt=(id,s)=>$(id).textContent=s, files=id=>Array.from($(id).files)
+const cv=$('image'), ctx=cv.getContext('2d'), defaults=[.12,.15,.88,.85]
+let model=null, rows=[], current=-1, ref=null, rect=defaults, start=null, busy=false, epoch=0, mode='reference'
+async function api(path,body={},extra={}){
+ const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/octet-stream',...extra},body:body instanceof File?body:JSON.stringify(body)})
+ if(!response.ok){const data=await response.json().catch(()=>({}));throw Error(data.error||'Station unavailable')}
+ return response.json()
+}
+function alertUser(s=''){txt('alert',s);$('alert').hidden=!s}
+async function task(fn){
+ if(busy)return
+ busy=true;alertUser()
+ for(let id of ['form','new','library','example'])$(id).disabled=true
+ try{await fn()}catch(e){alertUser(e.message);txt('message','Action incomplete. Check inputs before continuing.')}
+ finally{busy=false;for(let id of ['form','new','library','example'])$(id).disabled=false}
+}
+function number(n){return n==null?'—':n.toFixed(2)}
+function ready(){
+ const a=files('fit').length,b=files('cal').length,min=Math.ceil(1/Number($('budget').value))-1
+ txt('minimum','Use '+min+'–200 other good parts.')
+ $('train').disabled=!(a>=3&&a<=64&&b>=min&&b<=200&&$('product').value.trim())
+ if(a)txt('fitCount',a+' teaching images')
+ if(b)txt('calCount',b+' calibration images')
+}
+function draw(){
+ if(!ref)return
+ ctx.drawImage(ref,0,0,cv.width,cv.height)
+ if(mode!=='reference')return
+ const [x,y,r,b]=model?model.rect:rect.map((n,i)=>n*(i%2?cv.height:cv.width))
+ ctx.strokeStyle='#29ebe4';ctx.lineWidth=2;ctx.strokeRect(x,y,r-x,b-y)
+}
+async function display(next){
+ const src=next==='reference'?model?.reference:rows[current]?.[next]
+ if(!src)return
+ const id=++epoch, img=new Image()
+ img.src=src;await img.decode();if(id!==epoch)return
+ ref=img;mode=next;cv.width=img.width;cv.height=img.height;cv.hidden=false;$('blank').hidden=true
+ document.querySelectorAll('[data-mode]').forEach(el=>el.classList.toggle('active',el.dataset.mode===mode))
+ draw()
+}
+function point(e){
+ let b=cv.getBoundingClientRect()
+ return [(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height].map(n=>Math.min(1,Math.max(0,n)))
+}
+cv.onpointerdown=e=>{if(model||busy)return;cv.setPointerCapture(e.pointerId);start=point(e)}
+cv.onpointermove=e=>{if(start){const [x,y]=point(e);rect=[Math.min(x,start[0]),Math.min(y,start[1]),Math.max(x,start[0]),Math.max(y,start[1])];draw()}}
+cv.onpointerup=cv.onpointercancel=()=>start=null
+$('default').onclick=()=>{rect=defaults;draw()}
+$('zoom').onclick=()=>txt('zoom',$('viewer').classList.toggle('zoomed')?'Fit':'Zoom')
+$('fit').onchange=()=>task(async()=>{
+ ready();rect=defaults
+ const file=files('fit')[0];if(!file)return
+ const url=URL.createObjectURL(file)
+ try{const img=new Image();img.src=url;await img.decode();ref=img
+ const s=Math.min(1,640/Math.max(img.width,img.height));cv.width=Math.round(img.width*s);cv.height=Math.round(img.height*s);cv.hidden=false;$('blank').hidden=true;draw()
+ }finally{URL.revokeObjectURL(url)}
+})
+for(const id of ['product','cal','budget'])$(id).oninput=ready
+$('new').onclick=()=>location.reload()
+async function library(){
+ const data=await api('state')
+ $('library').replaceChildren(new Option('Saved models ('+data.models.length+')',''))
+ for(const m of data.models)$('library').add(new Option(m.name+' · '+m.id.slice(0,7),m.id))
+ $('example').hidden=!data.example
+ $('capture').hidden=!data.camera
+ if(data.camera)txt('camera','Acquire · '+data.camera)
+}
+function select(i){
+ current=i;const row=rows[i]?.record
+ txt('status',row?.status||'READY');$('status').className='status '+(row?.status||'')
+ txt('score',number(row?.score));txt('quality',number(row?.alignment));txt('ms',row?.decode_score_ms?number(row.decode_score_ms)+' ms':'—')
+ txt('message',row?row.source+' · '+(row.error||'Capture peak (px) '+row.capture_peak.join(', ')):'Model saved locally. Choose a batch to inspect.')
+ for(let el of document.querySelectorAll('[data-mode]'))el.disabled=el.dataset.mode!=='reference'&&!row?.peak
+ display(row?.peak?'view':'reference')
+ render()
+}
+function render(){
+ const count=s=>rows.filter(r=>r.record.status===s).length
+ txt('summary',rows.length+' images · '+count('REVIEW')+' reviews · '+count('NO_SIGNAL')+' no signal · '+count('ERROR')+' errors')
+ $('export').disabled=!rows.length
+ $('queue').replaceChildren()
+ rows.forEach(({record:r},i)=>{
+ if($('filter').value&&$('filter').value!==r.status)return
+ let button=document.createElement('button')
+ button.classList.toggle('selected',current===i)
+ for(const value of [r.source,r.status,number(r.score)]){
+ let span=document.createElement('span');span.textContent=value
+ if(value===r.status)span.className='status '+r.status
+ button.append(span)}
+ button.onclick=()=>select(i);$('queue').append(button)
+ })
+}
+async function activate(data){
+ model=data;rows=[];$('setup').hidden=true;$('batch').hidden=false
+ txt('name',model.name);txt('subtitle','Registered inspection · Multiscale color and texture')
+ txt('key',model.id.slice(0,14));txt('info',model.fit+' teaching · '+model.cal+' calibration · '+100*model.alpha+'% target')
+ txt('cut',number(model.cutoff));$('filter').value='';select(-1)
+ await library();$('library').value=model.id
+}
+$('library').onchange=()=>{const id=$('library').value;if(id)task(async()=>{try{await activate(await api('load',{id}))}finally{$('library').value=model?.id||''}})}
+$('train').onclick=()=>task(async()=>{
+ await api('reset');const a=files('fit'),all=[...a,...files('cal')]
+ for(let [i,file]of all.entries()){
+ txt('message','Reading '+(i+1)+' / '+all.length+' · '+file.name)
+ try{await api('stage',file)}catch(e){throw Error(file.name+' · '+e.message)}
+ }
+ txt('message','Aligning parts and learning normal variation…')
+ await activate(await api('train',{count:a.length,total:all.length,name:$('product').value,alpha:Number($('budget').value),rect}))
+})
+async function inspect(batch){
+ if(rows.length+batch.length>200)throw Error('Maximum 200 captures. Reload the model to begin another batch.')
+ for(const [i,file] of batch.entries()){
+ const name=file?.name||$('serial').value.trim()
+ if(!file&&(!name||rows.some(r=>r.record.source===name)))throw Error('Enter a unique planned capture ID.')
+ txt('message','Inspecting '+(i+1)+' / '+batch.length+' · '+name)
+ const result=await api(file?'inspect':'camera',file||{},{'X-Name':encodeURIComponent(name),'X-Model':model.id})
+ if(!file)$('serial').value=''
+ rows.push(result);select(rows.length-1)
+ }
+}
+$('files').onchange=()=>task(async()=>{const batch=files('files');$('files').value='';await inspect(batch)})
+$('camera').onclick=()=>task(()=>inspect([null]))
+$('filter').onchange=render
+document.querySelectorAll('[data-mode]').forEach(el=>el.onclick=()=>display(el.dataset.mode))
+$('export').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([JSON.stringify(rows.map(r=>r.record),null,2)],{type:'application/json'}))
+ const a=document.createElement('a');a.download='inspection-'+model.id.slice(0,10)+'.json';a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+$('example').onclick=()=>task(async()=>{
+ txt('message','Teaching on 8 boards, calibrating on 19 and inspecting 8…')
+ const example=await api('example')
+ await activate(example.model)
+ rows=example.results
+ select(Math.max(0,rows.findIndex(r=>r.record.status==='REVIEW')))
+})
+task(library)
+</script></html>

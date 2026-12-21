@@ -1,0 +1,4848 @@
+[
+  {
+    "image": "test/good/7d24edddebb1.jpg",
+    "methods": {
+      "difference": {
+        "score": 117.34002685546875,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          182,
+          364
+        ],
+        "capture_peak": [
+          356,
+          780
+        ]
+      },
+      "variation": {
+        "score": 6.2572712898254395,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          182,
+          367
+        ],
+        "capture_peak": [
+          356,
+          787
+        ]
+      },
+      "multiscale": {
+        "score": 5.7600226402282715,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          235,
+          367
+        ],
+        "capture_peak": [
+          469,
+          789
+        ]
+      }
+    },
+    "quality": 0.9520734366688522,
+    "decode_score_ms": 83.18068692460656
+  },
+  {
+    "image": "test/good/807c0ac31842.jpg",
+    "methods": {
+      "difference": {
+        "score": 81.30657958984375,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          171,
+          362
+        ],
+        "capture_peak": [
+          377,
+          793
+        ]
+      },
+      "variation": {
+        "score": 3.7245900630950928,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          454,
+          93
+        ],
+        "capture_peak": [
+          976,
+          221
+        ]
+      },
+      "multiscale": {
+        "score": 4.839417457580566,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          454,
+          92
+        ],
+        "capture_peak": [
+          976,
+          218
+        ]
+      }
+    },
+    "quality": 0.9507472029581575,
+    "decode_score_ms": 80.30384290032089
+  },
+  {
+    "image": "test/good/80a8b6b6f739.jpg",
+    "methods": {
+      "difference": {
+        "score": 75.32921600341797,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          334,
+          237
+        ],
+        "capture_peak": [
+          731,
+          504
+        ]
+      },
+      "variation": {
+        "score": 3.55173921585083,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          185,
+          169
+        ],
+        "capture_peak": [
+          418,
+          353
+        ]
+      },
+      "multiscale": {
+        "score": 3.0751678943634033,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          185,
+          171
+        ],
+        "capture_peak": [
+          418,
+          358
+        ]
+      }
+    },
+    "quality": 0.8971551429957336,
+    "decode_score_ms": 82.96280796639621
+  },
+  {
+    "image": "test/good/80d128249686.jpg",
+    "methods": {
+      "difference": {
+        "score": 74.0149154663086,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          340,
+          188
+        ],
+        "capture_peak": [
+          745,
+          435
+        ]
+      },
+      "variation": {
+        "score": 4.140727996826172,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          342,
+          185
+        ],
+        "capture_peak": [
+          749,
+          429
+        ]
+      },
+      "multiscale": {
+        "score": 3.787673234939575,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          342,
+          186
+        ],
+        "capture_peak": [
+          749,
+          431
+        ]
+      }
+    },
+    "quality": 0.8981771761686624,
+    "decode_score_ms": 81.72140317037702
+  },
+  {
+    "image": "test/good/814b52bc099c.jpg",
+    "methods": {
+      "difference": {
+        "score": 122.69032287597656,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          352,
+          329
+        ],
+        "capture_peak": [
+          761,
+          726
+        ]
+      },
+      "variation": {
+        "score": 5.424569129943848,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          401,
+          173
+        ],
+        "capture_peak": [
+          869,
+          397
+        ]
+      },
+      "multiscale": {
+        "score": 8.012857437133789,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          370,
+          185
+        ],
+        "capture_peak": [
+          803,
+          421
+        ]
+      }
+    },
+    "quality": 0.8507992972547138,
+    "decode_score_ms": 89.47711600922048
+  },
+  {
+    "image": "test/good/82318d859fd6.jpg",
+    "methods": {
+      "difference": {
+        "score": 100.899169921875,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          214,
+          364
+        ],
+        "capture_peak": [
+          448,
+          807
+        ]
+      },
+      "variation": {
+        "score": 5.3329997062683105,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          213,
+          367
+        ],
+        "capture_peak": [
+          446,
+          813
+        ]
+      },
+      "multiscale": {
+        "score": 4.858196258544922,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          214,
+          365
+        ],
+        "capture_peak": [
+          448,
+          809
+        ]
+      }
+    },
+    "quality": 0.947875436532301,
+    "decode_score_ms": 77.64597097411752
+  },
+  {
+    "image": "test/good/88209448719a.jpg",
+    "methods": {
+      "difference": {
+        "score": 65.74691772460938,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          512,
+          188
+        ],
+        "capture_peak": [
+          1107,
+          417
+        ]
+      },
+      "variation": {
+        "score": 3.046893835067749,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          179,
+          314
+        ],
+        "capture_peak": [
+          400,
+          684
+        ]
+      },
+      "multiscale": {
+        "score": 5.054551601409912,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          246,
+          234
+        ],
+        "capture_peak": [
+          542,
+          514
+        ]
+      }
+    },
+    "quality": 0.9080390762519656,
+    "decode_score_ms": 79.35010502114892
+  },
+  {
+    "image": "test/good/905bd6ba16ce.jpg",
+    "methods": {
+      "difference": {
+        "score": 75.80349731445312,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          193,
+          300
+        ],
+        "capture_peak": [
+          420,
+          644
+        ]
+      },
+      "variation": {
+        "score": 3.4246296882629395,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          198,
+          299
+        ],
+        "capture_peak": [
+          431,
+          642
+        ]
+      },
+      "multiscale": {
+        "score": 2.8866660594940186,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          197,
+          300
+        ],
+        "capture_peak": [
+          429,
+          644
+        ]
+      }
+    },
+    "quality": 0.9025335090362514,
+    "decode_score_ms": 87.10665721446276
+  },
+  {
+    "image": "test/good/93afc64fd7a7.jpg",
+    "methods": {
+      "difference": {
+        "score": 58.29527282714844,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          288,
+          172
+        ],
+        "capture_peak": [
+          622,
+          364
+        ]
+      },
+      "variation": {
+        "score": 2.1661415100097656,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          289,
+          173
+        ],
+        "capture_peak": [
+          624,
+          366
+        ]
+      },
+      "multiscale": {
+        "score": 2.4987704753875732,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          457,
+          178
+        ],
+        "capture_peak": [
+          981,
+          374
+        ]
+      }
+    },
+    "quality": 0.887730617750553,
+    "decode_score_ms": 83.72727897949517
+  },
+  {
+    "image": "test/good/95166122547a.jpg",
+    "methods": {
+      "difference": {
+        "score": 65.43775939941406,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          153,
+          282
+        ],
+        "capture_peak": [
+          344,
+          603
+        ]
+      },
+      "variation": {
+        "score": 2.778687000274658,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          341,
+          185
+        ],
+        "capture_peak": [
+          744,
+          398
+        ]
+      },
+      "multiscale": {
+        "score": 3.590027093887329,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          357,
+          263
+        ],
+        "capture_peak": [
+          777,
+          564
+        ]
+      }
+    },
+    "quality": 0.8938647078697199,
+    "decode_score_ms": 80.09258192032576
+  },
+  {
+    "image": "test/good/9691591d78b7.jpg",
+    "methods": {
+      "difference": {
+        "score": 60.095680236816406,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          460,
+          338
+        ],
+        "capture_peak": [
+          977,
+          719
+        ]
+      },
+      "variation": {
+        "score": 3.149909734725952,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          287,
+          161
+        ],
+        "capture_peak": [
+          608,
+          345
+        ]
+      },
+      "multiscale": {
+        "score": 3.6134519577026367,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          287,
+          161
+        ],
+        "capture_peak": [
+          608,
+          345
+        ]
+      }
+    },
+    "quality": 0.9232707511253604,
+    "decode_score_ms": 79.33524390682578
+  },
+  {
+    "image": "test/good/98a8508273fa.jpg",
+    "methods": {
+      "difference": {
+        "score": 69.71656799316406,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          235,
+          249
+        ],
+        "capture_peak": [
+          495,
+          543
+        ]
+      },
+      "variation": {
+        "score": 3.0205159187316895,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          235,
+          249
+        ],
+        "capture_peak": [
+          495,
+          543
+        ]
+      },
+      "multiscale": {
+        "score": 3.3579587936401367,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          143,
+          170
+        ],
+        "capture_peak": [
+          300,
+          375
+        ]
+      }
+    },
+    "quality": 0.9306980635023147,
+    "decode_score_ms": 81.13180287182331
+  },
+  {
+    "image": "test/good/999da579416e.jpg",
+    "methods": {
+      "difference": {
+        "score": 49.78395462036133,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          170,
+          100
+        ],
+        "capture_peak": [
+          369,
+          231
+        ]
+      },
+      "variation": {
+        "score": 2.16054630279541,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          438,
+          141
+        ],
+        "capture_peak": [
+          939,
+          306
+        ]
+      },
+      "multiscale": {
+        "score": 3.1414315700531006,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          104,
+          441
+        ],
+        "capture_peak": [
+          245,
+          958
+        ]
+      }
+    },
+    "quality": 0.9062546554542507,
+    "decode_score_ms": 83.71651405468583
+  },
+  {
+    "image": "test/good/9cd1e23793fb.jpg",
+    "methods": {
+      "difference": {
+        "score": 52.72736358642578,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          513,
+          128
+        ],
+        "capture_peak": [
+          1103,
+          281
+        ]
+      },
+      "variation": {
+        "score": 3.0429723262786865,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          491,
+          113
+        ],
+        "capture_peak": [
+          1057,
+          248
+        ]
+      },
+      "multiscale": {
+        "score": 3.164278984069824,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          288,
+          168
+        ],
+        "capture_peak": [
+          624,
+          357
+        ]
+      }
+    },
+    "quality": 0.9126947717756431,
+    "decode_score_ms": 85.44514700770378
+  },
+  {
+    "image": "test/good/9ce4359ef0df.jpg",
+    "methods": {
+      "difference": {
+        "score": 75.32870483398438,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          187,
+          299
+        ],
+        "capture_peak": [
+          406,
+          661
+        ]
+      },
+      "variation": {
+        "score": 3.0186946392059326,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          187,
+          296
+        ],
+        "capture_peak": [
+          406,
+          655
+        ]
+      },
+      "multiscale": {
+        "score": 3.424466371536255,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          504,
+          126
+        ],
+        "capture_peak": [
+          1083,
+          301
+        ]
+      }
+    },
+    "quality": 0.8947030721141447,
+    "decode_score_ms": 80.96829615533352
+  },
+  {
+    "image": "test/good/a24ab9fb7ecf.jpg",
+    "methods": {
+      "difference": {
+        "score": 95.58642578125,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          350,
+          329
+        ],
+        "capture_peak": [
+          776,
+          698
+        ]
+      },
+      "variation": {
+        "score": 5.037079811096191,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          309,
+          344
+        ],
+        "capture_peak": [
+          689,
+          730
+        ]
+      },
+      "multiscale": {
+        "score": 8.355718612670898,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          260,
+          201
+        ],
+        "capture_peak": [
+          585,
+          426
+        ]
+      }
+    },
+    "quality": 0.8651171477187395,
+    "decode_score_ms": 81.63874712772667
+  },
+  {
+    "image": "test/good/a4c0f12c71d4.jpg",
+    "methods": {
+      "difference": {
+        "score": 50.44445037841797,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          340,
+          222
+        ],
+        "capture_peak": [
+          752,
+          476
+        ]
+      },
+      "variation": {
+        "score": 2.1743180751800537,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          345,
+          142
+        ],
+        "capture_peak": [
+          765,
+          306
+        ]
+      },
+      "multiscale": {
+        "score": 3.92466402053833,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          238,
+          297
+        ],
+        "capture_peak": [
+          533,
+          632
+        ]
+      }
+    },
+    "quality": 0.9259391219013196,
+    "decode_score_ms": 86.06872498057783
+  },
+  {
+    "image": "test/good/a9be0c8152c6.jpg",
+    "methods": {
+      "difference": {
+        "score": 56.35082244873047,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          491,
+          137
+        ],
+        "capture_peak": [
+          1053,
+          320
+        ]
+      },
+      "variation": {
+        "score": 3.2764859199523926,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          562,
+          117
+        ],
+        "capture_peak": [
+          1204,
+          279
+        ]
+      },
+      "multiscale": {
+        "score": 4.96651554107666,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          562,
+          117
+        ],
+        "capture_peak": [
+          1204,
+          279
+        ]
+      }
+    },
+    "quality": 0.9223429944288808,
+    "decode_score_ms": 83.13646400347352
+  },
+  {
+    "image": "test/good/aa39341a742c.jpg",
+    "methods": {
+      "difference": {
+        "score": 71.0504150390625,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          467,
+          211
+        ],
+        "capture_peak": [
+          1011,
+          453
+        ]
+      },
+      "variation": {
+        "score": 3.815058708190918,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          465,
+          261
+        ],
+        "capture_peak": [
+          1005,
+          559
+        ]
+      },
+      "multiscale": {
+        "score": 3.490546941757202,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          342,
+          186
+        ],
+        "capture_peak": [
+          746,
+          398
+        ]
+      }
+    },
+    "quality": 0.9131280328101382,
+    "decode_score_ms": 81.01072395220399
+  },
+  {
+    "image": "test/good/ac8f50816dfe.jpg",
+    "methods": {
+      "difference": {
+        "score": 104.889404296875,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          160,
+          287
+        ],
+        "capture_peak": [
+          357,
+          646
+        ]
+      },
+      "variation": {
+        "score": 4.32731294631958,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          158,
+          291
+        ],
+        "capture_peak": [
+          353,
+          655
+        ]
+      },
+      "multiscale": {
+        "score": 6.074042797088623,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          372,
+          162
+        ],
+        "capture_peak": [
+          809,
+          384
+        ]
+      }
+    },
+    "quality": 0.9282889940998813,
+    "decode_score_ms": 84.18429410085082
+  },
+  {
+    "image": "test/good/aeb2d7b0dcb1.jpg",
+    "methods": {
+      "difference": {
+        "score": 58.34979248046875,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          160,
+          286
+        ],
+        "capture_peak": [
+          308,
+          615
+        ]
+      },
+      "variation": {
+        "score": 2.4820187091827393,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          206,
+          349
+        ],
+        "capture_peak": [
+          404,
+          750
+        ]
+      },
+      "multiscale": {
+        "score": 2.7422475814819336,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          206,
+          347
+        ],
+        "capture_peak": [
+          404,
+          745
+        ]
+      }
+    },
+    "quality": 0.9259007617748869,
+    "decode_score_ms": 83.57030409388244
+  },
+  {
+    "image": "test/good/b1b7f6855d9c.jpg",
+    "methods": {
+      "difference": {
+        "score": 57.33899688720703,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          340,
+          220
+        ],
+        "capture_peak": [
+          720,
+          472
+        ]
+      },
+      "variation": {
+        "score": 2.280529737472534,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          214,
+          201
+        ],
+        "capture_peak": [
+          452,
+          434
+        ]
+      },
+      "multiscale": {
+        "score": 5.504970550537109,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          124,
+          208
+        ],
+        "capture_peak": [
+          261,
+          451
+        ]
+      }
+    },
+    "quality": 0.9106794234153132,
+    "decode_score_ms": 80.42608993127942
+  },
+  {
+    "image": "test/good/b61c49fbfdc7.jpg",
+    "methods": {
+      "difference": {
+        "score": 65.34876251220703,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          340,
+          221
+        ],
+        "capture_peak": [
+          716,
+          477
+        ]
+      },
+      "variation": {
+        "score": 3.06516432762146,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          225,
+          271
+        ],
+        "capture_peak": [
+          473,
+          586
+        ]
+      },
+      "multiscale": {
+        "score": 3.546800136566162,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          257,
+          323
+        ],
+        "capture_peak": [
+          542,
+          696
+        ]
+      }
+    },
+    "quality": 0.9032409281723892,
+    "decode_score_ms": 82.61564001441002
+  },
+  {
+    "image": "test/good/b856782e28c9.jpg",
+    "methods": {
+      "difference": {
+        "score": 102.99382781982422,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          286,
+          138
+        ],
+        "capture_peak": [
+          587,
+          336
+        ]
+      },
+      "variation": {
+        "score": 4.040066242218018,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          298,
+          368
+        ],
+        "capture_peak": [
+          621,
+          824
+        ]
+      },
+      "multiscale": {
+        "score": 3.977471113204956,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          298,
+          366
+        ],
+        "capture_peak": [
+          621,
+          819
+        ]
+      }
+    },
+    "quality": 0.9506889894785098,
+    "decode_score_ms": 82.16693392023444
+  },
+  {
+    "image": "test/good/b86f79700c55.jpg",
+    "methods": {
+      "difference": {
+        "score": 73.55040740966797,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          146,
+          274
+        ],
+        "capture_peak": [
+          284,
+          602
+        ]
+      },
+      "variation": {
+        "score": 3.1243817806243896,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          438,
+          248
+        ],
+        "capture_peak": [
+          904,
+          548
+        ]
+      },
+      "multiscale": {
+        "score": 5.019903182983398,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          325,
+          274
+        ],
+        "capture_peak": [
+          664,
+          603
+        ]
+      }
+    },
+    "quality": 0.909640249373218,
+    "decode_score_ms": 79.35560517944396
+  },
+  {
+    "image": "test/good/bd7094aace36.jpg",
+    "methods": {
+      "difference": {
+        "score": 65.15998840332031,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          362,
+          364
+        ],
+        "capture_peak": [
+          794,
+          777
+        ]
+      },
+      "variation": {
+        "score": 2.6168932914733887,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          344,
+          368
+        ],
+        "capture_peak": [
+          756,
+          786
+        ]
+      },
+      "multiscale": {
+        "score": 2.986116886138916,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          277,
+          138
+        ],
+        "capture_peak": [
+          613,
+          298
+        ]
+      }
+    },
+    "quality": 0.9230584976635159,
+    "decode_score_ms": 80.17426612786949
+  },
+  {
+    "image": "test/good/bdd04ce91861.jpg",
+    "methods": {
+      "difference": {
+        "score": 60.27674865722656,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          289,
+          302
+        ],
+        "capture_peak": [
+          628,
+          646
+        ]
+      },
+      "variation": {
+        "score": 2.483572244644165,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          377,
+          312
+        ],
+        "capture_peak": [
+          814,
+          668
+        ]
+      },
+      "multiscale": {
+        "score": 4.924062252044678,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          269,
+          90
+        ],
+        "capture_peak": [
+          587,
+          196
+        ]
+      }
+    },
+    "quality": 0.9126773733536333,
+    "decode_score_ms": 80.32993599772453
+  },
+  {
+    "image": "test/good/c304f9fc959d.jpg",
+    "methods": {
+      "difference": {
+        "score": 63.875518798828125,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          503,
+          172
+        ],
+        "capture_peak": [
+          1097,
+          386
+        ]
+      },
+      "variation": {
+        "score": 2.96052885055542,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          503,
+          123
+        ],
+        "capture_peak": [
+          1097,
+          282
+        ]
+      },
+      "multiscale": {
+        "score": 3.4286251068115234,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          116,
+          300
+        ],
+        "capture_peak": [
+          274,
+          655
+        ]
+      }
+    },
+    "quality": 0.9083923882772715,
+    "decode_score_ms": 81.18946314789355
+  },
+  {
+    "image": "test/good/c91bd0fc2106.jpg",
+    "methods": {
+      "difference": {
+        "score": 90.82303619384766,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          248,
+          139
+        ],
+        "capture_peak": [
+          496,
+          330
+        ]
+      },
+      "variation": {
+        "score": 4.2177414894104,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          306,
+          92
+        ],
+        "capture_peak": [
+          617,
+          229
+        ]
+      },
+      "multiscale": {
+        "score": 4.302972316741943,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          305,
+          93
+        ],
+        "capture_peak": [
+          615,
+          231
+        ]
+      }
+    },
+    "quality": 0.8648402249377684,
+    "decode_score_ms": 82.99275487661362
+  },
+  {
+    "image": "test/good/c9248f0cde9f.jpg",
+    "methods": {
+      "difference": {
+        "score": 126.21141052246094,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          215,
+          275
+        ],
+        "capture_peak": [
+          475,
+          587
+        ]
+      },
+      "variation": {
+        "score": 7.764694690704346,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          168,
+          200
+        ],
+        "capture_peak": [
+          378,
+          427
+        ]
+      },
+      "multiscale": {
+        "score": 8.804546356201172,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          167,
+          202
+        ],
+        "capture_peak": [
+          375,
+          431
+        ]
+      }
+    },
+    "quality": 0.8696288459239566,
+    "decode_score_ms": 84.18731787241995
+  },
+  {
+    "image": "test/good/ccc974be5fee.jpg",
+    "methods": {
+      "difference": {
+        "score": 68.59721374511719,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          148,
+          275
+        ],
+        "capture_peak": [
+          297,
+          594
+        ]
+      },
+      "variation": {
+        "score": 3.0333592891693115,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          476,
+          124
+        ],
+        "capture_peak": [
+          998,
+          285
+        ]
+      },
+      "multiscale": {
+        "score": 3.163020133972168,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          431,
+          208
+        ],
+        "capture_peak": [
+          900,
+          462
+        ]
+      }
+    },
+    "quality": 0.9196253753644842,
+    "decode_score_ms": 82.74971880018711
+  },
+  {
+    "image": "test/good/cd2160d16406.jpg",
+    "methods": {
+      "difference": {
+        "score": 69.38888549804688,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          288,
+          301
+        ],
+        "capture_peak": [
+          618,
+          659
+        ]
+      },
+      "variation": {
+        "score": 2.8418078422546387,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          168,
+          182
+        ],
+        "capture_peak": [
+          364,
+          406
+        ]
+      },
+      "multiscale": {
+        "score": 4.078978538513184,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          239,
+          317
+        ],
+        "capture_peak": [
+          514,
+          693
+        ]
+      }
+    },
+    "quality": 0.9166149593000065,
+    "decode_score_ms": 79.87407804466784
+  },
+  {
+    "image": "test/good/cda76e42cc31.jpg",
+    "methods": {
+      "difference": {
+        "score": 50.97582244873047,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          491,
+          138
+        ],
+        "capture_peak": [
+          1030,
+          302
+        ]
+      },
+      "variation": {
+        "score": 3.0102407932281494,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          492,
+          113
+        ],
+        "capture_peak": [
+          1033,
+          249
+        ]
+      },
+      "multiscale": {
+        "score": 2.7776925563812256,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          395,
+          149
+        ],
+        "capture_peak": [
+          826,
+          321
+        ]
+      }
+    },
+    "quality": 0.9043739808269964,
+    "decode_score_ms": 83.92637898214161
+  },
+  {
+    "image": "test/good/d9a6858d9146.jpg",
+    "methods": {
+      "difference": {
+        "score": 67.8297348022461,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          474,
+          280
+        ],
+        "capture_peak": [
+          1030,
+          613
+        ]
+      },
+      "variation": {
+        "score": 3.312351942062378,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          476,
+          281
+        ],
+        "capture_peak": [
+          1035,
+          615
+        ]
+      },
+      "multiscale": {
+        "score": 7.868628978729248,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          127,
+          78
+        ],
+        "capture_peak": [
+          300,
+          173
+        ]
+      }
+    },
+    "quality": 0.9181143052824793,
+    "decode_score_ms": 83.12716521322727
+  },
+  {
+    "image": "test/good/d9c880b66e75.jpg",
+    "methods": {
+      "difference": {
+        "score": 66.18724060058594,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          509,
+          361
+        ],
+        "capture_peak": [
+          1091,
+          788
+        ]
+      },
+      "variation": {
+        "score": 3.272371530532837,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          190,
+          340
+        ],
+        "capture_peak": [
+          414,
+          750
+        ]
+      },
+      "multiscale": {
+        "score": 4.078463554382324,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          128,
+          94
+        ],
+        "capture_peak": [
+          277,
+          229
+        ]
+      }
+    },
+    "quality": 0.9116650676581737,
+    "decode_score_ms": 80.09267714805901
+  },
+  {
+    "image": "test/good/da66de106b6a.jpg",
+    "methods": {
+      "difference": {
+        "score": 113.85391235351562,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          382,
+          366
+        ],
+        "capture_peak": [
+          808,
+          799
+        ]
+      },
+      "variation": {
+        "score": 6.006329536437988,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          275,
+          368
+        ],
+        "capture_peak": [
+          581,
+          799
+        ]
+      },
+      "multiscale": {
+        "score": 6.120433807373047,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          276,
+          367
+        ],
+        "capture_peak": [
+          583,
+          797
+        ]
+      }
+    },
+    "quality": 0.9229122816400569,
+    "decode_score_ms": 83.75692297704518
+  },
+  {
+    "image": "test/good/dd40280b8afa.jpg",
+    "methods": {
+      "difference": {
+        "score": 55.90019989013672,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          282,
+          156
+        ],
+        "capture_peak": [
+          632,
+          344
+        ]
+      },
+      "variation": {
+        "score": 2.9642093181610107,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          395,
+          331
+        ],
+        "capture_peak": [
+          867,
+          719
+        ]
+      },
+      "multiscale": {
+        "score": 2.6020352840423584,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          286,
+          293
+        ],
+        "capture_peak": [
+          637,
+          635
+        ]
+      }
+    },
+    "quality": 0.9177756518124867,
+    "decode_score_ms": 84.06697795726359
+  },
+  {
+    "image": "test/good/de20e32b52a0.jpg",
+    "methods": {
+      "difference": {
+        "score": 98.9300537109375,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          393,
+          95
+        ],
+        "capture_peak": [
+          854,
+          215
+        ]
+      },
+      "variation": {
+        "score": 6.468072414398193,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          393,
+          92
+        ],
+        "capture_peak": [
+          854,
+          209
+        ]
+      },
+      "multiscale": {
+        "score": 8.119933128356934,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          409,
+          92
+        ],
+        "capture_peak": [
+          888,
+          209
+        ]
+      }
+    },
+    "quality": 0.8605221991124893,
+    "decode_score_ms": 83.15988117828965
+  },
+  {
+    "image": "test/good/dfd5d7532029.jpg",
+    "methods": {
+      "difference": {
+        "score": 75.35853576660156,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          164,
+          287
+        ],
+        "capture_peak": [
+          342,
+          637
+        ]
+      },
+      "variation": {
+        "score": 3.3101189136505127,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          156,
+          291
+        ],
+        "capture_peak": [
+          325,
+          646
+        ]
+      },
+      "multiscale": {
+        "score": 3.482285976409912,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          156,
+          290
+        ],
+        "capture_peak": [
+          325,
+          644
+        ]
+      }
+    },
+    "quality": 0.9136073006589487,
+    "decode_score_ms": 82.68714509904385
+  },
+  {
+    "image": "test/good/dfdcc537bb3e.jpg",
+    "methods": {
+      "difference": {
+        "score": 61.67540740966797,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          444,
+          256
+        ],
+        "capture_peak": [
+          968,
+          566
+        ]
+      },
+      "variation": {
+        "score": 3.0808417797088623,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          471,
+          350
+        ],
+        "capture_peak": [
+          1020,
+          767
+        ]
+      },
+      "multiscale": {
+        "score": 2.775850296020508,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          478,
+          138
+        ],
+        "capture_peak": [
+          1047,
+          318
+        ]
+      }
+    },
+    "quality": 0.918308932729624,
+    "decode_score_ms": 82.89786009117961
+  },
+  {
+    "image": "test/good/e31732cc316f.jpg",
+    "methods": {
+      "difference": {
+        "score": 58.219146728515625,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          147,
+          274
+        ],
+        "capture_peak": [
+          323,
+          595
+        ]
+      },
+      "variation": {
+        "score": 2.402724266052246,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          472,
+          116
+        ],
+        "capture_peak": [
+          997,
+          229
+        ]
+      },
+      "multiscale": {
+        "score": 4.3775315284729,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          135,
+          410
+        ],
+        "capture_peak": [
+          311,
+          884
+        ]
+      }
+    },
+    "quality": 0.9271881432236444,
+    "decode_score_ms": 86.586028104648
+  },
+  {
+    "image": "test/good/e4694453b2d0.jpg",
+    "methods": {
+      "difference": {
+        "score": 89.19136810302734,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          155,
+          280
+        ],
+        "capture_peak": [
+          343,
+          607
+        ]
+      },
+      "variation": {
+        "score": 2.797119379043579,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          155,
+          281
+        ],
+        "capture_peak": [
+          343,
+          610
+        ]
+      },
+      "multiscale": {
+        "score": 4.9717488288879395,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          447,
+          236
+        ],
+        "capture_peak": [
+          964,
+          519
+        ]
+      }
+    },
+    "quality": 0.8806724386966797,
+    "decode_score_ms": 80.31378593295813
+  },
+  {
+    "image": "test/good/e7ee36cbf033.jpg",
+    "methods": {
+      "difference": {
+        "score": 95.50103759765625,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          285,
+          138
+        ],
+        "capture_peak": [
+          590,
+          313
+        ]
+      },
+      "variation": {
+        "score": 4.061923027038574,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          195,
+          367
+        ],
+        "capture_peak": [
+          403,
+          801
+        ]
+      },
+      "multiscale": {
+        "score": 3.790635347366333,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          194,
+          364
+        ],
+        "capture_peak": [
+          400,
+          794
+        ]
+      }
+    },
+    "quality": 0.917192175623927,
+    "decode_score_ms": 79.25059203989804
+  },
+  {
+    "image": "test/good/ed689899499b.jpg",
+    "methods": {
+      "difference": {
+        "score": 76.33589935302734,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          146,
+          271
+        ],
+        "capture_peak": [
+          274,
+          608
+        ]
+      },
+      "variation": {
+        "score": 3.122588872909546,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          344,
+          142
+        ],
+        "capture_peak": [
+          696,
+          337
+        ]
+      },
+      "multiscale": {
+        "score": 3.1538314819335938,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          143,
+          285
+        ],
+        "capture_peak": [
+          267,
+          637
+        ]
+      }
+    },
+    "quality": 0.9180876369610506,
+    "decode_score_ms": 79.28267610259354
+  },
+  {
+    "image": "test/good/f07f993e6df3.jpg",
+    "methods": {
+      "difference": {
+        "score": 71.3919677734375,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          287,
+          301
+        ],
+        "capture_peak": [
+          619,
+          643
+        ]
+      },
+      "variation": {
+        "score": 2.6919240951538086,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          286,
+          300
+        ],
+        "capture_peak": [
+          617,
+          641
+        ]
+      },
+      "multiscale": {
+        "score": 3.9631216526031494,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          238,
+          317
+        ],
+        "capture_peak": [
+          515,
+          676
+        ]
+      }
+    },
+    "quality": 0.8807022813391705,
+    "decode_score_ms": 83.39366992004216
+  },
+  {
+    "image": "test/good/f08a66468d5b.jpg",
+    "methods": {
+      "difference": {
+        "score": 115.16358184814453,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          387,
+          237
+        ],
+        "capture_peak": [
+          833,
+          532
+        ]
+      },
+      "variation": {
+        "score": 8.005753517150879,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          385,
+          237
+        ],
+        "capture_peak": [
+          828,
+          532
+        ]
+      },
+      "multiscale": {
+        "score": 6.718405723571777,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          274,
+          254
+        ],
+        "capture_peak": [
+          593,
+          567
+        ]
+      }
+    },
+    "quality": 0.8291540837213001,
+    "decode_score_ms": 83.02969601936638
+  },
+  {
+    "image": "test/good/f434c16cbe37.jpg",
+    "methods": {
+      "difference": {
+        "score": 68.02983093261719,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          148,
+          190
+        ],
+        "capture_peak": [
+          310,
+          402
+        ]
+      },
+      "variation": {
+        "score": 3.2742409706115723,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          376,
+          91
+        ],
+        "capture_peak": [
+          799,
+          205
+        ]
+      },
+      "multiscale": {
+        "score": 5.936120986938477,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          354,
+          90
+        ],
+        "capture_peak": [
+          752,
+          202
+        ]
+      }
+    },
+    "quality": 0.8991503846789128,
+    "decode_score_ms": 86.88956894911826
+  },
+  {
+    "image": "test/good/f4fcd839feb0.jpg",
+    "methods": {
+      "difference": {
+        "score": 60.97633743286133,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          514,
+          257
+        ],
+        "capture_peak": [
+          1102,
+          584
+        ]
+      },
+      "variation": {
+        "score": 2.805058479309082,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          515,
+          338
+        ],
+        "capture_peak": [
+          1107,
+          756
+        ]
+      },
+      "multiscale": {
+        "score": 3.357757091522217,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          236,
+          317
+        ],
+        "capture_peak": [
+          514,
+          719
+        ]
+      }
+    },
+    "quality": 0.8927456841810985,
+    "decode_score_ms": 82.8764489851892
+  },
+  {
+    "image": "test/good/f56fea37f22b.jpg",
+    "methods": {
+      "difference": {
+        "score": 79.6085433959961,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          287,
+          136
+        ],
+        "capture_peak": [
+          590,
+          316
+        ]
+      },
+      "variation": {
+        "score": 2.601822853088379,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          346,
+          223
+        ],
+        "capture_peak": [
+          721,
+          497
+        ]
+      },
+      "multiscale": {
+        "score": 4.290005207061768,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          277,
+          130
+        ],
+        "capture_peak": [
+          569,
+          303
+        ]
+      }
+    },
+    "quality": 0.9076752621745363,
+    "decode_score_ms": 83.37566489353776
+  },
+  {
+    "image": "test/good/f873887801de.jpg",
+    "methods": {
+      "difference": {
+        "score": 115.87757110595703,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          218,
+          112
+        ],
+        "capture_peak": [
+          477,
+          256
+        ]
+      },
+      "variation": {
+        "score": 6.918087959289551,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          218,
+          113
+        ],
+        "capture_peak": [
+          477,
+          258
+        ]
+      },
+      "multiscale": {
+        "score": 5.958920955657959,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          219,
+          112
+        ],
+        "capture_peak": [
+          479,
+          256
+        ]
+      }
+    },
+    "quality": 0.8964282429090228,
+    "decode_score_ms": 89.22089403495193
+  },
+  {
+    "image": "test/good/f9ad48f05f31.jpg",
+    "methods": {
+      "difference": {
+        "score": 78.21604919433594,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          341,
+          190
+        ],
+        "capture_peak": [
+          738,
+          404
+        ]
+      },
+      "variation": {
+        "score": 3.5132031440734863,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          345,
+          189
+        ],
+        "capture_peak": [
+          746,
+          401
+        ]
+      },
+      "multiscale": {
+        "score": 3.474944829940796,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          278,
+          143
+        ],
+        "capture_peak": [
+          605,
+          303
+        ]
+      }
+    },
+    "quality": 0.9186686166051722,
+    "decode_score_ms": 81.33038622327149
+  },
+  {
+    "image": "test/defect/7e23b7ff2276.jpg",
+    "methods": {
+      "difference": {
+        "score": 101.04937744140625,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          174,
+          99
+        ],
+        "capture_peak": [
+          362,
+          222
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 7.107559680938721,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          138,
+          196
+        ],
+        "capture_peak": [
+          286,
+          429
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 9.300760269165039,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          258,
+          243
+        ],
+        "capture_peak": [
+          541,
+          528
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.823468486934974,
+    "decode_score_ms": 81.58176997676492,
+    "mask_sha256": "0acb488e2690d18995873875f8cc8a6a54501bcf55daa3eaf2b59c9f415fe52b"
+  },
+  {
+    "image": "test/defect/82e4b0f79156.jpg",
+    "methods": {
+      "difference": {
+        "score": 118.572021484375,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          289,
+          244
+        ],
+        "capture_peak": [
+          607,
+          540
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 7.489231586456299,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          289,
+          244
+        ],
+        "capture_peak": [
+          607,
+          540
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 13.982149124145508,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          287,
+          231
+        ],
+        "capture_peak": [
+          601,
+          512
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7995725343269461,
+    "decode_score_ms": 87.64988509938121,
+    "mask_sha256": "e920a3348af469071bcec9a17f0b3a35e7b02191a16c4fff5f70f6b372172a50"
+  },
+  {
+    "image": "test/defect/84545aa13459.jpg",
+    "methods": {
+      "difference": {
+        "score": 98.11111450195312,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          351,
+          346
+        ],
+        "capture_peak": [
+          755,
+          758
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 4.781407356262207,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          413,
+          266
+        ],
+        "capture_peak": [
+          886,
+          587
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 6.294409275054932,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          262,
+          218
+        ],
+        "capture_peak": [
+          565,
+          487
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8208616919581606,
+    "decode_score_ms": 83.00724788568914,
+    "mask_sha256": "11d12dbc04e05c059eec4c22a918924461e75c8323a96c1b77c068d19729ecbb"
+  },
+  {
+    "image": "test/defect/847fd5710eaf.jpg",
+    "methods": {
+      "difference": {
+        "score": 188.90225219726562,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          164,
+          279
+        ],
+        "capture_peak": [
+          333,
+          590
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 13.080642700195312,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          165,
+          279
+        ],
+        "capture_peak": [
+          335,
+          590
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.156037330627441,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          222,
+          223
+        ],
+        "capture_peak": [
+          458,
+          473
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7180360416703383,
+    "decode_score_ms": 86.67999180033803,
+    "mask_sha256": "577efd98f0169bbeda4b0b2749bc253d6eb5f073195997a4dabe69127b10453f"
+  },
+  {
+    "image": "test/defect/858c6207c78d.jpg",
+    "methods": {
+      "difference": {
+        "score": 105.4465103149414,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          285,
+          295
+        ],
+        "capture_peak": [
+          602,
+          632
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.983695030212402,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          430,
+          187
+        ],
+        "capture_peak": [
+          909,
+          402
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 8.812124252319336,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          260,
+          200
+        ],
+        "capture_peak": [
+          548,
+          431
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8396257063883925,
+    "decode_score_ms": 83.15745391882956,
+    "mask_sha256": "a149883ab12a01f7189591d67e734da4b1faa796f1c10db8b8916afe3758778c"
+  },
+  {
+    "image": "test/defect/871fbfdffec9.jpg",
+    "methods": {
+      "difference": {
+        "score": 118.08590698242188,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          305,
+          231
+        ],
+        "capture_peak": [
+          642,
+          497
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 7.353549957275391,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          305,
+          231
+        ],
+        "capture_peak": [
+          642,
+          497
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.1234769821167,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          280,
+          223
+        ],
+        "capture_peak": [
+          589,
+          480
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8421467943968642,
+    "decode_score_ms": 83.19867495447397,
+    "mask_sha256": "174d00d2b5b5065e7967e496b079da0816544bc207f12732e52108c7233e7466"
+  },
+  {
+    "image": "test/defect/89f7b596ebb6.jpg",
+    "methods": {
+      "difference": {
+        "score": 103.33899688720703,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          350,
+          328
+        ],
+        "capture_peak": [
+          721,
+          722
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.760464668273926,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          225,
+          223
+        ],
+        "capture_peak": [
+          453,
+          502
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.873536109924316,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          278,
+          126
+        ],
+        "capture_peak": [
+          564,
+          295
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8367091327504542,
+    "decode_score_ms": 83.23703007772565,
+    "mask_sha256": "f7bd0f8e930d0ed60fed0cdd2472276f965f4bb62d9b1d368e95b6df215d3f9e"
+  },
+  {
+    "image": "test/defect/8bafc6149443.jpg",
+    "methods": {
+      "difference": {
+        "score": 115.64248657226562,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          455,
+          174
+        ],
+        "capture_peak": [
+          934,
+          396
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 7.476748943328857,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          455,
+          175
+        ],
+        "capture_peak": [
+          934,
+          398
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.538629531860352,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          478,
+          162
+        ],
+        "capture_peak": [
+          982,
+          369
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.837729723155195,
+    "decode_score_ms": 83.5000560618937,
+    "mask_sha256": "621a7d30527f34b147a60e278b3545aca8280988d6af5c9147cac713ba30b14e"
+  },
+  {
+    "image": "test/defect/9595a22a8e60.jpg",
+    "methods": {
+      "difference": {
+        "score": 150.09825134277344,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          492,
+          222
+        ],
+        "capture_peak": [
+          1027,
+          485
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 9.297575950622559,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          469,
+          223
+        ],
+        "capture_peak": [
+          978,
+          488
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 7.85740327835083,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          492,
+          222
+        ],
+        "capture_peak": [
+          1027,
+          485
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7831065240893663,
+    "decode_score_ms": 84.39731108956039,
+    "mask_sha256": "5751338d22c95df81e19fab1b2462ee9a681ab85dbb23b992ed809d0b235fb9e"
+  },
+  {
+    "image": "test/defect/9643139e564a.jpg",
+    "methods": {
+      "difference": {
+        "score": 154.889404296875,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          476,
+          271
+        ],
+        "capture_peak": [
+          985,
+          597
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 11.578530311584473,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          341,
+          184
+        ],
+        "capture_peak": [
+          703,
+          405
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 11.399333953857422,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          474,
+          240
+        ],
+        "capture_peak": [
+          982,
+          531
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7967659618909757,
+    "decode_score_ms": 83.16118083894253,
+    "mask_sha256": "9b2734983d9890616e0735fb8bb70ab9bf44067845376988c332997080611383"
+  },
+  {
+    "image": "test/defect/9c23f526fa71.jpg",
+    "methods": {
+      "difference": {
+        "score": 96.65946197509766,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          400,
+          151
+        ],
+        "capture_peak": [
+          777,
+          340
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.860275745391846,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          336,
+          284
+        ],
+        "capture_peak": [
+          635,
+          619
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 9.927580833435059,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          335,
+          264
+        ],
+        "capture_peak": [
+          634,
+          576
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8303945520521115,
+    "decode_score_ms": 86.51550998911262,
+    "mask_sha256": "664702a3df950bba97b7bc4a32d3db3cec6829bf9fb7c05fbb54b162befa391c"
+  },
+  {
+    "image": "test/defect/a057948f5b36.jpg",
+    "methods": {
+      "difference": {
+        "score": 100.62705993652344,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          298,
+          241
+        ],
+        "capture_peak": [
+          630,
+          542
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 5.771128177642822,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          298,
+          241
+        ],
+        "capture_peak": [
+          630,
+          542
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.316662788391113,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          284,
+          232
+        ],
+        "capture_peak": [
+          599,
+          524
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.799748251634697,
+    "decode_score_ms": 92.52762887626886,
+    "mask_sha256": "f58a7570d614cdbf069e5eaf7134fd3363ce97d9164e56bbba3b7e40946eb022"
+  },
+  {
+    "image": "test/defect/adcd93ebd8b8.jpg",
+    "methods": {
+      "difference": {
+        "score": 105.06275939941406,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          298,
+          240
+        ],
+        "capture_peak": [
+          602,
+          521
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 6.031986713409424,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          298,
+          240
+        ],
+        "capture_peak": [
+          602,
+          521
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.582301139831543,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          286,
+          229
+        ],
+        "capture_peak": [
+          576,
+          497
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8676002113165839,
+    "decode_score_ms": 83.22354988195002,
+    "mask_sha256": "16858f3632f8513928a8bf5ad0066d5a82a92775b7ca76ec899dcfae77b8cb5f"
+  },
+  {
+    "image": "test/defect/ae25db0b11c0.jpg",
+    "methods": {
+      "difference": {
+        "score": 185.27520751953125,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          475,
+          272
+        ],
+        "capture_peak": [
+          999,
+          596
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 11.338600158691406,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          161,
+          192
+        ],
+        "capture_peak": [
+          334,
+          422
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.574140548706055,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          215,
+          184
+        ],
+        "capture_peak": [
+          448,
+          406
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7810796816739787,
+    "decode_score_ms": 83.89525418169796,
+    "mask_sha256": "5f27ef4bfedfc439004c848f29b75a141d31a435ca76b262ae9d71d1ab20c81f"
+  },
+  {
+    "image": "test/defect/afdd06849885.jpg",
+    "methods": {
+      "difference": {
+        "score": 155.45574951171875,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          164,
+          156
+        ],
+        "capture_peak": [
+          358,
+          350
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 13.045841217041016,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          132,
+          152
+        ],
+        "capture_peak": [
+          290,
+          344
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 13.500890731811523,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          131,
+          151
+        ],
+        "capture_peak": [
+          288,
+          341
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7918897853526865,
+    "decode_score_ms": 89.43043788895011,
+    "mask_sha256": "cc6c47f0e8734a6e7c21f3b56f93488c9e374e36ff204b0edf342d79d817bfc0"
+  },
+  {
+    "image": "test/defect/b48ce08c2c07.jpg",
+    "methods": {
+      "difference": {
+        "score": 166.3004150390625,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          163,
+          281
+        ],
+        "capture_peak": [
+          344,
+          620
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 12.662178993225098,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          160,
+          163
+        ],
+        "capture_peak": [
+          334,
+          370
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 12.728239059448242,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          150,
+          160
+        ],
+        "capture_peak": [
+          312,
+          364
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8357690787468937,
+    "decode_score_ms": 86.51005802676082,
+    "mask_sha256": "24cd0d8d046a87c292720703b819a710a0f4d4967b45aaab0bb2bb6d1dae053a"
+  },
+  {
+    "image": "test/defect/b60857b07b69.jpg",
+    "methods": {
+      "difference": {
+        "score": 117.10957336425781,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          160,
+          283
+        ],
+        "capture_peak": [
+          358,
+          629
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 6.837769508361816,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          161,
+          164
+        ],
+        "capture_peak": [
+          350,
+          377
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 8.762913703918457,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          258,
+          242
+        ],
+        "capture_peak": [
+          562,
+          534
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8165559563620789,
+    "decode_score_ms": 89.35224800370634,
+    "mask_sha256": "dc4890ab902bf9809052cf8ea1b56c73e5dbaf8124ea246429b2405fafcd0e40"
+  },
+  {
+    "image": "test/defect/b9c64e1e61b2.jpg",
+    "methods": {
+      "difference": {
+        "score": 107.27520751953125,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          330,
+          314
+        ],
+        "capture_peak": [
+          668,
+          696
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 6.223520755767822,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          261,
+          202
+        ],
+        "capture_peak": [
+          520,
+          459
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 11.241975784301758,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          259,
+          241
+        ],
+        "capture_peak": [
+          516,
+          542
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8488292755192057,
+    "decode_score_ms": 84.16212000884116,
+    "mask_sha256": "2dee2a6e67274c6372221ab3561697710a1b345837fc204c198e05cc8bf76f7b"
+  },
+  {
+    "image": "test/defect/bbf1ae714677.jpg",
+    "methods": {
+      "difference": {
+        "score": 101.8683090209961,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          339,
+          302
+        ],
+        "capture_peak": [
+          665,
+          665
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.774970531463623,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          276,
+          245
+        ],
+        "capture_peak": [
+          530,
+          546
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 19.20069694519043,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          290,
+          231
+        ],
+        "capture_peak": [
+          559,
+          516
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8417423656698745,
+    "decode_score_ms": 83.41127703897655,
+    "mask_sha256": "46986aea2ab37498235fc10848a411be1720cb918f9e620749f6d698e798cf44"
+  },
+  {
+    "image": "test/defect/bd6b2e144d05.jpg",
+    "methods": {
+      "difference": {
+        "score": 183.89865112304688,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          162,
+          279
+        ],
+        "capture_peak": [
+          358,
+          581
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 12.186426162719727,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          163,
+          192
+        ],
+        "capture_peak": [
+          364,
+          397
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.896028518676758,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          216,
+          183
+        ],
+        "capture_peak": [
+          477,
+          380
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7569483930911912,
+    "decode_score_ms": 86.65479184128344,
+    "mask_sha256": "a08ff05d4d11c3f82a00334cd303649f2b21d66f84cc86896857233da53578a2"
+  },
+  {
+    "image": "test/defect/be093a8489fc.jpg",
+    "methods": {
+      "difference": {
+        "score": 106.98970794677734,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          384,
+          208
+        ],
+        "capture_peak": [
+          807,
+          457
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 6.866613388061523,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          300,
+          165
+        ],
+        "capture_peak": [
+          628,
+          368
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 8.909342765808105,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          345,
+          157
+        ],
+        "capture_peak": [
+          723,
+          350
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7568613398372193,
+    "decode_score_ms": 86.89156617037952,
+    "mask_sha256": "664746c484ac6568d888fe8724ae5534530d42907d323a234c0a038c8f0fdc14"
+  },
+  {
+    "image": "test/defect/c3c27e790605.jpg",
+    "methods": {
+      "difference": {
+        "score": 101.53292846679688,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          260,
+          205
+        ],
+        "capture_peak": [
+          563,
+          463
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 6.536289215087891,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          300,
+          166
+        ],
+        "capture_peak": [
+          648,
+          380
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 10.449377059936523,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          258,
+          201
+        ],
+        "capture_peak": [
+          559,
+          454
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8199593545719086,
+    "decode_score_ms": 83.89856317080557,
+    "mask_sha256": "de72608153dff2fc8eb207e37d18f0fad2ab490a05e5c70b94d930db80d61540"
+  },
+  {
+    "image": "test/defect/cbbbe922cbd6.jpg",
+    "methods": {
+      "difference": {
+        "score": 133.7844696044922,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          179,
+          208
+        ],
+        "capture_peak": [
+          388,
+          469
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 9.086188316345215,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          186,
+          203
+        ],
+        "capture_peak": [
+          403,
+          459
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 8.808056831359863,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          186,
+          206
+        ],
+        "capture_peak": [
+          403,
+          465
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8478339830492392,
+    "decode_score_ms": 83.49313982762396,
+    "mask_sha256": "e59249b0843035b14aae0389977e0f2fe5b7a5477b5e48066954acc2c383278c"
+  },
+  {
+    "image": "test/defect/ceba4c05a024.jpg",
+    "methods": {
+      "difference": {
+        "score": 144.1476287841797,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          355,
+          309
+        ],
+        "capture_peak": [
+          741,
+          677
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 7.779236793518066,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          355,
+          310
+        ],
+        "capture_peak": [
+          741,
+          679
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 8.29142951965332,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          259,
+          244
+        ],
+        "capture_peak": [
+          537,
+          539
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8503550542770834,
+    "decode_score_ms": 82.52975693903863,
+    "mask_sha256": "f58c7a83ce1ae0e032e1c6a3b85c0adc9b025d8e33f381aba3c520a6e8d5c6ba"
+  },
+  {
+    "image": "test/defect/d2198201755b.jpg",
+    "methods": {
+      "difference": {
+        "score": 144.45010375976562,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          279,
+          308
+        ],
+        "capture_peak": [
+          567,
+          669
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 7.787117958068848,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          282,
+          308
+        ],
+        "capture_peak": [
+          573,
+          669
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.953156471252441,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          290,
+          337
+        ],
+        "capture_peak": [
+          591,
+          730
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7832522008773081,
+    "decode_score_ms": 86.98149188421667,
+    "mask_sha256": "93e1b84c578d954676f1108a22a1dfe9ea2603c6416c97a6afe626ff0f81f533"
+  },
+  {
+    "image": "test/defect/d3163d4e68bd.jpg",
+    "methods": {
+      "difference": {
+        "score": 103.33486938476562,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          164,
+          167
+        ],
+        "capture_peak": [
+          345,
+          372
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.18203592300415,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          438,
+          130
+        ],
+        "capture_peak": [
+          928,
+          304
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 8.851531028747559,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          259,
+          244
+        ],
+        "capture_peak": [
+          544,
+          539
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8629489985820167,
+    "decode_score_ms": 84.01299687102437,
+    "mask_sha256": "6ba1f9b69ce54157f69eb6554a9bc868e03f1b5e6a4dfee2632d23dc150d54cb"
+  },
+  {
+    "image": "test/defect/d7247b7cf05d.jpg",
+    "methods": {
+      "difference": {
+        "score": 111.70472717285156,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          343,
+          284
+        ],
+        "capture_peak": [
+          716,
+          617
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 6.756380081176758,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          342,
+          286
+        ],
+        "capture_peak": [
+          714,
+          621
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.110937118530273,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          335,
+          263
+        ],
+        "capture_peak": [
+          700,
+          572
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8489894615589616,
+    "decode_score_ms": 86.4850259386003,
+    "mask_sha256": "7d7626a7907b1419e4fa124df180d1f428f25517470e6c67fdbf1f35099f5853"
+  },
+  {
+    "image": "test/defect/d885c162e79e.jpg",
+    "methods": {
+      "difference": {
+        "score": 119.01131439208984,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          286,
+          296
+        ],
+        "capture_peak": [
+          598,
+          638
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 7.315869331359863,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          299,
+          166
+        ],
+        "capture_peak": [
+          631,
+          363
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 7.391395092010498,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          301,
+          166
+        ],
+        "capture_peak": [
+          636,
+          363
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.7546615730403693,
+    "decode_score_ms": 93.46162108704448,
+    "mask_sha256": "291f0b65ec9b55ca0d6c69555f9703a9c152e5b42bbf11dbb31b7837b8d3c61e"
+  },
+  {
+    "image": "test/defect/d9382d1a6658.jpg",
+    "methods": {
+      "difference": {
+        "score": 118.69393157958984,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          453,
+          261
+        ],
+        "capture_peak": [
+          959,
+          587
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 5.791901111602783,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          452,
+          262
+        ],
+        "capture_peak": [
+          957,
+          589
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 7.190970420837402,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          445,
+          224
+        ],
+        "capture_peak": [
+          941,
+          509
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.9239797989367432,
+    "decode_score_ms": 82.7866189647466,
+    "mask_sha256": "d5f969171553e5c38585fc6735e9552e62531dbccccf1c3ac09c7fc2f38baae9"
+  },
+  {
+    "image": "test/defect/dc2c051d9a1f.jpg",
+    "methods": {
+      "difference": {
+        "score": 113.60287475585938,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          352,
+          328
+        ],
+        "capture_peak": [
+          735,
+          727
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 6.459143161773682,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          241,
+          316
+        ],
+        "capture_peak": [
+          498,
+          718
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 9.321435928344727,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          248,
+          308
+        ],
+        "capture_peak": [
+          512,
+          700
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.865730125068675,
+    "decode_score_ms": 91.41709306277335,
+    "mask_sha256": "873605121a189b02e6b77846670fdc30ffa9578113ac4ae86ae0265cec0b1a57"
+  },
+  {
+    "image": "test/defect/e07d7490ebef.jpg",
+    "methods": {
+      "difference": {
+        "score": 128.30813598632812,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          480,
+          263
+        ],
+        "capture_peak": [
+          1021,
+          561
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 8.726469993591309,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          478,
+          266
+        ],
+        "capture_peak": [
+          1017,
+          568
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 14.78155517578125,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          474,
+          238
+        ],
+        "capture_peak": [
+          1009,
+          508
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.839883017372534,
+    "decode_score_ms": 81.63191098719835,
+    "mask_sha256": "2ac2d5d71a2fbbb000dab8a552568890c54f0ffd56bfd989c54dc4f90090aa24"
+  },
+  {
+    "image": "test/defect/e6fc55337934.jpg",
+    "methods": {
+      "difference": {
+        "score": 112.21914672851562,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          351,
+          327
+        ],
+        "capture_peak": [
+          716,
+          697
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.94084358215332,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          341,
+          184
+        ],
+        "capture_peak": [
+          679,
+          395
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 12.877226829528809,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          337,
+          269
+        ],
+        "capture_peak": [
+          680,
+          576
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8056917984052598,
+    "decode_score_ms": 87.7473580185324,
+    "mask_sha256": "42e88f8c9182643076ce218ca859aa390556dd4aa314c62387702875aee1e8f9"
+  },
+  {
+    "image": "test/defect/e6ff16c8d782.jpg",
+    "methods": {
+      "difference": {
+        "score": 168.5730438232422,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          157,
+          263
+        ],
+        "capture_peak": [
+          313,
+          560
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 11.505412101745605,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          156,
+          270
+        ],
+        "capture_peak": [
+          311,
+          575
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 11.39338207244873,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          219,
+          182
+        ],
+        "capture_peak": [
+          448,
+          391
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7393244146845488,
+    "decode_score_ms": 85.15976299531758,
+    "mask_sha256": "055e7612da75295f5e0410b79f6d8cac6357534d42900118805d7de11b744cb1"
+  },
+  {
+    "image": "test/defect/e7de53ac5bd1.jpg",
+    "methods": {
+      "difference": {
+        "score": 116.51799774169922,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          358,
+          256
+        ],
+        "capture_peak": [
+          786,
+          560
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 7.417727470397949,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          358,
+          257
+        ],
+        "capture_peak": [
+          786,
+          562
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 8.395936965942383,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          356,
+          257
+        ],
+        "capture_peak": [
+          782,
+          562
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.7847290543422644,
+    "decode_score_ms": 81.9759329315275,
+    "mask_sha256": "26df197f89e09f6f7b4c3d2eab03bb97d6908cd48a99e01f8847bc17032c3f9c"
+  },
+  {
+    "image": "test/defect/e86b13ac9a70.jpg",
+    "methods": {
+      "difference": {
+        "score": 99.99897003173828,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          400,
+          130
+        ],
+        "capture_peak": [
+          828,
+          298
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.558602809906006,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          400,
+          130
+        ],
+        "capture_peak": [
+          828,
+          298
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 11.30488395690918,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          270,
+          322
+        ],
+        "capture_peak": [
+          554,
+          708
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8720765778012232,
+    "decode_score_ms": 81.40630507841706,
+    "mask_sha256": "bf716059df3d8ce8171e332a359c1d5da25964fd60afb606ada034d8d2bd92b1"
+  },
+  {
+    "image": "test/defect/e985588c1d38.jpg",
+    "methods": {
+      "difference": {
+        "score": 145.5056610107422,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          151,
+          188
+        ],
+        "capture_peak": [
+          319,
+          394
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 7.018457412719727,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          261,
+          244
+        ],
+        "capture_peak": [
+          549,
+          519
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.145465850830078,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          251,
+          228
+        ],
+        "capture_peak": [
+          529,
+          484
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.792416946892127,
+    "decode_score_ms": 85.53600893355906,
+    "mask_sha256": "1814b257f261da5ad29c5bab695c13dc63bcd73fdfce87ffdbd5da80f0e9a625"
+  },
+  {
+    "image": "test/defect/e9becc0c1f1b.jpg",
+    "methods": {
+      "difference": {
+        "score": 182.46038818359375,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          161,
+          279
+        ],
+        "capture_peak": [
+          280,
+          597
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 14.405037879943848,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          341,
+          184
+        ],
+        "capture_peak": [
+          665,
+          401
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.966255187988281,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          216,
+          183
+        ],
+        "capture_peak": [
+          400,
+          395
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7658031436798701,
+    "decode_score_ms": 85.09241417050362,
+    "mask_sha256": "c05049ce7993804d2c1be8c2445aa9efbf5b1f98b47cdb360d6ce3d537d5f49d"
+  },
+  {
+    "image": "test/defect/eb6ee1cf7930.jpg",
+    "methods": {
+      "difference": {
+        "score": 119.97015380859375,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          466,
+          261
+        ],
+        "capture_peak": [
+          983,
+          564
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 8.510170936584473,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          466,
+          262
+        ],
+        "capture_peak": [
+          983,
+          566
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 11.307700157165527,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          477,
+          249
+        ],
+        "capture_peak": [
+          1006,
+          538
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.83508716137411,
+    "decode_score_ms": 82.09757693111897,
+    "mask_sha256": "d9bb30530d46afe38709c0dd2e435ca49c58dce8ef2592bab703a4b4321fff74"
+  },
+  {
+    "image": "test/defect/ec1ce58c907a.jpg",
+    "methods": {
+      "difference": {
+        "score": 115.92283630371094,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          400,
+          153
+        ],
+        "capture_peak": [
+          879,
+          339
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 5.273150444030762,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          225,
+          187
+        ],
+        "capture_peak": [
+          507,
+          409
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 6.30358362197876,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          294,
+          124
+        ],
+        "capture_peak": [
+          654,
+          276
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.7767164525187511,
+    "decode_score_ms": 82.18332007527351,
+    "mask_sha256": "f2f8bdf512741015018a7a91312eebb119d376b76c1b7008ffe00a6b99398f3e"
+  },
+  {
+    "image": "test/defect/eda697550fac.jpg",
+    "methods": {
+      "difference": {
+        "score": 115.72735595703125,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          461,
+          159
+        ],
+        "capture_peak": [
+          932,
+          361
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 5.5464887619018555,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          472,
+          160
+        ],
+        "capture_peak": [
+          956,
+          364
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 9.653070449829102,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          489,
+          174
+        ],
+        "capture_peak": [
+          991,
+          394
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8508742020412905,
+    "decode_score_ms": 82.55972689948976,
+    "mask_sha256": "f4f3e16ebc3fbaded2d34a8b040b1243478207131112e095de065a750c119dc9"
+  },
+  {
+    "image": "test/defect/ee93de4ea63d.jpg",
+    "methods": {
+      "difference": {
+        "score": 185.23817443847656,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          163,
+          279
+        ],
+        "capture_peak": [
+          266,
+          605
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 12.565059661865234,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          164,
+          279
+        ],
+        "capture_peak": [
+          268,
+          605
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.400094985961914,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          168,
+          222
+        ],
+        "capture_peak": [
+          276,
+          484
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7290849206440994,
+    "decode_score_ms": 82.00295804999769,
+    "mask_sha256": "40c893f11bba30134955fb236daa56a4288de3185ec06d188a1356c4df43bac5"
+  },
+  {
+    "image": "test/defect/eee2b37f684e.jpg",
+    "methods": {
+      "difference": {
+        "score": 167.37037658691406,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          343,
+          291
+        ],
+        "capture_peak": [
+          650,
+          628
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 13.344316482543945,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          342,
+          292
+        ],
+        "capture_peak": [
+          648,
+          630
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.756561279296875,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          473,
+          247
+        ],
+        "capture_peak": [
+          927,
+          538
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7736235759488789,
+    "decode_score_ms": 81.80681895464659,
+    "mask_sha256": "47a4fd57f67ce78219cfcf8cf7c518bdc057893ac63c43a5041f00c09403e2cf"
+  },
+  {
+    "image": "test/defect/f4a32899a570.jpg",
+    "methods": {
+      "difference": {
+        "score": 174.41665649414062,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          474,
+          271
+        ],
+        "capture_peak": [
+          992,
+          604
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 9.888520240783691,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          475,
+          271
+        ],
+        "capture_peak": [
+          994,
+          604
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.970356941223145,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          473,
+          249
+        ],
+        "capture_peak": [
+          990,
+          557
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.8232416036325102,
+    "decode_score_ms": 81.85134502127767,
+    "mask_sha256": "7d3f717dfeecaf4ee0f94a832718c7eee9706c32232e28437f7b695aba1b05a2"
+  },
+  {
+    "image": "test/defect/f5c4a136585b.jpg",
+    "methods": {
+      "difference": {
+        "score": 194.2813720703125,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          162,
+          167
+        ],
+        "capture_peak": [
+          343,
+          405
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 11.714903831481934,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          161,
+          164
+        ],
+        "capture_peak": [
+          340,
+          399
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 10.365315437316895,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          161,
+          164
+        ],
+        "capture_peak": [
+          340,
+          399
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7783415318733804,
+    "decode_score_ms": 85.72329906746745,
+    "mask_sha256": "5256fbefd0305eb99843dd41225bb25e767c16457040245fae58af0931357627"
+  },
+  {
+    "image": "test/defect/f74f6a545ca0.jpg",
+    "methods": {
+      "difference": {
+        "score": 97.65021514892578,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          278,
+          304
+        ],
+        "capture_peak": [
+          603,
+          652
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 5.244073867797852,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          273,
+          304
+        ],
+        "capture_peak": [
+          592,
+          652
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 11.977952003479004,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          261,
+          309
+        ],
+        "capture_peak": [
+          567,
+          663
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.870476436561329,
+    "decode_score_ms": 84.31828883476555,
+    "mask_sha256": "bb07fd1a5cd5971d9aca0ac2fa99ebc55f8ac2b738119c89f214203578590870"
+  },
+  {
+    "image": "test/defect/f9d4eff57bad.jpg",
+    "methods": {
+      "difference": {
+        "score": 138.24896240234375,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          414,
+          327
+        ],
+        "capture_peak": [
+          900,
+          710
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 9.401192665100098,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          414,
+          327
+        ],
+        "capture_peak": [
+          900,
+          710
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 9.845636367797852,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          236,
+          152
+        ],
+        "capture_peak": [
+          509,
+          352
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.8341958693396259,
+    "decode_score_ms": 86.61944093182683,
+    "mask_sha256": "f2e8175a781902638c2028564fd4f54f40ceee23c7c5b84848c865e4567c0edc"
+  },
+  {
+    "image": "test/defect/fcdd210495c3.jpg",
+    "methods": {
+      "difference": {
+        "score": 130.81790161132812,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          384,
+          153
+        ],
+        "capture_peak": [
+          818,
+          332
+        ],
+        "inside": true
+      },
+      "variation": {
+        "score": 7.809367656707764,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          384,
+          153
+        ],
+        "capture_peak": [
+          818,
+          332
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 8.654085159301758,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          359,
+          179
+        ],
+        "capture_peak": [
+          765,
+          387
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7856594952527546,
+    "decode_score_ms": 86.30758104845881,
+    "mask_sha256": "fab7983c151dfa89cd4de74b4a00f20eaddb7df75c8c74cffa9107969ed2e89c"
+  },
+  {
+    "image": "test/defect/fe6e21dc35a4.jpg",
+    "methods": {
+      "difference": {
+        "score": 124.93363952636719,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          299,
+          166
+        ],
+        "capture_peak": [
+          612,
+          365
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 8.434203147888184,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          299,
+          165
+        ],
+        "capture_peak": [
+          612,
+          363
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 13.784268379211426,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          281,
+          333
+        ],
+        "capture_peak": [
+          567,
+          719
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7597789465094097,
+    "decode_score_ms": 87.48596720397472,
+    "mask_sha256": "e0ae63bb9e3be5132297473cbf49a4042eead891df08b483296d16663791a800"
+  },
+  {
+    "image": "test/defect/fecc1a0987dd.jpg",
+    "methods": {
+      "difference": {
+        "score": 127.42900848388672,
+        "threshold": 146.6723175048828,
+        "status": "NO_SIGNAL",
+        "peak": [
+          163,
+          283
+        ],
+        "capture_peak": [
+          341,
+          605
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 7.313432216644287,
+        "threshold": 8.824372291564941,
+        "status": "NO_SIGNAL",
+        "peak": [
+          165,
+          280
+        ],
+        "capture_peak": [
+          345,
+          599
+        ],
+        "inside": false
+      },
+      "multiscale": {
+        "score": 6.815590858459473,
+        "threshold": 10.157851219177246,
+        "status": "NO_SIGNAL",
+        "peak": [
+          259,
+          220
+        ],
+        "capture_peak": [
+          548,
+          478
+        ],
+        "inside": false
+      }
+    },
+    "quality": 0.7615072146631595,
+    "decode_score_ms": 89.93422309868038,
+    "mask_sha256": "e7ae9b31f7c8177e2e409425a08f227d928b471c57d20a0cf130a306fb61b68d"
+  },
+  {
+    "image": "test/defect/ffa0768a23ce.jpg",
+    "methods": {
+      "difference": {
+        "score": 186.9110107421875,
+        "threshold": 146.6723175048828,
+        "status": "REVIEW",
+        "peak": [
+          162,
+          279
+        ],
+        "capture_peak": [
+          331,
+          618
+        ],
+        "inside": false
+      },
+      "variation": {
+        "score": 12.490532875061035,
+        "threshold": 8.824372291564941,
+        "status": "REVIEW",
+        "peak": [
+          163,
+          192
+        ],
+        "capture_peak": [
+          335,
+          434
+        ],
+        "inside": true
+      },
+      "multiscale": {
+        "score": 12.942463874816895,
+        "threshold": 10.157851219177246,
+        "status": "REVIEW",
+        "peak": [
+          216,
+          183
+        ],
+        "capture_peak": [
+          448,
+          416
+        ],
+        "inside": true
+      }
+    },
+    "quality": 0.7463754028769071,
+    "decode_score_ms": 83.97020911797881,
+    "mask_sha256": "7b32023fd6ec4d0cfe62561ade48347ad4b0e05c6110c1db372a4565518423e9"
+  }
+]

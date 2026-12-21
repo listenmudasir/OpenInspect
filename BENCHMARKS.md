@@ -1,5 +1,11 @@
 # OpenInspect benchmark audit
 
+## Registered good-only inspection
+
+[Four VisA products](benchmarks/teach-v1/README.md) · [Cutoffs and operating points](benchmarks/teach-v1/scores.md) · [Physical trial procedure](docs/teach.md#physical-pcb-shadow-trial)
+
+Run `python -m tools.teach_benchmark` to check three registered responses per product on the same 402 PCB captures as the dense study. Errors receive no detection credit.
+
 ## Dense CPU comparison
 
 [Six studies and two annotated PCB examples](benchmarks/dense-v1/README.md) · [All 1,689 method decisions summarized](benchmarks/dense-v1/scorecard.md) · [Reproduction](docs/localize.md)
@@ -42,3 +48,10 @@ The rerun used Python 3.10, NumPy 2.2.6 and OpenCV 4.12 on a Core i9-10900E. The
 ## Check the archived scores locally
 
 After [installation](README.md#quick-start), run `python -m tools.audit_benchmarks` from the checkout. It checks selected validation and test records, recomputes decisions and metrics, applies the current export rule and checks the published explorer data for drift. This command needs no source images. It cannot establish that the saved scores came from a particular model or verify the labels. For detector reruns use the linked study protocols.
+
+## Historical detector revision
+
+The original evaluation records identify the camera integration as
+`ee9c808`. That change was later combined with the qualification update.
+The detector, search, data loading and CLI files used in that evaluation
+are identical to those in [44571fc](https://github.com/listenmudasir/OpenInspect/tree/44571fc/openinspect).

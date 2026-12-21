@@ -8,6 +8,10 @@ from .search import run
 
 
 def main():
+    if sys.argv[1:2] == ["studio"]:
+        from .workbench import main as studio_main
+        return studio_main(sys.argv[2:])
+
     parser = argparse.ArgumentParser(
         description="Compare inspection recipes and export a qualified CPU runner"
     )

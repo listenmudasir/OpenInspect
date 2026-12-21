@@ -1,8 +1,29 @@
 # OpenInspect
 
-**CPU-based optical inspection for PCBs and manufactured surfaces.** Train on your captures, freeze thresholds, inspect new batches and trace each review to a score and location.
+**Teach a visual inspector using known-good parts.** OpenInspect aligns new captures, marks unexpected changes and saves the evidence for review. It runs locally on a CPU with NumPy and OpenCV.
 
-[Run on your images](docs/localize.md) · [Compare all 18 results](benchmarks/dense-v1/scorecard.md) · [Inspect a correct and a misplaced response](benchmarks/dense-v1/README.md) · [Architecture](ARCHITECTURE.md)
+[Teach your own product](docs/teach.md) · [PCB results](benchmarks/teach-v1/scores.md) · [Plan a physical trial](docs/teach.md#physical-pcb-shadow-trial) · [Compare learned methods](docs/localize.md) · [Architecture](ARCHITECTURE.md)
+
+## Start locally
+
+Use Python 3.10–3.13 in a virtual environment. From a terminal run
+
+```sh
+git clone https://github.com/listenmudasir/OpenInspect.git
+cd OpenInspect
+python -m pip install .
+openinspect studio
+```
+
+Choose **Run VisA PCB1 example** to teach, calibrate and inspect 35 [real PCB photographs](examples/pcb1/README.md) from the checkout. Or load your own good parts, draw an inspection area and save a model for future batches. The application needs no cloud service, GPU, model download or defect annotations.
+
+[![Local inspection of a VisA PCB1 board with component response, peak location and batch decisions](docs/assets/teach.png)](docs/teach.md)
+
+The screenshot uses the larger study with 24 teaching and 50 calibration images. Photographs by [Zou et al., CC BY 4.0](NOTICE.md). OpenInspect aligns and annotates the view.
+
+**What did the extra scales buy?** Across four PCB products, the multiscale method flagged **113/200 defective images** and **6/202 good images**. Single-scale variation flagged 92 and five respectively. Eleven defective images failed registration. All four studies remain on HOLD. [See successes, misses, timing and methods](benchmarks/teach-v1/README.md).
+
+> Use for offline review and shadow trials. Keep independent QA in control. No real-image study has met all qualification requirements. [Readiness assessment](PRODUCTION_READINESS.md)
 
 ## Why OpenInspect?
 
@@ -17,7 +38,7 @@
 
 On PCB1, masks reduced false calls but cost six detections versus the classifier. On tiles they recovered many missed defects at a high review cost. **All six masked studies remain on HOLD.** See the [evidence and limitations](benchmarks/dense-v1/README.md) before choosing a detector. For component-specific checks against a board design use the [assembly workflow](docs/pcba.md).
 
-## Browser inspection
+## Browser-only reference comparison
 
 [Open inspection Studio](https://listenmudasir.github.io/OpenInspect/) · [Explore benchmark evidence](https://listenmudasir.github.io/OpenInspect/explore.html) · [Review a shift](https://listenmudasir.github.io/OpenInspect/monitor.html) · [Inspect a PCB assembly](https://listenmudasir.github.io/OpenInspect/pcba.html)
 
@@ -27,18 +48,12 @@ On PCB1, masks reduced false calls but cost six detections versus the classifier
 
 **Inspect your own images.** Import a known-good reference and up to 50 captures. Draw an ROI, measure a known distance, inspect the batch and export the evidence. The browser processes files locally. [Studio guide](docs/studio.md) · [100-image failure analysis](benchmarks/studio-pcb1/README.md)
 
-> **Scope** · Offline evaluation and shadow monitoring. No public real-image study meets the current qualification rule. Keep production decisions with the existing QA process. [Readiness assessment](PRODUCTION_READINESS.md)
+## Audit the published comparisons
 
-## Quick start
-
-The [browser Studio](https://listenmudasir.github.io/OpenInspect/) needs no installation. For the separate Python comparison and qualification workflow, use Python 3.10–3.13 in a virtual environment. The starter example runs locally without a GPU, camera or dataset download.
+From the installed checkout, verify archived scores and run the standalone packaging check.
 
 ```sh
-git clone https://github.com/listenmudasir/OpenInspect.git
-cd OpenInspect
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install .
+python -m tools.teach_benchmark
 python -m tools.dense_benchmarks
 openinspect-compare benchmarks/dense-v1/pcb1 --volume 10000 --defects 100
 python tools/check_demo.py
@@ -72,6 +87,7 @@ For your own parts, [prepare separate fit, validation and test groups](docs/data
 
 | Engineering question | What to try |
 | --- | --- |
+| Can I inspect a stable view without collecting defective examples? | [Teach from good parts](docs/teach.md), review aligned responses and reconcile repeated captures with independent QA. |
 | Where is the response and does it overlap the labeled defect? | [Train and replay a CPU localizer](docs/localize.md) with mask overlays, connected regions, reporting zones and a paired error audit. |
 | Which detector misses fewer defects at my false-call budget? | [Compare six normal-only methods and a supervised texture classifier](docs/methods.md). Add [ONNX patch memory](docs/learned.md) for a learned baseline. |
 | Is a component missing, displaced or reversed? | [Check a top-side assembly](docs/pcba.md) using a BOM, placements or Gerber X3, fiducials and taught board images. Review offsets in mm and visual marking matches. Synthetic evaluation only. |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a local teaching application, reusable models, multiscale statistical inspection, camera grabs and an independent QA reconciliation command. The [registered PCB benchmark](benchmarks/teach-v1/README.md) records 402 real-image trials and alignment failures.
+
 - Added CPU patch localization with optional defect masks, paired comparison and workload estimates, offline batch review, and test replay. Published the [six-study evaluation](benchmarks/dense-v1/README.md), including failed operating points.
 
 - Added the browser inspection Studio, with local batch input, rigid registration, pixel masks, ROI measurements and reference-bound settings. Published the 100-image PCB1 evaluation including failures. The synthetic connector report moved to `connector.html`.

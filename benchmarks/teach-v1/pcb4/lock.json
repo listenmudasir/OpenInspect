@@ -1,0 +1,972 @@
+{
+  "version": "teach-1",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "roster": {
+    "fit/good/00336253f5cf.jpg": [
+      "pcb4/Data/Images/Normal/0378.JPG",
+      "131739902f966f1fe5a41b72a5d52ecfe249aa65252880c493a495da9c035339"
+    ],
+    "fit/good/00d2f329d4ca.jpg": [
+      "pcb4/Data/Images/Normal/0219.JPG",
+      "767f7049dcd3dce529054fdddf430fee2b2c5bad4fc09686afe489bfed1fe0c3"
+    ],
+    "fit/good/00ddf992a5f1.jpg": [
+      "pcb4/Data/Images/Normal/0069.JPG",
+      "dd8ab387b92303015e49c931487c7dedf6007fe90977c2f332d10e971a790fc8"
+    ],
+    "fit/good/01452101ca57.jpg": [
+      "pcb4/Data/Images/Normal/0540.JPG",
+      "93fba43df0e94f7a999f57046740e578ab484f9cd4140a972eef702cbe7fd6b3"
+    ],
+    "fit/good/016798dbdddb.jpg": [
+      "pcb4/Data/Images/Normal/0143.JPG",
+      "eb3e67b39a502ac6edc8239118d2250d11ab03d5ae8d1162f4dfcbc9b620eec6"
+    ],
+    "fit/good/018faba64926.jpg": [
+      "pcb4/Data/Images/Normal/0034.JPG",
+      "848ebbd8c83a8bf06dd4af86c6b6f4b50f061044fbc7628d7e785221ed7b62fe"
+    ],
+    "fit/good/01be6e7b119d.jpg": [
+      "pcb4/Data/Images/Normal/0696.JPG",
+      "917ac7abed52ba18f282ca4e9dc79f1b983939e72dba7743cf0e94aa8252e994"
+    ],
+    "fit/good/01ddd8255a94.jpg": [
+      "pcb4/Data/Images/Normal/0601.JPG",
+      "ecc13394e0a77eff0e9db341b1d37f10039b15b03d596ae4a77643534bc1e71a"
+    ],
+    "fit/good/01e2b34f4689.jpg": [
+      "pcb4/Data/Images/Normal/0724.JPG",
+      "9c1af271c709809ff739f36ad85b94a2222352b64c4eb1f10d262ef6b5b5067e"
+    ],
+    "fit/good/0266ddc6c9b1.jpg": [
+      "pcb4/Data/Images/Normal/0566.JPG",
+      "eceae43b86a55d6f7ac947ffeda0aa49c58d49121215664adca447ea867e19c1"
+    ],
+    "fit/good/02b2f8daf0b1.jpg": [
+      "pcb4/Data/Images/Normal/0182.JPG",
+      "10e2c709cad72e30e4174fd539c473722aba03b2176e22fc3430a81fc35c24e3"
+    ],
+    "fit/good/02be3cbd3caa.jpg": [
+      "pcb4/Data/Images/Normal/0802.JPG",
+      "d992c589952ae3ff4abf8ae5fb55e8ce20c53a2ab40a7d0af56090f83e172c8c"
+    ],
+    "fit/good/02e9bf2c6c24.jpg": [
+      "pcb4/Data/Images/Normal/0791.JPG",
+      "9f6dcad7ff7e7df7f37a27a5bee897fd5dee042770547b794036b7a00e599139"
+    ],
+    "fit/good/0357b189eb26.jpg": [
+      "pcb4/Data/Images/Normal/0404.JPG",
+      "740b8360a8340cb05476a484c9ccb606fc5fa59d77fdfa2ae0eb075ea0c87d54"
+    ],
+    "fit/good/03b1ddee511d.jpg": [
+      "pcb4/Data/Images/Normal/0202.JPG",
+      "b007dccd43f557dee792b6c74cf5582228a65c8e86a0bef2426465879f8d8031"
+    ],
+    "fit/good/043fe4562a48.jpg": [
+      "pcb4/Data/Images/Normal/0407.JPG",
+      "9fee29e905d3a647ec807f657e1e70ba3b740a95288965f4ebc5f5760ae4fc0c"
+    ],
+    "fit/good/04ab822a4f50.jpg": [
+      "pcb4/Data/Images/Normal/0110.JPG",
+      "c23e84677a7e4bd259dc574fe7bd955edff554d8d658bb44af8a3963182e1eea"
+    ],
+    "fit/good/0516bb5f4491.jpg": [
+      "pcb4/Data/Images/Normal/0575.JPG",
+      "4d0da70721022dcb9d63953c01c24e2874b795ee4a55261b12df6687937e2098"
+    ],
+    "fit/good/05920dd6de99.jpg": [
+      "pcb4/Data/Images/Normal/0778.JPG",
+      "0ebb0a732349dd92b2349db02597a76512db761fef2a8883c8223e8fa0a4fd9e"
+    ],
+    "fit/good/05ab61956d96.jpg": [
+      "pcb4/Data/Images/Normal/0349.JPG",
+      "f591d89c063234834d588f6a09f12d75406a2c7b33c9669b5e1ea41568e6c326"
+    ],
+    "fit/good/05c1ba96e5e7.jpg": [
+      "pcb4/Data/Images/Normal/0311.JPG",
+      "42995d2a3220ed39071122a254c0ed162be647887aacd122046bd72053abe298"
+    ],
+    "fit/good/061cbf58a336.jpg": [
+      "pcb4/Data/Images/Normal/0065.JPG",
+      "bfadbbb2311befd45e06915c5136ace97341674173008b7cb2699f25e9693c3a"
+    ],
+    "fit/good/06357d9d3ec8.jpg": [
+      "pcb4/Data/Images/Normal/0731.JPG",
+      "c1f1aeadd1b0ecad420ea1ed320f74d086b0faa1afd1ad1690e6e9500ac7b806"
+    ],
+    "fit/good/068ced54db0a.jpg": [
+      "pcb4/Data/Images/Normal/0984.JPG",
+      "9e07f6d8c0be12194dac1298265e8d82dd449b66bd18c3255abad793efb639b2"
+    ],
+    "validation/good/08555255d4f6.jpg": [
+      "pcb4/Data/Images/Normal/0844.JPG",
+      "0f1380fa806055d3b8d8890c08b285f116d5a42be32487721f4124916e6702bd"
+    ],
+    "validation/good/0900c0cfd338.jpg": [
+      "pcb4/Data/Images/Normal/0569.JPG",
+      "ef6597931dffe4be4882d36a26bdf9d7eb9194fef9a986a4615ea111b1cefce2"
+    ],
+    "validation/good/0993505d765d.jpg": [
+      "pcb4/Data/Images/Normal/0654.JPG",
+      "04698225328b09fe6b90be254504569b7070802ffb5c412a9ea61549295e1dea"
+    ],
+    "validation/good/0d6a32789338.jpg": [
+      "pcb4/Data/Images/Normal/0320.JPG",
+      "f7a666f6c90c817b083435a4dc4917e6e7d6266ce222bce7cca0e1907d0eb67c"
+    ],
+    "validation/good/1147f8e07abc.jpg": [
+      "pcb4/Data/Images/Normal/0977.JPG",
+      "a29ff038bf8a504b58ae78bbf20e4030a2c014f3c3347e9490f3884201306c92"
+    ],
+    "validation/good/152c86c731b6.jpg": [
+      "pcb4/Data/Images/Normal/0484.JPG",
+      "45586b11137ad74712cac9fe407740c1dac014e48e67f3ccc97a63b4ff71dcc5"
+    ],
+    "validation/good/1697a456b257.jpg": [
+      "pcb4/Data/Images/Normal/0796.JPG",
+      "4b35ecc555f0078ec63d4f21e3735e611b102c2ac0487136cd0c1054c70c7e20"
+    ],
+    "validation/good/1778f8718929.jpg": [
+      "pcb4/Data/Images/Normal/0333.JPG",
+      "f8a3b9d58e27fe9c9cfc6237579316945dfedbae5e39bbd8fa57e74d6cfbe79d"
+    ],
+    "validation/good/1f42a4d73a0e.jpg": [
+      "pcb4/Data/Images/Normal/0483.JPG",
+      "e47c86323999a82085d474dfcf4e11794773f792966b6823f9fc35dfdb5939ca"
+    ],
+    "validation/good/23778f9de6db.jpg": [
+      "pcb4/Data/Images/Normal/0545.JPG",
+      "4ea70f76a50133b3aa984f7bbf8af9fa4f30587049ad9dfe87f6591af979721b"
+    ],
+    "validation/good/24610bd4a78a.jpg": [
+      "pcb4/Data/Images/Normal/0417.JPG",
+      "0272459cf8ad7baca8b863285cb4c21e2066e5c838cab96243cecc6a730e8efc"
+    ],
+    "validation/good/24ee9b5bdb88.jpg": [
+      "pcb4/Data/Images/Normal/0400.JPG",
+      "8160ae0a2baeb0ffdd1e53df210b7127eb8ea527bdd10bc751b4c5616069a28d"
+    ],
+    "validation/good/2637ae2983ad.jpg": [
+      "pcb4/Data/Images/Normal/0629.JPG",
+      "6bf94572cba07b15c6e9592bb00756c555357bb4601ff0c015e652902c3cd22e"
+    ],
+    "validation/good/287cf9a58d98.jpg": [
+      "pcb4/Data/Images/Normal/0869.JPG",
+      "422183fad100fc2b7e2f71a16828ef36749d065654973271c4be328bbd7c1a64"
+    ],
+    "validation/good/28ef984d1328.jpg": [
+      "pcb4/Data/Images/Normal/0725.JPG",
+      "aca2fc6dff9e07b264d957e8872b2744aa71ac36c6de43af0e703ae6405c38ba"
+    ],
+    "validation/good/291b13cbc6e0.jpg": [
+      "pcb4/Data/Images/Normal/0402.JPG",
+      "1b75cde0543528a45c43d7156bed12fe1a444b62773881fbaba63bc2c28825d8"
+    ],
+    "validation/good/2bc23b7d2547.jpg": [
+      "pcb4/Data/Images/Normal/0011.JPG",
+      "829addcef8ce290b35f00218d508c633cc37f628c8304591d62995e3f09cf411"
+    ],
+    "validation/good/2e3d3ef385b1.jpg": [
+      "pcb4/Data/Images/Normal/0755.JPG",
+      "452c6f5c3bae7973a63a3ec070fcde58d240bb8818b6cc89ed3dfd43e83eb52e"
+    ],
+    "validation/good/2fb947cad2b5.jpg": [
+      "pcb4/Data/Images/Normal/0488.JPG",
+      "21657c405b0d4c55964ec1645dfce284a4be161da9f9785a67db8cd65a5db194"
+    ],
+    "validation/good/344f01c269bd.jpg": [
+      "pcb4/Data/Images/Normal/0377.JPG",
+      "d3c1828e92711ff97f82d9f7265171519b66addbcc02fbfb3c401142300e009e"
+    ],
+    "validation/good/3724278b5ec4.jpg": [
+      "pcb4/Data/Images/Normal/0297.JPG",
+      "d2bbfc380c6716d358503c9192a363b9dcced3f8cdb6fbbcb8e956f209f3f3b2"
+    ],
+    "validation/good/384eee5efa8d.jpg": [
+      "pcb4/Data/Images/Normal/0027.JPG",
+      "3d02198b0fe44a8830246a22e0f6191b8f7a0c8f8ea13ff09f8c69818d24127f"
+    ],
+    "validation/good/3aa271a7f831.jpg": [
+      "pcb4/Data/Images/Normal/0100.JPG",
+      "93dfd3d0258fd0b48e4b062014bdafd6b356d50b3669386246caf6ca7fae5f03"
+    ],
+    "validation/good/426a2852cf1f.jpg": [
+      "pcb4/Data/Images/Normal/0923.JPG",
+      "8c874ff9497c160d6d5aa0f99305aee33cb01274a5b98c2176a4c4ada346c3ca"
+    ],
+    "validation/good/47dfdb728224.jpg": [
+      "pcb4/Data/Images/Normal/0994.JPG",
+      "4f1ceec677cecd0a55e26e64f96b88a08aaee180528e7aebc7acf59b4011c4b7"
+    ],
+    "validation/good/47dffe12deae.jpg": [
+      "pcb4/Data/Images/Normal/0688.JPG",
+      "a53db3b3344af5a28b790f8a4d3b02cfdba826ccc96caafaa4e26eb245f75089"
+    ],
+    "validation/good/48468fd7d3ce.jpg": [
+      "pcb4/Data/Images/Normal/0013.JPG",
+      "90eb97218809e48ab63bd1d08bee5fa524cc8b385cfe1a5b5702d29c82d156ba"
+    ],
+    "validation/good/49bea0afc414.jpg": [
+      "pcb4/Data/Images/Normal/0394.JPG",
+      "5f9a560939f420c7911f7f380e34aa4979b3a5e032195b06f2ac92be08d5d218"
+    ],
+    "validation/good/4b91e2c7e781.jpg": [
+      "pcb4/Data/Images/Normal/0957.JPG",
+      "b73f5bb76a3397cc0f94d029fcd7b378a310f0d5da0bca2202460c56e98ef10c"
+    ],
+    "validation/good/4d2dc91251aa.jpg": [
+      "pcb4/Data/Images/Normal/0490.JPG",
+      "598e482707cd303ce2089f86df1fbfd77dd4b5eb2402fd973132e9a7cda97462"
+    ],
+    "validation/good/4d4ffa4bb4df.jpg": [
+      "pcb4/Data/Images/Normal/0768.JPG",
+      "ca5f7d12fb0a81cfbbcf6328a6aaef3b836af556f5eda6553ec5806fb5153eda"
+    ],
+    "validation/good/4d72122ba298.jpg": [
+      "pcb4/Data/Images/Normal/0684.JPG",
+      "f2ffc3695cf936a930f01d25d2ba6cb8e896f5f07289aef88b564ca3c629aed9"
+    ],
+    "validation/good/4dccc2cb929d.jpg": [
+      "pcb4/Data/Images/Normal/0514.JPG",
+      "f476f28dffd2d6b2d9660354630e86e94dead2c06074851d2e4f83bc69d0c173"
+    ],
+    "validation/good/4e1553f90e30.jpg": [
+      "pcb4/Data/Images/Normal/0619.JPG",
+      "f5cc20037f8f839ecf1fd28e4f5a7dac8de226a16f5cc44e9c1618e4f02347a7"
+    ],
+    "validation/good/4e78a7d77954.jpg": [
+      "pcb4/Data/Images/Normal/0659.JPG",
+      "dad608121b58d4d1abe1c74698ec3ead893fe4d467fc2f8237b95b2ff35c1360"
+    ],
+    "validation/good/5142bb4c30e7.jpg": [
+      "pcb4/Data/Images/Normal/0187.JPG",
+      "0ac3842af6606940a154f323d64fa7400f0f2106786cecbcfff2801941068c6f"
+    ],
+    "validation/good/5336378ca2b8.jpg": [
+      "pcb4/Data/Images/Normal/0525.JPG",
+      "5db00ffb8d029845da6fb67730c88666ba45d27f08df589012607500f7533be5"
+    ],
+    "validation/good/5c1c09aa7649.jpg": [
+      "pcb4/Data/Images/Normal/0026.JPG",
+      "8fdcac208429a9ce0cf0feccdde508a890a8123670eab8a1fb106e0e0f4f4301"
+    ],
+    "validation/good/5d952f7d894c.jpg": [
+      "pcb4/Data/Images/Normal/0739.JPG",
+      "4c61d9fa79ee3d490f7fca2904fb3d7c225b3726ba17985511b9896f41598447"
+    ],
+    "validation/good/5e837ed75b29.jpg": [
+      "pcb4/Data/Images/Normal/0306.JPG",
+      "a1600529953b2195b046fe360ec32f463085e1161a3ea4c19e24d66cff57d671"
+    ],
+    "validation/good/6267e1928269.jpg": [
+      "pcb4/Data/Images/Normal/0735.JPG",
+      "827426bddb8292dc2b926e1e296ebd8040248495d7709f73cfe889187474efd6"
+    ],
+    "validation/good/64397c9a61cb.jpg": [
+      "pcb4/Data/Images/Normal/0797.JPG",
+      "0b4d7037acaa46ee55ec77106777bdd11667a2455694f7ccddfabba6b9e0ac24"
+    ],
+    "validation/good/66539b430797.jpg": [
+      "pcb4/Data/Images/Normal/0811.JPG",
+      "b322b957c0cf64a344bcc9776f90aaf85a397b269d37c75042e06ec6e0995497"
+    ],
+    "validation/good/67fc0dee6df3.jpg": [
+      "pcb4/Data/Images/Normal/0631.JPG",
+      "5ddf2d4564374a59bd99ef5079c87db4a2a9e958986a84f6937934fae63b05dc"
+    ],
+    "validation/good/6df6179c1116.jpg": [
+      "pcb4/Data/Images/Normal/0892.JPG",
+      "4572ae5b9cbb819112a9661153cca2932ffa2d2bd3ce5cd0e949a4c8cf5ea7b8"
+    ],
+    "validation/good/703a56c73af6.jpg": [
+      "pcb4/Data/Images/Normal/0974.JPG",
+      "8026d523461bbbd1f8980d9cf77a6b5b96b0c50558442cac8a8b53d06f211ec0"
+    ],
+    "validation/good/7494113e9497.jpg": [
+      "pcb4/Data/Images/Normal/0046.JPG",
+      "715d7369d52a50b907281da70fb2a07d498c110f0fa8abace570ea90737a8713"
+    ],
+    "validation/good/749d0ed37842.jpg": [
+      "pcb4/Data/Images/Normal/0168.JPG",
+      "84f28e8d6e1fe11e293c48f6dac21affe8d74b8dbabac0d170a2117c03bce8f7"
+    ],
+    "validation/good/77057bfe5579.jpg": [
+      "pcb4/Data/Images/Normal/0952.JPG",
+      "d8475dab6ca2a55890f1c802b2ee16966bba777b4edadb5f90925514905a8c51"
+    ],
+    "validation/good/7cfc2dd5cc4e.jpg": [
+      "pcb4/Data/Images/Normal/0363.JPG",
+      "5f85de4ce463354877f46133f791e1d2427f798fb85236969ae781c22213d34c"
+    ],
+    "test/good/7d24edddebb1.jpg": [
+      "pcb4/Data/Images/Normal/0237.JPG",
+      "32064e5f0a6fb5bc664c963f54d85b2896109ce94ebdb65dde4e89cf7b3d7656"
+    ],
+    "test/good/807c0ac31842.jpg": [
+      "pcb4/Data/Images/Normal/0457.JPG",
+      "1465ab70e5c8fb6d81107fda619a195fb91444de845c10832e3288dd152890cf"
+    ],
+    "test/good/80a8b6b6f739.jpg": [
+      "pcb4/Data/Images/Normal/0621.JPG",
+      "23c558a38fb0942f8c9c6c33f0c846536c55abb301a0c1cf34fbf4a3a228bfb4"
+    ],
+    "test/good/80d128249686.jpg": [
+      "pcb4/Data/Images/Normal/0172.JPG",
+      "8de0231451951066881d42b552a1e37bbbae6aa36e4d9ccf3e34d45a21f34d60"
+    ],
+    "test/good/814b52bc099c.jpg": [
+      "pcb4/Data/Images/Normal/1001.JPG",
+      "ac1795837c23e7211f508cee3ed6f573a66c0d77481161cc9639d7469c9324ff"
+    ],
+    "test/good/82318d859fd6.jpg": [
+      "pcb4/Data/Images/Normal/0294.JPG",
+      "2b7899e0e939271a4e7e21df9d584f0e3808fddef969f1a27c21877f8a0457ba"
+    ],
+    "test/good/88209448719a.jpg": [
+      "pcb4/Data/Images/Normal/0170.JPG",
+      "79ef2c656da77e4701be574c91acccf38989db44565aeccc087af9592ff79a63"
+    ],
+    "test/good/905bd6ba16ce.jpg": [
+      "pcb4/Data/Images/Normal/0804.JPG",
+      "b88304e4dec3f977828c6b79aeddea717b97903b91dfed50b28a00266890010f"
+    ],
+    "test/good/93afc64fd7a7.jpg": [
+      "pcb4/Data/Images/Normal/0685.JPG",
+      "f537b735b36f29f35465df24192b74dacd505b628663a52ffc2528e849bbb2d5"
+    ],
+    "test/good/95166122547a.jpg": [
+      "pcb4/Data/Images/Normal/0779.JPG",
+      "993e65929c2152b84f4b5b88231a19aef13a6f0735225a3cc4834334ea4f3379"
+    ],
+    "test/good/9691591d78b7.jpg": [
+      "pcb4/Data/Images/Normal/0971.JPG",
+      "f2c930acbd686b32bd75695fbca6c517f07fa80f1e22e409af733c36ad705cf8"
+    ],
+    "test/good/98a8508273fa.jpg": [
+      "pcb4/Data/Images/Normal/0214.JPG",
+      "5e235e72178c41c3d06cba3e48220a7674a7816fc5969f20f12df4c88d0b1110"
+    ],
+    "test/good/999da579416e.jpg": [
+      "pcb4/Data/Images/Normal/0764.JPG",
+      "a887725b9f433308514fb8814ee86fe3469759e28b0f056e92a843113b095bda"
+    ],
+    "test/good/9cd1e23793fb.jpg": [
+      "pcb4/Data/Images/Normal/0648.JPG",
+      "b950fbe1c1d270c91219a1e22dfcb168da16dfa600d9a5ba2cf1371752a2e7ee"
+    ],
+    "test/good/9ce4359ef0df.jpg": [
+      "pcb4/Data/Images/Normal/0657.JPG",
+      "febc88c1f6491849dd0d6152c9ea339a148af1ea35479be5662937ba6e80b22a"
+    ],
+    "test/good/a24ab9fb7ecf.jpg": [
+      "pcb4/Data/Images/Normal/0016.JPG",
+      "73318ae154fd193f29fd1cc066dfff36c74ecd33e8745be32a6df15051356db1"
+    ],
+    "test/good/a4c0f12c71d4.jpg": [
+      "pcb4/Data/Images/Normal/0617.JPG",
+      "668821d2e47b361384a4b581d634dfcda07d98ed2f7c02c9102acf3220497c0e"
+    ],
+    "test/good/a9be0c8152c6.jpg": [
+      "pcb4/Data/Images/Normal/0784.JPG",
+      "541097c5bbf0708c78d9968294a31d9283a7d968d3a839ade6c89c93f398a4c8"
+    ],
+    "test/good/aa39341a742c.jpg": [
+      "pcb4/Data/Images/Normal/0940.JPG",
+      "c9de1b4e19c267b7831e0b12f4b65447a8e8fac56fdeae4e84ba558fdce7702f"
+    ],
+    "test/good/ac8f50816dfe.jpg": [
+      "pcb4/Data/Images/Normal/0469.JPG",
+      "9bde4def801c2fbc86a93dfee1fd12c4f2d9e6314caea56b4ca90bf083fbc894"
+    ],
+    "test/good/aeb2d7b0dcb1.jpg": [
+      "pcb4/Data/Images/Normal/0024.JPG",
+      "6a4eee461cab17ff79ec7aa12c5febed45363cd2cbaff81350304bc18055c326"
+    ],
+    "test/good/b1b7f6855d9c.jpg": [
+      "pcb4/Data/Images/Normal/0751.JPG",
+      "b14a69b96e20ced8bc08d4671928ccf407a05f76bb5c15013bcd9e259f316a64"
+    ],
+    "test/good/b61c49fbfdc7.jpg": [
+      "pcb4/Data/Images/Normal/0920.JPG",
+      "8d42cfcc132862faa0dd30fb65c3f9d4f0dbf2212af4ca1ea5ee175cf4ce858c"
+    ],
+    "test/good/b856782e28c9.jpg": [
+      "pcb4/Data/Images/Normal/0871.JPG",
+      "d24dc69cc75277639cfe9a7ed2b9f274461f70d4b60c1719e6de31a4808dc03c"
+    ],
+    "test/good/b86f79700c55.jpg": [
+      "pcb4/Data/Images/Normal/0303.JPG",
+      "c818646685254281f3c6b71ad27568ba5c3019292c0a0831ddeccafdeb931f5b"
+    ],
+    "test/good/bd7094aace36.jpg": [
+      "pcb4/Data/Images/Normal/0690.JPG",
+      "bf6c45e70713e3d80ca9778565df7894832d1e9d04bf22e9f7444aef06f0eb6e"
+    ],
+    "test/good/bdd04ce91861.jpg": [
+      "pcb4/Data/Images/Normal/0730.JPG",
+      "0c4ec618bc42e65cb5256becb6bb558844e11eed6874ea69b81dfe1e3fa1532f"
+    ],
+    "test/good/c304f9fc959d.jpg": [
+      "pcb4/Data/Images/Normal/0286.JPG",
+      "c569e1dd4a82b6bcfee57a6673a292697e263899bedf78c33617430391e3f00f"
+    ],
+    "test/good/c91bd0fc2106.jpg": [
+      "pcb4/Data/Images/Normal/0196.JPG",
+      "b12bbbda663f0489a584d08df416a2d23ffb068e80f13b0e23ba51221f485cfb"
+    ],
+    "test/good/c9248f0cde9f.jpg": [
+      "pcb4/Data/Images/Normal/0423.JPG",
+      "dcb13b8b67637cd29bb9e2ddd5a941e218c5ed767875e46cf1d9799543d8f62f"
+    ],
+    "test/good/ccc974be5fee.jpg": [
+      "pcb4/Data/Images/Normal/0107.JPG",
+      "0d3a83f6016389ac045943f341852cfd8da166c0d0a85d8cf29bd7697365e538"
+    ],
+    "test/good/cd2160d16406.jpg": [
+      "pcb4/Data/Images/Normal/0520.JPG",
+      "f7064f37210ac3ca2c75f108474e96807a7dc8d5f74f988bf4a489f402a1826f"
+    ],
+    "test/good/cda76e42cc31.jpg": [
+      "pcb4/Data/Images/Normal/0479.JPG",
+      "549822cebe997287914b9aee67a38650d83243196ac17f33c02528c250f7e584"
+    ],
+    "test/good/d9a6858d9146.jpg": [
+      "pcb4/Data/Images/Normal/0174.JPG",
+      "7d3aa4e776f64433f7a5d3069ee52d14c34ba85a92529b61c97c16cdcd675c41"
+    ],
+    "test/good/d9c880b66e75.jpg": [
+      "pcb4/Data/Images/Normal/0705.JPG",
+      "5a7a2249cfe33ac58781b33cf8cff6fdec8e748f103ca29aa8ce8823ca547d47"
+    ],
+    "test/good/da66de106b6a.jpg": [
+      "pcb4/Data/Images/Normal/0694.JPG",
+      "079fd97f763dba030afee09522805606fd46a19bcabf65ed6602c74dc17efab7"
+    ],
+    "test/good/dd40280b8afa.jpg": [
+      "pcb4/Data/Images/Normal/0935.JPG",
+      "54339b66cb36430ceb100e3bffdf530c18b8643d4af30b69e8a01fea67cc15d2"
+    ],
+    "test/good/de20e32b52a0.jpg": [
+      "pcb4/Data/Images/Normal/0900.JPG",
+      "bc65cfbefd389b5d8b213ff726a6fcd1263fb91fcd65d764e9207148567f1da0"
+    ],
+    "test/good/dfd5d7532029.jpg": [
+      "pcb4/Data/Images/Normal/0518.JPG",
+      "f3d24378f1352dd989703accc9ec8de582434fe5a682b318aeb5b12479dd90f1"
+    ],
+    "test/good/dfdcc537bb3e.jpg": [
+      "pcb4/Data/Images/Normal/0427.JPG",
+      "d15d5fa3e08b6602e00e4e0866613b5f8e8e5f28a404ad2f97339c3813f14690"
+    ],
+    "test/good/e31732cc316f.jpg": [
+      "pcb4/Data/Images/Normal/0615.JPG",
+      "b05faa11ed910e8342991924168baf6fde0cf23f8c0a1c811912914e409d7736"
+    ],
+    "test/good/e4694453b2d0.jpg": [
+      "pcb4/Data/Images/Normal/0178.JPG",
+      "eab4316bd5b416c553be45bc0cda8e301832f44e98fb20d6779193372a6921bb"
+    ],
+    "test/good/e7ee36cbf033.jpg": [
+      "pcb4/Data/Images/Normal/0215.JPG",
+      "4875de89644ba6bb5b49a950fcf7f0d743ea571e1482aeaec7091258be73298a"
+    ],
+    "test/good/ed689899499b.jpg": [
+      "pcb4/Data/Images/Normal/0208.JPG",
+      "9a97438847d2b2970d8825d01d372377b38be4b3843ce345429cc9282958db09"
+    ],
+    "test/good/f07f993e6df3.jpg": [
+      "pcb4/Data/Images/Normal/0674.JPG",
+      "552a428753eb3024e3505d753dcda732b09c1518c2ad5894a4bdcde2fa2b57a0"
+    ],
+    "test/good/f08a66468d5b.jpg": [
+      "pcb4/Data/Images/Normal/0990.JPG",
+      "6645d30d7063683f04832d512ee758589fc65becfc650cc24ebb8cc26cbf9695"
+    ],
+    "test/good/f434c16cbe37.jpg": [
+      "pcb4/Data/Images/Normal/0552.JPG",
+      "59d0e709051379154ea125d0809cf3d40d73ea4dbea8f9e7d2c191a06461831f"
+    ],
+    "test/good/f4fcd839feb0.jpg": [
+      "pcb4/Data/Images/Normal/0800.JPG",
+      "e62a6f24fae7d1d54e155b78e8a6bb79212df31c1cd1a9be26b4914a3175ed66"
+    ],
+    "test/good/f56fea37f22b.jpg": [
+      "pcb4/Data/Images/Normal/0159.JPG",
+      "f50e1562f04e5ec534252f70fa14c8a4f4fb5d556ddf167734d789a9d87fcdb1"
+    ],
+    "test/good/f873887801de.jpg": [
+      "pcb4/Data/Images/Normal/0261.JPG",
+      "8839ec154a7370d594c99e99f98c6b6a7ab51f2ea96fa129c6c2a1f6bf488e00"
+    ],
+    "test/good/f9ad48f05f31.jpg": [
+      "pcb4/Data/Images/Normal/0964.JPG",
+      "8000c57bc059afc8b8a3b2f270f6a3581db9df4feeefeed93a16733b67771846"
+    ],
+    "test/defect/7e23b7ff2276.jpg": [
+      "pcb4/Data/Images/Anomaly/021.JPG",
+      "f3e2e986d45c592ee0bbc9c0e70e3bac8ea54ce6b7afec3adab47412657a9da0"
+    ],
+    "test/defect/82e4b0f79156.jpg": [
+      "pcb4/Data/Images/Anomaly/044.JPG",
+      "fd9413e32e9951ba65bc9d927d125ab3307ce14f9fec9dd1ac1e8e1d3ab4ed43"
+    ],
+    "test/defect/84545aa13459.jpg": [
+      "pcb4/Data/Images/Anomaly/007.JPG",
+      "a83335577081b46db08f7e3cbc2a713702d06c64829f83d096d4b108e226e882"
+    ],
+    "test/defect/847fd5710eaf.jpg": [
+      "pcb4/Data/Images/Anomaly/052.JPG",
+      "1d042a5db718e37d5ba6319c314a6d7139fa40e0accac4caaa3d8e1842028d51"
+    ],
+    "test/defect/858c6207c78d.jpg": [
+      "pcb4/Data/Images/Anomaly/058.JPG",
+      "919baa0e24d99bde925e5931f01620c5e0849d00494886ad3f6bc587c4559c1c"
+    ],
+    "test/defect/871fbfdffec9.jpg": [
+      "pcb4/Data/Images/Anomaly/091.JPG",
+      "40fff4ee7b279d57ab683cd9539e80e2991ddd1629e4a3e13530f79db7c86fab"
+    ],
+    "test/defect/89f7b596ebb6.jpg": [
+      "pcb4/Data/Images/Anomaly/084.JPG",
+      "78ebb9b40e1732eb5a76ece26bedbfb56716d29e3628d0d90be29f44f0039f4a"
+    ],
+    "test/defect/8bafc6149443.jpg": [
+      "pcb4/Data/Images/Anomaly/087.JPG",
+      "1ef54fe80e52269424a225462000403cc7b273e70e635f1fb54100580c7238dd"
+    ],
+    "test/defect/9595a22a8e60.jpg": [
+      "pcb4/Data/Images/Anomaly/001.JPG",
+      "a8939fa9a4bd657899017c6403a0fcba3d799311c7c6921c7fa9a67fe096085c"
+    ],
+    "test/defect/9643139e564a.jpg": [
+      "pcb4/Data/Images/Anomaly/060.JPG",
+      "27c397ed733f3323f87a84a922aa8ee51a7c587a3742338008a71d4705c8294a"
+    ],
+    "test/defect/9c23f526fa71.jpg": [
+      "pcb4/Data/Images/Anomaly/074.JPG",
+      "59261648b344053c2f75436747f39503fa272f962e72d87a2177457aa08fee8d"
+    ],
+    "test/defect/a057948f5b36.jpg": [
+      "pcb4/Data/Images/Anomaly/093.JPG",
+      "d4fd83b5b076b592255ccd0f4239acb78ea989e09819e7860294a51c9db5ca2a"
+    ],
+    "test/defect/adcd93ebd8b8.jpg": [
+      "pcb4/Data/Images/Anomaly/083.JPG",
+      "c4738bffb2f51f7cc6043e44eee3bfd9b5afca6bdc5181391ac103a3afeef711"
+    ],
+    "test/defect/ae25db0b11c0.jpg": [
+      "pcb4/Data/Images/Anomaly/057.JPG",
+      "861485565029af19ad54c1bff3f3ea539a9ec750fce356a12044ebe37ca712fa"
+    ],
+    "test/defect/afdd06849885.jpg": [
+      "pcb4/Data/Images/Anomaly/029.JPG",
+      "85087716d642dd94de044987af175e39257d26ea94806109bf0e17bd08874d6d"
+    ],
+    "test/defect/b48ce08c2c07.jpg": [
+      "pcb4/Data/Images/Anomaly/017.JPG",
+      "09b3eb7bdf19da02bcc2ec52969df9961560a9fcf94eb4a5f68e74337e157903"
+    ],
+    "test/defect/b60857b07b69.jpg": [
+      "pcb4/Data/Images/Anomaly/022.JPG",
+      "6b6bca78ae7ba8babca4c24f7e04125e1e96a3ded627288e67d945d2e474791a"
+    ],
+    "test/defect/b9c64e1e61b2.jpg": [
+      "pcb4/Data/Images/Anomaly/081.JPG",
+      "8b391e74fc77a015252353ff409c53e38a2f33ab621e629e6708f158c13389b4"
+    ],
+    "test/defect/bbf1ae714677.jpg": [
+      "pcb4/Data/Images/Anomaly/039.JPG",
+      "34b5052c9fcb26dadaa62c1c38f19151af48686aec348dc5693f297e9e8ce30a"
+    ],
+    "test/defect/bd6b2e144d05.jpg": [
+      "pcb4/Data/Images/Anomaly/045.JPG",
+      "a0f1ce92ab04d110f102a0b39abe1d6fd988d3a570cafb11bc2195c6fee15f8e"
+    ],
+    "test/defect/be093a8489fc.jpg": [
+      "pcb4/Data/Images/Anomaly/092.JPG",
+      "1a28ea3f3911d0b1736c328e7a1eee2119e0c79e580bc4bc1403ab622fd34ad4"
+    ],
+    "test/defect/c3c27e790605.jpg": [
+      "pcb4/Data/Images/Anomaly/003.JPG",
+      "6694fbb48e1b02cd95189a863c03b13df2517a7d6b61e0f15cbde25ffc73f233"
+    ],
+    "test/defect/cbbbe922cbd6.jpg": [
+      "pcb4/Data/Images/Anomaly/032.JPG",
+      "73312ecd9c378573d48c586240484d1f9c444185e030a1cb9e7238f38a899633"
+    ],
+    "test/defect/ceba4c05a024.jpg": [
+      "pcb4/Data/Images/Anomaly/008.JPG",
+      "9d22db22650c38ef26986670624f71bfa5847a2f901c1e7edcbe29cc8138103b"
+    ],
+    "test/defect/d2198201755b.jpg": [
+      "pcb4/Data/Images/Anomaly/026.JPG",
+      "b23598f6bfae1bd646745091f93d540d1d9421ed4bafa68c6f9ed0203663fc00"
+    ],
+    "test/defect/d3163d4e68bd.jpg": [
+      "pcb4/Data/Images/Anomaly/038.JPG",
+      "aa5ae5fdc5f4c5c685fd22bc50a5348530bb9e7b5cff2bef3a850257126249db"
+    ],
+    "test/defect/d7247b7cf05d.jpg": [
+      "pcb4/Data/Images/Anomaly/086.JPG",
+      "874f3e86927191808b5f52213a5d7ba5f2bcd8fb9ba9f05f8425ee828b62f546"
+    ],
+    "test/defect/d885c162e79e.jpg": [
+      "pcb4/Data/Images/Anomaly/075.JPG",
+      "1937ddb3219e16f3b556c7c6f66a37031739f21b2f18c4115ffdaa3ae281f82d"
+    ],
+    "test/defect/d9382d1a6658.jpg": [
+      "pcb4/Data/Images/Anomaly/018.JPG",
+      "903f0e13d0ede1d996c5f7cdcc21962116befc0f52dc15aa74c419163438854d"
+    ],
+    "test/defect/dc2c051d9a1f.jpg": [
+      "pcb4/Data/Images/Anomaly/040.JPG",
+      "38a3881862e433f38422f6a682e93298f6699dac6e62f1ef0452efb8a55d60b3"
+    ],
+    "test/defect/e07d7490ebef.jpg": [
+      "pcb4/Data/Images/Anomaly/097.JPG",
+      "3b0f4804be677937167fa6d8aae4be137208ba24fe26c4fdafb983be207166a2"
+    ],
+    "test/defect/e6fc55337934.jpg": [
+      "pcb4/Data/Images/Anomaly/088.JPG",
+      "581832f1ac9a8f0bf338832d1c4c4c0548c2236e083e76ec78b06d7630d480a6"
+    ],
+    "test/defect/e6ff16c8d782.jpg": [
+      "pcb4/Data/Images/Anomaly/073.JPG",
+      "b8405bffcb87a0519c78f7a03a3f0a87737ff6f68eb0a215c806047d4dcfa73b"
+    ],
+    "test/defect/e7de53ac5bd1.jpg": [
+      "pcb4/Data/Images/Anomaly/016.JPG",
+      "9f0f8ff0ea98c96bc0d305e88d50f14b43a88c19e35c969ab491c726f4823fd6"
+    ],
+    "test/defect/e86b13ac9a70.jpg": [
+      "pcb4/Data/Images/Anomaly/076.JPG",
+      "3f0eb76d52933fbe7607fe4ec7fe07abfabe536506df7a756313d432e9698b88"
+    ],
+    "test/defect/e985588c1d38.jpg": [
+      "pcb4/Data/Images/Anomaly/079.JPG",
+      "00c748d3ddf5a923af1ea6cfeae3d682a2c53bbdfe1891709d22df0331a4a677"
+    ],
+    "test/defect/e9becc0c1f1b.jpg": [
+      "pcb4/Data/Images/Anomaly/062.JPG",
+      "a13b46c060d2b09a2948d698af0eb6ffef8e4599143997f32e94c5a2b9612310"
+    ],
+    "test/defect/eb6ee1cf7930.jpg": [
+      "pcb4/Data/Images/Anomaly/095.JPG",
+      "6b62d029cb3dc9a5d98505410f123a2cae513dd797b5eadbbe66ec9f9911ef7a"
+    ],
+    "test/defect/ec1ce58c907a.jpg": [
+      "pcb4/Data/Images/Anomaly/015.JPG",
+      "4be5990a1ba80e06cceac8ae0fea5c16226c314ba9af294fc1d7cdcea4aa089c"
+    ],
+    "test/defect/eda697550fac.jpg": [
+      "pcb4/Data/Images/Anomaly/085.JPG",
+      "bcd512f4be329030f2319f4e1a32862cad5d2a21c013dea4f08638d868fccfdf"
+    ],
+    "test/defect/ee93de4ea63d.jpg": [
+      "pcb4/Data/Images/Anomaly/065.JPG",
+      "0139b994d9904b4137770ce828316a4d1502ac4d4ec713f9fa52137e7464c543"
+    ],
+    "test/defect/eee2b37f684e.jpg": [
+      "pcb4/Data/Images/Anomaly/071.JPG",
+      "0f2ebebf0c05d5b88b3a59806644ec54a57ae122e59feaf43a182abdc8e7b58f"
+    ],
+    "test/defect/f4a32899a570.jpg": [
+      "pcb4/Data/Images/Anomaly/070.JPG",
+      "a86219453383878015db8b8c5255835977578d5004e9a57acec2df2a6f186bc0"
+    ],
+    "test/defect/f5c4a136585b.jpg": [
+      "pcb4/Data/Images/Anomaly/012.JPG",
+      "4b0f2c901ca18f8e632d722140e4f051a92c05fdfd6e9130c40de585d52bdf63"
+    ],
+    "test/defect/f74f6a545ca0.jpg": [
+      "pcb4/Data/Images/Anomaly/020.JPG",
+      "8f4f3d796fdf279dd06b7ab1527ead774bdff6da0822162c060e2622c74480a7"
+    ],
+    "test/defect/f9d4eff57bad.jpg": [
+      "pcb4/Data/Images/Anomaly/042.JPG",
+      "ed1f1582b3386553aa7eb1f0e4d3ca167e6bc2c7daed35daebd8ef600613bf1d"
+    ],
+    "test/defect/fcdd210495c3.jpg": [
+      "pcb4/Data/Images/Anomaly/028.JPG",
+      "d1d7116ea2632f12a3075db7c0a4f67e3edc092bb0481ee8d3602f4b3a088179"
+    ],
+    "test/defect/fe6e21dc35a4.jpg": [
+      "pcb4/Data/Images/Anomaly/099.JPG",
+      "97f868fba2c9b87432abfd6aad3a79b8152445da93954b8e743c9df1b70a2a85"
+    ],
+    "test/defect/fecc1a0987dd.jpg": [
+      "pcb4/Data/Images/Anomaly/006.JPG",
+      "58455e44823be8d08c127e99efdc1b9415677f0a6f6430af6697ac123b6b3ce3"
+    ],
+    "test/defect/ffa0768a23ce.jpg": [
+      "pcb4/Data/Images/Anomaly/049.JPG",
+      "d7873fe67f9e5c195504e3fec7d71daeb7818791e3bf4be23b6ec2764fa91d2e"
+    ]
+  },
+  "rect": [
+    77,
+    78,
+    563,
+    442
+  ],
+  "thresholds": {
+    "difference": 146.6723175048828,
+    "variation": 8.824372291564941,
+    "multiscale": 10.157851219177246
+  },
+  "primary": "multiscale",
+  "calibration": [
+    {
+      "difference": 59.111106872558594,
+      "variation": 3.769726037979126,
+      "multiscale": 3.6111974716186523
+    },
+    {
+      "difference": 50.771087646484375,
+      "variation": 2.6095590591430664,
+      "multiscale": 4.117918968200684
+    },
+    {
+      "difference": 64.99382781982422,
+      "variation": 2.966376781463623,
+      "multiscale": 3.018688440322876
+    },
+    {
+      "difference": 139.384765625,
+      "variation": 8.779480934143066,
+      "multiscale": 8.655495643615723
+    },
+    {
+      "difference": 92.68724060058594,
+      "variation": 4.944979667663574,
+      "multiscale": 7.929210662841797
+    },
+    {
+      "difference": 72.93466186523438,
+      "variation": 3.898620843887329,
+      "multiscale": 3.3089632987976074
+    },
+    {
+      "difference": 49.404327392578125,
+      "variation": 2.572287082672119,
+      "multiscale": 3.741699457168579
+    },
+    {
+      "difference": 146.6723175048828,
+      "variation": 8.395586013793945,
+      "multiscale": 8.679492950439453
+    },
+    {
+      "difference": 68.48199462890625,
+      "variation": 2.4516072273254395,
+      "multiscale": 2.679105758666992
+    },
+    {
+      "difference": 81.71758270263672,
+      "variation": 3.3694119453430176,
+      "multiscale": 4.102001190185547
+    },
+    {
+      "difference": 59.36729431152344,
+      "variation": 2.1628971099853516,
+      "multiscale": 2.867975950241089
+    },
+    {
+      "difference": 78.1486587524414,
+      "variation": 2.904927968978882,
+      "multiscale": 3.4975295066833496
+    },
+    {
+      "difference": 92.56019592285156,
+      "variation": 4.475590705871582,
+      "multiscale": 4.755407333374023
+    },
+    {
+      "difference": 55.60082244873047,
+      "variation": 3.176342487335205,
+      "multiscale": 3.259655714035034
+    },
+    {
+      "difference": 45.91357421875,
+      "variation": 2.322256088256836,
+      "multiscale": 2.331918239593506
+    },
+    {
+      "difference": 51.52520751953125,
+      "variation": 2.646085023880005,
+      "multiscale": 2.7148799896240234
+    },
+    {
+      "difference": 56.796287536621094,
+      "variation": 3.177567481994629,
+      "multiscale": 3.084503412246704
+    },
+    {
+      "difference": 73.19342041015625,
+      "variation": 3.067481279373169,
+      "multiscale": 6.971851825714111
+    },
+    {
+      "difference": 71.19136810302734,
+      "variation": 3.4118783473968506,
+      "multiscale": 3.626328229904175
+    },
+    {
+      "difference": 89.10905456542969,
+      "variation": 4.286127090454102,
+      "multiscale": 4.382753372192383
+    },
+    {
+      "difference": 60.62089538574219,
+      "variation": 3.5060691833496094,
+      "multiscale": 3.911621570587158
+    },
+    {
+      "difference": 65.01286315917969,
+      "variation": 2.8951096534729004,
+      "multiscale": 2.881509304046631
+    },
+    {
+      "difference": 146.29063415527344,
+      "variation": 8.824372291564941,
+      "multiscale": 10.157851219177246
+    },
+    {
+      "difference": 117.31944274902344,
+      "variation": 6.087584972381592,
+      "multiscale": 9.941069602966309
+    },
+    {
+      "difference": 84.90122985839844,
+      "variation": 4.437945365905762,
+      "multiscale": 5.00814151763916
+    },
+    {
+      "difference": 153.9989776611328,
+      "variation": 13.154109954833984,
+      "multiscale": 12.240840911865234
+    },
+    {
+      "difference": 112.8245849609375,
+      "variation": 5.268491268157959,
+      "multiscale": 8.634235382080078
+    },
+    {
+      "difference": 73.36060333251953,
+      "variation": 2.850055694580078,
+      "multiscale": 3.6767513751983643
+    },
+    {
+      "difference": 110.90174102783203,
+      "variation": 5.87623405456543,
+      "multiscale": 10.09522533416748
+    },
+    {
+      "difference": 60.27777099609375,
+      "variation": 2.711108922958374,
+      "multiscale": 4.10435676574707
+    },
+    {
+      "difference": 78.35595703125,
+      "variation": 3.4102065563201904,
+      "multiscale": 3.238715410232544
+    },
+    {
+      "difference": 61.689815521240234,
+      "variation": 2.357924699783325,
+      "multiscale": 3.2781455516815186
+    },
+    {
+      "difference": 77.23250579833984,
+      "variation": 3.4265224933624268,
+      "multiscale": 3.914520502090454
+    },
+    {
+      "difference": 80.84259033203125,
+      "variation": 3.880012035369873,
+      "multiscale": 4.6725850105285645
+    },
+    {
+      "difference": 50.578704833984375,
+      "variation": 2.5603623390197754,
+      "multiscale": 3.287276029586792
+    },
+    {
+      "difference": 98.87654876708984,
+      "variation": 2.832930088043213,
+      "multiscale": 5.565567493438721
+    },
+    {
+      "difference": 58.261322021484375,
+      "variation": 2.5354440212249756,
+      "multiscale": 3.6984329223632812
+    },
+    {
+      "difference": 105.08075714111328,
+      "variation": 7.215214729309082,
+      "multiscale": 7.391410827636719
+    },
+    {
+      "difference": 67.8683090209961,
+      "variation": 2.6360456943511963,
+      "multiscale": 2.5258166790008545
+    },
+    {
+      "difference": 74.17233276367188,
+      "variation": 4.27604341506958,
+      "multiscale": 4.16288948059082
+    },
+    {
+      "difference": 48.52366638183594,
+      "variation": 2.4686245918273926,
+      "multiscale": 6.125532627105713
+    },
+    {
+      "difference": 72.7494888305664,
+      "variation": 3.2878646850585938,
+      "multiscale": 3.680990695953369
+    },
+    {
+      "difference": 54.90534973144531,
+      "variation": 2.1895992755889893,
+      "multiscale": 2.6885147094726562
+    },
+    {
+      "difference": 57.488685607910156,
+      "variation": 2.1569936275482178,
+      "multiscale": 2.2501845359802246
+    },
+    {
+      "difference": 67.48251342773438,
+      "variation": 3.419727087020874,
+      "multiscale": 3.356616258621216
+    },
+    {
+      "difference": 109.95936584472656,
+      "variation": 5.3641676902771,
+      "multiscale": 7.961734771728516
+    },
+    {
+      "difference": 84.75360107421875,
+      "variation": 3.4529454708099365,
+      "multiscale": 3.2543983459472656
+    },
+    {
+      "difference": 82.68724060058594,
+      "variation": 3.361079454421997,
+      "multiscale": 2.910487413406372
+    },
+    {
+      "difference": 109.31327056884766,
+      "variation": 5.335108757019043,
+      "multiscale": 8.986708641052246
+    },
+    {
+      "difference": 46.09105682373047,
+      "variation": 1.7576934099197388,
+      "multiscale": 2.2062864303588867
+    }
+  ],
+  "alpha": 0.05
+}

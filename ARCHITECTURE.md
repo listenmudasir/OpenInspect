@@ -1,5 +1,11 @@
 # OpenInspect Architecture
 
+## Good-only station
+
+`openinspect studio` serves [teach.html](openinspect/teach.html) from a loopback process. [workbench.py](openinspect/workbench.py) accepts operator-selected files or explicit camera grabs, isolates calibration from teaching, saves models by content digest and writes per-batch evidence. [teach.py](openinspect/teach.py) resolves pose, computes registered statistical maps and calibrates image maxima on independent good parts. All model decisions are advisory.
+
+[The pilot auditor](openinspect/pilot.py) joins locked batch records to a planned capture roster and independent QA file, counts first views and identifies repeatability failures. [The study script](tools/teach_benchmark.py) tests the same inference code on archived PCB captures. See the [operating guide](docs/teach.md) and [evaluation limits](benchmarks/teach-v1/README.md). This path is separate from the browser-only reference tool, the ONNX workflow and the approved shadow runner.
+
 ## Dense inspection path
 
 The [localization workflow](docs/localize.md) shares dataset validation, the supervised split, the classical comparator, threshold calibration and exact confidence bounds with recipe search. It keeps its own model format and decision vocabulary.

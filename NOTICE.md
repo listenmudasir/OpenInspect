@@ -1,5 +1,7 @@
 # Data and attribution
 
+The [teaching set](examples/pcb1/manifest.csv) includes 35 VisA PCB1 photographs from Zou et al., cited below, distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Files were renamed and grouped. The JPEG bytes are unchanged. The [local application screenshot](docs/assets/teach.png) shows a resized, registered and annotated view of PCB1 anomaly 027.JPG. Source imagery retains CC BY 4.0.
+
 OpenInspect was developed by Mudasir Hussain Bhat. The scoring methods and benchmark adapters are implemented in this repository.
 
 - **Visual Anomaly (VisA).** Yang Zou, Jongheon Jeong, Latha Pemula, Dongqing Zhang and Onkar Dabeer, [SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation](https://arxiv.org/abs/2207.14315). [VisA dataset on AWS](https://registry.opendata.aws/visa/), accessed 2026-12-20, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [Studio sample directory](docs/studio/samples/manifest.json) contains nine original PCB1 photographs and five original masks copied unchanged. The Studio interface and [screenshot](docs/assets/web-studio.png) align, scale and annotate the photographs. The source material retains CC BY 4.0. No endorsement is implied.
