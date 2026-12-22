@@ -1,0 +1,153 @@
+{
+  "study": "441d7b15c3097252de5391933ee334615270d69f84303260ac2fdb567c503159",
+  "method": "bank",
+  "checkpoint": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "records": [
+    {
+      "image": "test/good/799c037fd6ae.jpg",
+      "changed": true,
+      "ms": 1706.9478160701692
+    },
+    {
+      "image": "test/good/9347fde7ed97.jpg",
+      "changed": true,
+      "ms": 315.4445050749928
+    },
+    {
+      "image": "test/good/b84419ecd20e.jpg",
+      "changed": true,
+      "ms": 314.42173500545323
+    },
+    {
+      "image": "test/good/d0d723170af4.jpg",
+      "changed": true,
+      "ms": 313.7525499332696
+    },
+    {
+      "image": "test/defect/994631e91c61.jpg",
+      "changed": true,
+      "ms": 319.6662131231278,
+      "before": 0.4852941176470588,
+      "after": 0.5503875968992248
+    },
+    {
+      "image": "test/defect/a36eb863e8c7.jpg",
+      "changed": true,
+      "ms": 303.5226948559284,
+      "before": 0.28217821782178215,
+      "after": 0.17302798982188294
+    },
+    {
+      "image": "test/defect/a48bf2ea45b1.jpg",
+      "changed": true,
+      "ms": 306.8074949551374,
+      "before": 0.5047619047619047,
+      "after": 0.591304347826087
+    },
+    {
+      "image": "test/defect/a7a30828d8dc.jpg",
+      "changed": true,
+      "ms": 298.7125269137323,
+      "before": 0.525,
+      "after": 0.6078431372549019
+    },
+    {
+      "image": "test/defect/ae3534747e50.jpg",
+      "changed": false,
+      "ms": 292.1074090991169,
+      "before": 0.872651356993737,
+      "after": 0.872651356993737
+    },
+    {
+      "image": "test/defect/b2a5aba46c47.jpg",
+      "changed": false,
+      "ms": 299.04883611015975,
+      "before": 0.9127459366980325,
+      "after": 0.9127459366980325
+    },
+    {
+      "image": "test/defect/b89c1d7d5f27.jpg",
+      "changed": true,
+      "ms": 299.4128349237144,
+      "before": 0.6257928118393234,
+      "after": 0.6955602536997886
+    },
+    {
+      "image": "test/defect/b9647074c3e9.jpg",
+      "changed": true,
+      "ms": 304.7288318630308,
+      "before": 0.6504992867332382,
+      "after": 0.7004279600570613
+    },
+    {
+      "image": "test/defect/c8f8311e9cb3.jpg",
+      "changed": true,
+      "ms": 297.48410009779036,
+      "before": 0.6497695852534562,
+      "after": 0.6892655367231638
+    },
+    {
+      "image": "test/defect/d70dbe58a450.jpg",
+      "changed": true,
+      "ms": 295.93550506979227,
+      "before": 0.6296296296296297,
+      "after": 0.5142857142857142
+    },
+    {
+      "image": "test/defect/e06f6c1531d9.jpg",
+      "changed": false,
+      "ms": 303.0468481592834,
+      "before": 0.2,
+      "after": 0.2
+    },
+    {
+      "image": "test/defect/e22d2b440d4d.jpg",
+      "changed": true,
+      "ms": 304.21459302306175,
+      "before": 0.4166666666666667,
+      "after": 0.5454545454545454
+    },
+    {
+      "image": "test/defect/e55030265e86.jpg",
+      "changed": false,
+      "ms": 294.20575802214444,
+      "before": 0.3390804597701149,
+      "after": 0.3390804597701149
+    },
+    {
+      "image": "test/defect/e58d778ed414.jpg",
+      "changed": true,
+      "ms": 297.8130760602653,
+      "before": 0.16494845360824742,
+      "after": 0.15920398009950248
+    },
+    {
+      "image": "test/defect/ec551a1565f4.jpg",
+      "changed": true,
+      "ms": 299.8887081630528,
+      "before": 0.9282337773957886,
+      "after": 0.7356181150550796
+    },
+    {
+      "image": "test/defect/f03dc359b4fa.jpg",
+      "changed": true,
+      "ms": 299.9237570911646,
+      "before": 0.7741935483870968,
+      "after": 0.8152173913043478
+    },
+    {
+      "image": "test/defect/f546efd149ae.jpg",
+      "changed": false,
+      "ms": 297.2818959970027,
+      "before": 0.03137254901960784,
+      "after": 0.03137254901960784
+    },
+    {
+      "image": "test/defect/f7863ddf1adc.jpg",
+      "changed": true,
+      "ms": 297.9918990749866,
+      "before": 0.8538420204191295,
+      "after": 0.8578378378378378
+    }
+  ]
+}

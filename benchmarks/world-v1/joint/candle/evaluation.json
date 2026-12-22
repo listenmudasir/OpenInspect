@@ -1,0 +1,5647 @@
+{
+  "lock": "c5d0be74d5a0362342cb6c36e278d5d1e7cca76c5b575acdbca36b72353f1489",
+  "status": "SHADOW_ONLY",
+  "operating": {
+    "coarse": {
+      "tp": 7,
+      "fp": 0,
+      "defects": 50,
+      "good": 50,
+      "recall": 0.14,
+      "escape": 0.86,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.24561403508771928,
+      "recall_lower": 0.06759669900356258,
+      "false_upper": 0.05815507911697225,
+      "auroc": 0.8304,
+      "masks": 50,
+      "miou": 0.040988067022894016,
+      "families": {
+        "candle": {
+          "flagged": 7,
+          "total": 50
+        }
+      },
+      "mask_hits": 3,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "one": {
+      "tp": 20,
+      "fp": 3,
+      "defects": 50,
+      "good": 50,
+      "recall": 0.4,
+      "escape": 0.6,
+      "false_call": 0.06,
+      "precision": 0.8695652173913043,
+      "f1": 0.547945205479452,
+      "recall_lower": 0.28313059091586446,
+      "false_upper": 0.14783717636418192,
+      "auroc": 0.8231999999999999,
+      "masks": 50,
+      "miou": 0.146481763212552,
+      "families": {
+        "candle": {
+          "flagged": 20,
+          "total": 50
+        }
+      },
+      "mask_hits": 14,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "bank": {
+      "tp": 22,
+      "fp": 2,
+      "defects": 50,
+      "good": 50,
+      "recall": 0.44,
+      "escape": 0.56,
+      "false_call": 0.04,
+      "precision": 0.9166666666666666,
+      "f1": 0.5945945945945946,
+      "recall_lower": 0.31982588860556227,
+      "false_upper": 0.12061415542204457,
+      "auroc": 0.9124,
+      "masks": 50,
+      "miou": 0.15990010264171084,
+      "families": {
+        "candle": {
+          "flagged": 22,
+          "total": 50
+        }
+      },
+      "mask_hits": 17,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "fusion": {
+      "tp": 12,
+      "fp": 0,
+      "defects": 50,
+      "good": 50,
+      "recall": 0.24,
+      "escape": 0.76,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.3870967741935484,
+      "recall_lower": 0.14471815520805853,
+      "false_upper": 0.05815507911697225,
+      "auroc": 0.9012,
+      "masks": 50,
+      "miou": 0.1011233948726122,
+      "families": {
+        "candle": {
+          "flagged": 12,
+          "total": 50
+        }
+      },
+      "mask_hits": 9,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "text": {
+      "tp": 31,
+      "fp": 1,
+      "defects": 50,
+      "good": 50,
+      "recall": 0.62,
+      "escape": 0.38,
+      "false_call": 0.02,
+      "precision": 0.96875,
+      "f1": 0.7560975609756098,
+      "recall_lower": 0.49395925210880587,
+      "false_upper": 0.09139813071969752,
+      "auroc": 0.924,
+      "masks": 50,
+      "miou": 0.00557976711409822,
+      "families": {
+        "candle": {
+          "flagged": 31,
+          "total": 50
+        }
+      },
+      "mask_hits": 0,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    }
+  },
+  "aupro30": {
+    "coarse": 0.8858230195980786,
+    "one": 0.8740129301736118,
+    "bank": 0.9167034779699981,
+    "fusion": 0.9277018957931316,
+    "text": 0.6260573293877494
+  },
+  "p95_ms": 122.17725192895159,
+  "images_per_sec": 8.69854328810152,
+  "records": [
+    {
+      "image": "test/good/839fc7b516c6.jpg",
+      "truth": "good",
+      "ms": 112.4429339542985,
+      "methods": {
+        "coarse": {
+          "score": 0.16666758096799617,
+          "flagged": false,
+          "peak": [
+            76,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.1944243020219047,
+          "flagged": false,
+          "peak": [
+            33,
+            42
+          ]
+        },
+        "bank": {
+          "score": 0.12991865551689777,
+          "flagged": false,
+          "peak": [
+            98,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.10258024612941392,
+          "flagged": false,
+          "peak": [
+            74,
+            90
+          ]
+        },
+        "text": {
+          "score": 0.017647543149750408,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/855fffe34d76.jpg",
+      "truth": "good",
+      "ms": 113.39850886724889,
+      "methods": {
+        "coarse": {
+          "score": 0.15001690528559974,
+          "flagged": false,
+          "peak": [
+            107,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.17768725580195102,
+          "flagged": false,
+          "peak": [
+            49,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.12143345463384943,
+          "flagged": false,
+          "peak": [
+            109,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.1068282671181894,
+          "flagged": false,
+          "peak": [
+            109,
+            34
+          ]
+        },
+        "text": {
+          "score": 0.011427796059628813,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/883abca84f2d.jpg",
+      "truth": "good",
+      "ms": 111.914848908782,
+      "methods": {
+        "coarse": {
+          "score": 0.11577393827823604,
+          "flagged": false,
+          "peak": [
+            60,
+            116
+          ]
+        },
+        "one": {
+          "score": 0.17645835267697893,
+          "flagged": false,
+          "peak": [
+            58,
+            117
+          ]
+        },
+        "bank": {
+          "score": 0.13036996135261,
+          "flagged": false,
+          "peak": [
+            58,
+            117
+          ]
+        },
+        "fusion": {
+          "score": 0.10736023530182315,
+          "flagged": false,
+          "peak": [
+            59,
+            116
+          ]
+        },
+        "text": {
+          "score": 0.014488326476477995,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/885f34332b32.jpg",
+      "truth": "good",
+      "ms": 112.5745759345591,
+      "methods": {
+        "coarse": {
+          "score": 0.10689219200938213,
+          "flagged": false,
+          "peak": [
+            12,
+            108
+          ]
+        },
+        "one": {
+          "score": 0.2024968976109493,
+          "flagged": false,
+          "peak": [
+            13,
+            109
+          ]
+        },
+        "bank": {
+          "score": 0.11857527031040774,
+          "flagged": false,
+          "peak": [
+            10,
+            109
+          ]
+        },
+        "fusion": {
+          "score": 0.09652643087433606,
+          "flagged": false,
+          "peak": [
+            11,
+            109
+          ]
+        },
+        "text": {
+          "score": 0.024720140255805923,
+          "flagged": false,
+          "peak": [
+            1,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/899c1b890353.jpg",
+      "truth": "good",
+      "ms": 113.15563996322453,
+      "methods": {
+        "coarse": {
+          "score": 0.20153915155224683,
+          "flagged": false,
+          "peak": [
+            76,
+            27
+          ]
+        },
+        "one": {
+          "score": 0.21805044036449456,
+          "flagged": false,
+          "peak": [
+            106,
+            122
+          ]
+        },
+        "bank": {
+          "score": 0.1467854252493963,
+          "flagged": false,
+          "peak": [
+            98,
+            89
+          ]
+        },
+        "fusion": {
+          "score": 0.13502394153577527,
+          "flagged": false,
+          "peak": [
+            107,
+            124
+          ]
+        },
+        "text": {
+          "score": 0.01638665393267463,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/8a51cec7f3dd.jpg",
+      "truth": "good",
+      "ms": 111.69569683261216,
+      "methods": {
+        "coarse": {
+          "score": 0.19969312410529066,
+          "flagged": false,
+          "peak": [
+            75,
+            43
+          ]
+        },
+        "one": {
+          "score": 0.18388398527735617,
+          "flagged": false,
+          "peak": [
+            73,
+            41
+          ]
+        },
+        "bank": {
+          "score": 0.14477468023031223,
+          "flagged": false,
+          "peak": [
+            18,
+            29
+          ]
+        },
+        "fusion": {
+          "score": 0.14819025221030888,
+          "flagged": false,
+          "peak": [
+            74,
+            42
+          ]
+        },
+        "text": {
+          "score": 0.017954618942628547,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/909a286f9807.jpg",
+      "truth": "good",
+      "ms": 112.02058498747647,
+      "methods": {
+        "coarse": {
+          "score": 0.32142868265509605,
+          "flagged": false,
+          "peak": [
+            0,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.2300030617270528,
+          "flagged": false,
+          "peak": [
+            0,
+            17
+          ]
+        },
+        "bank": {
+          "score": 0.14231680760659823,
+          "flagged": false,
+          "peak": [
+            81,
+            18
+          ]
+        },
+        "fusion": {
+          "score": 0.17089036247897438,
+          "flagged": false,
+          "peak": [
+            0,
+            17
+          ]
+        },
+        "text": {
+          "score": 0.013537061105414135,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9114c650933d.jpg",
+      "truth": "good",
+      "ms": 113.02124499343336,
+      "methods": {
+        "coarse": {
+          "score": 0.12112796969893502,
+          "flagged": false,
+          "peak": [
+            11,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.17249939472573558,
+          "flagged": false,
+          "peak": [
+            26,
+            78
+          ]
+        },
+        "bank": {
+          "score": 0.13799556444694355,
+          "flagged": false,
+          "peak": [
+            26,
+            78
+          ]
+        },
+        "fusion": {
+          "score": 0.09954025610009344,
+          "flagged": false,
+          "peak": [
+            117,
+            90
+          ]
+        },
+        "text": {
+          "score": 0.019087091088294983,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/914110108c66.jpg",
+      "truth": "good",
+      "ms": 113.39620896615088,
+      "methods": {
+        "coarse": {
+          "score": 0.14394458810367236,
+          "flagged": false,
+          "peak": [
+            108,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.18160197229647054,
+          "flagged": false,
+          "peak": [
+            50,
+            66
+          ]
+        },
+        "bank": {
+          "score": 0.11918347710516394,
+          "flagged": false,
+          "peak": [
+            69,
+            94
+          ]
+        },
+        "fusion": {
+          "score": 0.10797300712182754,
+          "flagged": false,
+          "peak": [
+            91,
+            5
+          ]
+        },
+        "text": {
+          "score": 0.016898537054657936,
+          "flagged": false,
+          "peak": [
+            63,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/923428e403cb.jpg",
+      "truth": "good",
+      "ms": 113.32407710142434,
+      "methods": {
+        "coarse": {
+          "score": 0.13622244738224076,
+          "flagged": false,
+          "peak": [
+            28,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.16746857053622966,
+          "flagged": false,
+          "peak": [
+            97,
+            65
+          ]
+        },
+        "bank": {
+          "score": 0.14908424124303388,
+          "flagged": false,
+          "peak": [
+            97,
+            65
+          ]
+        },
+        "fusion": {
+          "score": 0.11855352760815038,
+          "flagged": false,
+          "peak": [
+            99,
+            65
+          ]
+        },
+        "text": {
+          "score": 0.021626404577457323,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/95598c8db15e.jpg",
+      "truth": "good",
+      "ms": 118.75980021432042,
+      "methods": {
+        "coarse": {
+          "score": 0.14826222082100263,
+          "flagged": false,
+          "peak": [
+            124,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.22476118521356,
+          "flagged": false,
+          "peak": [
+            34,
+            53
+          ]
+        },
+        "bank": {
+          "score": 0.1447904927247181,
+          "flagged": false,
+          "peak": [
+            49,
+            101
+          ]
+        },
+        "fusion": {
+          "score": 0.11958083187843241,
+          "flagged": false,
+          "peak": [
+            44,
+            101
+          ]
+        },
+        "text": {
+          "score": 0.018295736097526258,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9c3128049d89.jpg",
+      "truth": "good",
+      "ms": 115.21168402396142,
+      "methods": {
+        "coarse": {
+          "score": 0.17535369679695223,
+          "flagged": false,
+          "peak": [
+            76,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.17663911466554896,
+          "flagged": false,
+          "peak": [
+            0,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.10984503164342264,
+          "flagged": false,
+          "peak": [
+            94,
+            0
+          ]
+        },
+        "fusion": {
+          "score": 0.0992676375842676,
+          "flagged": false,
+          "peak": [
+            33,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.017264774069190025,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9d83e8745985.jpg",
+      "truth": "good",
+      "ms": 116.15631310269237,
+      "methods": {
+        "coarse": {
+          "score": 0.11463447405797679,
+          "flagged": false,
+          "peak": [
+            51,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.14975614791236272,
+          "flagged": false,
+          "peak": [
+            93,
+            53
+          ]
+        },
+        "bank": {
+          "score": 0.12123855448714117,
+          "flagged": false,
+          "peak": [
+            33,
+            21
+          ]
+        },
+        "fusion": {
+          "score": 0.1029792670160532,
+          "flagged": false,
+          "peak": [
+            35,
+            20
+          ]
+        },
+        "text": {
+          "score": 0.013741658898297607,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9e3eb588e827.jpg",
+      "truth": "good",
+      "ms": 114.39173202961683,
+      "methods": {
+        "coarse": {
+          "score": 0.16523243550483774,
+          "flagged": false,
+          "peak": [
+            124,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.20912781012494389,
+          "flagged": false,
+          "peak": [
+            46,
+            34
+          ]
+        },
+        "bank": {
+          "score": 0.1450434272609106,
+          "flagged": false,
+          "peak": [
+            46,
+            109
+          ]
+        },
+        "fusion": {
+          "score": 0.12696869017147436,
+          "flagged": false,
+          "peak": [
+            126,
+            75
+          ]
+        },
+        "text": {
+          "score": 0.01562559818167512,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a37b0831315d.jpg",
+      "truth": "good",
+      "ms": 116.58726306632161,
+      "methods": {
+        "coarse": {
+          "score": 0.16828429444534024,
+          "flagged": false,
+          "peak": [
+            84,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.2282925774229736,
+          "flagged": false,
+          "peak": [
+            21,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.11458612742220484,
+          "flagged": false,
+          "peak": [
+            21,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.12824861787077857,
+          "flagged": false,
+          "peak": [
+            19,
+            30
+          ]
+        },
+        "text": {
+          "score": 0.01172525117673525,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a7f43497018a.jpg",
+      "truth": "good",
+      "ms": 117.00375005602837,
+      "methods": {
+        "coarse": {
+          "score": 0.17165201902389526,
+          "flagged": false,
+          "peak": [
+            76,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.1427588669537771,
+          "flagged": false,
+          "peak": [
+            6,
+            73
+          ]
+        },
+        "bank": {
+          "score": 0.11061577898700063,
+          "flagged": false,
+          "peak": [
+            58,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.10520785324638937,
+          "flagged": false,
+          "peak": [
+            5,
+            74
+          ]
+        },
+        "text": {
+          "score": 0.014526585843868373,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b4e6b6d2de22.jpg",
+      "truth": "good",
+      "ms": 118.14364581368864,
+      "methods": {
+        "coarse": {
+          "score": 0.11498514485613602,
+          "flagged": false,
+          "peak": [
+            28,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.20992409483325192,
+          "flagged": false,
+          "peak": [
+            22,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.11360828056022888,
+          "flagged": false,
+          "peak": [
+            105,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.09415390101693026,
+          "flagged": false,
+          "peak": [
+            22,
+            33
+          ]
+        },
+        "text": {
+          "score": 0.011970184107379215,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b61fb70d9d4d.jpg",
+      "truth": "good",
+      "ms": 121.90691498108208,
+      "methods": {
+        "coarse": {
+          "score": 0.2033234171387626,
+          "flagged": false,
+          "peak": [
+            83,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.20169563918578914,
+          "flagged": false,
+          "peak": [
+            42,
+            37
+          ]
+        },
+        "bank": {
+          "score": 0.14606035918724247,
+          "flagged": false,
+          "peak": [
+            82,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.15425500578088006,
+          "flagged": false,
+          "peak": [
+            83,
+            92
+          ]
+        },
+        "text": {
+          "score": 0.012087298284580068,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b7382902c3b0.jpg",
+      "truth": "good",
+      "ms": 116.64317199029028,
+      "methods": {
+        "coarse": {
+          "score": 0.2124234058144616,
+          "flagged": false,
+          "peak": [
+            0,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.23842591174492023,
+          "flagged": false,
+          "peak": [
+            0,
+            94
+          ]
+        },
+        "bank": {
+          "score": 0.16910408646231745,
+          "flagged": false,
+          "peak": [
+            58,
+            0
+          ]
+        },
+        "fusion": {
+          "score": 0.1714714296707293,
+          "flagged": false,
+          "peak": [
+            59,
+            0
+          ]
+        },
+        "text": {
+          "score": 0.014005212612995288,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b85db1478c61.jpg",
+      "truth": "good",
+      "ms": 117.24771512672305,
+      "methods": {
+        "coarse": {
+          "score": 0.18449647579251266,
+          "flagged": false,
+          "peak": [
+            92,
+            76
+          ]
+        },
+        "one": {
+          "score": 0.25454350797141473,
+          "flagged": false,
+          "peak": [
+            21,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.12950458423030087,
+          "flagged": false,
+          "peak": [
+            105,
+            41
+          ]
+        },
+        "fusion": {
+          "score": 0.1259039586364496,
+          "flagged": false,
+          "peak": [
+            90,
+            75
+          ]
+        },
+        "text": {
+          "score": 0.015385524755934389,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b8caeb4357b1.jpg",
+      "truth": "good",
+      "ms": 116.81773606687784,
+      "methods": {
+        "coarse": {
+          "score": 0.17161027364796255,
+          "flagged": false,
+          "peak": [
+            51,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.18546414284444437,
+          "flagged": false,
+          "peak": [
+            118,
+            21
+          ]
+        },
+        "bank": {
+          "score": 0.133609085820797,
+          "flagged": false,
+          "peak": [
+            50,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.14090343383027287,
+          "flagged": false,
+          "peak": [
+            51,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.021067231257514255,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bbf220d8e1ee.jpg",
+      "truth": "good",
+      "ms": 115.42092496529222,
+      "methods": {
+        "coarse": {
+          "score": 0.14968697826673344,
+          "flagged": false,
+          "peak": [
+            76,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.1621425256314801,
+          "flagged": false,
+          "peak": [
+            66,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.12753642922857913,
+          "flagged": false,
+          "peak": [
+            29,
+            42
+          ]
+        },
+        "fusion": {
+          "score": 0.1153971844511788,
+          "flagged": false,
+          "peak": [
+            126,
+            74
+          ]
+        },
+        "text": {
+          "score": 0.01598530105973889,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bc53494e231a.jpg",
+      "truth": "good",
+      "ms": 118.9677540678531,
+      "methods": {
+        "coarse": {
+          "score": 0.11500214467324861,
+          "flagged": false,
+          "peak": [
+            76,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.17117665580859998,
+          "flagged": false,
+          "peak": [
+            93,
+            13
+          ]
+        },
+        "bank": {
+          "score": 0.1320984346292368,
+          "flagged": false,
+          "peak": [
+            97,
+            114
+          ]
+        },
+        "fusion": {
+          "score": 0.09558597052606141,
+          "flagged": false,
+          "peak": [
+            75,
+            26
+          ]
+        },
+        "text": {
+          "score": 0.019851424072573825,
+          "flagged": false,
+          "peak": [
+            63,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/be07c6593e38.jpg",
+      "truth": "good",
+      "ms": 134.25134192220867,
+      "methods": {
+        "coarse": {
+          "score": 0.13647100202194073,
+          "flagged": false,
+          "peak": [
+            75,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.18801998874036277,
+          "flagged": false,
+          "peak": [
+            77,
+            49
+          ]
+        },
+        "bank": {
+          "score": 0.14275507151898814,
+          "flagged": false,
+          "peak": [
+            41,
+            26
+          ]
+        },
+        "fusion": {
+          "score": 0.1148225698256638,
+          "flagged": false,
+          "peak": [
+            77,
+            42
+          ]
+        },
+        "text": {
+          "score": 0.020572352768262712,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bfe7c118b07b.jpg",
+      "truth": "good",
+      "ms": 122.10771581158042,
+      "methods": {
+        "coarse": {
+          "score": 0.21878330218719272,
+          "flagged": false,
+          "peak": [
+            20,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.25193124191790095,
+          "flagged": false,
+          "peak": [
+            33,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.2073476725235218,
+          "flagged": false,
+          "peak": [
+            33,
+            58
+          ]
+        },
+        "fusion": {
+          "score": 0.18275912560340835,
+          "flagged": false,
+          "peak": [
+            33,
+            58
+          ]
+        },
+        "text": {
+          "score": 0.021533364816228064,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c17818b220ca.jpg",
+      "truth": "good",
+      "ms": 122.24215478636324,
+      "methods": {
+        "coarse": {
+          "score": 0.21849534188101932,
+          "flagged": false,
+          "peak": [
+            51,
+            108
+          ]
+        },
+        "one": {
+          "score": 0.3479017685281067,
+          "flagged": true,
+          "peak": [
+            21,
+            54
+          ]
+        },
+        "bank": {
+          "score": 0.26156953958476464,
+          "flagged": true,
+          "peak": [
+            21,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.2153686019705563,
+          "flagged": false,
+          "peak": [
+            20,
+            54
+          ]
+        },
+        "text": {
+          "score": 0.02485260158413794,
+          "flagged": true,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c46ad9cbd0e6.jpg",
+      "truth": "good",
+      "ms": 114.52003405429423,
+      "methods": {
+        "coarse": {
+          "score": 0.13466096342336842,
+          "flagged": false,
+          "peak": [
+            28,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.20881723721579806,
+          "flagged": false,
+          "peak": [
+            42,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.14056381578670768,
+          "flagged": false,
+          "peak": [
+            78,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.11813430674374104,
+          "flagged": false,
+          "peak": [
+            26,
+            29
+          ]
+        },
+        "text": {
+          "score": 0.010973617230064986,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c47c28ada14f.jpg",
+      "truth": "good",
+      "ms": 114.7233818192035,
+      "methods": {
+        "coarse": {
+          "score": 0.32266492396593094,
+          "flagged": false,
+          "peak": [
+            0,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.2595726142569286,
+          "flagged": false,
+          "peak": [
+            109,
+            37
+          ]
+        },
+        "bank": {
+          "score": 0.23835439416693477,
+          "flagged": false,
+          "peak": [
+            109,
+            37
+          ]
+        },
+        "fusion": {
+          "score": 0.25779510607443207,
+          "flagged": false,
+          "peak": [
+            0,
+            84
+          ]
+        },
+        "text": {
+          "score": 0.024772717572021777,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cbb65cfea143.jpg",
+      "truth": "good",
+      "ms": 115.50795589573681,
+      "methods": {
+        "coarse": {
+          "score": 0.14304985978254459,
+          "flagged": false,
+          "peak": [
+            75,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.15207547857993986,
+          "flagged": false,
+          "peak": [
+            86,
+            114
+          ]
+        },
+        "bank": {
+          "score": 0.11908880348612623,
+          "flagged": false,
+          "peak": [
+            34,
+            81
+          ]
+        },
+        "fusion": {
+          "score": 0.10288367643043762,
+          "flagged": false,
+          "peak": [
+            37,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.010731901757691691,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ccfba1f63672.jpg",
+      "truth": "good",
+      "ms": 115.40330993011594,
+      "methods": {
+        "coarse": {
+          "score": 0.2992606141218325,
+          "flagged": false,
+          "peak": [
+            84,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.25075462505948254,
+          "flagged": false,
+          "peak": [
+            89,
+            0
+          ]
+        },
+        "bank": {
+          "score": 0.23320834638505447,
+          "flagged": false,
+          "peak": [
+            89,
+            0
+          ]
+        },
+        "fusion": {
+          "score": 0.25208646922213274,
+          "flagged": false,
+          "peak": [
+            89,
+            0
+          ]
+        },
+        "text": {
+          "score": 0.017990299068936486,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cf7cd83b9515.jpg",
+      "truth": "good",
+      "ms": 116.20431090705097,
+      "methods": {
+        "coarse": {
+          "score": 0.13121763712204085,
+          "flagged": false,
+          "peak": [
+            27,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.22005231433161876,
+          "flagged": false,
+          "peak": [
+            25,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.12272187145199717,
+          "flagged": false,
+          "peak": [
+            22,
+            109
+          ]
+        },
+        "fusion": {
+          "score": 0.1035843724157752,
+          "flagged": false,
+          "peak": [
+            19,
+            28
+          ]
+        },
+        "text": {
+          "score": 0.013438632064385385,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d004dfa46c7a.jpg",
+      "truth": "good",
+      "ms": 119.93972002528608,
+      "methods": {
+        "coarse": {
+          "score": 0.11391947631974046,
+          "flagged": false,
+          "peak": [
+            35,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.25105666832589524,
+          "flagged": false,
+          "peak": [
+            22,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.1328683386034355,
+          "flagged": false,
+          "peak": [
+            98,
+            113
+          ]
+        },
+        "fusion": {
+          "score": 0.09314370427916689,
+          "flagged": false,
+          "peak": [
+            19,
+            35
+          ]
+        },
+        "text": {
+          "score": 0.011551182762515254,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d08c5f251890.jpg",
+      "truth": "good",
+      "ms": 119.17915288358927,
+      "methods": {
+        "coarse": {
+          "score": 0.15572907294078572,
+          "flagged": false,
+          "peak": [
+            75,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.15901976392218253,
+          "flagged": false,
+          "peak": [
+            98,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.1154933222910253,
+          "flagged": false,
+          "peak": [
+            98,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.0976091187629031,
+          "flagged": false,
+          "peak": [
+            34,
+            115
+          ]
+        },
+        "text": {
+          "score": 0.02047360520355585,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d54e2d25bae9.jpg",
+      "truth": "good",
+      "ms": 120.64748490229249,
+      "methods": {
+        "coarse": {
+          "score": 0.11429578833645437,
+          "flagged": false,
+          "peak": [
+            35,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.16836580170727358,
+          "flagged": false,
+          "peak": [
+            37,
+            122
+          ]
+        },
+        "bank": {
+          "score": 0.13333477048067058,
+          "flagged": false,
+          "peak": [
+            105,
+            94
+          ]
+        },
+        "fusion": {
+          "score": 0.10497772139383525,
+          "flagged": false,
+          "peak": [
+            37,
+            124
+          ]
+        },
+        "text": {
+          "score": 0.01313375027441397,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/db228cc9fcb7.jpg",
+      "truth": "good",
+      "ms": 113.72430203482509,
+      "methods": {
+        "coarse": {
+          "score": 0.13040742150894025,
+          "flagged": false,
+          "peak": [
+            19,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.15853939686970012,
+          "flagged": false,
+          "peak": [
+            98,
+            78
+          ]
+        },
+        "bank": {
+          "score": 0.1069699860654953,
+          "flagged": false,
+          "peak": [
+            30,
+            113
+          ]
+        },
+        "fusion": {
+          "score": 0.08845673905821835,
+          "flagged": false,
+          "peak": [
+            75,
+            90
+          ]
+        },
+        "text": {
+          "score": 0.01741020299675988,
+          "flagged": false,
+          "peak": [
+            63,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dcb190e8892c.jpg",
+      "truth": "good",
+      "ms": 113.76915499567986,
+      "methods": {
+        "coarse": {
+          "score": 0.09868054727955562,
+          "flagged": false,
+          "peak": [
+            84,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.2169592006177437,
+          "flagged": false,
+          "peak": [
+            18,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.15681578473346988,
+          "flagged": false,
+          "peak": [
+            18,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.09871545752010695,
+          "flagged": false,
+          "peak": [
+            84,
+            91
+          ]
+        },
+        "text": {
+          "score": 0.014253811978894035,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e0e23bfab582.jpg",
+      "truth": "good",
+      "ms": 113.59409894794226,
+      "methods": {
+        "coarse": {
+          "score": 0.1794329702672435,
+          "flagged": false,
+          "peak": [
+            43,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.2106029977340524,
+          "flagged": false,
+          "peak": [
+            42,
+            97
+          ]
+        },
+        "bank": {
+          "score": 0.1205110332315288,
+          "flagged": false,
+          "peak": [
+            49,
+            97
+          ]
+        },
+        "fusion": {
+          "score": 0.125340233034477,
+          "flagged": false,
+          "peak": [
+            44,
+            98
+          ]
+        },
+        "text": {
+          "score": 0.017286595843005473,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e25f87fdfec5.jpg",
+      "truth": "good",
+      "ms": 113.50931786000729,
+      "methods": {
+        "coarse": {
+          "score": 0.17169653051873532,
+          "flagged": false,
+          "peak": [
+            43,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.20344767510527517,
+          "flagged": false,
+          "peak": [
+            97,
+            22
+          ]
+        },
+        "bank": {
+          "score": 0.15853641563799323,
+          "flagged": false,
+          "peak": [
+            18,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.1256252885682554,
+          "flagged": false,
+          "peak": [
+            42,
+            53
+          ]
+        },
+        "text": {
+          "score": 0.021503498028146058,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e382ce16c1b8.jpg",
+      "truth": "good",
+      "ms": 115.06623099558055,
+      "methods": {
+        "coarse": {
+          "score": 0.17984592133178945,
+          "flagged": false,
+          "peak": [
+            20,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.28958348048532884,
+          "flagged": true,
+          "peak": [
+            22,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.15574308121349753,
+          "flagged": false,
+          "peak": [
+            109,
+            29
+          ]
+        },
+        "fusion": {
+          "score": 0.14785824416250717,
+          "flagged": false,
+          "peak": [
+            20,
+            27
+          ]
+        },
+        "text": {
+          "score": 0.013821007638442807,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e485388a0418.jpg",
+      "truth": "good",
+      "ms": 116.0619230940938,
+      "methods": {
+        "coarse": {
+          "score": 0.1112621328907042,
+          "flagged": false,
+          "peak": [
+            76,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.19311748690358022,
+          "flagged": false,
+          "peak": [
+            42,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.1309395706417357,
+          "flagged": false,
+          "peak": [
+            70,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.09363246731823538,
+          "flagged": false,
+          "peak": [
+            74,
+            37
+          ]
+        },
+        "text": {
+          "score": 0.022028161553529706,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/eb983b6e10ad.jpg",
+      "truth": "good",
+      "ms": 123.6594810616225,
+      "methods": {
+        "coarse": {
+          "score": 0.0967393512496861,
+          "flagged": false,
+          "peak": [
+            0,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.25865134269725987,
+          "flagged": false,
+          "peak": [
+            25,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.1431860215961933,
+          "flagged": false,
+          "peak": [
+            49,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.09403987346989352,
+          "flagged": false,
+          "peak": [
+            37,
+            74
+          ]
+        },
+        "text": {
+          "score": 0.013093997292765757,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ebc168ccb15a.jpg",
+      "truth": "good",
+      "ms": 119.32785389944911,
+      "methods": {
+        "coarse": {
+          "score": 0.1348426148477124,
+          "flagged": false,
+          "peak": [
+            84,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.15545022841997264,
+          "flagged": false,
+          "peak": [
+            85,
+            73
+          ]
+        },
+        "bank": {
+          "score": 0.12916632378246726,
+          "flagged": false,
+          "peak": [
+            21,
+            18
+          ]
+        },
+        "fusion": {
+          "score": 0.10158926325782043,
+          "flagged": false,
+          "peak": [
+            82,
+            50
+          ]
+        },
+        "text": {
+          "score": 0.020693922824249034,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ec1c67d0bc7b.jpg",
+      "truth": "good",
+      "ms": 117.7481240592897,
+      "methods": {
+        "coarse": {
+          "score": 0.15132067479738376,
+          "flagged": false,
+          "peak": [
+            20,
+            76
+          ]
+        },
+        "one": {
+          "score": 0.18914977370238886,
+          "flagged": false,
+          "peak": [
+            34,
+            0
+          ]
+        },
+        "bank": {
+          "score": 0.12500432392627728,
+          "flagged": false,
+          "peak": [
+            50,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.111128321144639,
+          "flagged": false,
+          "peak": [
+            51,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.014469641147226823,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ec395a5f8ad0.jpg",
+      "truth": "good",
+      "ms": 118.79810108803213,
+      "methods": {
+        "coarse": {
+          "score": 0.13132255179126087,
+          "flagged": false,
+          "peak": [
+            20,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.22456173062687967,
+          "flagged": false,
+          "peak": [
+            21,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.117803534947154,
+          "flagged": false,
+          "peak": [
+            42,
+            101
+          ]
+        },
+        "fusion": {
+          "score": 0.1038346189278655,
+          "flagged": false,
+          "peak": [
+            42,
+            100
+          ]
+        },
+        "text": {
+          "score": 0.01125380097002518,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ed2beab2480d.jpg",
+      "truth": "good",
+      "ms": 120.27793494053185,
+      "methods": {
+        "coarse": {
+          "score": 0.12796106035026109,
+          "flagged": false,
+          "peak": [
+            20,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.21986447201996315,
+          "flagged": false,
+          "peak": [
+            22,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.11798115101892774,
+          "flagged": false,
+          "peak": [
+            30,
+            14
+          ]
+        },
+        "fusion": {
+          "score": 0.103863945276272,
+          "flagged": false,
+          "peak": [
+            90,
+            84
+          ]
+        },
+        "text": {
+          "score": 0.02075695823423746,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f3a452f57c12.jpg",
+      "truth": "good",
+      "ms": 122.27221694774926,
+      "methods": {
+        "coarse": {
+          "score": 0.1317139779921712,
+          "flagged": false,
+          "peak": [
+            27,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.23907866937721647,
+          "flagged": false,
+          "peak": [
+            22,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.14054270774671218,
+          "flagged": false,
+          "peak": [
+            25,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.12146920460935046,
+          "flagged": false,
+          "peak": [
+            26,
+            91
+          ]
+        },
+        "text": {
+          "score": 0.013966240829265699,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f4e386b5f43b.jpg",
+      "truth": "good",
+      "ms": 117.55133885890245,
+      "methods": {
+        "coarse": {
+          "score": 0.24948747864947085,
+          "flagged": false,
+          "peak": [
+            91,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.2481209036053681,
+          "flagged": false,
+          "peak": [
+            77,
+            17
+          ]
+        },
+        "bank": {
+          "score": 0.17826181859141443,
+          "flagged": false,
+          "peak": [
+            49,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.1817131185131829,
+          "flagged": false,
+          "peak": [
+            75,
+            18
+          ]
+        },
+        "text": {
+          "score": 0.01773331832231545,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f7bc3f73a7fe.jpg",
+      "truth": "good",
+      "ms": 122.17383598908782,
+      "methods": {
+        "coarse": {
+          "score": 0.11890881903833006,
+          "flagged": false,
+          "peak": [
+            76,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.18047335907453443,
+          "flagged": false,
+          "peak": [
+            78,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.1409879442213512,
+          "flagged": false,
+          "peak": [
+            42,
+            109
+          ]
+        },
+        "fusion": {
+          "score": 0.11258640844465756,
+          "flagged": false,
+          "peak": [
+            77,
+            92
+          ]
+        },
+        "text": {
+          "score": 0.01741739471511143,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f7cf8ba9f041.jpg",
+      "truth": "good",
+      "ms": 122.5281769875437,
+      "methods": {
+        "coarse": {
+          "score": 0.16386080060790226,
+          "flagged": false,
+          "peak": [
+            75,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.23240258253929091,
+          "flagged": false,
+          "peak": [
+            46,
+            94
+          ]
+        },
+        "bank": {
+          "score": 0.160856421764304,
+          "flagged": false,
+          "peak": [
+            49,
+            94
+          ]
+        },
+        "fusion": {
+          "score": 0.1389052697071215,
+          "flagged": false,
+          "peak": [
+            69,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.0145480891053633,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f91305ca087b.jpg",
+      "truth": "good",
+      "ms": 116.34833598509431,
+      "methods": {
+        "coarse": {
+          "score": 0.21038424160058905,
+          "flagged": false,
+          "peak": [
+            107,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.34495538691195043,
+          "flagged": true,
+          "peak": [
+            86,
+            78
+          ]
+        },
+        "bank": {
+          "score": 0.28825809370453764,
+          "flagged": true,
+          "peak": [
+            86,
+            78
+          ]
+        },
+        "fusion": {
+          "score": 0.2252315857970133,
+          "flagged": false,
+          "peak": [
+            109,
+            94
+          ]
+        },
+        "text": {
+          "score": 0.02348798199942926,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/defect/8ea47d82557c.jpg",
+      "truth": "defect",
+      "ms": 118.28275001607835,
+      "methods": {
+        "coarse": {
+          "score": 0.18658470653179215,
+          "flagged": false,
+          "peak": [
+            115,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 65
+        },
+        "one": {
+          "score": 0.20215759271892106,
+          "flagged": false,
+          "peak": [
+            41,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 65
+        },
+        "bank": {
+          "score": 0.16031686384685156,
+          "flagged": false,
+          "peak": [
+            38,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 65
+        },
+        "fusion": {
+          "score": 0.1343487233559533,
+          "flagged": false,
+          "peak": [
+            37,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 65
+        },
+        "text": {
+          "score": 0.012651403184707572,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 65
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/8f9a1bb7f865.jpg",
+      "truth": "defect",
+      "ms": 117.9907179903239,
+      "methods": {
+        "coarse": {
+          "score": 0.10874792660881834,
+          "flagged": false,
+          "peak": [
+            76,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "one": {
+          "score": 0.1846973993247602,
+          "flagged": false,
+          "peak": [
+            77,
+            90
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "bank": {
+          "score": 0.14047535204487602,
+          "flagged": false,
+          "peak": [
+            102,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "fusion": {
+          "score": 0.10562313497975105,
+          "flagged": false,
+          "peak": [
+            68,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "text": {
+          "score": 0.019054267600905603,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/8fd20086abcd.jpg",
+      "truth": "defect",
+      "ms": 115.43758492916822,
+      "methods": {
+        "coarse": {
+          "score": 0.2518687224606188,
+          "flagged": false,
+          "peak": [
+            107,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 67
+        },
+        "one": {
+          "score": 0.37121947473142203,
+          "flagged": true,
+          "peak": [
+            109,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 202
+        },
+        "bank": {
+          "score": 0.3502308791730462,
+          "flagged": true,
+          "peak": [
+            106,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 58,
+          "union": 204
+        },
+        "fusion": {
+          "score": 0.2938501210656108,
+          "flagged": true,
+          "peak": [
+            107,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 40,
+          "union": 127
+        },
+        "text": {
+          "score": 0.030475170465140807,
+          "flagged": true,
+          "peak": [
+            97,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 67,
+          "union": 9640
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/90464d71ec73.jpg",
+      "truth": "defect",
+      "ms": 117.68609518185258,
+      "methods": {
+        "coarse": {
+          "score": 0.39270125347666623,
+          "flagged": true,
+          "peak": [
+            28,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 67,
+          "union": 197
+        },
+        "one": {
+          "score": 0.33358542602963565,
+          "flagged": true,
+          "peak": [
+            29,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 150
+        },
+        "bank": {
+          "score": 0.3172919181425397,
+          "flagged": true,
+          "peak": [
+            29,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 81,
+          "union": 156
+        },
+        "fusion": {
+          "score": 0.3388903371808005,
+          "flagged": true,
+          "peak": [
+            29,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 78,
+          "union": 157
+        },
+        "text": {
+          "score": 0.03899086012345988,
+          "flagged": true,
+          "peak": [
+            63,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 85,
+          "union": 13670
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/90626e2d7e85.jpg",
+      "truth": "defect",
+      "ms": 116.19941191747785,
+      "methods": {
+        "coarse": {
+          "score": 0.2523068798387923,
+          "flagged": false,
+          "peak": [
+            0,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "one": {
+          "score": 0.2635070779701559,
+          "flagged": false,
+          "peak": [
+            74,
+            37
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "bank": {
+          "score": 0.1703075615734589,
+          "flagged": false,
+          "peak": [
+            102,
+            30
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "fusion": {
+          "score": 0.1522416769549614,
+          "flagged": false,
+          "peak": [
+            74,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "text": {
+          "score": 0.02530513433512391,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 305
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/944402c27728.jpg",
+      "truth": "defect",
+      "ms": 115.5417449772358,
+      "methods": {
+        "coarse": {
+          "score": 0.1972755151914387,
+          "flagged": false,
+          "peak": [
+            84,
+            20
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 145
+        },
+        "one": {
+          "score": 0.29615270946084,
+          "flagged": true,
+          "peak": [
+            102,
+            10
+          ],
+          "mask_hit": false,
+          "intersection": 50,
+          "union": 184
+        },
+        "bank": {
+          "score": 0.26375819860798555,
+          "flagged": true,
+          "peak": [
+            82,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 83,
+          "union": 186
+        },
+        "fusion": {
+          "score": 0.2241234727567289,
+          "flagged": false,
+          "peak": [
+            83,
+            20
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 145
+        },
+        "text": {
+          "score": 0.0301596718590434,
+          "flagged": true,
+          "peak": [
+            111,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 145,
+          "union": 4245
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/97355f0e4ee3.jpg",
+      "truth": "defect",
+      "ms": 111.07118893414736,
+      "methods": {
+        "coarse": {
+          "score": 0.3115471734142885,
+          "flagged": false,
+          "peak": [
+            28,
+            28
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 122
+        },
+        "one": {
+          "score": 0.37016811657969545,
+          "flagged": true,
+          "peak": [
+            29,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 90,
+          "union": 198
+        },
+        "bank": {
+          "score": 0.3301502666095408,
+          "flagged": true,
+          "peak": [
+            26,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 100,
+          "union": 208
+        },
+        "fusion": {
+          "score": 0.3080737016549924,
+          "flagged": true,
+          "peak": [
+            28,
+            28
+          ],
+          "mask_hit": true,
+          "intersection": 71,
+          "union": 167
+        },
+        "text": {
+          "score": 0.03550022840499878,
+          "flagged": true,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 122,
+          "union": 9600
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/9a95b105b1ea.jpg",
+      "truth": "defect",
+      "ms": 110.34748912788928,
+      "methods": {
+        "coarse": {
+          "score": 0.27000049201817045,
+          "flagged": false,
+          "peak": [
+            52,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 35
+        },
+        "one": {
+          "score": 0.2941766529366737,
+          "flagged": true,
+          "peak": [
+            53,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 30,
+          "union": 71
+        },
+        "bank": {
+          "score": 0.2686065981482587,
+          "flagged": true,
+          "peak": [
+            53,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 33,
+          "union": 85
+        },
+        "fusion": {
+          "score": 0.2514917734192639,
+          "flagged": false,
+          "peak": [
+            52,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 35
+        },
+        "text": {
+          "score": 0.01902671826140183,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/9b1a3f04ac0d.jpg",
+      "truth": "defect",
+      "ms": 112.24804702214897,
+      "methods": {
+        "coarse": {
+          "score": 0.19043932637063468,
+          "flagged": false,
+          "peak": [
+            99,
+            20
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 241
+        },
+        "one": {
+          "score": 0.3015206152709519,
+          "flagged": true,
+          "peak": [
+            97,
+            17
+          ],
+          "mask_hit": true,
+          "intersection": 78,
+          "union": 266
+        },
+        "bank": {
+          "score": 0.2874206866978145,
+          "flagged": true,
+          "peak": [
+            97,
+            17
+          ],
+          "mask_hit": true,
+          "intersection": 106,
+          "union": 270
+        },
+        "fusion": {
+          "score": 0.22180317260506677,
+          "flagged": false,
+          "peak": [
+            99,
+            19
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 241
+        },
+        "text": {
+          "score": 0.024090446872500386,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 241
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/9c9a4eeff7a5.jpg",
+      "truth": "defect",
+      "ms": 111.08668521046638,
+      "methods": {
+        "coarse": {
+          "score": 0.4237622077145228,
+          "flagged": true,
+          "peak": [
+            92,
+            19
+          ],
+          "mask_hit": false,
+          "intersection": 39,
+          "union": 215
+        },
+        "one": {
+          "score": 0.34241436331010444,
+          "flagged": true,
+          "peak": [
+            94,
+            21
+          ],
+          "mask_hit": true,
+          "intersection": 39,
+          "union": 163
+        },
+        "bank": {
+          "score": 0.3152776253296108,
+          "flagged": true,
+          "peak": [
+            94,
+            21
+          ],
+          "mask_hit": true,
+          "intersection": 39,
+          "union": 164
+        },
+        "fusion": {
+          "score": 0.3555172456473839,
+          "flagged": true,
+          "peak": [
+            94,
+            20
+          ],
+          "mask_hit": true,
+          "intersection": 39,
+          "union": 183
+        },
+        "text": {
+          "score": 0.04599344485053202,
+          "flagged": true,
+          "peak": [
+            105,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 43,
+          "union": 16384
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/9d81dd0f5536.jpg",
+      "truth": "defect",
+      "ms": 110.61682808212936,
+      "methods": {
+        "coarse": {
+          "score": 0.3781468710157929,
+          "flagged": true,
+          "peak": [
+            44,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 53,
+          "union": 228
+        },
+        "one": {
+          "score": 0.31713685084406923,
+          "flagged": true,
+          "peak": [
+            45,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 73,
+          "union": 212
+        },
+        "bank": {
+          "score": 0.2916223099682389,
+          "flagged": true,
+          "peak": [
+            45,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 101,
+          "union": 259
+        },
+        "fusion": {
+          "score": 0.3096579216965815,
+          "flagged": true,
+          "peak": [
+            45,
+            77
+          ],
+          "mask_hit": false,
+          "intersection": 81,
+          "union": 190
+        },
+        "text": {
+          "score": 0.021598927154228453,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 101
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/9f497370d1ae.jpg",
+      "truth": "defect",
+      "ms": 111.36423307470977,
+      "methods": {
+        "coarse": {
+          "score": 0.3486925477116573,
+          "flagged": true,
+          "peak": [
+            35,
+            12
+          ],
+          "mask_hit": true,
+          "intersection": 23,
+          "union": 88
+        },
+        "one": {
+          "score": 0.3452596997887623,
+          "flagged": true,
+          "peak": [
+            33,
+            13
+          ],
+          "mask_hit": true,
+          "intersection": 24,
+          "union": 104
+        },
+        "bank": {
+          "score": 0.2324610358876426,
+          "flagged": false,
+          "peak": [
+            34,
+            10
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 24
+        },
+        "fusion": {
+          "score": 0.27332759239688154,
+          "flagged": false,
+          "peak": [
+            34,
+            11
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 24
+        },
+        "text": {
+          "score": 0.024772074368850486,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 24
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/a2c5006fc6c4.jpg",
+      "truth": "defect",
+      "ms": 110.62883003614843,
+      "methods": {
+        "coarse": {
+          "score": 0.3261355550550833,
+          "flagged": false,
+          "peak": [
+            35,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 62
+        },
+        "one": {
+          "score": 0.3058817202179897,
+          "flagged": true,
+          "peak": [
+            34,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 49,
+          "union": 107
+        },
+        "bank": {
+          "score": 0.2731826821478402,
+          "flagged": true,
+          "peak": [
+            34,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 52,
+          "union": 120
+        },
+        "fusion": {
+          "score": 0.29359847716078524,
+          "flagged": true,
+          "peak": [
+            35,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 51,
+          "union": 100
+        },
+        "text": {
+          "score": 0.03839011821986699,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 62,
+          "union": 8377
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/a71014a91b1e.jpg",
+      "truth": "defect",
+      "ms": 113.2319790776819,
+      "methods": {
+        "coarse": {
+          "score": 0.4415752760520795,
+          "flagged": true,
+          "peak": [
+            76,
+            27
+          ],
+          "mask_hit": false,
+          "intersection": 145,
+          "union": 359
+        },
+        "one": {
+          "score": 0.5236777114432033,
+          "flagged": true,
+          "peak": [
+            78,
+            17
+          ],
+          "mask_hit": true,
+          "intersection": 159,
+          "union": 396
+        },
+        "bank": {
+          "score": 0.4717539634282996,
+          "flagged": true,
+          "peak": [
+            85,
+            17
+          ],
+          "mask_hit": true,
+          "intersection": 159,
+          "union": 392
+        },
+        "fusion": {
+          "score": 0.4490884684207963,
+          "flagged": true,
+          "peak": [
+            84,
+            18
+          ],
+          "mask_hit": true,
+          "intersection": 159,
+          "union": 359
+        },
+        "text": {
+          "score": 0.03335065812599368,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 159,
+          "union": 3645
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/a796ccf64b49.jpg",
+      "truth": "defect",
+      "ms": 113.27975802123547,
+      "methods": {
+        "coarse": {
+          "score": 0.16980850751080165,
+          "flagged": false,
+          "peak": [
+            92,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 86
+        },
+        "one": {
+          "score": 0.21148278591472927,
+          "flagged": false,
+          "peak": [
+            94,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 86
+        },
+        "bank": {
+          "score": 0.1874778625986925,
+          "flagged": false,
+          "peak": [
+            94,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 86
+        },
+        "fusion": {
+          "score": 0.16572701622073244,
+          "flagged": false,
+          "peak": [
+            93,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 86
+        },
+        "text": {
+          "score": 0.023255736476219282,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 86
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/a9048b86b55f.jpg",
+      "truth": "defect",
+      "ms": 114.41808589734137,
+      "methods": {
+        "coarse": {
+          "score": 0.14254835820416126,
+          "flagged": false,
+          "peak": [
+            51,
+            92
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 54
+        },
+        "one": {
+          "score": 0.1971659500424455,
+          "flagged": false,
+          "peak": [
+            82,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "bank": {
+          "score": 0.15097617830445126,
+          "flagged": false,
+          "peak": [
+            50,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "fusion": {
+          "score": 0.1286388638815502,
+          "flagged": false,
+          "peak": [
+            50,
+            91
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "text": {
+          "score": 0.02407642992258799,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/aa4a48cb6b03.jpg",
+      "truth": "defect",
+      "ms": 115.36666890606284,
+      "methods": {
+        "coarse": {
+          "score": 0.3070673799914558,
+          "flagged": false,
+          "peak": [
+            99,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 52
+        },
+        "one": {
+          "score": 0.38165841269783857,
+          "flagged": true,
+          "peak": [
+            101,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 51,
+          "union": 129
+        },
+        "bank": {
+          "score": 0.3668109936321654,
+          "flagged": true,
+          "peak": [
+            98,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 51,
+          "union": 144
+        },
+        "fusion": {
+          "score": 0.3280910780517066,
+          "flagged": true,
+          "peak": [
+            100,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 49,
+          "union": 110
+        },
+        "text": {
+          "score": 0.0385019399861737,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 52,
+          "union": 5425
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/ab7b44d2860e.jpg",
+      "truth": "defect",
+      "ms": 114.82415581122041,
+      "methods": {
+        "coarse": {
+          "score": 0.19749507653277096,
+          "flagged": false,
+          "peak": [
+            20,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 145
+        },
+        "one": {
+          "score": 0.32590539153756165,
+          "flagged": true,
+          "peak": [
+            18,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 117,
+          "union": 166
+        },
+        "bank": {
+          "score": 0.2527043026213239,
+          "flagged": true,
+          "peak": [
+            25,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 78,
+          "union": 170
+        },
+        "fusion": {
+          "score": 0.21880395764984736,
+          "flagged": false,
+          "peak": [
+            19,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 145
+        },
+        "text": {
+          "score": 0.02341085304392547,
+          "flagged": false,
+          "peak": [
+            9,
+            9
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 145
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/afa0dbadb6c9.jpg",
+      "truth": "defect",
+      "ms": 111.73322913236916,
+      "methods": {
+        "coarse": {
+          "score": 0.2591951692067995,
+          "flagged": false,
+          "peak": [
+            19,
+            99
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 13
+        },
+        "one": {
+          "score": 0.2564181530984437,
+          "flagged": false,
+          "peak": [
+            18,
+            97
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 13
+        },
+        "bank": {
+          "score": 0.20791718372847975,
+          "flagged": false,
+          "peak": [
+            18,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 13
+        },
+        "fusion": {
+          "score": 0.21284915116138575,
+          "flagged": false,
+          "peak": [
+            18,
+            99
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 13
+        },
+        "text": {
+          "score": 0.020870104477536386,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 13
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/aff67648db8a.jpg",
+      "truth": "defect",
+      "ms": 111.96329188533127,
+      "methods": {
+        "coarse": {
+          "score": 0.24043462425470352,
+          "flagged": false,
+          "peak": [
+            28,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "one": {
+          "score": 0.25472238505395445,
+          "flagged": false,
+          "peak": [
+            102,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "bank": {
+          "score": 0.20371199099392426,
+          "flagged": false,
+          "peak": [
+            102,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "fusion": {
+          "score": 0.2075550884190129,
+          "flagged": false,
+          "peak": [
+            27,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 5
+        },
+        "text": {
+          "score": 0.020510347287465886,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/b509f6f22cf5.jpg",
+      "truth": "defect",
+      "ms": 111.81218805722892,
+      "methods": {
+        "coarse": {
+          "score": 0.21722416288968993,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 39
+        },
+        "one": {
+          "score": 0.26379046153004576,
+          "flagged": false,
+          "peak": [
+            50,
+            57
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 39
+        },
+        "bank": {
+          "score": 0.18903601905558168,
+          "flagged": false,
+          "peak": [
+            50,
+            57
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 39
+        },
+        "fusion": {
+          "score": 0.17603090187398399,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 39
+        },
+        "text": {
+          "score": 0.024024728958199664,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 39
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/b5ff2efeb7a5.jpg",
+      "truth": "defect",
+      "ms": 115.45363301411271,
+      "methods": {
+        "coarse": {
+          "score": 0.20404737688055852,
+          "flagged": false,
+          "peak": [
+            76,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "one": {
+          "score": 0.21622978968591225,
+          "flagged": false,
+          "peak": [
+            90,
+            57
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "bank": {
+          "score": 0.17498983915259197,
+          "flagged": false,
+          "peak": [
+            106,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "fusion": {
+          "score": 0.14638560974016424,
+          "flagged": false,
+          "peak": [
+            107,
+            90
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "text": {
+          "score": 0.0310864334289984,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 5,
+          "union": 5637
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/b6b9e45f5722.jpg",
+      "truth": "defect",
+      "ms": 116.89254408702254,
+      "methods": {
+        "coarse": {
+          "score": 0.20150106527456424,
+          "flagged": false,
+          "peak": [
+            43,
+            108
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "one": {
+          "score": 0.24400801756759968,
+          "flagged": false,
+          "peak": [
+            45,
+            109
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "bank": {
+          "score": 0.1737532414859388,
+          "flagged": false,
+          "peak": [
+            45,
+            109
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "fusion": {
+          "score": 0.1736163284357001,
+          "flagged": false,
+          "peak": [
+            44,
+            108
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "text": {
+          "score": 0.023267930010106505,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/b8983ced24cf.jpg",
+      "truth": "defect",
+      "ms": 115.8916768617928,
+      "methods": {
+        "coarse": {
+          "score": 0.18608619881475844,
+          "flagged": false,
+          "peak": [
+            43,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        },
+        "one": {
+          "score": 0.24983631301580406,
+          "flagged": false,
+          "peak": [
+            45,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        },
+        "bank": {
+          "score": 0.2247061138836349,
+          "flagged": false,
+          "peak": [
+            45,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        },
+        "fusion": {
+          "score": 0.18621823827667935,
+          "flagged": false,
+          "peak": [
+            43,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        },
+        "text": {
+          "score": 0.02862214708201042,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1435
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/b924364480d1.jpg",
+      "truth": "defect",
+      "ms": 116.31047213450074,
+      "methods": {
+        "coarse": {
+          "score": 0.20017806068062782,
+          "flagged": false,
+          "peak": [
+            100,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "one": {
+          "score": 0.2683736625604513,
+          "flagged": false,
+          "peak": [
+            102,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.19512444134892487,
+          "flagged": false,
+          "peak": [
+            102,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.17679355484319897,
+          "flagged": false,
+          "peak": [
+            101,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "text": {
+          "score": 0.02437092736363411,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/be2e3e0c6b86.jpg",
+      "truth": "defect",
+      "ms": 114.87277806736529,
+      "methods": {
+        "coarse": {
+          "score": 0.27403798072439867,
+          "flagged": false,
+          "peak": [
+            75,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        },
+        "one": {
+          "score": 0.3461475988350263,
+          "flagged": true,
+          "peak": [
+            69,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 9,
+          "union": 151
+        },
+        "bank": {
+          "score": 0.29537728537873525,
+          "flagged": true,
+          "peak": [
+            70,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 142
+        },
+        "fusion": {
+          "score": 0.2708919488075303,
+          "flagged": false,
+          "peak": [
+            69,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        },
+        "text": {
+          "score": 0.035949540392654696,
+          "flagged": true,
+          "peak": [
+            63,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 37,
+          "union": 8207
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/bf9d21881463.jpg",
+      "truth": "defect",
+      "ms": 111.09021096490324,
+      "methods": {
+        "coarse": {
+          "score": 0.14822327391040035,
+          "flagged": false,
+          "peak": [
+            43,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "one": {
+          "score": 0.1968877988799316,
+          "flagged": false,
+          "peak": [
+            45,
+            109
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.15769242272689576,
+          "flagged": false,
+          "peak": [
+            45,
+            109
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.13224213402264,
+          "flagged": false,
+          "peak": [
+            45,
+            108
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 6
+        },
+        "text": {
+          "score": 0.02379270116003548,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/c12b98e10477.jpg",
+      "truth": "defect",
+      "ms": 111.64441099390388,
+      "methods": {
+        "coarse": {
+          "score": 0.29837224105509313,
+          "flagged": false,
+          "peak": [
+            43,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 57
+        },
+        "one": {
+          "score": 0.3408110779596538,
+          "flagged": true,
+          "peak": [
+            37,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 53,
+          "union": 184
+        },
+        "bank": {
+          "score": 0.3150517729724326,
+          "flagged": true,
+          "peak": [
+            34,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 57,
+          "union": 199
+        },
+        "fusion": {
+          "score": 0.2992806231103292,
+          "flagged": true,
+          "peak": [
+            36,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 52,
+          "union": 129
+        },
+        "text": {
+          "score": 0.03024584756846108,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 2,
+          "union": 2939
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/c328af98e4e9.jpg",
+      "truth": "defect",
+      "ms": 112.4552448745817,
+      "methods": {
+        "coarse": {
+          "score": 0.1269667577452776,
+          "flagged": false,
+          "peak": [
+            92,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "one": {
+          "score": 0.24256861755033818,
+          "flagged": false,
+          "peak": [
+            86,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "bank": {
+          "score": 0.21884159153191055,
+          "flagged": false,
+          "peak": [
+            86,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "fusion": {
+          "score": 0.13768643081733367,
+          "flagged": false,
+          "peak": [
+            90,
+            50
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 4
+        },
+        "text": {
+          "score": 0.02562222702474129,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 350
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/c389d935055c.jpg",
+      "truth": "defect",
+      "ms": 120.77940604649484,
+      "methods": {
+        "coarse": {
+          "score": 0.21191646267728106,
+          "flagged": false,
+          "peak": [
+            75,
+            124
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1
+        },
+        "one": {
+          "score": 0.21965635867743957,
+          "flagged": false,
+          "peak": [
+            74,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1
+        },
+        "bank": {
+          "score": 0.19169449960676635,
+          "flagged": false,
+          "peak": [
+            74,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1
+        },
+        "fusion": {
+          "score": 0.18538205325603485,
+          "flagged": false,
+          "peak": [
+            75,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1
+        },
+        "text": {
+          "score": 0.021407866259900536,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/c3b7e506857a.jpg",
+      "truth": "defect",
+      "ms": 111.27556813880801,
+      "methods": {
+        "coarse": {
+          "score": 0.22145977816203746,
+          "flagged": false,
+          "peak": [
+            99,
+            115
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 103
+        },
+        "one": {
+          "score": 0.23746637745601376,
+          "flagged": false,
+          "peak": [
+            101,
+            113
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 103
+        },
+        "bank": {
+          "score": 0.1940214147836697,
+          "flagged": false,
+          "peak": [
+            101,
+            113
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 103
+        },
+        "fusion": {
+          "score": 0.18935444251429745,
+          "flagged": false,
+          "peak": [
+            100,
+            113
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 103
+        },
+        "text": {
+          "score": 0.02249493100112531,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 103
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/c6630dad39e2.jpg",
+      "truth": "defect",
+      "ms": 110.84676114842296,
+      "methods": {
+        "coarse": {
+          "score": 0.15726177785091283,
+          "flagged": false,
+          "peak": [
+            83,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 62
+        },
+        "one": {
+          "score": 0.17624417656078573,
+          "flagged": false,
+          "peak": [
+            89,
+            17
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 62
+        },
+        "bank": {
+          "score": 0.14231549389660358,
+          "flagged": false,
+          "peak": [
+            89,
+            17
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 62
+        },
+        "fusion": {
+          "score": 0.12669965579378895,
+          "flagged": false,
+          "peak": [
+            90,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 62
+        },
+        "text": {
+          "score": 0.016456076466455694,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 62
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/c9067f41d421.jpg",
+      "truth": "defect",
+      "ms": 111.73680797219276,
+      "methods": {
+        "coarse": {
+          "score": 0.264590316701953,
+          "flagged": false,
+          "peak": [
+            28,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        },
+        "one": {
+          "score": 0.2803994568927986,
+          "flagged": false,
+          "peak": [
+            30,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 7
+        },
+        "bank": {
+          "score": 0.26695634451944655,
+          "flagged": true,
+          "peak": [
+            30,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 7,
+          "union": 86
+        },
+        "fusion": {
+          "score": 0.24766014861624416,
+          "flagged": false,
+          "peak": [
+            30,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        },
+        "text": {
+          "score": 0.016560882557092642,
+          "flagged": false,
+          "peak": [
+            63,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/caa1fdffda96.jpg",
+      "truth": "defect",
+      "ms": 110.59810593724251,
+      "methods": {
+        "coarse": {
+          "score": 0.343341548268388,
+          "flagged": true,
+          "peak": [
+            44,
+            27
+          ],
+          "mask_hit": false,
+          "intersection": 27,
+          "union": 146
+        },
+        "one": {
+          "score": 0.343460342869526,
+          "flagged": true,
+          "peak": [
+            46,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 151
+        },
+        "bank": {
+          "score": 0.3091118547429399,
+          "flagged": true,
+          "peak": [
+            45,
+            18
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 147
+        },
+        "fusion": {
+          "score": 0.3133697996779186,
+          "flagged": true,
+          "peak": [
+            44,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 51,
+          "union": 137
+        },
+        "text": {
+          "score": 0.048541456188370545,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 77,
+          "union": 16384
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/cbc85dd5ef69.jpg",
+      "truth": "defect",
+      "ms": 112.38584504462779,
+      "methods": {
+        "coarse": {
+          "score": 0.18064898670446583,
+          "flagged": false,
+          "peak": [
+            76,
+            20
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "one": {
+          "score": 0.2153076001601975,
+          "flagged": false,
+          "peak": [
+            81,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 38
+        },
+        "bank": {
+          "score": 0.1643046114321162,
+          "flagged": false,
+          "peak": [
+            81,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 38
+        },
+        "fusion": {
+          "score": 0.15458645467169402,
+          "flagged": false,
+          "peak": [
+            78,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 38
+        },
+        "text": {
+          "score": 0.02593792391168635,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 318
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/ced5f8b7760c.jpg",
+      "truth": "defect",
+      "ms": 112.45099897496402,
+      "methods": {
+        "coarse": {
+          "score": 0.21934630158470897,
+          "flagged": false,
+          "peak": [
+            84,
+            28
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        },
+        "one": {
+          "score": 0.25592335440763614,
+          "flagged": false,
+          "peak": [
+            82,
+            29
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "bank": {
+          "score": 0.22848191330345666,
+          "flagged": false,
+          "peak": [
+            82,
+            29
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "fusion": {
+          "score": 0.21637958142815567,
+          "flagged": false,
+          "peak": [
+            83,
+            29
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "text": {
+          "score": 0.032088592512215054,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 8,
+          "union": 3625
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/d17d264e32ce.jpg",
+      "truth": "defect",
+      "ms": 111.46079888567328,
+      "methods": {
+        "coarse": {
+          "score": 0.3030536570926992,
+          "flagged": false,
+          "peak": [
+            43,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 261
+        },
+        "one": {
+          "score": 0.2809100023856977,
+          "flagged": false,
+          "peak": [
+            26,
+            94
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 261
+        },
+        "bank": {
+          "score": 0.2561340294778347,
+          "flagged": true,
+          "peak": [
+            18,
+            97
+          ],
+          "mask_hit": true,
+          "intersection": 122,
+          "union": 271
+        },
+        "fusion": {
+          "score": 0.26762834636539945,
+          "flagged": false,
+          "peak": [
+            27,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 261
+        },
+        "text": {
+          "score": 0.027378394859047923,
+          "flagged": true,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 261,
+          "union": 4285
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/d6f86da501b6.jpg",
+      "truth": "defect",
+      "ms": 111.1579411663115,
+      "methods": {
+        "coarse": {
+          "score": 0.19539506887880767,
+          "flagged": false,
+          "peak": [
+            100,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "one": {
+          "score": 0.258098846982892,
+          "flagged": false,
+          "peak": [
+            73,
+            105
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "bank": {
+          "score": 0.20407672171912541,
+          "flagged": false,
+          "peak": [
+            101,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 79
+        },
+        "fusion": {
+          "score": 0.1864175379457997,
+          "flagged": false,
+          "peak": [
+            100,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "text": {
+          "score": 0.026062460184642453,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 903
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/d95ec6f35326.jpg",
+      "truth": "defect",
+      "ms": 111.4499440882355,
+      "methods": {
+        "coarse": {
+          "score": 0.28852253298207026,
+          "flagged": false,
+          "peak": [
+            27,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "one": {
+          "score": 0.3005442962777324,
+          "flagged": true,
+          "peak": [
+            26,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 118
+        },
+        "bank": {
+          "score": 0.2665585484809992,
+          "flagged": true,
+          "peak": [
+            26,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 41,
+          "union": 108
+        },
+        "fusion": {
+          "score": 0.2634398521083157,
+          "flagged": false,
+          "peak": [
+            27,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "text": {
+          "score": 0.03338038339847472,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 47,
+          "union": 14427
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/db1777fa5ed0.jpg",
+      "truth": "defect",
+      "ms": 111.19155795313418,
+      "methods": {
+        "coarse": {
+          "score": 0.28730414171771307,
+          "flagged": false,
+          "peak": [
+            100,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 67
+        },
+        "one": {
+          "score": 0.31398809146953793,
+          "flagged": true,
+          "peak": [
+            101,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 122
+        },
+        "bank": {
+          "score": 0.25885934019234125,
+          "flagged": true,
+          "peak": [
+            105,
+            50
+          ],
+          "mask_hit": true,
+          "intersection": 54,
+          "union": 100
+        },
+        "fusion": {
+          "score": 0.25827750427330415,
+          "flagged": false,
+          "peak": [
+            100,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 67
+        },
+        "text": {
+          "score": 0.026125655055227803,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 13,
+          "union": 668
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/de7e819e9b35.jpg",
+      "truth": "defect",
+      "ms": 110.95323809422553,
+      "methods": {
+        "coarse": {
+          "score": 0.22159066096675106,
+          "flagged": false,
+          "peak": [
+            92,
+            115
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "one": {
+          "score": 0.24891954015304402,
+          "flagged": false,
+          "peak": [
+            90,
+            114
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "bank": {
+          "score": 0.21710619185029006,
+          "flagged": false,
+          "peak": [
+            90,
+            114
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "fusion": {
+          "score": 0.2072958532811665,
+          "flagged": false,
+          "peak": [
+            91,
+            115
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 4
+        },
+        "text": {
+          "score": 0.0269356728872148,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 1524
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/e015674386ae.jpg",
+      "truth": "defect",
+      "ms": 111.80559010244906,
+      "methods": {
+        "coarse": {
+          "score": 0.1625037322320589,
+          "flagged": false,
+          "peak": [
+            19,
+            91
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "one": {
+          "score": 0.1923417214576791,
+          "flagged": false,
+          "peak": [
+            17,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "bank": {
+          "score": 0.14844652178992584,
+          "flagged": false,
+          "peak": [
+            18,
+            90
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "fusion": {
+          "score": 0.14393287715388509,
+          "flagged": false,
+          "peak": [
+            18,
+            91
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "text": {
+          "score": 0.026475459905114115,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 618
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/e45a89b3366d.jpg",
+      "truth": "defect",
+      "ms": 111.75641394220293,
+      "methods": {
+        "coarse": {
+          "score": 0.24140499668513857,
+          "flagged": false,
+          "peak": [
+            43,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 115
+        },
+        "one": {
+          "score": 0.23220670568506893,
+          "flagged": false,
+          "peak": [
+            45,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 115
+        },
+        "bank": {
+          "score": 0.21008409041820503,
+          "flagged": false,
+          "peak": [
+            45,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 115
+        },
+        "fusion": {
+          "score": 0.21504877162415806,
+          "flagged": false,
+          "peak": [
+            43,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 115
+        },
+        "text": {
+          "score": 0.027805638226975755,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 863
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/e9607e054b9b.jpg",
+      "truth": "defect",
+      "ms": 111.48336506448686,
+      "methods": {
+        "coarse": {
+          "score": 0.3592957556247711,
+          "flagged": true,
+          "peak": [
+            91,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 61,
+          "union": 137
+        },
+        "one": {
+          "score": 0.3760616697552728,
+          "flagged": true,
+          "peak": [
+            101,
+            62
+          ],
+          "mask_hit": false,
+          "intersection": 66,
+          "union": 204
+        },
+        "bank": {
+          "score": 0.33180155823143515,
+          "flagged": true,
+          "peak": [
+            89,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 65,
+          "union": 205
+        },
+        "fusion": {
+          "score": 0.33746126257791753,
+          "flagged": true,
+          "peak": [
+            91,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 172
+        },
+        "text": {
+          "score": 0.046186821217217094,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 88,
+          "union": 14957
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/ef0b6f2954eb.jpg",
+      "truth": "defect",
+      "ms": 110.65028794109821,
+      "methods": {
+        "coarse": {
+          "score": 0.3182513243178042,
+          "flagged": false,
+          "peak": [
+            107,
+            107
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 111
+        },
+        "one": {
+          "score": 0.38896405333425943,
+          "flagged": true,
+          "peak": [
+            109,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 97,
+          "union": 191
+        },
+        "bank": {
+          "score": 0.35462492568100373,
+          "flagged": true,
+          "peak": [
+            109,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 101,
+          "union": 170
+        },
+        "fusion": {
+          "score": 0.3262716018390365,
+          "flagged": true,
+          "peak": [
+            107,
+            107
+          ],
+          "mask_hit": true,
+          "intersection": 89,
+          "union": 143
+        },
+        "text": {
+          "score": 0.02586860116571188,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 111,
+          "union": 3191
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/f00fd6117119.jpg",
+      "truth": "defect",
+      "ms": 110.5615000706166,
+      "methods": {
+        "coarse": {
+          "score": 0.24963430324342192,
+          "flagged": false,
+          "peak": [
+            20,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "one": {
+          "score": 0.27342558461355,
+          "flagged": false,
+          "peak": [
+            18,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "bank": {
+          "score": 0.24460246586581555,
+          "flagged": true,
+          "peak": [
+            21,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 93
+        },
+        "fusion": {
+          "score": 0.23763176844250866,
+          "flagged": false,
+          "peak": [
+            20,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "text": {
+          "score": 0.029172112529234188,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 21,
+          "union": 5435
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/f1d9653e7491.jpg",
+      "truth": "defect",
+      "ms": 110.57780892588198,
+      "methods": {
+        "coarse": {
+          "score": 0.2207545540863421,
+          "flagged": false,
+          "peak": [
+            28,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "one": {
+          "score": 0.2871640740734775,
+          "flagged": false,
+          "peak": [
+            50,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "bank": {
+          "score": 0.23588097122747723,
+          "flagged": false,
+          "peak": [
+            41,
+            29
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "fusion": {
+          "score": 0.21758391726307752,
+          "flagged": false,
+          "peak": [
+            28,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "text": {
+          "score": 0.03710555089864789,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 35,
+          "union": 10444
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/f66820df3b8f.jpg",
+      "truth": "defect",
+      "ms": 110.71825190447271,
+      "methods": {
+        "coarse": {
+          "score": 0.16974159166580294,
+          "flagged": false,
+          "peak": [
+            92,
+            100
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 42
+        },
+        "one": {
+          "score": 0.22765017382618857,
+          "flagged": false,
+          "peak": [
+            0,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 42
+        },
+        "bank": {
+          "score": 0.15877938306913142,
+          "flagged": false,
+          "peak": [
+            93,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 42
+        },
+        "fusion": {
+          "score": 0.13658565428198838,
+          "flagged": false,
+          "peak": [
+            93,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 42
+        },
+        "text": {
+          "score": 0.025908534346920687,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 470
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/f7ab50d54472.jpg",
+      "truth": "defect",
+      "ms": 110.88820802979171,
+      "methods": {
+        "coarse": {
+          "score": 0.19173765137064747,
+          "flagged": false,
+          "peak": [
+            43,
+            100
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "one": {
+          "score": 0.20244012427766148,
+          "flagged": false,
+          "peak": [
+            42,
+            105
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "bank": {
+          "score": 0.14263342752507546,
+          "flagged": false,
+          "peak": [
+            42,
+            105
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "fusion": {
+          "score": 0.14669333857188865,
+          "flagged": false,
+          "peak": [
+            42,
+            101
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "text": {
+          "score": 0.02628530477877797,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 463
+        }
+      },
+      "family": "candle"
+    },
+    {
+      "image": "test/defect/ff18b8083cf0.jpg",
+      "truth": "defect",
+      "ms": 110.36772187799215,
+      "methods": {
+        "coarse": {
+          "score": 0.19524576296893562,
+          "flagged": false,
+          "peak": [
+            28,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 71
+        },
+        "one": {
+          "score": 0.2708600376073907,
+          "flagged": false,
+          "peak": [
+            26,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 71
+        },
+        "bank": {
+          "score": 0.2263255833489139,
+          "flagged": false,
+          "peak": [
+            85,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 71
+        },
+        "fusion": {
+          "score": 0.2001930586085087,
+          "flagged": false,
+          "peak": [
+            27,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 71
+        },
+        "text": {
+          "score": 0.03719396907381895,
+          "flagged": true,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 62,
+          "union": 7208
+        }
+      },
+      "family": "candle"
+    }
+  ]
+}

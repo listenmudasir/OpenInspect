@@ -1,0 +1,2541 @@
+{
+  "version": 1,
+  "backend": {
+    "device": "cuda",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.56.2",
+    "hardware": "NVIDIA RTX A5000",
+    "models": {
+      "facebook/dinov2-small": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "google/siglip2-base-patch16-224": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2"
+    }
+  },
+  "normal": "a photo of a flawless printed circuit board",
+  "defect": "a photo of a damaged printed circuit board with a visible defect",
+  "alpha": 0.05,
+  "roster": [
+    {
+      "product": "pcb4",
+      "role": "reference",
+      "image": "fit/good/00336253f5cf.jpg",
+      "group": "pcb4/Data/Images/Normal/0378.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "131739902f966f1fe5a41b72a5d52ecfe249aa65252880c493a495da9c035339"
+    },
+    {
+      "product": "pcb4",
+      "role": "reference",
+      "image": "fit/good/00d2f329d4ca.jpg",
+      "group": "pcb4/Data/Images/Normal/0219.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "767f7049dcd3dce529054fdddf430fee2b2c5bad4fc09686afe489bfed1fe0c3"
+    },
+    {
+      "product": "pcb4",
+      "role": "reference",
+      "image": "fit/good/00ddf992a5f1.jpg",
+      "group": "pcb4/Data/Images/Normal/0069.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "dd8ab387b92303015e49c931487c7dedf6007fe90977c2f332d10e971a790fc8"
+    },
+    {
+      "product": "pcb4",
+      "role": "reference",
+      "image": "fit/good/01452101ca57.jpg",
+      "group": "pcb4/Data/Images/Normal/0540.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "93fba43df0e94f7a999f57046740e578ab484f9cd4140a972eef702cbe7fd6b3"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/08555255d4f6.jpg",
+      "group": "pcb4/Data/Images/Normal/0844.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0f1380fa806055d3b8d8890c08b285f116d5a42be32487721f4124916e6702bd"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/0900c0cfd338.jpg",
+      "group": "pcb4/Data/Images/Normal/0569.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "ef6597931dffe4be4882d36a26bdf9d7eb9194fef9a986a4615ea111b1cefce2"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/0993505d765d.jpg",
+      "group": "pcb4/Data/Images/Normal/0654.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "04698225328b09fe6b90be254504569b7070802ffb5c412a9ea61549295e1dea"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/0d6a32789338.jpg",
+      "group": "pcb4/Data/Images/Normal/0320.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f7a666f6c90c817b083435a4dc4917e6e7d6266ce222bce7cca0e1907d0eb67c"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/1147f8e07abc.jpg",
+      "group": "pcb4/Data/Images/Normal/0977.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a29ff038bf8a504b58ae78bbf20e4030a2c014f3c3347e9490f3884201306c92"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/152c86c731b6.jpg",
+      "group": "pcb4/Data/Images/Normal/0484.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "45586b11137ad74712cac9fe407740c1dac014e48e67f3ccc97a63b4ff71dcc5"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/1697a456b257.jpg",
+      "group": "pcb4/Data/Images/Normal/0796.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4b35ecc555f0078ec63d4f21e3735e611b102c2ac0487136cd0c1054c70c7e20"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/1778f8718929.jpg",
+      "group": "pcb4/Data/Images/Normal/0333.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f8a3b9d58e27fe9c9cfc6237579316945dfedbae5e39bbd8fa57e74d6cfbe79d"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/1f42a4d73a0e.jpg",
+      "group": "pcb4/Data/Images/Normal/0483.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "e47c86323999a82085d474dfcf4e11794773f792966b6823f9fc35dfdb5939ca"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/23778f9de6db.jpg",
+      "group": "pcb4/Data/Images/Normal/0545.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4ea70f76a50133b3aa984f7bbf8af9fa4f30587049ad9dfe87f6591af979721b"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/24610bd4a78a.jpg",
+      "group": "pcb4/Data/Images/Normal/0417.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0272459cf8ad7baca8b863285cb4c21e2066e5c838cab96243cecc6a730e8efc"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/24ee9b5bdb88.jpg",
+      "group": "pcb4/Data/Images/Normal/0400.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8160ae0a2baeb0ffdd1e53df210b7127eb8ea527bdd10bc751b4c5616069a28d"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/2637ae2983ad.jpg",
+      "group": "pcb4/Data/Images/Normal/0629.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "6bf94572cba07b15c6e9592bb00756c555357bb4601ff0c015e652902c3cd22e"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/287cf9a58d98.jpg",
+      "group": "pcb4/Data/Images/Normal/0869.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "422183fad100fc2b7e2f71a16828ef36749d065654973271c4be328bbd7c1a64"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/28ef984d1328.jpg",
+      "group": "pcb4/Data/Images/Normal/0725.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "aca2fc6dff9e07b264d957e8872b2744aa71ac36c6de43af0e703ae6405c38ba"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/291b13cbc6e0.jpg",
+      "group": "pcb4/Data/Images/Normal/0402.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "1b75cde0543528a45c43d7156bed12fe1a444b62773881fbaba63bc2c28825d8"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/2bc23b7d2547.jpg",
+      "group": "pcb4/Data/Images/Normal/0011.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "829addcef8ce290b35f00218d508c633cc37f628c8304591d62995e3f09cf411"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/2e3d3ef385b1.jpg",
+      "group": "pcb4/Data/Images/Normal/0755.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "452c6f5c3bae7973a63a3ec070fcde58d240bb8818b6cc89ed3dfd43e83eb52e"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/2fb947cad2b5.jpg",
+      "group": "pcb4/Data/Images/Normal/0488.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "21657c405b0d4c55964ec1645dfce284a4be161da9f9785a67db8cd65a5db194"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/344f01c269bd.jpg",
+      "group": "pcb4/Data/Images/Normal/0377.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d3c1828e92711ff97f82d9f7265171519b66addbcc02fbfb3c401142300e009e"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/3724278b5ec4.jpg",
+      "group": "pcb4/Data/Images/Normal/0297.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d2bbfc380c6716d358503c9192a363b9dcced3f8cdb6fbbcb8e956f209f3f3b2"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/384eee5efa8d.jpg",
+      "group": "pcb4/Data/Images/Normal/0027.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "3d02198b0fe44a8830246a22e0f6191b8f7a0c8f8ea13ff09f8c69818d24127f"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/3aa271a7f831.jpg",
+      "group": "pcb4/Data/Images/Normal/0100.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "93dfd3d0258fd0b48e4b062014bdafd6b356d50b3669386246caf6ca7fae5f03"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/426a2852cf1f.jpg",
+      "group": "pcb4/Data/Images/Normal/0923.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8c874ff9497c160d6d5aa0f99305aee33cb01274a5b98c2176a4c4ada346c3ca"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/47dfdb728224.jpg",
+      "group": "pcb4/Data/Images/Normal/0994.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4f1ceec677cecd0a55e26e64f96b88a08aaee180528e7aebc7acf59b4011c4b7"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/47dffe12deae.jpg",
+      "group": "pcb4/Data/Images/Normal/0688.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a53db3b3344af5a28b790f8a4d3b02cfdba826ccc96caafaa4e26eb245f75089"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/48468fd7d3ce.jpg",
+      "group": "pcb4/Data/Images/Normal/0013.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "90eb97218809e48ab63bd1d08bee5fa524cc8b385cfe1a5b5702d29c82d156ba"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/49bea0afc414.jpg",
+      "group": "pcb4/Data/Images/Normal/0394.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "5f9a560939f420c7911f7f380e34aa4979b3a5e032195b06f2ac92be08d5d218"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4b91e2c7e781.jpg",
+      "group": "pcb4/Data/Images/Normal/0957.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b73f5bb76a3397cc0f94d029fcd7b378a310f0d5da0bca2202460c56e98ef10c"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4d2dc91251aa.jpg",
+      "group": "pcb4/Data/Images/Normal/0490.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "598e482707cd303ce2089f86df1fbfd77dd4b5eb2402fd973132e9a7cda97462"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4d4ffa4bb4df.jpg",
+      "group": "pcb4/Data/Images/Normal/0768.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "ca5f7d12fb0a81cfbbcf6328a6aaef3b836af556f5eda6553ec5806fb5153eda"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4d72122ba298.jpg",
+      "group": "pcb4/Data/Images/Normal/0684.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f2ffc3695cf936a930f01d25d2ba6cb8e896f5f07289aef88b564ca3c629aed9"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4dccc2cb929d.jpg",
+      "group": "pcb4/Data/Images/Normal/0514.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f476f28dffd2d6b2d9660354630e86e94dead2c06074851d2e4f83bc69d0c173"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4e1553f90e30.jpg",
+      "group": "pcb4/Data/Images/Normal/0619.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f5cc20037f8f839ecf1fd28e4f5a7dac8de226a16f5cc44e9c1618e4f02347a7"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/4e78a7d77954.jpg",
+      "group": "pcb4/Data/Images/Normal/0659.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "dad608121b58d4d1abe1c74698ec3ead893fe4d467fc2f8237b95b2ff35c1360"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/5142bb4c30e7.jpg",
+      "group": "pcb4/Data/Images/Normal/0187.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0ac3842af6606940a154f323d64fa7400f0f2106786cecbcfff2801941068c6f"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/5336378ca2b8.jpg",
+      "group": "pcb4/Data/Images/Normal/0525.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "5db00ffb8d029845da6fb67730c88666ba45d27f08df589012607500f7533be5"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/5c1c09aa7649.jpg",
+      "group": "pcb4/Data/Images/Normal/0026.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8fdcac208429a9ce0cf0feccdde508a890a8123670eab8a1fb106e0e0f4f4301"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/5d952f7d894c.jpg",
+      "group": "pcb4/Data/Images/Normal/0739.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4c61d9fa79ee3d490f7fca2904fb3d7c225b3726ba17985511b9896f41598447"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/5e837ed75b29.jpg",
+      "group": "pcb4/Data/Images/Normal/0306.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a1600529953b2195b046fe360ec32f463085e1161a3ea4c19e24d66cff57d671"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/6267e1928269.jpg",
+      "group": "pcb4/Data/Images/Normal/0735.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "827426bddb8292dc2b926e1e296ebd8040248495d7709f73cfe889187474efd6"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/64397c9a61cb.jpg",
+      "group": "pcb4/Data/Images/Normal/0797.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0b4d7037acaa46ee55ec77106777bdd11667a2455694f7ccddfabba6b9e0ac24"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/66539b430797.jpg",
+      "group": "pcb4/Data/Images/Normal/0811.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b322b957c0cf64a344bcc9776f90aaf85a397b269d37c75042e06ec6e0995497"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/67fc0dee6df3.jpg",
+      "group": "pcb4/Data/Images/Normal/0631.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "5ddf2d4564374a59bd99ef5079c87db4a2a9e958986a84f6937934fae63b05dc"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/6df6179c1116.jpg",
+      "group": "pcb4/Data/Images/Normal/0892.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4572ae5b9cbb819112a9661153cca2932ffa2d2bd3ce5cd0e949a4c8cf5ea7b8"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/703a56c73af6.jpg",
+      "group": "pcb4/Data/Images/Normal/0974.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8026d523461bbbd1f8980d9cf77a6b5b96b0c50558442cac8a8b53d06f211ec0"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/7494113e9497.jpg",
+      "group": "pcb4/Data/Images/Normal/0046.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "715d7369d52a50b907281da70fb2a07d498c110f0fa8abace570ea90737a8713"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/749d0ed37842.jpg",
+      "group": "pcb4/Data/Images/Normal/0168.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "84f28e8d6e1fe11e293c48f6dac21affe8d74b8dbabac0d170a2117c03bce8f7"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/77057bfe5579.jpg",
+      "group": "pcb4/Data/Images/Normal/0952.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d8475dab6ca2a55890f1c802b2ee16966bba777b4edadb5f90925514905a8c51"
+    },
+    {
+      "product": "pcb4",
+      "role": "calibration",
+      "image": "validation/good/7cfc2dd5cc4e.jpg",
+      "group": "pcb4/Data/Images/Normal/0363.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "5f85de4ce463354877f46133f791e1d2427f798fb85236969ae781c22213d34c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/7d24edddebb1.jpg",
+      "group": "pcb4/Data/Images/Normal/0237.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "32064e5f0a6fb5bc664c963f54d85b2896109ce94ebdb65dde4e89cf7b3d7656"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/807c0ac31842.jpg",
+      "group": "pcb4/Data/Images/Normal/0457.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "1465ab70e5c8fb6d81107fda619a195fb91444de845c10832e3288dd152890cf"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/80a8b6b6f739.jpg",
+      "group": "pcb4/Data/Images/Normal/0621.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "23c558a38fb0942f8c9c6c33f0c846536c55abb301a0c1cf34fbf4a3a228bfb4"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/80d128249686.jpg",
+      "group": "pcb4/Data/Images/Normal/0172.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8de0231451951066881d42b552a1e37bbbae6aa36e4d9ccf3e34d45a21f34d60"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/814b52bc099c.jpg",
+      "group": "pcb4/Data/Images/Normal/1001.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "ac1795837c23e7211f508cee3ed6f573a66c0d77481161cc9639d7469c9324ff"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/82318d859fd6.jpg",
+      "group": "pcb4/Data/Images/Normal/0294.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "2b7899e0e939271a4e7e21df9d584f0e3808fddef969f1a27c21877f8a0457ba"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/88209448719a.jpg",
+      "group": "pcb4/Data/Images/Normal/0170.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "79ef2c656da77e4701be574c91acccf38989db44565aeccc087af9592ff79a63"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/905bd6ba16ce.jpg",
+      "group": "pcb4/Data/Images/Normal/0804.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b88304e4dec3f977828c6b79aeddea717b97903b91dfed50b28a00266890010f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/93afc64fd7a7.jpg",
+      "group": "pcb4/Data/Images/Normal/0685.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f537b735b36f29f35465df24192b74dacd505b628663a52ffc2528e849bbb2d5"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/95166122547a.jpg",
+      "group": "pcb4/Data/Images/Normal/0779.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "993e65929c2152b84f4b5b88231a19aef13a6f0735225a3cc4834334ea4f3379"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/9691591d78b7.jpg",
+      "group": "pcb4/Data/Images/Normal/0971.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f2c930acbd686b32bd75695fbca6c517f07fa80f1e22e409af733c36ad705cf8"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/98a8508273fa.jpg",
+      "group": "pcb4/Data/Images/Normal/0214.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "5e235e72178c41c3d06cba3e48220a7674a7816fc5969f20f12df4c88d0b1110"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/999da579416e.jpg",
+      "group": "pcb4/Data/Images/Normal/0764.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a887725b9f433308514fb8814ee86fe3469759e28b0f056e92a843113b095bda"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/9cd1e23793fb.jpg",
+      "group": "pcb4/Data/Images/Normal/0648.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b950fbe1c1d270c91219a1e22dfcb168da16dfa600d9a5ba2cf1371752a2e7ee"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/9ce4359ef0df.jpg",
+      "group": "pcb4/Data/Images/Normal/0657.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "febc88c1f6491849dd0d6152c9ea339a148af1ea35479be5662937ba6e80b22a"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/a24ab9fb7ecf.jpg",
+      "group": "pcb4/Data/Images/Normal/0016.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "73318ae154fd193f29fd1cc066dfff36c74ecd33e8745be32a6df15051356db1"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/a4c0f12c71d4.jpg",
+      "group": "pcb4/Data/Images/Normal/0617.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "668821d2e47b361384a4b581d634dfcda07d98ed2f7c02c9102acf3220497c0e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/a9be0c8152c6.jpg",
+      "group": "pcb4/Data/Images/Normal/0784.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "541097c5bbf0708c78d9968294a31d9283a7d968d3a839ade6c89c93f398a4c8"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/aa39341a742c.jpg",
+      "group": "pcb4/Data/Images/Normal/0940.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "c9de1b4e19c267b7831e0b12f4b65447a8e8fac56fdeae4e84ba558fdce7702f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/ac8f50816dfe.jpg",
+      "group": "pcb4/Data/Images/Normal/0469.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "9bde4def801c2fbc86a93dfee1fd12c4f2d9e6314caea56b4ca90bf083fbc894"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/aeb2d7b0dcb1.jpg",
+      "group": "pcb4/Data/Images/Normal/0024.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "6a4eee461cab17ff79ec7aa12c5febed45363cd2cbaff81350304bc18055c326"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/b1b7f6855d9c.jpg",
+      "group": "pcb4/Data/Images/Normal/0751.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b14a69b96e20ced8bc08d4671928ccf407a05f76bb5c15013bcd9e259f316a64"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/b61c49fbfdc7.jpg",
+      "group": "pcb4/Data/Images/Normal/0920.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8d42cfcc132862faa0dd30fb65c3f9d4f0dbf2212af4ca1ea5ee175cf4ce858c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/b856782e28c9.jpg",
+      "group": "pcb4/Data/Images/Normal/0871.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d24dc69cc75277639cfe9a7ed2b9f274461f70d4b60c1719e6de31a4808dc03c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/b86f79700c55.jpg",
+      "group": "pcb4/Data/Images/Normal/0303.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "c818646685254281f3c6b71ad27568ba5c3019292c0a0831ddeccafdeb931f5b"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/bd7094aace36.jpg",
+      "group": "pcb4/Data/Images/Normal/0690.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "bf6c45e70713e3d80ca9778565df7894832d1e9d04bf22e9f7444aef06f0eb6e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/bdd04ce91861.jpg",
+      "group": "pcb4/Data/Images/Normal/0730.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0c4ec618bc42e65cb5256becb6bb558844e11eed6874ea69b81dfe1e3fa1532f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/c304f9fc959d.jpg",
+      "group": "pcb4/Data/Images/Normal/0286.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "c569e1dd4a82b6bcfee57a6673a292697e263899bedf78c33617430391e3f00f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/c91bd0fc2106.jpg",
+      "group": "pcb4/Data/Images/Normal/0196.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b12bbbda663f0489a584d08df416a2d23ffb068e80f13b0e23ba51221f485cfb"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/c9248f0cde9f.jpg",
+      "group": "pcb4/Data/Images/Normal/0423.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "dcb13b8b67637cd29bb9e2ddd5a941e218c5ed767875e46cf1d9799543d8f62f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/ccc974be5fee.jpg",
+      "group": "pcb4/Data/Images/Normal/0107.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0d3a83f6016389ac045943f341852cfd8da166c0d0a85d8cf29bd7697365e538"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/cd2160d16406.jpg",
+      "group": "pcb4/Data/Images/Normal/0520.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f7064f37210ac3ca2c75f108474e96807a7dc8d5f74f988bf4a489f402a1826f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/cda76e42cc31.jpg",
+      "group": "pcb4/Data/Images/Normal/0479.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "549822cebe997287914b9aee67a38650d83243196ac17f33c02528c250f7e584"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/d9a6858d9146.jpg",
+      "group": "pcb4/Data/Images/Normal/0174.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "7d3aa4e776f64433f7a5d3069ee52d14c34ba85a92529b61c97c16cdcd675c41"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/d9c880b66e75.jpg",
+      "group": "pcb4/Data/Images/Normal/0705.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "5a7a2249cfe33ac58781b33cf8cff6fdec8e748f103ca29aa8ce8823ca547d47"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/da66de106b6a.jpg",
+      "group": "pcb4/Data/Images/Normal/0694.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "079fd97f763dba030afee09522805606fd46a19bcabf65ed6602c74dc17efab7"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/dd40280b8afa.jpg",
+      "group": "pcb4/Data/Images/Normal/0935.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "54339b66cb36430ceb100e3bffdf530c18b8643d4af30b69e8a01fea67cc15d2"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/de20e32b52a0.jpg",
+      "group": "pcb4/Data/Images/Normal/0900.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "bc65cfbefd389b5d8b213ff726a6fcd1263fb91fcd65d764e9207148567f1da0"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/dfd5d7532029.jpg",
+      "group": "pcb4/Data/Images/Normal/0518.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f3d24378f1352dd989703accc9ec8de582434fe5a682b318aeb5b12479dd90f1"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/dfdcc537bb3e.jpg",
+      "group": "pcb4/Data/Images/Normal/0427.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d15d5fa3e08b6602e00e4e0866613b5f8e8e5f28a404ad2f97339c3813f14690"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/e31732cc316f.jpg",
+      "group": "pcb4/Data/Images/Normal/0615.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b05faa11ed910e8342991924168baf6fde0cf23f8c0a1c811912914e409d7736"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/e4694453b2d0.jpg",
+      "group": "pcb4/Data/Images/Normal/0178.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "eab4316bd5b416c553be45bc0cda8e301832f44e98fb20d6779193372a6921bb"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/e7ee36cbf033.jpg",
+      "group": "pcb4/Data/Images/Normal/0215.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4875de89644ba6bb5b49a950fcf7f0d743ea571e1482aeaec7091258be73298a"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/ed689899499b.jpg",
+      "group": "pcb4/Data/Images/Normal/0208.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "9a97438847d2b2970d8825d01d372377b38be4b3843ce345429cc9282958db09"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f07f993e6df3.jpg",
+      "group": "pcb4/Data/Images/Normal/0674.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "552a428753eb3024e3505d753dcda732b09c1518c2ad5894a4bdcde2fa2b57a0"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f08a66468d5b.jpg",
+      "group": "pcb4/Data/Images/Normal/0990.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "6645d30d7063683f04832d512ee758589fc65becfc650cc24ebb8cc26cbf9695"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f434c16cbe37.jpg",
+      "group": "pcb4/Data/Images/Normal/0552.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "59d0e709051379154ea125d0809cf3d40d73ea4dbea8f9e7d2c191a06461831f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f4fcd839feb0.jpg",
+      "group": "pcb4/Data/Images/Normal/0800.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "e62a6f24fae7d1d54e155b78e8a6bb79212df31c1cd1a9be26b4914a3175ed66"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f56fea37f22b.jpg",
+      "group": "pcb4/Data/Images/Normal/0159.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f50e1562f04e5ec534252f70fa14c8a4f4fb5d556ddf167734d789a9d87fcdb1"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f873887801de.jpg",
+      "group": "pcb4/Data/Images/Normal/0261.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8839ec154a7370d594c99e99f98c6b6a7ab51f2ea96fa129c6c2a1f6bf488e00"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/good/f9ad48f05f31.jpg",
+      "group": "pcb4/Data/Images/Normal/0964.JPG",
+      "truth": "good",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8000c57bc059afc8b8a3b2f270f6a3581db9df4feeefeed93a16733b67771846"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/7e23b7ff2276.jpg",
+      "group": "pcb4/Data/Images/Anomaly/021.JPG",
+      "truth": "defect",
+      "mask": "test/defect/7e23b7ff2276.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "f3e2e986d45c592ee0bbc9c0e70e3bac8ea54ce6b7afec3adab47412657a9da0",
+      "mask_sha256": "0acb488e2690d18995873875f8cc8a6a54501bcf55daa3eaf2b59c9f415fe52b"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/82e4b0f79156.jpg",
+      "group": "pcb4/Data/Images/Anomaly/044.JPG",
+      "truth": "defect",
+      "mask": "test/defect/82e4b0f79156.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "fd9413e32e9951ba65bc9d927d125ab3307ce14f9fec9dd1ac1e8e1d3ab4ed43",
+      "mask_sha256": "e920a3348af469071bcec9a17f0b3a35e7b02191a16c4fff5f70f6b372172a50"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/84545aa13459.jpg",
+      "group": "pcb4/Data/Images/Anomaly/007.JPG",
+      "truth": "defect",
+      "mask": "test/defect/84545aa13459.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a83335577081b46db08f7e3cbc2a713702d06c64829f83d096d4b108e226e882",
+      "mask_sha256": "11d12dbc04e05c059eec4c22a918924461e75c8323a96c1b77c068d19729ecbb"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/847fd5710eaf.jpg",
+      "group": "pcb4/Data/Images/Anomaly/052.JPG",
+      "truth": "defect",
+      "mask": "test/defect/847fd5710eaf.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "1d042a5db718e37d5ba6319c314a6d7139fa40e0accac4caaa3d8e1842028d51",
+      "mask_sha256": "577efd98f0169bbeda4b0b2749bc253d6eb5f073195997a4dabe69127b10453f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/858c6207c78d.jpg",
+      "group": "pcb4/Data/Images/Anomaly/058.JPG",
+      "truth": "defect",
+      "mask": "test/defect/858c6207c78d.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "919baa0e24d99bde925e5931f01620c5e0849d00494886ad3f6bc587c4559c1c",
+      "mask_sha256": "a149883ab12a01f7189591d67e734da4b1faa796f1c10db8b8916afe3758778c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/871fbfdffec9.jpg",
+      "group": "pcb4/Data/Images/Anomaly/091.JPG",
+      "truth": "defect",
+      "mask": "test/defect/871fbfdffec9.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "40fff4ee7b279d57ab683cd9539e80e2991ddd1629e4a3e13530f79db7c86fab",
+      "mask_sha256": "174d00d2b5b5065e7967e496b079da0816544bc207f12732e52108c7233e7466"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/89f7b596ebb6.jpg",
+      "group": "pcb4/Data/Images/Anomaly/084.JPG",
+      "truth": "defect",
+      "mask": "test/defect/89f7b596ebb6.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "78ebb9b40e1732eb5a76ece26bedbfb56716d29e3628d0d90be29f44f0039f4a",
+      "mask_sha256": "f7bd0f8e930d0ed60fed0cdd2472276f965f4bb62d9b1d368e95b6df215d3f9e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/8bafc6149443.jpg",
+      "group": "pcb4/Data/Images/Anomaly/087.JPG",
+      "truth": "defect",
+      "mask": "test/defect/8bafc6149443.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "1ef54fe80e52269424a225462000403cc7b273e70e635f1fb54100580c7238dd",
+      "mask_sha256": "621a7d30527f34b147a60e278b3545aca8280988d6af5c9147cac713ba30b14e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/9595a22a8e60.jpg",
+      "group": "pcb4/Data/Images/Anomaly/001.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9595a22a8e60.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a8939fa9a4bd657899017c6403a0fcba3d799311c7c6921c7fa9a67fe096085c",
+      "mask_sha256": "5751338d22c95df81e19fab1b2462ee9a681ab85dbb23b992ed809d0b235fb9e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/9643139e564a.jpg",
+      "group": "pcb4/Data/Images/Anomaly/060.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9643139e564a.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "27c397ed733f3323f87a84a922aa8ee51a7c587a3742338008a71d4705c8294a",
+      "mask_sha256": "9b2734983d9890616e0735fb8bb70ab9bf44067845376988c332997080611383"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/9c23f526fa71.jpg",
+      "group": "pcb4/Data/Images/Anomaly/074.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9c23f526fa71.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "59261648b344053c2f75436747f39503fa272f962e72d87a2177457aa08fee8d",
+      "mask_sha256": "664702a3df950bba97b7bc4a32d3db3cec6829bf9fb7c05fbb54b162befa391c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/a057948f5b36.jpg",
+      "group": "pcb4/Data/Images/Anomaly/093.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a057948f5b36.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d4fd83b5b076b592255ccd0f4239acb78ea989e09819e7860294a51c9db5ca2a",
+      "mask_sha256": "f58a7570d614cdbf069e5eaf7134fd3363ce97d9164e56bbba3b7e40946eb022"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/adcd93ebd8b8.jpg",
+      "group": "pcb4/Data/Images/Anomaly/083.JPG",
+      "truth": "defect",
+      "mask": "test/defect/adcd93ebd8b8.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "c4738bffb2f51f7cc6043e44eee3bfd9b5afca6bdc5181391ac103a3afeef711",
+      "mask_sha256": "16858f3632f8513928a8bf5ad0066d5a82a92775b7ca76ec899dcfae77b8cb5f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/ae25db0b11c0.jpg",
+      "group": "pcb4/Data/Images/Anomaly/057.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ae25db0b11c0.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "861485565029af19ad54c1bff3f3ea539a9ec750fce356a12044ebe37ca712fa",
+      "mask_sha256": "5f27ef4bfedfc439004c848f29b75a141d31a435ca76b262ae9d71d1ab20c81f"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/afdd06849885.jpg",
+      "group": "pcb4/Data/Images/Anomaly/029.JPG",
+      "truth": "defect",
+      "mask": "test/defect/afdd06849885.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "85087716d642dd94de044987af175e39257d26ea94806109bf0e17bd08874d6d",
+      "mask_sha256": "cc6c47f0e8734a6e7c21f3b56f93488c9e374e36ff204b0edf342d79d817bfc0"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/b48ce08c2c07.jpg",
+      "group": "pcb4/Data/Images/Anomaly/017.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b48ce08c2c07.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "09b3eb7bdf19da02bcc2ec52969df9961560a9fcf94eb4a5f68e74337e157903",
+      "mask_sha256": "24cd0d8d046a87c292720703b819a710a0f4d4967b45aaab0bb2bb6d1dae053a"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/b60857b07b69.jpg",
+      "group": "pcb4/Data/Images/Anomaly/022.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b60857b07b69.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "6b6bca78ae7ba8babca4c24f7e04125e1e96a3ded627288e67d945d2e474791a",
+      "mask_sha256": "dc4890ab902bf9809052cf8ea1b56c73e5dbaf8124ea246429b2405fafcd0e40"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/b9c64e1e61b2.jpg",
+      "group": "pcb4/Data/Images/Anomaly/081.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b9c64e1e61b2.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8b391e74fc77a015252353ff409c53e38a2f33ab621e629e6708f158c13389b4",
+      "mask_sha256": "2dee2a6e67274c6372221ab3561697710a1b345837fc204c198e05cc8bf76f7b"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/bbf1ae714677.jpg",
+      "group": "pcb4/Data/Images/Anomaly/039.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bbf1ae714677.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "34b5052c9fcb26dadaa62c1c38f19151af48686aec348dc5693f297e9e8ce30a",
+      "mask_sha256": "46986aea2ab37498235fc10848a411be1720cb918f9e620749f6d698e798cf44"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/bd6b2e144d05.jpg",
+      "group": "pcb4/Data/Images/Anomaly/045.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bd6b2e144d05.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a0f1ce92ab04d110f102a0b39abe1d6fd988d3a570cafb11bc2195c6fee15f8e",
+      "mask_sha256": "a08ff05d4d11c3f82a00334cd303649f2b21d66f84cc86896857233da53578a2"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/be093a8489fc.jpg",
+      "group": "pcb4/Data/Images/Anomaly/092.JPG",
+      "truth": "defect",
+      "mask": "test/defect/be093a8489fc.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "1a28ea3f3911d0b1736c328e7a1eee2119e0c79e580bc4bc1403ab622fd34ad4",
+      "mask_sha256": "664746c484ac6568d888fe8724ae5534530d42907d323a234c0a038c8f0fdc14"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/c3c27e790605.jpg",
+      "group": "pcb4/Data/Images/Anomaly/003.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c3c27e790605.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "6694fbb48e1b02cd95189a863c03b13df2517a7d6b61e0f15cbde25ffc73f233",
+      "mask_sha256": "de72608153dff2fc8eb207e37d18f0fad2ab490a05e5c70b94d930db80d61540"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/cbbbe922cbd6.jpg",
+      "group": "pcb4/Data/Images/Anomaly/032.JPG",
+      "truth": "defect",
+      "mask": "test/defect/cbbbe922cbd6.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "73312ecd9c378573d48c586240484d1f9c444185e030a1cb9e7238f38a899633",
+      "mask_sha256": "e59249b0843035b14aae0389977e0f2fe5b7a5477b5e48066954acc2c383278c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/ceba4c05a024.jpg",
+      "group": "pcb4/Data/Images/Anomaly/008.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ceba4c05a024.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "9d22db22650c38ef26986670624f71bfa5847a2f901c1e7edcbe29cc8138103b",
+      "mask_sha256": "f58c7a83ce1ae0e032e1c6a3b85c0adc9b025d8e33f381aba3c520a6e8d5c6ba"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/d2198201755b.jpg",
+      "group": "pcb4/Data/Images/Anomaly/026.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d2198201755b.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b23598f6bfae1bd646745091f93d540d1d9421ed4bafa68c6f9ed0203663fc00",
+      "mask_sha256": "93e1b84c578d954676f1108a22a1dfe9ea2603c6416c97a6afe626ff0f81f533"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/d3163d4e68bd.jpg",
+      "group": "pcb4/Data/Images/Anomaly/038.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d3163d4e68bd.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "aa5ae5fdc5f4c5c685fd22bc50a5348530bb9e7b5cff2bef3a850257126249db",
+      "mask_sha256": "6ba1f9b69ce54157f69eb6554a9bc868e03f1b5e6a4dfee2632d23dc150d54cb"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/d7247b7cf05d.jpg",
+      "group": "pcb4/Data/Images/Anomaly/086.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d7247b7cf05d.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "874f3e86927191808b5f52213a5d7ba5f2bcd8fb9ba9f05f8425ee828b62f546",
+      "mask_sha256": "7d7626a7907b1419e4fa124df180d1f428f25517470e6c67fdbf1f35099f5853"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/d885c162e79e.jpg",
+      "group": "pcb4/Data/Images/Anomaly/075.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d885c162e79e.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "1937ddb3219e16f3b556c7c6f66a37031739f21b2f18c4115ffdaa3ae281f82d",
+      "mask_sha256": "291f0b65ec9b55ca0d6c69555f9703a9c152e5b42bbf11dbb31b7837b8d3c61e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/d9382d1a6658.jpg",
+      "group": "pcb4/Data/Images/Anomaly/018.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d9382d1a6658.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "903f0e13d0ede1d996c5f7cdcc21962116befc0f52dc15aa74c419163438854d",
+      "mask_sha256": "d5f969171553e5c38585fc6735e9552e62531dbccccf1c3ac09c7fc2f38baae9"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/dc2c051d9a1f.jpg",
+      "group": "pcb4/Data/Images/Anomaly/040.JPG",
+      "truth": "defect",
+      "mask": "test/defect/dc2c051d9a1f.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "38a3881862e433f38422f6a682e93298f6699dac6e62f1ef0452efb8a55d60b3",
+      "mask_sha256": "873605121a189b02e6b77846670fdc30ffa9578113ac4ae86ae0265cec0b1a57"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e07d7490ebef.jpg",
+      "group": "pcb4/Data/Images/Anomaly/097.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e07d7490ebef.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "3b0f4804be677937167fa6d8aae4be137208ba24fe26c4fdafb983be207166a2",
+      "mask_sha256": "2ac2d5d71a2fbbb000dab8a552568890c54f0ffd56bfd989c54dc4f90090aa24"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e6fc55337934.jpg",
+      "group": "pcb4/Data/Images/Anomaly/088.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e6fc55337934.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "581832f1ac9a8f0bf338832d1c4c4c0548c2236e083e76ec78b06d7630d480a6",
+      "mask_sha256": "42e88f8c9182643076ce218ca859aa390556dd4aa314c62387702875aee1e8f9"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e6ff16c8d782.jpg",
+      "group": "pcb4/Data/Images/Anomaly/073.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e6ff16c8d782.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "b8405bffcb87a0519c78f7a03a3f0a87737ff6f68eb0a215c806047d4dcfa73b",
+      "mask_sha256": "055e7612da75295f5e0410b79f6d8cac6357534d42900118805d7de11b744cb1"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e7de53ac5bd1.jpg",
+      "group": "pcb4/Data/Images/Anomaly/016.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e7de53ac5bd1.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "9f0f8ff0ea98c96bc0d305e88d50f14b43a88c19e35c969ab491c726f4823fd6",
+      "mask_sha256": "26df197f89e09f6f7b4c3d2eab03bb97d6908cd48a99e01f8847bc17032c3f9c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e86b13ac9a70.jpg",
+      "group": "pcb4/Data/Images/Anomaly/076.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e86b13ac9a70.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "3f0eb76d52933fbe7607fe4ec7fe07abfabe536506df7a756313d432e9698b88",
+      "mask_sha256": "bf716059df3d8ce8171e332a359c1d5da25964fd60afb606ada034d8d2bd92b1"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e985588c1d38.jpg",
+      "group": "pcb4/Data/Images/Anomaly/079.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e985588c1d38.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "00c748d3ddf5a923af1ea6cfeae3d682a2c53bbdfe1891709d22df0331a4a677",
+      "mask_sha256": "1814b257f261da5ad29c5bab695c13dc63bcd73fdfce87ffdbd5da80f0e9a625"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/e9becc0c1f1b.jpg",
+      "group": "pcb4/Data/Images/Anomaly/062.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e9becc0c1f1b.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a13b46c060d2b09a2948d698af0eb6ffef8e4599143997f32e94c5a2b9612310",
+      "mask_sha256": "c05049ce7993804d2c1be8c2445aa9efbf5b1f98b47cdb360d6ce3d537d5f49d"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/eb6ee1cf7930.jpg",
+      "group": "pcb4/Data/Images/Anomaly/095.JPG",
+      "truth": "defect",
+      "mask": "test/defect/eb6ee1cf7930.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "6b62d029cb3dc9a5d98505410f123a2cae513dd797b5eadbbe66ec9f9911ef7a",
+      "mask_sha256": "d9bb30530d46afe38709c0dd2e435ca49c58dce8ef2592bab703a4b4321fff74"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/ec1ce58c907a.jpg",
+      "group": "pcb4/Data/Images/Anomaly/015.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ec1ce58c907a.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4be5990a1ba80e06cceac8ae0fea5c16226c314ba9af294fc1d7cdcea4aa089c",
+      "mask_sha256": "f2f8bdf512741015018a7a91312eebb119d376b76c1b7008ffe00a6b99398f3e"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/eda697550fac.jpg",
+      "group": "pcb4/Data/Images/Anomaly/085.JPG",
+      "truth": "defect",
+      "mask": "test/defect/eda697550fac.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "bcd512f4be329030f2319f4e1a32862cad5d2a21c013dea4f08638d868fccfdf",
+      "mask_sha256": "f4f3e16ebc3fbaded2d34a8b040b1243478207131112e095de065a750c119dc9"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/ee93de4ea63d.jpg",
+      "group": "pcb4/Data/Images/Anomaly/065.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ee93de4ea63d.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0139b994d9904b4137770ce828316a4d1502ac4d4ec713f9fa52137e7464c543",
+      "mask_sha256": "40c893f11bba30134955fb236daa56a4288de3185ec06d188a1356c4df43bac5"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/eee2b37f684e.jpg",
+      "group": "pcb4/Data/Images/Anomaly/071.JPG",
+      "truth": "defect",
+      "mask": "test/defect/eee2b37f684e.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "0f2ebebf0c05d5b88b3a59806644ec54a57ae122e59feaf43a182abdc8e7b58f",
+      "mask_sha256": "47a4fd57f67ce78219cfcf8cf7c518bdc057893ac63c43a5041f00c09403e2cf"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/f4a32899a570.jpg",
+      "group": "pcb4/Data/Images/Anomaly/070.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f4a32899a570.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "a86219453383878015db8b8c5255835977578d5004e9a57acec2df2a6f186bc0",
+      "mask_sha256": "7d3f717dfeecaf4ee0f94a832718c7eee9706c32232e28437f7b695aba1b05a2"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/f5c4a136585b.jpg",
+      "group": "pcb4/Data/Images/Anomaly/012.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f5c4a136585b.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "4b0f2c901ca18f8e632d722140e4f051a92c05fdfd6e9130c40de585d52bdf63",
+      "mask_sha256": "5256fbefd0305eb99843dd41225bb25e767c16457040245fae58af0931357627"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/f74f6a545ca0.jpg",
+      "group": "pcb4/Data/Images/Anomaly/020.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f74f6a545ca0.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "8f4f3d796fdf279dd06b7ab1527ead774bdff6da0822162c060e2622c74480a7",
+      "mask_sha256": "bb07fd1a5cd5971d9aca0ac2fa99ebc55f8ac2b738119c89f214203578590870"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/f9d4eff57bad.jpg",
+      "group": "pcb4/Data/Images/Anomaly/042.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f9d4eff57bad.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "ed1f1582b3386553aa7eb1f0e4d3ca167e6bc2c7daed35daebd8ef600613bf1d",
+      "mask_sha256": "f2e8175a781902638c2028564fd4f54f40ceee23c7c5b84848c865e4567c0edc"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/fcdd210495c3.jpg",
+      "group": "pcb4/Data/Images/Anomaly/028.JPG",
+      "truth": "defect",
+      "mask": "test/defect/fcdd210495c3.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d1d7116ea2632f12a3075db7c0a4f67e3edc092bb0481ee8d3602f4b3a088179",
+      "mask_sha256": "fab7983c151dfa89cd4de74b4a00f20eaddb7df75c8c74cffa9107969ed2e89c"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/fe6e21dc35a4.jpg",
+      "group": "pcb4/Data/Images/Anomaly/099.JPG",
+      "truth": "defect",
+      "mask": "test/defect/fe6e21dc35a4.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "97f868fba2c9b87432abfd6aad3a79b8152445da93954b8e743c9df1b70a2a85",
+      "mask_sha256": "e0ae63bb9e3be5132297473cbf49a4042eead891df08b483296d16663791a800"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/fecc1a0987dd.jpg",
+      "group": "pcb4/Data/Images/Anomaly/006.JPG",
+      "truth": "defect",
+      "mask": "test/defect/fecc1a0987dd.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "58455e44823be8d08c127e99efdc1b9415677f0a6f6430af6697ac123b6b3ce3",
+      "mask_sha256": "e7ae9b31f7c8177e2e409425a08f227d928b471c57d20a0cf130a306fb61b68d"
+    },
+    {
+      "product": "pcb4",
+      "role": "test",
+      "image": "test/defect/ffa0768a23ce.jpg",
+      "group": "pcb4/Data/Images/Anomaly/049.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ffa0768a23ce.png",
+      "family": "pcb4",
+      "shape": [
+        1104,
+        1358
+      ],
+      "sha256": "d7873fe67f9e5c195504e3fec7d71daeb7818791e3bf4be23b6ec2764fa91d2e",
+      "mask_sha256": "7b32023fd6ec4d0cfe62561ade48347ad4b0e05c6110c1db372a4565518423e9"
+    }
+  ],
+  "calibration": [
+    {
+      "image": "validation/good/08555255d4f6.jpg",
+      "scores": {
+        "coarse": 0.12474637128776167,
+        "one": 0.14076925514311325,
+        "bank": 0.10439231469318634,
+        "fusion": 0.08831084128923533,
+        "text": -0.009253747761249542
+      }
+    },
+    {
+      "image": "validation/good/0900c0cfd338.jpg",
+      "scores": {
+        "coarse": 0.10946146675907983,
+        "one": 0.13107134242791954,
+        "bank": 0.09121865611069085,
+        "fusion": 0.07748906377975534,
+        "text": -0.0070520860665455095
+      }
+    },
+    {
+      "image": "validation/good/0993505d765d.jpg",
+      "scores": {
+        "coarse": 0.10642573623577269,
+        "one": 0.14419998591992914,
+        "bank": 0.09481806285315897,
+        "fusion": 0.08472396878571045,
+        "text": -0.006608672394621663
+      }
+    },
+    {
+      "image": "validation/good/0d6a32789338.jpg",
+      "scores": {
+        "coarse": 0.1839607786841509,
+        "one": 0.25796798162344026,
+        "bank": 0.20130195459578096,
+        "fusion": 0.18118555271407452,
+        "text": -0.002698786170562593
+      }
+    },
+    {
+      "image": "validation/good/1147f8e07abc.jpg",
+      "scores": {
+        "coarse": 0.11269944211150087,
+        "one": 0.161787894895164,
+        "bank": 0.13933032442156862,
+        "fusion": 0.10474177954218737,
+        "text": 0.0004182533338302519
+      }
+    },
+    {
+      "image": "validation/good/152c86c731b6.jpg",
+      "scores": {
+        "coarse": 0.11197832535679747,
+        "one": 0.12420650621558108,
+        "bank": 0.0913230982586378,
+        "fusion": 0.08077431170315277,
+        "text": -0.012518364936113358
+      }
+    },
+    {
+      "image": "validation/good/1697a456b257.jpg",
+      "scores": {
+        "coarse": 0.09677940139138116,
+        "one": 0.1319265237486944,
+        "bank": 0.09209054204203733,
+        "fusion": 0.07461228612356069,
+        "text": -0.009773980803424266
+      }
+    },
+    {
+      "image": "validation/good/1778f8718929.jpg",
+      "scores": {
+        "coarse": 0.19274428641287292,
+        "one": 0.18593778661111507,
+        "bank": 0.14642826472295495,
+        "fusion": 0.15633493684595678,
+        "text": -0.008151721209287643
+      }
+    },
+    {
+      "image": "validation/good/1f42a4d73a0e.jpg",
+      "scores": {
+        "coarse": 0.11887311899080509,
+        "one": 0.12963231421280197,
+        "bank": 0.10068424659349569,
+        "fusion": 0.08136322699123766,
+        "text": -0.010041039437055588
+      }
+    },
+    {
+      "image": "validation/good/23778f9de6db.jpg",
+      "scores": {
+        "coarse": 0.19327738326860638,
+        "one": 0.2755905325274642,
+        "bank": 0.23813472242980468,
+        "fusion": 0.20998018752874398,
+        "text": -0.011386752128601074
+      }
+    },
+    {
+      "image": "validation/good/24610bd4a78a.jpg",
+      "scores": {
+        "coarse": 0.1308199615649334,
+        "one": 0.13565490244910483,
+        "bank": 0.1059281952770018,
+        "fusion": 0.0930215273415897,
+        "text": -0.011476390063762665
+      }
+    },
+    {
+      "image": "validation/good/24ee9b5bdb88.jpg",
+      "scores": {
+        "coarse": 0.09110733634996705,
+        "one": 0.14100800041200184,
+        "bank": 0.09029558891566788,
+        "fusion": 0.07533831476438337,
+        "text": -0.0009530258660272854
+      }
+    },
+    {
+      "image": "validation/good/2637ae2983ad.jpg",
+      "scores": {
+        "coarse": 0.1123976990489698,
+        "one": 0.12578579442711865,
+        "bank": 0.08933523778871792,
+        "fusion": 0.07534146113548337,
+        "text": -0.006627596642186002
+      }
+    },
+    {
+      "image": "validation/good/287cf9a58d98.jpg",
+      "scores": {
+        "coarse": 0.12015797770241411,
+        "one": 0.13852764838715878,
+        "bank": 0.09827106614120124,
+        "fusion": 0.08462710038009214,
+        "text": -0.005657713860273361
+      }
+    },
+    {
+      "image": "validation/good/28ef984d1328.jpg",
+      "scores": {
+        "coarse": 0.11023258040772706,
+        "one": 0.1336940029954038,
+        "bank": 0.10124042466646288,
+        "fusion": 0.09246592396279661,
+        "text": -0.01090649887919426
+      }
+    },
+    {
+      "image": "validation/good/291b13cbc6e0.jpg",
+      "scores": {
+        "coarse": 0.09190780069769883,
+        "one": 0.12288825536464773,
+        "bank": 0.09397521242499352,
+        "fusion": 0.07631651257596365,
+        "text": -0.008758459240198135
+      }
+    },
+    {
+      "image": "validation/good/2bc23b7d2547.jpg",
+      "scores": {
+        "coarse": 0.11733782486762942,
+        "one": 0.20244240688114631,
+        "bank": 0.16183428289141596,
+        "fusion": 0.10274805083144002,
+        "text": -0.013471856713294983
+      }
+    },
+    {
+      "image": "validation/good/2e3d3ef385b1.jpg",
+      "scores": {
+        "coarse": 0.25136046193358375,
+        "one": 0.29945309314785934,
+        "bank": 0.2920221939864682,
+        "fusion": 0.2594681801047267,
+        "text": -0.0010815300047397614
+      }
+    },
+    {
+      "image": "validation/good/2fb947cad2b5.jpg",
+      "scores": {
+        "coarse": 0.13302452357985625,
+        "one": 0.14915472587070813,
+        "bank": 0.11411174445799212,
+        "fusion": 0.1072684908512889,
+        "text": -0.009921178221702576
+      }
+    },
+    {
+      "image": "validation/good/344f01c269bd.jpg",
+      "scores": {
+        "coarse": 0.12506537661864991,
+        "one": 0.1162454424107947,
+        "bank": 0.0955600916612439,
+        "fusion": 0.08009378984570503,
+        "text": -0.008885689079761505
+      }
+    },
+    {
+      "image": "validation/good/3724278b5ec4.jpg",
+      "scores": {
+        "coarse": 0.12573665475881682,
+        "one": 0.19256119175655087,
+        "bank": 0.1421804339965669,
+        "fusion": 0.12203182761625546,
+        "text": -0.009826257824897766
+      }
+    },
+    {
+      "image": "validation/good/384eee5efa8d.jpg",
+      "scores": {
+        "coarse": 0.10584771087983759,
+        "one": 0.14412941056780698,
+        "bank": 0.10415719849307363,
+        "fusion": 0.08502978436285402,
+        "text": -0.012222375720739365
+      }
+    },
+    {
+      "image": "validation/good/3aa271a7f831.jpg",
+      "scores": {
+        "coarse": 0.09848296933057832,
+        "one": 0.14257152151407265,
+        "bank": 0.09938816335506556,
+        "fusion": 0.09164217655069945,
+        "text": -0.002680253192055516
+      }
+    },
+    {
+      "image": "validation/good/426a2852cf1f.jpg",
+      "scores": {
+        "coarse": 0.129052175799521,
+        "one": 0.20027443321376312,
+        "bank": 0.18591533837521948,
+        "fusion": 0.1257232451220838,
+        "text": -0.005333743989467621
+      }
+    },
+    {
+      "image": "validation/good/47dfdb728224.jpg",
+      "scores": {
+        "coarse": 0.11327109399546938,
+        "one": 0.12727867398501896,
+        "bank": 0.092757749666528,
+        "fusion": 0.08808385162818723,
+        "text": -0.0053839832203599015
+      }
+    },
+    {
+      "image": "validation/good/47dffe12deae.jpg",
+      "scores": {
+        "coarse": 0.18391937417228046,
+        "one": 0.22369635577608898,
+        "bank": 0.18964193016290665,
+        "fusion": 0.17804735721793116,
+        "text": 0.004580374852549739
+      }
+    },
+    {
+      "image": "validation/good/48468fd7d3ce.jpg",
+      "scores": {
+        "coarse": 0.13107325082145085,
+        "one": 0.14268851053060555,
+        "bank": 0.11323471344643976,
+        "fusion": 0.09833062381097456,
+        "text": -0.009570050984621048
+      }
+    },
+    {
+      "image": "validation/good/49bea0afc414.jpg",
+      "scores": {
+        "coarse": 0.13596129449220692,
+        "one": 0.1354798207104933,
+        "bank": 0.09528449627502662,
+        "fusion": 0.09905541633687369,
+        "text": -0.006467565894126892
+      }
+    },
+    {
+      "image": "validation/good/4b91e2c7e781.jpg",
+      "scores": {
+        "coarse": 0.12995797577427654,
+        "one": 0.27531945950737813,
+        "bank": 0.2409482268480266,
+        "fusion": 0.12254914941220749,
+        "text": -0.010332047939300537
+      }
+    },
+    {
+      "image": "validation/good/4d2dc91251aa.jpg",
+      "scores": {
+        "coarse": 0.11162632776469719,
+        "one": 0.13688529328238674,
+        "bank": 0.09099538347161398,
+        "fusion": 0.07852327596487069,
+        "text": -0.007086675614118576
+      }
+    },
+    {
+      "image": "validation/good/4d4ffa4bb4df.jpg",
+      "scores": {
+        "coarse": 0.1368707697384241,
+        "one": 0.1695541923002499,
+        "bank": 0.1534502898774496,
+        "fusion": 0.1269248987025604,
+        "text": -0.00773550560925065
+      }
+    },
+    {
+      "image": "validation/good/4d72122ba298.jpg",
+      "scores": {
+        "coarse": 0.11441962307364476,
+        "one": 0.14141302782951332,
+        "bank": 0.10687287020065435,
+        "fusion": 0.08699524307214632,
+        "text": -0.004306830147781023
+      }
+    },
+    {
+      "image": "validation/good/4dccc2cb929d.jpg",
+      "scores": {
+        "coarse": 0.12762143812710192,
+        "one": 0.13150623586119675,
+        "bank": 0.10319915818186795,
+        "fusion": 0.09460909451108153,
+        "text": -0.013212665915489197
+      }
+    },
+    {
+      "image": "validation/good/4e1553f90e30.jpg",
+      "scores": {
+        "coarse": 0.1096731305304097,
+        "one": 0.12169959069025225,
+        "bank": 0.08441464307649833,
+        "fusion": 0.07832763466711451,
+        "text": -0.0120464488863945
+      }
+    },
+    {
+      "image": "validation/good/4e78a7d77954.jpg",
+      "scores": {
+        "coarse": 0.1144816499748608,
+        "one": 0.15239815622931574,
+        "bank": 0.10739319617064988,
+        "fusion": 0.09024046465936231,
+        "text": -0.006316456852889642
+      }
+    },
+    {
+      "image": "validation/good/5142bb4c30e7.jpg",
+      "scores": {
+        "coarse": 0.1974069654214673,
+        "one": 0.2088284605159992,
+        "bank": 0.16637122413007224,
+        "fusion": 0.17423484165494035,
+        "text": -0.007382813693455807
+      }
+    },
+    {
+      "image": "validation/good/5336378ca2b8.jpg",
+      "scores": {
+        "coarse": 0.10949576332620005,
+        "one": 0.18714856601706364,
+        "bank": 0.1630827313879641,
+        "fusion": 0.11244283643801038,
+        "text": -0.010667860507965088
+      }
+    },
+    {
+      "image": "validation/good/5c1c09aa7649.jpg",
+      "scores": {
+        "coarse": 0.11891886164865843,
+        "one": 0.15393896791629674,
+        "bank": 0.11933169990959691,
+        "fusion": 0.10635314009538512,
+        "text": -0.007152941009802062
+      }
+    },
+    {
+      "image": "validation/good/5d952f7d894c.jpg",
+      "scores": {
+        "coarse": 0.12568499579480508,
+        "one": 0.16384623381422786,
+        "bank": 0.13409834264255152,
+        "fusion": 0.11930532662606821,
+        "text": -0.006906527969077593
+      }
+    },
+    {
+      "image": "validation/good/5e837ed75b29.jpg",
+      "scores": {
+        "coarse": 0.158248858026615,
+        "one": 0.15909557735047689,
+        "bank": 0.10703591825213374,
+        "fusion": 0.10127374938711887,
+        "text": -0.009970523416996002
+      }
+    },
+    {
+      "image": "validation/good/6267e1928269.jpg",
+      "scores": {
+        "coarse": 0.11099734711574345,
+        "one": 0.11543965094336649,
+        "bank": 0.08556897288597212,
+        "fusion": 0.0792034358331343,
+        "text": -0.008235510415965465
+      }
+    },
+    {
+      "image": "validation/good/64397c9a61cb.jpg",
+      "scores": {
+        "coarse": 0.10387785891752417,
+        "one": 0.12141587230853917,
+        "bank": 0.09664952305213707,
+        "fusion": 0.07909010823180036,
+        "text": -0.007851015776395798
+      }
+    },
+    {
+      "image": "validation/good/66539b430797.jpg",
+      "scores": {
+        "coarse": 0.11713106771249597,
+        "one": 0.13887232787361958,
+        "bank": 0.10909941229151517,
+        "fusion": 0.09909179084366415,
+        "text": -0.0066938545418585215
+      }
+    },
+    {
+      "image": "validation/good/67fc0dee6df3.jpg",
+      "scores": {
+        "coarse": 0.1312665066159353,
+        "one": 0.1238047097605176,
+        "bank": 0.09665093679980534,
+        "fusion": 0.09424493112033461,
+        "text": -0.003931473940610886
+      }
+    },
+    {
+      "image": "validation/good/6df6179c1116.jpg",
+      "scores": {
+        "coarse": 0.11402402595594162,
+        "one": 0.15426084181157554,
+        "bank": 0.09812688932004499,
+        "fusion": 0.08768985665789465,
+        "text": -0.006907510911909546
+      }
+    },
+    {
+      "image": "validation/good/703a56c73af6.jpg",
+      "scores": {
+        "coarse": 0.1281133861076541,
+        "one": 0.1597670571106236,
+        "bank": 0.1407528777674931,
+        "fusion": 0.10855120665779928,
+        "text": -0.008261904097730068
+      }
+    },
+    {
+      "image": "validation/good/7494113e9497.jpg",
+      "scores": {
+        "coarse": 0.11535195751887996,
+        "one": 0.1631092634506342,
+        "bank": 0.1300361074234654,
+        "fusion": 0.0865407827787283,
+        "text": -0.0016418580510994282
+      }
+    },
+    {
+      "image": "validation/good/749d0ed37842.jpg",
+      "scores": {
+        "coarse": 0.11525383568936731,
+        "one": 0.14085318961339752,
+        "bank": 0.10315393152215131,
+        "fusion": 0.08273433425986185,
+        "text": -0.008069582101775379
+      }
+    },
+    {
+      "image": "validation/good/77057bfe5579.jpg",
+      "scores": {
+        "coarse": 0.15990207226174633,
+        "one": 0.15302888794643124,
+        "bank": 0.12993137970021584,
+        "fusion": 0.11207665366733946,
+        "text": -0.005947694182395935
+      }
+    },
+    {
+      "image": "validation/good/7cfc2dd5cc4e.jpg",
+      "scores": {
+        "coarse": 0.08922179911013056,
+        "one": 0.1343917135694405,
+        "bank": 0.09209325405337461,
+        "fusion": 0.0714400325243066,
+        "text": -0.008005626408792123
+      }
+    }
+  ],
+  "thresholds": {
+    "coarse": 0.1974069654214673,
+    "one": 0.2755905325274642,
+    "bank": 0.2409482268480266,
+    "fusion": 0.20998018752874398,
+    "text": 0.0004182533338302519
+  },
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "resolution": 128,
+  "paired": false
+}

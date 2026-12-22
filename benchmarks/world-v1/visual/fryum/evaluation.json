@@ -1,0 +1,5249 @@
+{
+  "lock": "67fd609606f67edb5bddbeda47c084e5e71e804ff3dcf679d1c4914cea43c740",
+  "status": "SHADOW_ONLY",
+  "operating": {
+    "coarse": {
+      "tp": 14,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.28,
+      "escape": 0.72,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.4375,
+      "recall_lower": 0.17790319764432744,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.848,
+      "masks": 50,
+      "miou": 0.036111154847833775,
+      "families": {
+        "fryum": {
+          "flagged": 14,
+          "total": 50
+        }
+      },
+      "mask_hits": 8,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "one": {
+      "tp": 18,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.36,
+      "escape": 0.64,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5294117647058824,
+      "recall_lower": 0.24720589361714945,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.9031999999999999,
+      "masks": 50,
+      "miou": 0.06807612055085141,
+      "families": {
+        "fryum": {
+          "flagged": 18,
+          "total": 50
+        }
+      },
+      "mask_hits": 12,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "bank": {
+      "tp": 20,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.4,
+      "escape": 0.6,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5714285714285714,
+      "recall_lower": 0.28313059091586446,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.9087999999999999,
+      "masks": 50,
+      "miou": 0.08389097842607043,
+      "families": {
+        "fryum": {
+          "flagged": 20,
+          "total": 50
+        }
+      },
+      "mask_hits": 15,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "fusion": {
+      "tp": 18,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.36,
+      "escape": 0.64,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5294117647058824,
+      "recall_lower": 0.24720589361714945,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.8832,
+      "masks": 50,
+      "miou": 0.07343223349129352,
+      "families": {
+        "fryum": {
+          "flagged": 18,
+          "total": 50
+        }
+      },
+      "mask_hits": 15,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "relative": {
+      "tp": 21,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.42,
+      "escape": 0.58,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5915492957746479,
+      "recall_lower": 0.30138437701980436,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.8576,
+      "masks": 50,
+      "miou": 0.08737770329890841,
+      "families": {
+        "fryum": {
+          "flagged": 21,
+          "total": 50
+        }
+      },
+      "mask_hits": 14,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "adaptive": {
+      "tp": 18,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.36,
+      "escape": 0.64,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5294117647058824,
+      "recall_lower": 0.24720589361714945,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.8664000000000001,
+      "masks": 50,
+      "miou": 0.07497661091136058,
+      "families": {
+        "fryum": {
+          "flagged": 18,
+          "total": 50
+        }
+      },
+      "mask_hits": 12,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    }
+  },
+  "aupro30": {
+    "coarse": 0.5525316490058028,
+    "one": 0.7572975312899173,
+    "bank": 0.7768046032727071,
+    "fusion": 0.7081344917459796,
+    "relative": 0.7797352996955396,
+    "adaptive": 0.7462615084934638
+  },
+  "p95_ms": 51.70757113955915,
+  "images_per_sec": 19.589346574254307,
+  "records": [
+    {
+      "image": "test/good/8f9e9ff25736.jpg",
+      "truth": "good",
+      "ms": 51.47994006983936,
+      "methods": {
+        "coarse": {
+          "score": 0.11865577401547897,
+          "flagged": false,
+          "peak": [
+            12,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.1541144409921111,
+          "flagged": false,
+          "peak": [
+            54,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.09356234981337698,
+          "flagged": false,
+          "peak": [
+            57,
+            86
+          ]
+        },
+        "fusion": {
+          "score": 0.08840137193115746,
+          "flagged": false,
+          "peak": [
+            85,
+            74
+          ]
+        },
+        "relative": {
+          "score": 2.957634575483276,
+          "flagged": false,
+          "peak": [
+            57,
+            86
+          ]
+        },
+        "adaptive": {
+          "score": 3.060918717849545,
+          "flagged": false,
+          "peak": [
+            57,
+            86
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/91d5ff4da491.jpg",
+      "truth": "good",
+      "ms": 51.07434908859432,
+      "methods": {
+        "coarse": {
+          "score": 0.12709829229407194,
+          "flagged": false,
+          "peak": [
+            68,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.2012466352160384,
+          "flagged": false,
+          "peak": [
+            29,
+            74
+          ]
+        },
+        "bank": {
+          "score": 0.14362653322154428,
+          "flagged": false,
+          "peak": [
+            29,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.1064650826610443,
+          "flagged": false,
+          "peak": [
+            77,
+            115
+          ]
+        },
+        "relative": {
+          "score": 3.3095343941595496,
+          "flagged": false,
+          "peak": [
+            29,
+            70
+          ]
+        },
+        "adaptive": {
+          "score": 3.3203652094050153,
+          "flagged": false,
+          "peak": [
+            29,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9bf254976bd6.jpg",
+      "truth": "good",
+      "ms": 51.87901807948947,
+      "methods": {
+        "coarse": {
+          "score": 0.20710971687988536,
+          "flagged": false,
+          "peak": [
+            20,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.15714021426875416,
+          "flagged": false,
+          "peak": [
+            50,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.13349759574161796,
+          "flagged": false,
+          "peak": [
+            49,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.15661724656820297,
+          "flagged": false,
+          "peak": [
+            25,
+            18
+          ]
+        },
+        "relative": {
+          "score": 3.584029050861917,
+          "flagged": false,
+          "peak": [
+            49,
+            70
+          ]
+        },
+        "adaptive": {
+          "score": 4.759258892478012,
+          "flagged": false,
+          "peak": [
+            20,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9c73e8c42716.jpg",
+      "truth": "good",
+      "ms": 51.04398517869413,
+      "methods": {
+        "coarse": {
+          "score": 0.1704012451738846,
+          "flagged": false,
+          "peak": [
+            108,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.18857801651082387,
+          "flagged": false,
+          "peak": [
+            86,
+            62
+          ]
+        },
+        "bank": {
+          "score": 0.15068508175815024,
+          "flagged": false,
+          "peak": [
+            86,
+            62
+          ]
+        },
+        "fusion": {
+          "score": 0.15212593182194523,
+          "flagged": false,
+          "peak": [
+            110,
+            91
+          ]
+        },
+        "relative": {
+          "score": 4.2645226033722485,
+          "flagged": false,
+          "peak": [
+            86,
+            62
+          ]
+        },
+        "adaptive": {
+          "score": 4.425880376885577,
+          "flagged": false,
+          "peak": [
+            86,
+            62
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a06f0668c59d.jpg",
+      "truth": "good",
+      "ms": 51.22091597877443,
+      "methods": {
+        "coarse": {
+          "score": 0.1320201533324108,
+          "flagged": false,
+          "peak": [
+            92,
+            19
+          ]
+        },
+        "one": {
+          "score": 0.14555514512992487,
+          "flagged": false,
+          "peak": [
+            61,
+            110
+          ]
+        },
+        "bank": {
+          "score": 0.10778629984252336,
+          "flagged": false,
+          "peak": [
+            86,
+            65
+          ]
+        },
+        "fusion": {
+          "score": 0.09916752740377333,
+          "flagged": false,
+          "peak": [
+            85,
+            66
+          ]
+        },
+        "relative": {
+          "score": 2.8357938833353,
+          "flagged": false,
+          "peak": [
+            86,
+            65
+          ]
+        },
+        "adaptive": {
+          "score": 2.8726384363523345,
+          "flagged": false,
+          "peak": [
+            86,
+            65
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a0bc689705f4.jpg",
+      "truth": "good",
+      "ms": 50.985252019017935,
+      "methods": {
+        "coarse": {
+          "score": 0.1001780816785446,
+          "flagged": false,
+          "peak": [
+            44,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.13112235528121635,
+          "flagged": false,
+          "peak": [
+            41,
+            57
+          ]
+        },
+        "bank": {
+          "score": 0.10372147023132662,
+          "flagged": false,
+          "peak": [
+            41,
+            57
+          ]
+        },
+        "fusion": {
+          "score": 0.0877915643064714,
+          "flagged": false,
+          "peak": [
+            5,
+            69
+          ]
+        },
+        "relative": {
+          "score": 2.818149281711113,
+          "flagged": false,
+          "peak": [
+            41,
+            57
+          ]
+        },
+        "adaptive": {
+          "score": 3.113270002167399,
+          "flagged": false,
+          "peak": [
+            41,
+            57
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a3cd0e1a9415.jpg",
+      "truth": "good",
+      "ms": 50.70753302425146,
+      "methods": {
+        "coarse": {
+          "score": 0.12234244845444109,
+          "flagged": false,
+          "peak": [
+            51,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.18118495939344895,
+          "flagged": false,
+          "peak": [
+            50,
+            102
+          ]
+        },
+        "bank": {
+          "score": 0.14775565979865993,
+          "flagged": false,
+          "peak": [
+            50,
+            102
+          ]
+        },
+        "fusion": {
+          "score": 0.10980548096320979,
+          "flagged": false,
+          "peak": [
+            37,
+            90
+          ]
+        },
+        "relative": {
+          "score": 4.4621256749804425,
+          "flagged": false,
+          "peak": [
+            50,
+            102
+          ]
+        },
+        "adaptive": {
+          "score": 4.481194923563701,
+          "flagged": false,
+          "peak": [
+            50,
+            102
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a4c652df2fec.jpg",
+      "truth": "good",
+      "ms": 51.40081513673067,
+      "methods": {
+        "coarse": {
+          "score": 0.1684412226626059,
+          "flagged": false,
+          "peak": [
+            84,
+            107
+          ]
+        },
+        "one": {
+          "score": 0.1745945465092252,
+          "flagged": false,
+          "peak": [
+            70,
+            54
+          ]
+        },
+        "bank": {
+          "score": 0.14472921274420691,
+          "flagged": false,
+          "peak": [
+            70,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.12736046209749652,
+          "flagged": false,
+          "peak": [
+            122,
+            82
+          ]
+        },
+        "relative": {
+          "score": 3.0043170655645977,
+          "flagged": false,
+          "peak": [
+            70,
+            54
+          ]
+        },
+        "adaptive": {
+          "score": 3.052281536707064,
+          "flagged": false,
+          "peak": [
+            70,
+            54
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b0edf101d1ab.jpg",
+      "truth": "good",
+      "ms": 51.710878033190966,
+      "methods": {
+        "coarse": {
+          "score": 0.16369243593114177,
+          "flagged": false,
+          "peak": [
+            91,
+            60
+          ]
+        },
+        "one": {
+          "score": 0.14966272131153724,
+          "flagged": false,
+          "peak": [
+            66,
+            25
+          ]
+        },
+        "bank": {
+          "score": 0.1229879071527138,
+          "flagged": false,
+          "peak": [
+            66,
+            25
+          ]
+        },
+        "fusion": {
+          "score": 0.12259072660491234,
+          "flagged": false,
+          "peak": [
+            67,
+            26
+          ]
+        },
+        "relative": {
+          "score": 3.5212422173197675,
+          "flagged": false,
+          "peak": [
+            66,
+            25
+          ]
+        },
+        "adaptive": {
+          "score": 4.230824546116154,
+          "flagged": false,
+          "peak": [
+            66,
+            25
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b45d6e96600a.jpg",
+      "truth": "good",
+      "ms": 50.57436809875071,
+      "methods": {
+        "coarse": {
+          "score": 0.12873439041034476,
+          "flagged": false,
+          "peak": [
+            91,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.12141166840929811,
+          "flagged": false,
+          "peak": [
+            50,
+            22
+          ]
+        },
+        "bank": {
+          "score": 0.09275962480502885,
+          "flagged": false,
+          "peak": [
+            93,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.09654165245592594,
+          "flagged": false,
+          "peak": [
+            93,
+            83
+          ]
+        },
+        "relative": {
+          "score": 2.77947509434165,
+          "flagged": false,
+          "peak": [
+            93,
+            82
+          ]
+        },
+        "adaptive": {
+          "score": 3.559093770457477,
+          "flagged": false,
+          "peak": [
+            91,
+            83
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b849246d4c9f.jpg",
+      "truth": "good",
+      "ms": 51.46458791568875,
+      "methods": {
+        "coarse": {
+          "score": 0.13668150904520257,
+          "flagged": false,
+          "peak": [
+            43,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.14569786218244854,
+          "flagged": false,
+          "peak": [
+            61,
+            94
+          ]
+        },
+        "bank": {
+          "score": 0.11863521382030917,
+          "flagged": false,
+          "peak": [
+            6,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.1143262126460308,
+          "flagged": false,
+          "peak": [
+            45,
+            61
+          ]
+        },
+        "relative": {
+          "score": 3.075830251705356,
+          "flagged": false,
+          "peak": [
+            6,
+            34
+          ]
+        },
+        "adaptive": {
+          "score": 3.179361202367922,
+          "flagged": false,
+          "peak": [
+            6,
+            34
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c3154c82a55c.jpg",
+      "truth": "good",
+      "ms": 50.93143810518086,
+      "methods": {
+        "coarse": {
+          "score": 0.13632187447169933,
+          "flagged": false,
+          "peak": [
+            91,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.13618311722104143,
+          "flagged": false,
+          "peak": [
+            109,
+            26
+          ]
+        },
+        "bank": {
+          "score": 0.11563102678373093,
+          "flagged": false,
+          "peak": [
+            38,
+            69
+          ]
+        },
+        "fusion": {
+          "score": 0.11247862929978021,
+          "flagged": false,
+          "peak": [
+            13,
+            54
+          ]
+        },
+        "relative": {
+          "score": 2.9086342686560096,
+          "flagged": false,
+          "peak": [
+            38,
+            69
+          ]
+        },
+        "adaptive": {
+          "score": 2.963254386331977,
+          "flagged": false,
+          "peak": [
+            38,
+            69
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c6956649f8c5.jpg",
+      "truth": "good",
+      "ms": 51.12285981886089,
+      "methods": {
+        "coarse": {
+          "score": 0.12680838947615972,
+          "flagged": false,
+          "peak": [
+            107,
+            100
+          ]
+        },
+        "one": {
+          "score": 0.15828595119642047,
+          "flagged": false,
+          "peak": [
+            90,
+            53
+          ]
+        },
+        "bank": {
+          "score": 0.12338546672608794,
+          "flagged": false,
+          "peak": [
+            42,
+            50
+          ]
+        },
+        "fusion": {
+          "score": 0.09973962991157682,
+          "flagged": false,
+          "peak": [
+            108,
+            99
+          ]
+        },
+        "relative": {
+          "score": 3.34122822052095,
+          "flagged": false,
+          "peak": [
+            42,
+            50
+          ]
+        },
+        "adaptive": {
+          "score": 3.6296683695258163,
+          "flagged": false,
+          "peak": [
+            42,
+            50
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cceac7109540.jpg",
+      "truth": "good",
+      "ms": 51.84883391484618,
+      "methods": {
+        "coarse": {
+          "score": 0.17629916302678061,
+          "flagged": false,
+          "peak": [
+            108,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.1737218205703468,
+          "flagged": false,
+          "peak": [
+            70,
+            26
+          ]
+        },
+        "bank": {
+          "score": 0.1531476452946663,
+          "flagged": false,
+          "peak": [
+            69,
+            26
+          ]
+        },
+        "fusion": {
+          "score": 0.134371663421029,
+          "flagged": false,
+          "peak": [
+            107,
+            54
+          ]
+        },
+        "relative": {
+          "score": 3.529749772897581,
+          "flagged": false,
+          "peak": [
+            69,
+            26
+          ]
+        },
+        "adaptive": {
+          "score": 3.7664666568360676,
+          "flagged": false,
+          "peak": [
+            69,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d694feb655a4.jpg",
+      "truth": "good",
+      "ms": 51.29346903413534,
+      "methods": {
+        "coarse": {
+          "score": 0.11850281032483752,
+          "flagged": false,
+          "peak": [
+            36,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.16596502574478708,
+          "flagged": false,
+          "peak": [
+            45,
+            37
+          ]
+        },
+        "bank": {
+          "score": 0.12894052648689688,
+          "flagged": false,
+          "peak": [
+            34,
+            78
+          ]
+        },
+        "fusion": {
+          "score": 0.11468251208524878,
+          "flagged": false,
+          "peak": [
+            35,
+            84
+          ]
+        },
+        "relative": {
+          "score": 3.6954069690006537,
+          "flagged": false,
+          "peak": [
+            34,
+            78
+          ]
+        },
+        "adaptive": {
+          "score": 3.6954069690006537,
+          "flagged": false,
+          "peak": [
+            34,
+            78
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dbcae0927715.jpg",
+      "truth": "good",
+      "ms": 51.433547865599394,
+      "methods": {
+        "coarse": {
+          "score": 0.14367370143896196,
+          "flagged": false,
+          "peak": [
+            35,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.17493965494923475,
+          "flagged": false,
+          "peak": [
+            34,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.1465822391030265,
+          "flagged": false,
+          "peak": [
+            37,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.1263102379786532,
+          "flagged": false,
+          "peak": [
+            36,
+            91
+          ]
+        },
+        "relative": {
+          "score": 3.4420195759796517,
+          "flagged": false,
+          "peak": [
+            37,
+            90
+          ]
+        },
+        "adaptive": {
+          "score": 3.481683456316227,
+          "flagged": false,
+          "peak": [
+            37,
+            90
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dd1baafef878.jpg",
+      "truth": "good",
+      "ms": 51.70615389943123,
+      "methods": {
+        "coarse": {
+          "score": 0.16342784882318684,
+          "flagged": false,
+          "peak": [
+            107,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.17414055219510707,
+          "flagged": false,
+          "peak": [
+            85,
+            38
+          ]
+        },
+        "bank": {
+          "score": 0.11513365259984644,
+          "flagged": false,
+          "peak": [
+            89,
+            49
+          ]
+        },
+        "fusion": {
+          "score": 0.1011799787421052,
+          "flagged": false,
+          "peak": [
+            90,
+            50
+          ]
+        },
+        "relative": {
+          "score": 3.254395008087158,
+          "flagged": false,
+          "peak": [
+            89,
+            49
+          ]
+        },
+        "adaptive": {
+          "score": 3.9748261367402424,
+          "flagged": false,
+          "peak": [
+            107,
+            75
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e12f97ebecea.jpg",
+      "truth": "good",
+      "ms": 51.29982903599739,
+      "methods": {
+        "coarse": {
+          "score": 0.1794717216455355,
+          "flagged": false,
+          "peak": [
+            51,
+            116
+          ]
+        },
+        "one": {
+          "score": 0.19116223830638862,
+          "flagged": false,
+          "peak": [
+            82,
+            82
+          ]
+        },
+        "bank": {
+          "score": 0.1298964208037388,
+          "flagged": false,
+          "peak": [
+            82,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.13426273270714573,
+          "flagged": false,
+          "peak": [
+            74,
+            12
+          ]
+        },
+        "relative": {
+          "score": 3.5720795959961125,
+          "flagged": false,
+          "peak": [
+            82,
+            82
+          ]
+        },
+        "adaptive": {
+          "score": 4.096125528579805,
+          "flagged": false,
+          "peak": [
+            82,
+            82
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/eaea1e705c6e.jpg",
+      "truth": "good",
+      "ms": 51.458521047607064,
+      "methods": {
+        "coarse": {
+          "score": 0.14832033589482307,
+          "flagged": false,
+          "peak": [
+            108,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.1623196924423299,
+          "flagged": false,
+          "peak": [
+            25,
+            73
+          ]
+        },
+        "bank": {
+          "score": 0.13689443064717258,
+          "flagged": false,
+          "peak": [
+            25,
+            73
+          ]
+        },
+        "fusion": {
+          "score": 0.11630416179939014,
+          "flagged": false,
+          "peak": [
+            106,
+            52
+          ]
+        },
+        "relative": {
+          "score": 2.9042353571915047,
+          "flagged": false,
+          "peak": [
+            25,
+            73
+          ]
+        },
+        "adaptive": {
+          "score": 3.2409314149763526,
+          "flagged": false,
+          "peak": [
+            108,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f00b687f76e6.jpg",
+      "truth": "good",
+      "ms": 51.456935005262494,
+      "methods": {
+        "coarse": {
+          "score": 0.13836109074877528,
+          "flagged": false,
+          "peak": [
+            92,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.16348819634536418,
+          "flagged": false,
+          "peak": [
+            121,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.12524196591864273,
+          "flagged": false,
+          "peak": [
+            34,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.11688365246646287,
+          "flagged": false,
+          "peak": [
+            34,
+            126
+          ]
+        },
+        "relative": {
+          "score": 3.3923244825223597,
+          "flagged": false,
+          "peak": [
+            34,
+            126
+          ]
+        },
+        "adaptive": {
+          "score": 3.459647684562497,
+          "flagged": false,
+          "peak": [
+            34,
+            126
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f11269425434.jpg",
+      "truth": "good",
+      "ms": 51.097235875204206,
+      "methods": {
+        "coarse": {
+          "score": 0.10570665553393888,
+          "flagged": false,
+          "peak": [
+            68,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.15880518642867483,
+          "flagged": false,
+          "peak": [
+            69,
+            94
+          ]
+        },
+        "bank": {
+          "score": 0.10279055144183519,
+          "flagged": false,
+          "peak": [
+            65,
+            98
+          ]
+        },
+        "fusion": {
+          "score": 0.09022080834682394,
+          "flagged": false,
+          "peak": [
+            69,
+            0
+          ]
+        },
+        "relative": {
+          "score": 3.031891447741811,
+          "flagged": false,
+          "peak": [
+            65,
+            98
+          ]
+        },
+        "adaptive": {
+          "score": 3.2130731925731753,
+          "flagged": false,
+          "peak": [
+            68,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f3b756f1542a.jpg",
+      "truth": "good",
+      "ms": 51.263774977996945,
+      "methods": {
+        "coarse": {
+          "score": 0.2824756271410279,
+          "flagged": false,
+          "peak": [
+            124,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.26911601424217224,
+          "flagged": false,
+          "peak": [
+            74,
+            117
+          ]
+        },
+        "bank": {
+          "score": 0.2393039568531804,
+          "flagged": false,
+          "peak": [
+            70,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.23758367121946522,
+          "flagged": false,
+          "peak": [
+            114,
+            76
+          ]
+        },
+        "relative": {
+          "score": 4.07860869023858,
+          "flagged": false,
+          "peak": [
+            70,
+            126
+          ]
+        },
+        "adaptive": {
+          "score": 4.475172592372429,
+          "flagged": false,
+          "peak": [
+            124,
+            75
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f91f786390eb.jpg",
+      "truth": "good",
+      "ms": 50.2312199678272,
+      "methods": {
+        "coarse": {
+          "score": 0.14657509226988003,
+          "flagged": false,
+          "peak": [
+            36,
+            67
+          ]
+        },
+        "one": {
+          "score": 0.2026712041257358,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.15220087085191797,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.1211378249544196,
+          "flagged": false,
+          "peak": [
+            37,
+            67
+          ]
+        },
+        "relative": {
+          "score": 4.516743187497302,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ]
+        },
+        "adaptive": {
+          "score": 4.723022616491085,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f98834e9cf0d.jpg",
+      "truth": "good",
+      "ms": 51.295960089191794,
+      "methods": {
+        "coarse": {
+          "score": 0.10628239460652922,
+          "flagged": false,
+          "peak": [
+            67,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.13647806326427112,
+          "flagged": false,
+          "peak": [
+            66,
+            94
+          ]
+        },
+        "bank": {
+          "score": 0.10348936270286398,
+          "flagged": false,
+          "peak": [
+            82,
+            58
+          ]
+        },
+        "fusion": {
+          "score": 0.08980319744384871,
+          "flagged": false,
+          "peak": [
+            67,
+            93
+          ]
+        },
+        "relative": {
+          "score": 3.051284718804243,
+          "flagged": false,
+          "peak": [
+            82,
+            58
+          ]
+        },
+        "adaptive": {
+          "score": 3.132934643001091,
+          "flagged": false,
+          "peak": [
+            82,
+            58
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ff9ab3c0b43c.jpg",
+      "truth": "good",
+      "ms": 50.23496109060943,
+      "methods": {
+        "coarse": {
+          "score": 0.10934028610950564,
+          "flagged": false,
+          "peak": [
+            84,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.14338343476922047,
+          "flagged": false,
+          "peak": [
+            57,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.10907727479934692,
+          "flagged": false,
+          "peak": [
+            86,
+            50
+          ]
+        },
+        "fusion": {
+          "score": 0.10112051188764049,
+          "flagged": false,
+          "peak": [
+            86,
+            50
+          ]
+        },
+        "relative": {
+          "score": 3.089693004038276,
+          "flagged": false,
+          "peak": [
+            86,
+            50
+          ]
+        },
+        "adaptive": {
+          "score": 3.1862872562757354,
+          "flagged": false,
+          "peak": [
+            86,
+            50
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/defect/8c1a472a7f1f.jpg",
+      "truth": "defect",
+      "ms": 50.067619886249304,
+      "methods": {
+        "coarse": {
+          "score": 0.2769138170633374,
+          "flagged": false,
+          "peak": [
+            44,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2576
+        },
+        "one": {
+          "score": 0.34597526399827583,
+          "flagged": true,
+          "peak": [
+            46,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 95,
+          "union": 2622
+        },
+        "bank": {
+          "score": 0.32825621362866425,
+          "flagged": true,
+          "peak": [
+            46,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 108,
+          "union": 2632
+        },
+        "fusion": {
+          "score": 0.2790675752046632,
+          "flagged": true,
+          "peak": [
+            46,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 81,
+          "union": 2600
+        },
+        "relative": {
+          "score": 5.845327144715844,
+          "flagged": true,
+          "peak": [
+            46,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 92,
+          "union": 2619
+        },
+        "adaptive": {
+          "score": 5.938905070467693,
+          "flagged": true,
+          "peak": [
+            46,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 63,
+          "union": 2603
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/97d8dce465da.jpg",
+      "truth": "defect",
+      "ms": 50.74993520975113,
+      "methods": {
+        "coarse": {
+          "score": 0.3640465412924929,
+          "flagged": true,
+          "peak": [
+            84,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 91,
+          "union": 2959
+        },
+        "one": {
+          "score": 0.32457538766831884,
+          "flagged": true,
+          "peak": [
+            86,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 2939
+        },
+        "bank": {
+          "score": 0.29770441607731146,
+          "flagged": true,
+          "peak": [
+            86,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 60,
+          "union": 2946
+        },
+        "fusion": {
+          "score": 0.3146022391937128,
+          "flagged": true,
+          "peak": [
+            85,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 69,
+          "union": 2950
+        },
+        "relative": {
+          "score": 6.293264958916641,
+          "flagged": true,
+          "peak": [
+            86,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 69,
+          "union": 2948
+        },
+        "adaptive": {
+          "score": 6.764063265265488,
+          "flagged": true,
+          "peak": [
+            86,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 68,
+          "union": 2945
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/97f05a618896.jpg",
+      "truth": "defect",
+      "ms": 50.65203201957047,
+      "methods": {
+        "coarse": {
+          "score": 0.3539166783050793,
+          "flagged": true,
+          "peak": [
+            52,
+            44
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 143
+        },
+        "one": {
+          "score": 0.3196575923300371,
+          "flagged": true,
+          "peak": [
+            53,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 40,
+          "union": 173
+        },
+        "bank": {
+          "score": 0.3103543552683621,
+          "flagged": true,
+          "peak": [
+            53,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 54,
+          "union": 173
+        },
+        "fusion": {
+          "score": 0.3105876095047811,
+          "flagged": true,
+          "peak": [
+            53,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 60,
+          "union": 147
+        },
+        "relative": {
+          "score": 7.976634897836825,
+          "flagged": true,
+          "peak": [
+            53,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 70,
+          "union": 279
+        },
+        "adaptive": {
+          "score": 8.572837658044769,
+          "flagged": true,
+          "peak": [
+            53,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 81,
+          "union": 247
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/9871beb53e08.jpg",
+      "truth": "defect",
+      "ms": 50.86959898471832,
+      "methods": {
+        "coarse": {
+          "score": 0.294540710747242,
+          "flagged": false,
+          "peak": [
+            83,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2567
+        },
+        "one": {
+          "score": 0.2867839674397213,
+          "flagged": true,
+          "peak": [
+            85,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 47,
+          "union": 2598
+        },
+        "bank": {
+          "score": 0.25587142031730675,
+          "flagged": true,
+          "peak": [
+            85,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 49,
+          "union": 2593
+        },
+        "fusion": {
+          "score": 0.2652627052512111,
+          "flagged": true,
+          "peak": [
+            83,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 2597
+        },
+        "relative": {
+          "score": 5.337200907672324,
+          "flagged": true,
+          "peak": [
+            85,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 55,
+          "union": 2599
+        },
+        "adaptive": {
+          "score": 5.450166597598937,
+          "flagged": false,
+          "peak": [
+            85,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2567
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/99f1bd7b98c1.jpg",
+      "truth": "defect",
+      "ms": 50.93874083831906,
+      "methods": {
+        "coarse": {
+          "score": 0.3191287026899617,
+          "flagged": true,
+          "peak": [
+            11,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 22,
+          "union": 164
+        },
+        "one": {
+          "score": 0.2648069823115337,
+          "flagged": false,
+          "peak": [
+            70,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 45
+        },
+        "bank": {
+          "score": 0.24564906482289478,
+          "flagged": false,
+          "peak": [
+            70,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 45
+        },
+        "fusion": {
+          "score": 0.251169617583112,
+          "flagged": false,
+          "peak": [
+            70,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 45
+        },
+        "relative": {
+          "score": 4.428735882770725,
+          "flagged": false,
+          "peak": [
+            70,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 45
+        },
+        "adaptive": {
+          "score": 5.3598394045015665,
+          "flagged": false,
+          "peak": [
+            70,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 45
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/9de1fe976e8e.jpg",
+      "truth": "defect",
+      "ms": 50.8005409501493,
+      "methods": {
+        "coarse": {
+          "score": 0.2348136464815314,
+          "flagged": false,
+          "peak": [
+            27,
+            36
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "one": {
+          "score": 0.22883945739850764,
+          "flagged": false,
+          "peak": [
+            86,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "bank": {
+          "score": 0.21548765752373672,
+          "flagged": false,
+          "peak": [
+            86,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "fusion": {
+          "score": 0.1986268488917409,
+          "flagged": false,
+          "peak": [
+            81,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 79
+        },
+        "relative": {
+          "score": 5.260589096604324,
+          "flagged": true,
+          "peak": [
+            86,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 31,
+          "union": 132
+        },
+        "adaptive": {
+          "score": 6.186200322174445,
+          "flagged": true,
+          "peak": [
+            86,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 50,
+          "union": 143
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/9f96dd302e96.jpg",
+      "truth": "defect",
+      "ms": 51.55183281749487,
+      "methods": {
+        "coarse": {
+          "score": 0.21243247044522587,
+          "flagged": false,
+          "peak": [
+            76,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 22
+        },
+        "one": {
+          "score": 0.22265052731807639,
+          "flagged": false,
+          "peak": [
+            81,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 22
+        },
+        "bank": {
+          "score": 0.21264318485812442,
+          "flagged": false,
+          "peak": [
+            81,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 22
+        },
+        "fusion": {
+          "score": 0.1954045134891824,
+          "flagged": false,
+          "peak": [
+            77,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 22
+        },
+        "relative": {
+          "score": 4.631186803666557,
+          "flagged": false,
+          "peak": [
+            81,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 22
+        },
+        "adaptive": {
+          "score": 5.017891812615279,
+          "flagged": false,
+          "peak": [
+            81,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 22
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/a24ac669ce14.jpg",
+      "truth": "defect",
+      "ms": 50.36956910043955,
+      "methods": {
+        "coarse": {
+          "score": 0.22414945702000363,
+          "flagged": false,
+          "peak": [
+            92,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "one": {
+          "score": 0.18749372306756856,
+          "flagged": false,
+          "peak": [
+            89,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 5
+        },
+        "bank": {
+          "score": 0.1431529640515403,
+          "flagged": false,
+          "peak": [
+            89,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 5
+        },
+        "fusion": {
+          "score": 0.14352496463532854,
+          "flagged": false,
+          "peak": [
+            90,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        },
+        "relative": {
+          "score": 3.2623737890545916,
+          "flagged": false,
+          "peak": [
+            89,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 5
+        },
+        "adaptive": {
+          "score": 4.913492452807542,
+          "flagged": false,
+          "peak": [
+            92,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 5
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/a2c054efd192.jpg",
+      "truth": "defect",
+      "ms": 51.38921900652349,
+      "methods": {
+        "coarse": {
+          "score": 0.1340115248430066,
+          "flagged": false,
+          "peak": [
+            92,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 135
+        },
+        "one": {
+          "score": 0.2154837291596866,
+          "flagged": false,
+          "peak": [
+            50,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 135
+        },
+        "bank": {
+          "score": 0.13717598463522224,
+          "flagged": false,
+          "peak": [
+            57,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 135
+        },
+        "fusion": {
+          "score": 0.11853717690015711,
+          "flagged": false,
+          "peak": [
+            93,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 135
+        },
+        "relative": {
+          "score": 3.53101273862327,
+          "flagged": false,
+          "peak": [
+            57,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 135
+        },
+        "adaptive": {
+          "score": 3.814951694593197,
+          "flagged": false,
+          "peak": [
+            92,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 135
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/a30c40f3cf99.jpg",
+      "truth": "defect",
+      "ms": 50.527239916846156,
+      "methods": {
+        "coarse": {
+          "score": 0.23984531603935288,
+          "flagged": false,
+          "peak": [
+            91,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 33
+        },
+        "one": {
+          "score": 0.2527289606812524,
+          "flagged": false,
+          "peak": [
+            93,
+            66
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "bank": {
+          "score": 0.22827566860289109,
+          "flagged": false,
+          "peak": [
+            90,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 33
+        },
+        "fusion": {
+          "score": 0.22294499325316128,
+          "flagged": false,
+          "peak": [
+            91,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 33
+        },
+        "relative": {
+          "score": 6.084738408646932,
+          "flagged": true,
+          "peak": [
+            90,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 33,
+          "union": 115
+        },
+        "adaptive": {
+          "score": 6.362494846669639,
+          "flagged": true,
+          "peak": [
+            90,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 33,
+          "union": 90
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/acf32cc006e9.jpg",
+      "truth": "defect",
+      "ms": 50.96745607443154,
+      "methods": {
+        "coarse": {
+          "score": 0.5051636396021377,
+          "flagged": true,
+          "peak": [
+            91,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 425,
+          "union": 3975
+        },
+        "one": {
+          "score": 0.3981809766917694,
+          "flagged": true,
+          "peak": [
+            42,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 255,
+          "union": 3875
+        },
+        "bank": {
+          "score": 0.3801962106329639,
+          "flagged": true,
+          "peak": [
+            42,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 328,
+          "union": 3893
+        },
+        "fusion": {
+          "score": 0.4243950122376768,
+          "flagged": true,
+          "peak": [
+            90,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 417,
+          "union": 3927
+        },
+        "relative": {
+          "score": 6.839412881106865,
+          "flagged": true,
+          "peak": [
+            42,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 250,
+          "union": 3865
+        },
+        "adaptive": {
+          "score": 6.914941819702706,
+          "flagged": true,
+          "peak": [
+            42,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 156,
+          "union": 3845
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/ae409c46adf8.jpg",
+      "truth": "defect",
+      "ms": 51.11289513297379,
+      "methods": {
+        "coarse": {
+          "score": 0.21024018980380965,
+          "flagged": false,
+          "peak": [
+            91,
+            100
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 3088
+        },
+        "one": {
+          "score": 0.254226874105814,
+          "flagged": false,
+          "peak": [
+            65,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3088
+        },
+        "bank": {
+          "score": 0.22237890967872084,
+          "flagged": false,
+          "peak": [
+            69,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3088
+        },
+        "fusion": {
+          "score": 0.17596267681659722,
+          "flagged": false,
+          "peak": [
+            69,
+            92
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3088
+        },
+        "relative": {
+          "score": 4.0554280281066895,
+          "flagged": false,
+          "peak": [
+            69,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3088
+        },
+        "adaptive": {
+          "score": 4.103963603333729,
+          "flagged": false,
+          "peak": [
+            69,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3088
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/ae40b6b5058d.jpg",
+      "truth": "defect",
+      "ms": 49.90986897610128,
+      "methods": {
+        "coarse": {
+          "score": 0.2906139900044697,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 249
+        },
+        "one": {
+          "score": 0.3750557854044728,
+          "flagged": true,
+          "peak": [
+            50,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 108,
+          "union": 290
+        },
+        "bank": {
+          "score": 0.35554795585027554,
+          "flagged": true,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 109,
+          "union": 296
+        },
+        "fusion": {
+          "score": 0.3021190950601566,
+          "flagged": true,
+          "peak": [
+            52,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 81,
+          "union": 276
+        },
+        "relative": {
+          "score": 6.1659562471436296,
+          "flagged": true,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 95,
+          "union": 280
+        },
+        "adaptive": {
+          "score": 6.211297465533745,
+          "flagged": true,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 83,
+          "union": 261
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b02885df0319.jpg",
+      "truth": "defect",
+      "ms": 51.61658092401922,
+      "methods": {
+        "coarse": {
+          "score": 0.31361230208379465,
+          "flagged": true,
+          "peak": [
+            83,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 116
+        },
+        "one": {
+          "score": 0.3143106396423607,
+          "flagged": true,
+          "peak": [
+            53,
+            33
+          ],
+          "mask_hit": true,
+          "intersection": 33,
+          "union": 100
+        },
+        "bank": {
+          "score": 0.2778831953864272,
+          "flagged": true,
+          "peak": [
+            53,
+            33
+          ],
+          "mask_hit": true,
+          "intersection": 33,
+          "union": 100
+        },
+        "fusion": {
+          "score": 0.26532085376178344,
+          "flagged": true,
+          "peak": [
+            85,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 30,
+          "union": 92
+        },
+        "relative": {
+          "score": 6.121525008503983,
+          "flagged": true,
+          "peak": [
+            53,
+            33
+          ],
+          "mask_hit": true,
+          "intersection": 36,
+          "union": 113
+        },
+        "adaptive": {
+          "score": 7.076035825217643,
+          "flagged": true,
+          "peak": [
+            53,
+            33
+          ],
+          "mask_hit": true,
+          "intersection": 35,
+          "union": 148
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b0795cf06eca.jpg",
+      "truth": "defect",
+      "ms": 50.53296498954296,
+      "methods": {
+        "coarse": {
+          "score": 0.17178876216455205,
+          "flagged": false,
+          "peak": [
+            36,
+            116
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "one": {
+          "score": 0.20712690546018322,
+          "flagged": false,
+          "peak": [
+            57,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.1642323529302347,
+          "flagged": false,
+          "peak": [
+            57,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.12114902749294187,
+          "flagged": false,
+          "peak": [
+            58,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 6
+        },
+        "relative": {
+          "score": 3.7783988001869946,
+          "flagged": false,
+          "peak": [
+            57,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "adaptive": {
+          "score": 4.027461527324304,
+          "flagged": false,
+          "peak": [
+            57,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b0ee5c412626.jpg",
+      "truth": "defect",
+      "ms": 50.996951991692185,
+      "methods": {
+        "coarse": {
+          "score": 0.14354966167451405,
+          "flagged": false,
+          "peak": [
+            99,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 29
+        },
+        "one": {
+          "score": 0.138788481401961,
+          "flagged": false,
+          "peak": [
+            98,
+            42
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 29
+        },
+        "bank": {
+          "score": 0.11461999953338285,
+          "flagged": false,
+          "peak": [
+            37,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 29
+        },
+        "fusion": {
+          "score": 0.11774445806698101,
+          "flagged": false,
+          "peak": [
+            99,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 29
+        },
+        "relative": {
+          "score": 2.798316996272017,
+          "flagged": false,
+          "peak": [
+            37,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 29
+        },
+        "adaptive": {
+          "score": 3.3528199050484635,
+          "flagged": false,
+          "peak": [
+            99,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 29
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b163012e118c.jpg",
+      "truth": "defect",
+      "ms": 51.00115016102791,
+      "methods": {
+        "coarse": {
+          "score": 0.12869444012460185,
+          "flagged": false,
+          "peak": [
+            124,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "one": {
+          "score": 0.13276467027097213,
+          "flagged": false,
+          "peak": [
+            61,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "bank": {
+          "score": 0.1051676355574916,
+          "flagged": false,
+          "peak": [
+            61,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "fusion": {
+          "score": 0.09642316232912423,
+          "flagged": false,
+          "peak": [
+            123,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "relative": {
+          "score": 2.898119609530379,
+          "flagged": false,
+          "peak": [
+            61,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "adaptive": {
+          "score": 3.3428932021303877,
+          "flagged": false,
+          "peak": [
+            124,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b287b06cc102.jpg",
+      "truth": "defect",
+      "ms": 50.23290403187275,
+      "methods": {
+        "coarse": {
+          "score": 0.3993625139317861,
+          "flagged": true,
+          "peak": [
+            43,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 45,
+          "union": 191
+        },
+        "one": {
+          "score": 0.29446344622751564,
+          "flagged": true,
+          "peak": [
+            42,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 28,
+          "union": 139
+        },
+        "bank": {
+          "score": 0.2707597047272252,
+          "flagged": true,
+          "peak": [
+            42,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 151
+        },
+        "fusion": {
+          "score": 0.3178117675933896,
+          "flagged": true,
+          "peak": [
+            43,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 46,
+          "union": 165
+        },
+        "relative": {
+          "score": 5.536438360446837,
+          "flagged": true,
+          "peak": [
+            42,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 158
+        },
+        "adaptive": {
+          "score": 6.844751779626056,
+          "flagged": true,
+          "peak": [
+            43,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 41,
+          "union": 174
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b3b0e8f01f6d.jpg",
+      "truth": "defect",
+      "ms": 51.524137146770954,
+      "methods": {
+        "coarse": {
+          "score": 0.18855000323638682,
+          "flagged": false,
+          "peak": [
+            51,
+            35
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 83
+        },
+        "one": {
+          "score": 0.260358492139636,
+          "flagged": false,
+          "peak": [
+            49,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        },
+        "bank": {
+          "score": 0.19872392332408487,
+          "flagged": false,
+          "peak": [
+            49,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        },
+        "fusion": {
+          "score": 0.16304250874715606,
+          "flagged": false,
+          "peak": [
+            50,
+            37
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 83
+        },
+        "relative": {
+          "score": 4.755025373726356,
+          "flagged": false,
+          "peak": [
+            49,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        },
+        "adaptive": {
+          "score": 5.04255409793156,
+          "flagged": false,
+          "peak": [
+            49,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b48960ea20d7.jpg",
+      "truth": "defect",
+      "ms": 51.4031988568604,
+      "methods": {
+        "coarse": {
+          "score": 0.14398249102438368,
+          "flagged": false,
+          "peak": [
+            36,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "one": {
+          "score": 0.1796964739517468,
+          "flagged": false,
+          "peak": [
+            41,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 31
+        },
+        "bank": {
+          "score": 0.1471182378690417,
+          "flagged": false,
+          "peak": [
+            81,
+            106
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "fusion": {
+          "score": 0.1097557263039961,
+          "flagged": false,
+          "peak": [
+            82,
+            106
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "relative": {
+          "score": 3.252854999972553,
+          "flagged": false,
+          "peak": [
+            81,
+            106
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "adaptive": {
+          "score": 3.2786259302278844,
+          "flagged": false,
+          "peak": [
+            81,
+            106
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/b6d7208c87ae.jpg",
+      "truth": "defect",
+      "ms": 50.56937993504107,
+      "methods": {
+        "coarse": {
+          "score": 0.43460544071546414,
+          "flagged": true,
+          "peak": [
+            83,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 264,
+          "union": 2910
+        },
+        "one": {
+          "score": 0.3760669091489257,
+          "flagged": true,
+          "peak": [
+            81,
+            42
+          ],
+          "mask_hit": false,
+          "intersection": 355,
+          "union": 2733
+        },
+        "bank": {
+          "score": 0.36415357778712015,
+          "flagged": true,
+          "peak": [
+            65,
+            101
+          ],
+          "mask_hit": true,
+          "intersection": 488,
+          "union": 2758
+        },
+        "fusion": {
+          "score": 0.3725794744564266,
+          "flagged": true,
+          "peak": [
+            81,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 434,
+          "union": 2818
+        },
+        "relative": {
+          "score": 5.748478764440955,
+          "flagged": true,
+          "peak": [
+            65,
+            101
+          ],
+          "mask_hit": true,
+          "intersection": 171,
+          "union": 2676
+        },
+        "adaptive": {
+          "score": 5.764299686362103,
+          "flagged": true,
+          "peak": [
+            65,
+            101
+          ],
+          "mask_hit": true,
+          "intersection": 53,
+          "union": 2616
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/bc9b086e9806.jpg",
+      "truth": "defect",
+      "ms": 51.14831496030092,
+      "methods": {
+        "coarse": {
+          "score": 0.4391497933283085,
+          "flagged": true,
+          "peak": [
+            20,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 386,
+          "union": 4581
+        },
+        "one": {
+          "score": 0.4293475174685804,
+          "flagged": true,
+          "peak": [
+            53,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 554,
+          "union": 4439
+        },
+        "bank": {
+          "score": 0.41715317964553833,
+          "flagged": true,
+          "peak": [
+            53,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 667,
+          "union": 4436
+        },
+        "fusion": {
+          "score": 0.41631437747216804,
+          "flagged": true,
+          "peak": [
+            20,
+            62
+          ],
+          "mask_hit": false,
+          "intersection": 512,
+          "union": 4562
+        },
+        "relative": {
+          "score": 4.257826020077961,
+          "flagged": false,
+          "peak": [
+            53,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3539
+        },
+        "adaptive": {
+          "score": 4.257826020077961,
+          "flagged": false,
+          "peak": [
+            53,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 3539
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/bd24dbac034f.jpg",
+      "truth": "defect",
+      "ms": 50.56120012886822,
+      "methods": {
+        "coarse": {
+          "score": 0.21424271075463877,
+          "flagged": false,
+          "peak": [
+            60,
+            27
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        },
+        "one": {
+          "score": 0.2806674779915228,
+          "flagged": false,
+          "peak": [
+            57,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "bank": {
+          "score": 0.21896215519163667,
+          "flagged": false,
+          "peak": [
+            77,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "fusion": {
+          "score": 0.19188198847014729,
+          "flagged": false,
+          "peak": [
+            61,
+            29
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        },
+        "relative": {
+          "score": 4.5066001357101815,
+          "flagged": false,
+          "peak": [
+            77,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "adaptive": {
+          "score": 4.584154102860428,
+          "flagged": false,
+          "peak": [
+            77,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/be6ed16bfdab.jpg",
+      "truth": "defect",
+      "ms": 51.44360801205039,
+      "methods": {
+        "coarse": {
+          "score": 0.22027904431267484,
+          "flagged": false,
+          "peak": [
+            44,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2915
+        },
+        "one": {
+          "score": 0.2775328818072633,
+          "flagged": false,
+          "peak": [
+            41,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2915
+        },
+        "bank": {
+          "score": 0.25912969632119665,
+          "flagged": true,
+          "peak": [
+            42,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 62,
+          "union": 2929
+        },
+        "fusion": {
+          "score": 0.2225044992093633,
+          "flagged": false,
+          "peak": [
+            42,
+            92
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2915
+        },
+        "relative": {
+          "score": 5.516782434975228,
+          "flagged": true,
+          "peak": [
+            42,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 71,
+          "union": 2932
+        },
+        "adaptive": {
+          "score": 5.728675708538148,
+          "flagged": true,
+          "peak": [
+            42,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 52,
+          "union": 2926
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/c261f4aa7269.jpg",
+      "truth": "defect",
+      "ms": 50.954782171174884,
+      "methods": {
+        "coarse": {
+          "score": 0.20259764099993358,
+          "flagged": false,
+          "peak": [
+            19,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 68
+        },
+        "one": {
+          "score": 0.281649240815058,
+          "flagged": true,
+          "peak": [
+            26,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 146
+        },
+        "bank": {
+          "score": 0.22191454097628593,
+          "flagged": false,
+          "peak": [
+            26,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 68
+        },
+        "fusion": {
+          "score": 0.19833701821725544,
+          "flagged": false,
+          "peak": [
+            28,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 68
+        },
+        "relative": {
+          "score": 4.217726817945155,
+          "flagged": false,
+          "peak": [
+            26,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 68
+        },
+        "adaptive": {
+          "score": 4.217726817945155,
+          "flagged": false,
+          "peak": [
+            26,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 68
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/c2aed72e54a2.jpg",
+      "truth": "defect",
+      "ms": 50.12022401206195,
+      "methods": {
+        "coarse": {
+          "score": 0.14891513473376994,
+          "flagged": false,
+          "peak": [
+            84,
+            51
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 268
+        },
+        "one": {
+          "score": 0.22356135434493785,
+          "flagged": false,
+          "peak": [
+            85,
+            46
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 268
+        },
+        "bank": {
+          "score": 0.19961592963919406,
+          "flagged": false,
+          "peak": [
+            85,
+            46
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 268
+        },
+        "fusion": {
+          "score": 0.16533097715639486,
+          "flagged": false,
+          "peak": [
+            85,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 268
+        },
+        "relative": {
+          "score": 4.773008023820272,
+          "flagged": false,
+          "peak": [
+            85,
+            46
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 268
+        },
+        "adaptive": {
+          "score": 4.843968064319797,
+          "flagged": false,
+          "peak": [
+            85,
+            46
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 268
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/c69db600da57.jpg",
+      "truth": "defect",
+      "ms": 51.699466072022915,
+      "methods": {
+        "coarse": {
+          "score": 0.3191148536961253,
+          "flagged": true,
+          "peak": [
+            91,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 45,
+          "union": 136
+        },
+        "one": {
+          "score": 0.31757872951466865,
+          "flagged": true,
+          "peak": [
+            86,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 56,
+          "union": 132
+        },
+        "bank": {
+          "score": 0.2929293214366203,
+          "flagged": true,
+          "peak": [
+            86,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 58,
+          "union": 141
+        },
+        "fusion": {
+          "score": 0.292919368460411,
+          "flagged": true,
+          "peak": [
+            89,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 61,
+          "union": 127
+        },
+        "relative": {
+          "score": 7.435724560807391,
+          "flagged": true,
+          "peak": [
+            86,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 65,
+          "union": 209
+        },
+        "adaptive": {
+          "score": 7.771234265187892,
+          "flagged": true,
+          "peak": [
+            86,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 63,
+          "union": 220
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/c9fe48626ed2.jpg",
+      "truth": "defect",
+      "ms": 51.04623083025217,
+      "methods": {
+        "coarse": {
+          "score": 0.3393129953523962,
+          "flagged": true,
+          "peak": [
+            52,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 77,
+          "union": 2894
+        },
+        "one": {
+          "score": 0.2892703884621946,
+          "flagged": true,
+          "peak": [
+            54,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 2868
+        },
+        "bank": {
+          "score": 0.2590202697348304,
+          "flagged": true,
+          "peak": [
+            54,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 2870
+        },
+        "fusion": {
+          "score": 0.27104074480693513,
+          "flagged": true,
+          "peak": [
+            54,
+            108
+          ],
+          "mask_hit": true,
+          "intersection": 49,
+          "union": 2873
+        },
+        "relative": {
+          "score": 4.216922457625226,
+          "flagged": false,
+          "peak": [
+            54,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2851
+        },
+        "adaptive": {
+          "score": 4.542467951774597,
+          "flagged": false,
+          "peak": [
+            54,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 2851
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/cdac067f3849.jpg",
+      "truth": "defect",
+      "ms": 51.520626060664654,
+      "methods": {
+        "coarse": {
+          "score": 0.36861864768150376,
+          "flagged": true,
+          "peak": [
+            59,
+            27
+          ],
+          "mask_hit": false,
+          "intersection": 100,
+          "union": 2590
+        },
+        "one": {
+          "score": 0.3944117190634332,
+          "flagged": true,
+          "peak": [
+            61,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 239,
+          "union": 2631
+        },
+        "bank": {
+          "score": 0.3731435237497818,
+          "flagged": true,
+          "peak": [
+            61,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 244,
+          "union": 2651
+        },
+        "fusion": {
+          "score": 0.35677848810829765,
+          "flagged": true,
+          "peak": [
+            60,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 177,
+          "union": 2619
+        },
+        "relative": {
+          "score": 6.534790303648972,
+          "flagged": true,
+          "peak": [
+            61,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 185,
+          "union": 2588
+        },
+        "adaptive": {
+          "score": 6.608275166371974,
+          "flagged": true,
+          "peak": [
+            61,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 98,
+          "union": 2534
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/ce224ee401db.jpg",
+      "truth": "defect",
+      "ms": 51.306270994246006,
+      "methods": {
+        "coarse": {
+          "score": 0.30778177155227193,
+          "flagged": true,
+          "peak": [
+            75,
+            44
+          ],
+          "mask_hit": true,
+          "intersection": 16,
+          "union": 163
+        },
+        "one": {
+          "score": 0.23424103974205693,
+          "flagged": false,
+          "peak": [
+            74,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "bank": {
+          "score": 0.2145783942101932,
+          "flagged": false,
+          "peak": [
+            74,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "fusion": {
+          "score": 0.22516701397735897,
+          "flagged": false,
+          "peak": [
+            74,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 85
+        },
+        "relative": {
+          "score": 5.316292886326953,
+          "flagged": true,
+          "peak": [
+            74,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 25,
+          "union": 143
+        },
+        "adaptive": {
+          "score": 6.3275679756955405,
+          "flagged": true,
+          "peak": [
+            74,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 22,
+          "union": 182
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/ce873dac0bdf.jpg",
+      "truth": "defect",
+      "ms": 51.65390204638243,
+      "methods": {
+        "coarse": {
+          "score": 0.19104389010406123,
+          "flagged": false,
+          "peak": [
+            11,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 26
+        },
+        "one": {
+          "score": 0.21152204275131226,
+          "flagged": false,
+          "peak": [
+            37,
+            29
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 26
+        },
+        "bank": {
+          "score": 0.1863452861221825,
+          "flagged": false,
+          "peak": [
+            81,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 26
+        },
+        "fusion": {
+          "score": 0.16848538788716969,
+          "flagged": false,
+          "peak": [
+            36,
+            28
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 26
+        },
+        "relative": {
+          "score": 3.6778046808591704,
+          "flagged": false,
+          "peak": [
+            81,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 26
+        },
+        "adaptive": {
+          "score": 3.6778046808591704,
+          "flagged": false,
+          "peak": [
+            81,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 26
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d06256a7517f.jpg",
+      "truth": "defect",
+      "ms": 51.69665301218629,
+      "methods": {
+        "coarse": {
+          "score": 0.26089049085247806,
+          "flagged": false,
+          "peak": [
+            67,
+            44
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 42
+        },
+        "one": {
+          "score": 0.27074707608397414,
+          "flagged": false,
+          "peak": [
+            65,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 42
+        },
+        "bank": {
+          "score": 0.2526788120044441,
+          "flagged": true,
+          "peak": [
+            65,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 36,
+          "union": 92
+        },
+        "fusion": {
+          "score": 0.22641705712530671,
+          "flagged": false,
+          "peak": [
+            66,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 42
+        },
+        "relative": {
+          "score": 5.334476345922889,
+          "flagged": true,
+          "peak": [
+            65,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 37,
+          "union": 98
+        },
+        "adaptive": {
+          "score": 5.990984192708644,
+          "flagged": true,
+          "peak": [
+            67,
+            44
+          ],
+          "mask_hit": true,
+          "intersection": 35,
+          "union": 97
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d277136d75f9.jpg",
+      "truth": "defect",
+      "ms": 51.02211679331958,
+      "methods": {
+        "coarse": {
+          "score": 0.2660031873823666,
+          "flagged": false,
+          "peak": [
+            107,
+            35
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 56
+        },
+        "one": {
+          "score": 0.22671908503625451,
+          "flagged": false,
+          "peak": [
+            102,
+            38
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 56
+        },
+        "bank": {
+          "score": 0.21216999612203458,
+          "flagged": false,
+          "peak": [
+            70,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 56
+        },
+        "fusion": {
+          "score": 0.23090957068815465,
+          "flagged": false,
+          "peak": [
+            101,
+            36
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 56
+        },
+        "relative": {
+          "score": 4.6590033885909286,
+          "flagged": false,
+          "peak": [
+            70,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 56
+        },
+        "adaptive": {
+          "score": 4.695505060800692,
+          "flagged": false,
+          "peak": [
+            70,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 56
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d328d6c4024f.jpg",
+      "truth": "defect",
+      "ms": 51.54399899765849,
+      "methods": {
+        "coarse": {
+          "score": 0.11463466754592047,
+          "flagged": false,
+          "peak": [
+            84,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 15
+        },
+        "one": {
+          "score": 0.23640685719324323,
+          "flagged": false,
+          "peak": [
+            69,
+            98
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 15
+        },
+        "bank": {
+          "score": 0.15894817937983247,
+          "flagged": false,
+          "peak": [
+            69,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 15
+        },
+        "fusion": {
+          "score": 0.11408331340587721,
+          "flagged": false,
+          "peak": [
+            85,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 15
+        },
+        "relative": {
+          "score": 4.56840651645893,
+          "flagged": false,
+          "peak": [
+            69,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 15
+        },
+        "adaptive": {
+          "score": 4.580034314132318,
+          "flagged": false,
+          "peak": [
+            69,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 15
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d469a52e1e58.jpg",
+      "truth": "defect",
+      "ms": 51.52396997436881,
+      "methods": {
+        "coarse": {
+          "score": 0.11612798782383524,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 11
+        },
+        "one": {
+          "score": 0.2074643170869932,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "bank": {
+          "score": 0.1471341494016531,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "fusion": {
+          "score": 0.11412370236726796,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "relative": {
+          "score": 3.7576237480814862,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "adaptive": {
+          "score": 3.7678680856053424,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d7356ca56cf1.jpg",
+      "truth": "defect",
+      "ms": 51.79981701076031,
+      "methods": {
+        "coarse": {
+          "score": 0.28683532129337147,
+          "flagged": false,
+          "peak": [
+            68,
+            44
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 101
+        },
+        "one": {
+          "score": 0.2582903621581996,
+          "flagged": false,
+          "peak": [
+            70,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 101
+        },
+        "bank": {
+          "score": 0.2521506268985388,
+          "flagged": true,
+          "peak": [
+            70,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 35,
+          "union": 134
+        },
+        "fusion": {
+          "score": 0.26362381711965654,
+          "flagged": true,
+          "peak": [
+            69,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 35,
+          "union": 137
+        },
+        "relative": {
+          "score": 6.149591565132141,
+          "flagged": true,
+          "peak": [
+            70,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 82,
+          "union": 161
+        },
+        "adaptive": {
+          "score": 7.01717934375856,
+          "flagged": true,
+          "peak": [
+            68,
+            44
+          ],
+          "mask_hit": false,
+          "intersection": 79,
+          "union": 195
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d82848ffee5c.jpg",
+      "truth": "defect",
+      "ms": 51.04821105487645,
+      "methods": {
+        "coarse": {
+          "score": 0.3271506597719541,
+          "flagged": true,
+          "peak": [
+            91,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 55,
+          "union": 3398
+        },
+        "one": {
+          "score": 0.34047520923905256,
+          "flagged": true,
+          "peak": [
+            93,
+            69
+          ],
+          "mask_hit": false,
+          "intersection": 91,
+          "union": 3397
+        },
+        "bank": {
+          "score": 0.32010010429998725,
+          "flagged": true,
+          "peak": [
+            93,
+            69
+          ],
+          "mask_hit": false,
+          "intersection": 139,
+          "union": 3389
+        },
+        "fusion": {
+          "score": 0.3135408023145141,
+          "flagged": true,
+          "peak": [
+            92,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 75,
+          "union": 3400
+        },
+        "relative": {
+          "score": 5.12567234330061,
+          "flagged": true,
+          "peak": [
+            93,
+            69
+          ],
+          "mask_hit": false,
+          "intersection": 55,
+          "union": 3373
+        },
+        "adaptive": {
+          "score": 5.13160474998195,
+          "flagged": false,
+          "peak": [
+            93,
+            69
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 3347
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/d99381f33c0a.jpg",
+      "truth": "defect",
+      "ms": 50.49240402877331,
+      "methods": {
+        "coarse": {
+          "score": 0.16698537221769008,
+          "flagged": false,
+          "peak": [
+            27,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "one": {
+          "score": 0.22143021934643026,
+          "flagged": false,
+          "peak": [
+            65,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 10
+        },
+        "bank": {
+          "score": 0.14794433216859654,
+          "flagged": false,
+          "peak": [
+            65,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 10
+        },
+        "fusion": {
+          "score": 0.13657613089535295,
+          "flagged": false,
+          "peak": [
+            66,
+            98
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "relative": {
+          "score": 3.3397547253748265,
+          "flagged": false,
+          "peak": [
+            65,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 10
+        },
+        "adaptive": {
+          "score": 3.6657190235649666,
+          "flagged": false,
+          "peak": [
+            65,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 10
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/de5688c0b93f.jpg",
+      "truth": "defect",
+      "ms": 50.767787033692,
+      "methods": {
+        "coarse": {
+          "score": 0.13900954380813169,
+          "flagged": false,
+          "peak": [
+            59,
+            67
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        },
+        "one": {
+          "score": 0.1812102832808727,
+          "flagged": false,
+          "peak": [
+            57,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "bank": {
+          "score": 0.15338262706631567,
+          "flagged": false,
+          "peak": [
+            57,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "fusion": {
+          "score": 0.12821490013199607,
+          "flagged": false,
+          "peak": [
+            58,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "relative": {
+          "score": 4.071896486166047,
+          "flagged": false,
+          "peak": [
+            57,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "adaptive": {
+          "score": 4.399226854487163,
+          "flagged": false,
+          "peak": [
+            57,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/e0377d2905c2.jpg",
+      "truth": "defect",
+      "ms": 51.515877014026046,
+      "methods": {
+        "coarse": {
+          "score": 0.18759249709546566,
+          "flagged": false,
+          "peak": [
+            59,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 19
+        },
+        "one": {
+          "score": 0.24196978603921285,
+          "flagged": false,
+          "peak": [
+            58,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        },
+        "bank": {
+          "score": 0.19834994283936372,
+          "flagged": false,
+          "peak": [
+            58,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        },
+        "fusion": {
+          "score": 0.17711622781324676,
+          "flagged": false,
+          "peak": [
+            59,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 19
+        },
+        "relative": {
+          "score": 4.592969309992906,
+          "flagged": false,
+          "peak": [
+            58,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        },
+        "adaptive": {
+          "score": 4.90849386482704,
+          "flagged": false,
+          "peak": [
+            58,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/e181a1c0f606.jpg",
+      "truth": "defect",
+      "ms": 50.231612054631114,
+      "methods": {
+        "coarse": {
+          "score": 0.18990497781736096,
+          "flagged": false,
+          "peak": [
+            0,
+            36
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        },
+        "one": {
+          "score": 0.2000413880479045,
+          "flagged": false,
+          "peak": [
+            42,
+            46
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 36
+        },
+        "bank": {
+          "score": 0.15513239501089585,
+          "flagged": false,
+          "peak": [
+            41,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 36
+        },
+        "fusion": {
+          "score": 0.1376586842645959,
+          "flagged": false,
+          "peak": [
+            3,
+            38
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        },
+        "relative": {
+          "score": 3.7797625791735765,
+          "flagged": false,
+          "peak": [
+            41,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 36
+        },
+        "adaptive": {
+          "score": 4.257601761236423,
+          "flagged": false,
+          "peak": [
+            41,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 36
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/e4c78947450c.jpg",
+      "truth": "defect",
+      "ms": 51.00100603885949,
+      "methods": {
+        "coarse": {
+          "score": 0.155583402550802,
+          "flagged": false,
+          "peak": [
+            100,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 9
+        },
+        "one": {
+          "score": 0.15488028953351626,
+          "flagged": false,
+          "peak": [
+            61,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 9
+        },
+        "bank": {
+          "score": 0.13957910085233247,
+          "flagged": false,
+          "peak": [
+            61,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 9
+        },
+        "fusion": {
+          "score": 0.12922218083063278,
+          "flagged": false,
+          "peak": [
+            100,
+            77
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 9
+        },
+        "relative": {
+          "score": 3.6250534304758397,
+          "flagged": false,
+          "peak": [
+            61,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 9
+        },
+        "adaptive": {
+          "score": 4.098896583405937,
+          "flagged": false,
+          "peak": [
+            61,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 9
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/ebac25ff4480.jpg",
+      "truth": "defect",
+      "ms": 51.383021054789424,
+      "methods": {
+        "coarse": {
+          "score": 0.34135528272244986,
+          "flagged": true,
+          "peak": [
+            51,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 71,
+          "union": 3816
+        },
+        "one": {
+          "score": 0.4342062898525378,
+          "flagged": true,
+          "peak": [
+            50,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 268,
+          "union": 3814
+        },
+        "bank": {
+          "score": 0.38779905438423157,
+          "flagged": true,
+          "peak": [
+            50,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 221,
+          "union": 3810
+        },
+        "fusion": {
+          "score": 0.34280693694585707,
+          "flagged": true,
+          "peak": [
+            51,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 137,
+          "union": 3807
+        },
+        "relative": {
+          "score": 6.448089614147094,
+          "flagged": true,
+          "peak": [
+            50,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 143,
+          "union": 3794
+        },
+        "adaptive": {
+          "score": 6.453260122275934,
+          "flagged": true,
+          "peak": [
+            50,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 96,
+          "union": 3779
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/efd093f362df.jpg",
+      "truth": "defect",
+      "ms": 50.69494410417974,
+      "methods": {
+        "coarse": {
+          "score": 0.25943637848263834,
+          "flagged": false,
+          "peak": [
+            67,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 94
+        },
+        "one": {
+          "score": 0.3283544548946183,
+          "flagged": true,
+          "peak": [
+            69,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 79,
+          "union": 138
+        },
+        "bank": {
+          "score": 0.32587204464688535,
+          "flagged": true,
+          "peak": [
+            69,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 85,
+          "union": 156
+        },
+        "fusion": {
+          "score": 0.28567523872706946,
+          "flagged": true,
+          "peak": [
+            68,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 78,
+          "union": 123
+        },
+        "relative": {
+          "score": 7.351329663904702,
+          "flagged": true,
+          "peak": [
+            69,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 90,
+          "union": 173
+        },
+        "adaptive": {
+          "score": 7.377823707534046,
+          "flagged": true,
+          "peak": [
+            69,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 156
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/f15c81ce68a5.jpg",
+      "truth": "defect",
+      "ms": 51.06783099472523,
+      "methods": {
+        "coarse": {
+          "score": 0.17507426268080387,
+          "flagged": false,
+          "peak": [
+            12,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "one": {
+          "score": 0.2088191902673826,
+          "flagged": false,
+          "peak": [
+            49,
+            74
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "bank": {
+          "score": 0.1500350910170776,
+          "flagged": false,
+          "peak": [
+            70,
+            102
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "fusion": {
+          "score": 0.14385216465083564,
+          "flagged": false,
+          "peak": [
+            45,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 18
+        },
+        "relative": {
+          "score": 3.4246215849387935,
+          "flagged": false,
+          "peak": [
+            70,
+            102
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "adaptive": {
+          "score": 3.5132315798503595,
+          "flagged": false,
+          "peak": [
+            70,
+            102
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/f3ffda4c0f39.jpg",
+      "truth": "defect",
+      "ms": 51.25469388440251,
+      "methods": {
+        "coarse": {
+          "score": 0.27714731671461246,
+          "flagged": false,
+          "peak": [
+            43,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        },
+        "one": {
+          "score": 0.24044810635287586,
+          "flagged": false,
+          "peak": [
+            41,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "bank": {
+          "score": 0.21983309235514664,
+          "flagged": false,
+          "peak": [
+            41,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "fusion": {
+          "score": 0.21720073790085026,
+          "flagged": false,
+          "peak": [
+            42,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "relative": {
+          "score": 3.832809733181465,
+          "flagged": false,
+          "peak": [
+            41,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "adaptive": {
+          "score": 4.405323999684032,
+          "flagged": false,
+          "peak": [
+            41,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/f85221926ac7.jpg",
+      "truth": "defect",
+      "ms": 50.343608018010855,
+      "methods": {
+        "coarse": {
+          "score": 0.12467732975577436,
+          "flagged": false,
+          "peak": [
+            43,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "one": {
+          "score": 0.25503520304109994,
+          "flagged": false,
+          "peak": [
+            69,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.17097877184065377,
+          "flagged": false,
+          "peak": [
+            70,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.1180573988524152,
+          "flagged": false,
+          "peak": [
+            42,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "relative": {
+          "score": 4.47323894936864,
+          "flagged": false,
+          "peak": [
+            70,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "adaptive": {
+          "score": 4.4961663659025985,
+          "flagged": false,
+          "peak": [
+            70,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/f85b94bd4a3d.jpg",
+      "truth": "defect",
+      "ms": 50.64824316650629,
+      "methods": {
+        "coarse": {
+          "score": 0.24076540668199703,
+          "flagged": false,
+          "peak": [
+            52,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 11
+        },
+        "one": {
+          "score": 0.18248652366966736,
+          "flagged": false,
+          "peak": [
+            49,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "bank": {
+          "score": 0.1613314254436551,
+          "flagged": false,
+          "peak": [
+            49,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "fusion": {
+          "score": 0.18095103224239698,
+          "flagged": false,
+          "peak": [
+            50,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "relative": {
+          "score": 3.6637276934414373,
+          "flagged": false,
+          "peak": [
+            49,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 11
+        },
+        "adaptive": {
+          "score": 5.006327097008868,
+          "flagged": false,
+          "peak": [
+            52,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 11
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/faf6c0d77102.jpg",
+      "truth": "defect",
+      "ms": 49.925004132092,
+      "methods": {
+        "coarse": {
+          "score": 0.25398108535786956,
+          "flagged": false,
+          "peak": [
+            83,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 224
+        },
+        "one": {
+          "score": 0.4087641715276532,
+          "flagged": true,
+          "peak": [
+            81,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 165,
+          "union": 246
+        },
+        "bank": {
+          "score": 0.3204567069869216,
+          "flagged": true,
+          "peak": [
+            81,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 142,
+          "union": 237
+        },
+        "fusion": {
+          "score": 0.27572964277209305,
+          "flagged": true,
+          "peak": [
+            81,
+            92
+          ],
+          "mask_hit": true,
+          "intersection": 91,
+          "union": 224
+        },
+        "relative": {
+          "score": 5.408739997119438,
+          "flagged": true,
+          "peak": [
+            81,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 101,
+          "union": 226
+        },
+        "adaptive": {
+          "score": 5.408739997119438,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 224
+        }
+      },
+      "family": "fryum"
+    },
+    {
+      "image": "test/defect/ff4977b8b80f.jpg",
+      "truth": "defect",
+      "ms": 51.19600100442767,
+      "methods": {
+        "coarse": {
+          "score": 0.1322400832957611,
+          "flagged": false,
+          "peak": [
+            84,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 83
+        },
+        "one": {
+          "score": 0.15279817435799575,
+          "flagged": false,
+          "peak": [
+            41,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        },
+        "bank": {
+          "score": 0.12044168240958597,
+          "flagged": false,
+          "peak": [
+            41,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        },
+        "fusion": {
+          "score": 0.11489050753596353,
+          "flagged": false,
+          "peak": [
+            82,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 83
+        },
+        "relative": {
+          "score": 2.7969655118337493,
+          "flagged": false,
+          "peak": [
+            41,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        },
+        "adaptive": {
+          "score": 3.082350806492131,
+          "flagged": false,
+          "peak": [
+            41,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 83
+        }
+      },
+      "family": "fryum"
+    }
+  ]
+}

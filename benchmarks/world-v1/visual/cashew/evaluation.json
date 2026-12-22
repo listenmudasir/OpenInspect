@@ -1,0 +1,5249 @@
+{
+  "lock": "1a1175e0db6c28a0cf5fc233acb3803dfa6a84c9bdedd7f22325279cf9e2d065",
+  "status": "SHADOW_ONLY",
+  "operating": {
+    "coarse": {
+      "tp": 32,
+      "fp": 1,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.64,
+      "escape": 0.36,
+      "false_call": 0.04,
+      "precision": 0.9696969696969697,
+      "f1": 0.7710843373493976,
+      "recall_lower": 0.5142308487992056,
+      "false_upper": 0.17612071060451795,
+      "auroc": 0.8952,
+      "masks": 50,
+      "miou": 0.12472186513533379,
+      "families": {
+        "cashew": {
+          "flagged": 32,
+          "total": 50
+        }
+      },
+      "mask_hits": 14,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "one": {
+      "tp": 38,
+      "fp": 2,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.76,
+      "escape": 0.24,
+      "false_call": 0.08,
+      "precision": 0.95,
+      "f1": 0.8444444444444444,
+      "recall_lower": 0.6403443031678802,
+      "false_upper": 0.23103993395814382,
+      "auroc": 0.9208,
+      "masks": 50,
+      "miou": 0.2018445501409016,
+      "families": {
+        "cashew": {
+          "flagged": 38,
+          "total": 50
+        }
+      },
+      "mask_hits": 27,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "bank": {
+      "tp": 30,
+      "fp": 2,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.6,
+      "escape": 0.4,
+      "false_call": 0.08,
+      "precision": 0.9375,
+      "f1": 0.7317073170731707,
+      "recall_lower": 0.4738802511303559,
+      "false_upper": 0.23103993395814382,
+      "auroc": 0.9056000000000001,
+      "masks": 50,
+      "miou": 0.1869662088052892,
+      "families": {
+        "cashew": {
+          "flagged": 30,
+          "total": 50
+        }
+      },
+      "mask_hits": 25,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "fusion": {
+      "tp": 40,
+      "fp": 3,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.8,
+      "escape": 0.2,
+      "false_call": 0.12,
+      "precision": 0.9302325581395349,
+      "f1": 0.8602150537634409,
+      "recall_lower": 0.6844039385799969,
+      "false_upper": 0.28172250797771403,
+      "auroc": 0.9328,
+      "masks": 50,
+      "miou": 0.17605059183651275,
+      "families": {
+        "cashew": {
+          "flagged": 40,
+          "total": 50
+        }
+      },
+      "mask_hits": 28,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "relative": {
+      "tp": 17,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.34,
+      "escape": 0.66,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5074626865671642,
+      "recall_lower": 0.2295479615913552,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.8008,
+      "masks": 50,
+      "miou": 0.12811092933015628,
+      "families": {
+        "cashew": {
+          "flagged": 17,
+          "total": 50
+        }
+      },
+      "mask_hits": 17,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "adaptive": {
+      "tp": 27,
+      "fp": 1,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.54,
+      "escape": 0.46,
+      "false_call": 0.04,
+      "precision": 0.9642857142857143,
+      "f1": 0.6923076923076923,
+      "recall_lower": 0.41475724099677247,
+      "false_upper": 0.17612071060451795,
+      "auroc": 0.8944,
+      "masks": 50,
+      "miou": 0.1312872705827632,
+      "families": {
+        "cashew": {
+          "flagged": 27,
+          "total": 50
+        }
+      },
+      "mask_hits": 14,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    }
+  },
+  "aupro30": {
+    "coarse": 0.8667434602317272,
+    "one": 0.9506128125113091,
+    "bank": 0.949225068213785,
+    "fusion": 0.95025129168669,
+    "relative": 0.9362068920695449,
+    "adaptive": 0.9522711047832427
+  },
+  "p95_ms": 53.007131605409086,
+  "images_per_sec": 19.182873174601134,
+  "records": [
+    {
+      "image": "test/good/8c3dee8de24e.jpg",
+      "truth": "good",
+      "ms": 52.07239021547139,
+      "methods": {
+        "coarse": {
+          "score": 0.1238797070776544,
+          "flagged": false,
+          "peak": [
+            44,
+            76
+          ]
+        },
+        "one": {
+          "score": 0.1555683787276105,
+          "flagged": false,
+          "peak": [
+            33,
+            50
+          ]
+        },
+        "bank": {
+          "score": 0.11893472129978784,
+          "flagged": false,
+          "peak": [
+            61,
+            42
+          ]
+        },
+        "fusion": {
+          "score": 0.09752590686264562,
+          "flagged": false,
+          "peak": [
+            45,
+            76
+          ]
+        },
+        "relative": {
+          "score": 2.87294574481685,
+          "flagged": false,
+          "peak": [
+            61,
+            42
+          ]
+        },
+        "adaptive": {
+          "score": 3.0005487334437486,
+          "flagged": false,
+          "peak": [
+            44,
+            76
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/8df685a698e9.jpg",
+      "truth": "good",
+      "ms": 51.87583691440523,
+      "methods": {
+        "coarse": {
+          "score": 0.13010748875577274,
+          "flagged": false,
+          "peak": [
+            76,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.1587644211221032,
+          "flagged": false,
+          "peak": [
+            46,
+            42
+          ]
+        },
+        "bank": {
+          "score": 0.13991559896527267,
+          "flagged": false,
+          "peak": [
+            30,
+            41
+          ]
+        },
+        "fusion": {
+          "score": 0.10548474648740233,
+          "flagged": false,
+          "peak": [
+            42,
+            77
+          ]
+        },
+        "relative": {
+          "score": 3.3330878935209136,
+          "flagged": false,
+          "peak": [
+            30,
+            41
+          ]
+        },
+        "adaptive": {
+          "score": 3.4445777637202566,
+          "flagged": false,
+          "peak": [
+            30,
+            41
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/8e0f63aecbdc.jpg",
+      "truth": "good",
+      "ms": 52.12189699523151,
+      "methods": {
+        "coarse": {
+          "score": 0.10405332349785944,
+          "flagged": false,
+          "peak": [
+            76,
+            84
+          ]
+        },
+        "one": {
+          "score": 0.1510782407187834,
+          "flagged": false,
+          "peak": [
+            81,
+            85
+          ]
+        },
+        "bank": {
+          "score": 0.11266852883485759,
+          "flagged": false,
+          "peak": [
+            81,
+            85
+          ]
+        },
+        "fusion": {
+          "score": 0.098157949245921,
+          "flagged": false,
+          "peak": [
+            81,
+            85
+          ]
+        },
+        "relative": {
+          "score": 2.971722858708079,
+          "flagged": false,
+          "peak": [
+            81,
+            85
+          ]
+        },
+        "adaptive": {
+          "score": 2.9740756473890166,
+          "flagged": false,
+          "peak": [
+            81,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/8edb63207096.jpg",
+      "truth": "good",
+      "ms": 51.824770867824554,
+      "methods": {
+        "coarse": {
+          "score": 0.10905975521337695,
+          "flagged": false,
+          "peak": [
+            68,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.12336890481230689,
+          "flagged": false,
+          "peak": [
+            5,
+            105
+          ]
+        },
+        "bank": {
+          "score": 0.09542848206147915,
+          "flagged": false,
+          "peak": [
+            21,
+            57
+          ]
+        },
+        "fusion": {
+          "score": 0.08567462011990024,
+          "flagged": false,
+          "peak": [
+            69,
+            35
+          ]
+        },
+        "relative": {
+          "score": 2.3393724575275328,
+          "flagged": false,
+          "peak": [
+            21,
+            57
+          ]
+        },
+        "adaptive": {
+          "score": 2.418816961893221,
+          "flagged": false,
+          "peak": [
+            21,
+            57
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/8faf0bb80061.jpg",
+      "truth": "good",
+      "ms": 52.070277044549584,
+      "methods": {
+        "coarse": {
+          "score": 0.1063113278459485,
+          "flagged": false,
+          "peak": [
+            83,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.17087893015364322,
+          "flagged": false,
+          "peak": [
+            101,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.12689774874143483,
+          "flagged": false,
+          "peak": [
+            101,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.09447567651002872,
+          "flagged": false,
+          "peak": [
+            101,
+            70
+          ]
+        },
+        "relative": {
+          "score": 2.7987493247520634,
+          "flagged": false,
+          "peak": [
+            101,
+            70
+          ]
+        },
+        "adaptive": {
+          "score": 2.835528197811871,
+          "flagged": false,
+          "peak": [
+            101,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/93ffce08077e.jpg",
+      "truth": "good",
+      "ms": 51.744536962360144,
+      "methods": {
+        "coarse": {
+          "score": 0.13480279390223143,
+          "flagged": false,
+          "peak": [
+            124,
+            19
+          ]
+        },
+        "one": {
+          "score": 0.1780238368707459,
+          "flagged": false,
+          "peak": [
+            97,
+            62
+          ]
+        },
+        "bank": {
+          "score": 0.127581234067315,
+          "flagged": false,
+          "peak": [
+            97,
+            62
+          ]
+        },
+        "fusion": {
+          "score": 0.11561757058086919,
+          "flagged": false,
+          "peak": [
+            98,
+            61
+          ]
+        },
+        "relative": {
+          "score": 2.929598074133803,
+          "flagged": false,
+          "peak": [
+            97,
+            62
+          ]
+        },
+        "adaptive": {
+          "score": 3.0664733822752788,
+          "flagged": false,
+          "peak": [
+            97,
+            62
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/95681258567b.jpg",
+      "truth": "good",
+      "ms": 51.28692812286317,
+      "methods": {
+        "coarse": {
+          "score": 0.17641284698393286,
+          "flagged": false,
+          "peak": [
+            68,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.20425382256507874,
+          "flagged": true,
+          "peak": [
+            97,
+            69
+          ]
+        },
+        "bank": {
+          "score": 0.19239535718792822,
+          "flagged": true,
+          "peak": [
+            106,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.14995137556660465,
+          "flagged": true,
+          "peak": [
+            126,
+            70
+          ]
+        },
+        "relative": {
+          "score": 3.5176973793564774,
+          "flagged": false,
+          "peak": [
+            106,
+            53
+          ]
+        },
+        "adaptive": {
+          "score": 3.5176973793564774,
+          "flagged": false,
+          "peak": [
+            106,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9641e7a97673.jpg",
+      "truth": "good",
+      "ms": 52.0887600723654,
+      "methods": {
+        "coarse": {
+          "score": 0.10020721721939924,
+          "flagged": false,
+          "peak": [
+            116,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.14082244947189237,
+          "flagged": false,
+          "peak": [
+            57,
+            82
+          ]
+        },
+        "bank": {
+          "score": 0.10888353526228811,
+          "flagged": false,
+          "peak": [
+            57,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.08999454389076407,
+          "flagged": false,
+          "peak": [
+            92,
+            60
+          ]
+        },
+        "relative": {
+          "score": 2.6090314097520784,
+          "flagged": false,
+          "peak": [
+            57,
+            82
+          ]
+        },
+        "adaptive": {
+          "score": 2.6175951812325455,
+          "flagged": false,
+          "peak": [
+            57,
+            82
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9c9f9fefd456.jpg",
+      "truth": "good",
+      "ms": 70.74481900781393,
+      "methods": {
+        "coarse": {
+          "score": 0.1261758318670639,
+          "flagged": false,
+          "peak": [
+            83,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.1698442903778902,
+          "flagged": false,
+          "peak": [
+            73,
+            57
+          ]
+        },
+        "bank": {
+          "score": 0.13890333319219147,
+          "flagged": false,
+          "peak": [
+            85,
+            37
+          ]
+        },
+        "fusion": {
+          "score": 0.11379430143208039,
+          "flagged": false,
+          "peak": [
+            108,
+            37
+          ]
+        },
+        "relative": {
+          "score": 3.3906677292614447,
+          "flagged": false,
+          "peak": [
+            85,
+            37
+          ]
+        },
+        "adaptive": {
+          "score": 3.4399937652960055,
+          "flagged": false,
+          "peak": [
+            85,
+            37
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a328d668e216.jpg",
+      "truth": "good",
+      "ms": 50.98049505613744,
+      "methods": {
+        "coarse": {
+          "score": 0.17480093513320133,
+          "flagged": false,
+          "peak": [
+            52,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.1830413323350069,
+          "flagged": false,
+          "peak": [
+            58,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.14734661479185268,
+          "flagged": false,
+          "peak": [
+            58,
+            57
+          ]
+        },
+        "fusion": {
+          "score": 0.12902980034307734,
+          "flagged": false,
+          "peak": [
+            58,
+            58
+          ]
+        },
+        "relative": {
+          "score": 3.0527384237545294,
+          "flagged": false,
+          "peak": [
+            58,
+            57
+          ]
+        },
+        "adaptive": {
+          "score": 3.6300046327637463,
+          "flagged": false,
+          "peak": [
+            58,
+            57
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a79e2d08117f.jpg",
+      "truth": "good",
+      "ms": 50.9256508667022,
+      "methods": {
+        "coarse": {
+          "score": 0.12220775981138392,
+          "flagged": false,
+          "peak": [
+            91,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.1543150669100081,
+          "flagged": false,
+          "peak": [
+            93,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.1225603294172665,
+          "flagged": false,
+          "peak": [
+            93,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.10715949767064757,
+          "flagged": false,
+          "peak": [
+            92,
+            69
+          ]
+        },
+        "relative": {
+          "score": 2.8131234587692635,
+          "flagged": false,
+          "peak": [
+            93,
+            70
+          ]
+        },
+        "adaptive": {
+          "score": 2.9248697466966584,
+          "flagged": false,
+          "peak": [
+            93,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/acbbf1378136.jpg",
+      "truth": "good",
+      "ms": 51.0154040530324,
+      "methods": {
+        "coarse": {
+          "score": 0.15663324005720092,
+          "flagged": false,
+          "peak": [
+            27,
+            44
+          ]
+        },
+        "one": {
+          "score": 0.14468358943193424,
+          "flagged": false,
+          "peak": [
+            101,
+            86
+          ]
+        },
+        "bank": {
+          "score": 0.11621433532819515,
+          "flagged": false,
+          "peak": [
+            101,
+            66
+          ]
+        },
+        "fusion": {
+          "score": 0.11247335301666725,
+          "flagged": false,
+          "peak": [
+            126,
+            74
+          ]
+        },
+        "relative": {
+          "score": 2.753279818267357,
+          "flagged": false,
+          "peak": [
+            101,
+            66
+          ]
+        },
+        "adaptive": {
+          "score": 3.536652823773826,
+          "flagged": false,
+          "peak": [
+            27,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b972914b1e77.jpg",
+      "truth": "good",
+      "ms": 51.039326936006546,
+      "methods": {
+        "coarse": {
+          "score": 0.21670684082115568,
+          "flagged": false,
+          "peak": [
+            12,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.18630824374353014,
+          "flagged": false,
+          "peak": [
+            9,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.12424745842269282,
+          "flagged": false,
+          "peak": [
+            57,
+            38
+          ]
+        },
+        "fusion": {
+          "score": 0.12218353270394046,
+          "flagged": false,
+          "peak": [
+            11,
+            90
+          ]
+        },
+        "relative": {
+          "score": 2.587499275440123,
+          "flagged": false,
+          "peak": [
+            57,
+            38
+          ]
+        },
+        "adaptive": {
+          "score": 3.502188810488073,
+          "flagged": false,
+          "peak": [
+            12,
+            91
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bf0dd2bfd5a4.jpg",
+      "truth": "good",
+      "ms": 50.97648408263922,
+      "methods": {
+        "coarse": {
+          "score": 0.1235890128627056,
+          "flagged": false,
+          "peak": [
+            92,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.13861462714650283,
+          "flagged": false,
+          "peak": [
+            101,
+            85
+          ]
+        },
+        "bank": {
+          "score": 0.10080050731577524,
+          "flagged": false,
+          "peak": [
+            58,
+            78
+          ]
+        },
+        "fusion": {
+          "score": 0.09096661959661216,
+          "flagged": false,
+          "peak": [
+            93,
+            51
+          ]
+        },
+        "relative": {
+          "score": 2.4304606420237844,
+          "flagged": false,
+          "peak": [
+            58,
+            78
+          ]
+        },
+        "adaptive": {
+          "score": 2.9070263664896894,
+          "flagged": false,
+          "peak": [
+            92,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c36f9f8614ef.jpg",
+      "truth": "good",
+      "ms": 50.33170897513628,
+      "methods": {
+        "coarse": {
+          "score": 0.11482489740521443,
+          "flagged": false,
+          "peak": [
+            83,
+            60
+          ]
+        },
+        "one": {
+          "score": 0.22229916983988227,
+          "flagged": true,
+          "peak": [
+            61,
+            45
+          ]
+        },
+        "bank": {
+          "score": 0.14364222850559688,
+          "flagged": false,
+          "peak": [
+            82,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.10656562761017462,
+          "flagged": false,
+          "peak": [
+            82,
+            54
+          ]
+        },
+        "relative": {
+          "score": 3.247786838833879,
+          "flagged": false,
+          "peak": [
+            82,
+            54
+          ]
+        },
+        "adaptive": {
+          "score": 3.2514759767346266,
+          "flagged": false,
+          "peak": [
+            82,
+            54
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c51d979c1845.jpg",
+      "truth": "good",
+      "ms": 51.160440081730485,
+      "methods": {
+        "coarse": {
+          "score": 0.11290076888370805,
+          "flagged": false,
+          "peak": [
+            124,
+            28
+          ]
+        },
+        "one": {
+          "score": 0.13574820543389496,
+          "flagged": false,
+          "peak": [
+            0,
+            17
+          ]
+        },
+        "bank": {
+          "score": 0.10072734043365572,
+          "flagged": false,
+          "peak": [
+            34,
+            109
+          ]
+        },
+        "fusion": {
+          "score": 0.09604880100161564,
+          "flagged": false,
+          "peak": [
+            126,
+            29
+          ]
+        },
+        "relative": {
+          "score": 2.262018142676935,
+          "flagged": false,
+          "peak": [
+            34,
+            109
+          ]
+        },
+        "adaptive": {
+          "score": 2.429108480127846,
+          "flagged": false,
+          "peak": [
+            124,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c5892d4fbf5b.jpg",
+      "truth": "good",
+      "ms": 50.170669099316,
+      "methods": {
+        "coarse": {
+          "score": 0.15205807715836095,
+          "flagged": false,
+          "peak": [
+            91,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.15388239947397533,
+          "flagged": false,
+          "peak": [
+            82,
+            98
+          ]
+        },
+        "bank": {
+          "score": 0.1277098376758215,
+          "flagged": false,
+          "peak": [
+            82,
+            98
+          ]
+        },
+        "fusion": {
+          "score": 0.09963199210057898,
+          "flagged": false,
+          "peak": [
+            83,
+            98
+          ]
+        },
+        "relative": {
+          "score": 3.074198289615352,
+          "flagged": false,
+          "peak": [
+            82,
+            98
+          ]
+        },
+        "adaptive": {
+          "score": 3.599901468288608,
+          "flagged": false,
+          "peak": [
+            82,
+            98
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cb53ae45c3eb.jpg",
+      "truth": "good",
+      "ms": 51.433679880574346,
+      "methods": {
+        "coarse": {
+          "score": 0.11286959306495946,
+          "flagged": false,
+          "peak": [
+            124,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.15150561883318714,
+          "flagged": false,
+          "peak": [
+            65,
+            57
+          ]
+        },
+        "bank": {
+          "score": 0.13183033002949343,
+          "flagged": false,
+          "peak": [
+            101,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.09986431878514407,
+          "flagged": false,
+          "peak": [
+            126,
+            37
+          ]
+        },
+        "relative": {
+          "score": 2.9023744594760057,
+          "flagged": false,
+          "peak": [
+            101,
+            53
+          ]
+        },
+        "adaptive": {
+          "score": 3.073484571968637,
+          "flagged": false,
+          "peak": [
+            101,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cb60c3722303.jpg",
+      "truth": "good",
+      "ms": 50.720308907330036,
+      "methods": {
+        "coarse": {
+          "score": 0.28854423734109574,
+          "flagged": true,
+          "peak": [
+            91,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.19504481263277007,
+          "flagged": false,
+          "peak": [
+            77,
+            45
+          ]
+        },
+        "bank": {
+          "score": 0.14993809508841213,
+          "flagged": false,
+          "peak": [
+            77,
+            45
+          ]
+        },
+        "fusion": {
+          "score": 0.18359099800993756,
+          "flagged": true,
+          "peak": [
+            75,
+            44
+          ]
+        },
+        "relative": {
+          "score": 3.294882332406393,
+          "flagged": false,
+          "peak": [
+            77,
+            45
+          ]
+        },
+        "adaptive": {
+          "score": 4.6059740578256,
+          "flagged": true,
+          "peak": [
+            91,
+            68
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d1b6289e6176.jpg",
+      "truth": "good",
+      "ms": 50.148217007517815,
+      "methods": {
+        "coarse": {
+          "score": 0.14164350667922962,
+          "flagged": false,
+          "peak": [
+            84,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.19981439920460306,
+          "flagged": false,
+          "peak": [
+            78,
+            74
+          ]
+        },
+        "bank": {
+          "score": 0.15432251244783401,
+          "flagged": false,
+          "peak": [
+            77,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.13919321820139885,
+          "flagged": false,
+          "peak": [
+            84,
+            69
+          ]
+        },
+        "relative": {
+          "score": 3.772829145919986,
+          "flagged": false,
+          "peak": [
+            77,
+            74
+          ]
+        },
+        "adaptive": {
+          "score": 3.8119836565924854,
+          "flagged": false,
+          "peak": [
+            77,
+            74
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dd7fca32390f.jpg",
+      "truth": "good",
+      "ms": 51.75365204922855,
+      "methods": {
+        "coarse": {
+          "score": 0.13055550506929073,
+          "flagged": false,
+          "peak": [
+            60,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.169773377023819,
+          "flagged": false,
+          "peak": [
+            33,
+            49
+          ]
+        },
+        "bank": {
+          "score": 0.1312863305665371,
+          "flagged": false,
+          "peak": [
+            62,
+            45
+          ]
+        },
+        "fusion": {
+          "score": 0.1104093141308645,
+          "flagged": false,
+          "peak": [
+            90,
+            61
+          ]
+        },
+        "relative": {
+          "score": 2.759200149919929,
+          "flagged": false,
+          "peak": [
+            62,
+            45
+          ]
+        },
+        "adaptive": {
+          "score": 3.002181780047533,
+          "flagged": false,
+          "peak": [
+            62,
+            45
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/deac82fbe53e.jpg",
+      "truth": "good",
+      "ms": 50.0537499319762,
+      "methods": {
+        "coarse": {
+          "score": 0.20895969695070896,
+          "flagged": false,
+          "peak": [
+            91,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.19805813462632457,
+          "flagged": false,
+          "peak": [
+            26,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.17872711907072766,
+          "flagged": true,
+          "peak": [
+            46,
+            46
+          ]
+        },
+        "fusion": {
+          "score": 0.1580300839935861,
+          "flagged": true,
+          "peak": [
+            107,
+            41
+          ]
+        },
+        "relative": {
+          "score": 3.5208814216823114,
+          "flagged": false,
+          "peak": [
+            46,
+            46
+          ]
+        },
+        "adaptive": {
+          "score": 3.6267366961735052,
+          "flagged": false,
+          "peak": [
+            46,
+            46
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e002682cf60d.jpg",
+      "truth": "good",
+      "ms": 51.435868022963405,
+      "methods": {
+        "coarse": {
+          "score": 0.10497316109334551,
+          "flagged": false,
+          "peak": [
+            75,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.17268909568466792,
+          "flagged": false,
+          "peak": [
+            22,
+            94
+          ]
+        },
+        "bank": {
+          "score": 0.12055406982942325,
+          "flagged": false,
+          "peak": [
+            73,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.10435083708385141,
+          "flagged": false,
+          "peak": [
+            74,
+            82
+          ]
+        },
+        "relative": {
+          "score": 2.531850320536916,
+          "flagged": false,
+          "peak": [
+            73,
+            82
+          ]
+        },
+        "adaptive": {
+          "score": 2.5383475204793418,
+          "flagged": false,
+          "peak": [
+            73,
+            82
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e61254fe721d.jpg",
+      "truth": "good",
+      "ms": 51.49859702214599,
+      "methods": {
+        "coarse": {
+          "score": 0.13105444555602422,
+          "flagged": false,
+          "peak": [
+            84,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.14603248052299023,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        },
+        "bank": {
+          "score": 0.10916020984693271,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.10188236828075677,
+          "flagged": false,
+          "peak": [
+            84,
+            51
+          ]
+        },
+        "relative": {
+          "score": 2.5796903706178433,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        },
+        "adaptive": {
+          "score": 2.904225128452952,
+          "flagged": false,
+          "peak": [
+            84,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/fbc0e268a534.jpg",
+      "truth": "good",
+      "ms": 51.065364852547646,
+      "methods": {
+        "coarse": {
+          "score": 0.15478764329014755,
+          "flagged": false,
+          "peak": [
+            84,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.16350478133777294,
+          "flagged": false,
+          "peak": [
+            30,
+            6
+          ]
+        },
+        "bank": {
+          "score": 0.10899604398121195,
+          "flagged": false,
+          "peak": [
+            90,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.10331315797094892,
+          "flagged": false,
+          "peak": [
+            90,
+            75
+          ]
+        },
+        "relative": {
+          "score": 2.687690473184353,
+          "flagged": false,
+          "peak": [
+            90,
+            74
+          ]
+        },
+        "adaptive": {
+          "score": 3.3718006974313317,
+          "flagged": false,
+          "peak": [
+            84,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/defect/776595152753.jpg",
+      "truth": "defect",
+      "ms": 51.91376805305481,
+      "methods": {
+        "coarse": {
+          "score": 0.20856113541053561,
+          "flagged": false,
+          "peak": [
+            83,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 59
+        },
+        "one": {
+          "score": 0.2025364074038296,
+          "flagged": true,
+          "peak": [
+            17,
+            74
+          ],
+          "mask_hit": false,
+          "intersection": 18,
+          "union": 115
+        },
+        "bank": {
+          "score": 0.1608722589728309,
+          "flagged": false,
+          "peak": [
+            53,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 59
+        },
+        "fusion": {
+          "score": 0.13534962231429612,
+          "flagged": false,
+          "peak": [
+            83,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 59
+        },
+        "relative": {
+          "score": 3.150633990764618,
+          "flagged": false,
+          "peak": [
+            53,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 59
+        },
+        "adaptive": {
+          "score": 4.415953300348142,
+          "flagged": false,
+          "peak": [
+            83,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 59
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/77c46bc493a1.jpg",
+      "truth": "defect",
+      "ms": 51.49549199268222,
+      "methods": {
+        "coarse": {
+          "score": 0.11713419822839702,
+          "flagged": false,
+          "peak": [
+            75,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 44
+        },
+        "one": {
+          "score": 0.16806969328261004,
+          "flagged": false,
+          "peak": [
+            89,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 44
+        },
+        "bank": {
+          "score": 0.13672955820291507,
+          "flagged": false,
+          "peak": [
+            50,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 44
+        },
+        "fusion": {
+          "score": 0.1163015703602535,
+          "flagged": false,
+          "peak": [
+            90,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 44
+        },
+        "relative": {
+          "score": 2.9174652986410186,
+          "flagged": false,
+          "peak": [
+            50,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 44
+        },
+        "adaptive": {
+          "score": 2.925133097462538,
+          "flagged": false,
+          "peak": [
+            50,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 44
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/78a743eebc77.jpg",
+      "truth": "defect",
+      "ms": 51.706522004678845,
+      "methods": {
+        "coarse": {
+          "score": 0.2044659076122249,
+          "flagged": false,
+          "peak": [
+            68,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 100
+        },
+        "one": {
+          "score": 0.2818941412175574,
+          "flagged": true,
+          "peak": [
+            66,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 88,
+          "union": 206
+        },
+        "bank": {
+          "score": 0.1972222588956356,
+          "flagged": true,
+          "peak": [
+            66,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 148
+        },
+        "fusion": {
+          "score": 0.18692079022890185,
+          "flagged": true,
+          "peak": [
+            67,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 81,
+          "union": 178
+        },
+        "relative": {
+          "score": 3.8950371902163434,
+          "flagged": false,
+          "peak": [
+            66,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 100
+        },
+        "adaptive": {
+          "score": 4.311465821615079,
+          "flagged": false,
+          "peak": [
+            66,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 100
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/79b6f6cdbdc9.jpg",
+      "truth": "defect",
+      "ms": 51.37500399723649,
+      "methods": {
+        "coarse": {
+          "score": 0.2651004938454163,
+          "flagged": true,
+          "peak": [
+            75,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 144
+        },
+        "one": {
+          "score": 0.20749507726329128,
+          "flagged": true,
+          "peak": [
+            37,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 24,
+          "union": 107
+        },
+        "bank": {
+          "score": 0.17564665680614913,
+          "flagged": true,
+          "peak": [
+            121,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 22,
+          "union": 116
+        },
+        "fusion": {
+          "score": 0.1979913164566203,
+          "flagged": true,
+          "peak": [
+            73,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 36,
+          "union": 370
+        },
+        "relative": {
+          "score": 3.7000861240596308,
+          "flagged": false,
+          "peak": [
+            121,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 54
+        },
+        "adaptive": {
+          "score": 4.4719763310944165,
+          "flagged": false,
+          "peak": [
+            75,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 54
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/7b1bf596215d.jpg",
+      "truth": "defect",
+      "ms": 51.578647922724485,
+      "methods": {
+        "coarse": {
+          "score": 0.1869350992506597,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "one": {
+          "score": 0.17357620978500785,
+          "flagged": false,
+          "peak": [
+            41,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "bank": {
+          "score": 0.14852662961475732,
+          "flagged": false,
+          "peak": [
+            41,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "fusion": {
+          "score": 0.13324079603501937,
+          "flagged": false,
+          "peak": [
+            42,
+            66
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "relative": {
+          "score": 3.0082960259623643,
+          "flagged": false,
+          "peak": [
+            41,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "adaptive": {
+          "score": 3.5803785280483527,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/7f22f7a2ff62.jpg",
+      "truth": "defect",
+      "ms": 52.04863892868161,
+      "methods": {
+        "coarse": {
+          "score": 0.15584089334418133,
+          "flagged": false,
+          "peak": [
+            67,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 118
+        },
+        "one": {
+          "score": 0.25125423764310234,
+          "flagged": true,
+          "peak": [
+            89,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 215
+        },
+        "bank": {
+          "score": 0.18396063094458928,
+          "flagged": true,
+          "peak": [
+            89,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 45,
+          "union": 153
+        },
+        "fusion": {
+          "score": 0.15429214079205583,
+          "flagged": true,
+          "peak": [
+            89,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 47,
+          "union": 173
+        },
+        "relative": {
+          "score": 3.6491296974624077,
+          "flagged": false,
+          "peak": [
+            89,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 118
+        },
+        "adaptive": {
+          "score": 3.7485503888711698,
+          "flagged": false,
+          "peak": [
+            89,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 118
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/8269461c7353.jpg",
+      "truth": "defect",
+      "ms": 52.78169899247587,
+      "methods": {
+        "coarse": {
+          "score": 0.2527950001744235,
+          "flagged": true,
+          "peak": [
+            59,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 14,
+          "union": 97
+        },
+        "one": {
+          "score": 0.2649363881749351,
+          "flagged": true,
+          "peak": [
+            57,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 14,
+          "union": 129
+        },
+        "bank": {
+          "score": 0.1809998359985468,
+          "flagged": true,
+          "peak": [
+            57,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 14,
+          "union": 82
+        },
+        "fusion": {
+          "score": 0.19057919130456158,
+          "flagged": true,
+          "peak": [
+            57,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 14,
+          "union": 123
+        },
+        "relative": {
+          "score": 3.638043265517165,
+          "flagged": false,
+          "peak": [
+            57,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 14
+        },
+        "adaptive": {
+          "score": 4.570950801779584,
+          "flagged": true,
+          "peak": [
+            59,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 14,
+          "union": 76
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/82917976f3ff.jpg",
+      "truth": "defect",
+      "ms": 51.367896841838956,
+      "methods": {
+        "coarse": {
+          "score": 0.18765103707953198,
+          "flagged": false,
+          "peak": [
+            44,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 41
+        },
+        "one": {
+          "score": 0.26228516875970653,
+          "flagged": true,
+          "peak": [
+            46,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 37,
+          "union": 150
+        },
+        "bank": {
+          "score": 0.21174308848453732,
+          "flagged": true,
+          "peak": [
+            46,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 37,
+          "union": 104
+        },
+        "fusion": {
+          "score": 0.1867226363137001,
+          "flagged": true,
+          "peak": [
+            45,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 40,
+          "union": 156
+        },
+        "relative": {
+          "score": 4.1875187376650365,
+          "flagged": true,
+          "peak": [
+            46,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 32,
+          "union": 77
+        },
+        "adaptive": {
+          "score": 4.191874070865352,
+          "flagged": false,
+          "peak": [
+            46,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 41
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/858bed87d3e5.jpg",
+      "truth": "defect",
+      "ms": 52.458494901657104,
+      "methods": {
+        "coarse": {
+          "score": 0.14147494996829732,
+          "flagged": false,
+          "peak": [
+            76,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 142
+        },
+        "one": {
+          "score": 0.20652853370439717,
+          "flagged": true,
+          "peak": [
+            57,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 63,
+          "union": 162
+        },
+        "bank": {
+          "score": 0.16429588171403584,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 142
+        },
+        "fusion": {
+          "score": 0.1240594423398739,
+          "flagged": false,
+          "peak": [
+            57,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 142
+        },
+        "relative": {
+          "score": 3.458529795088419,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 142
+        },
+        "adaptive": {
+          "score": 3.4890752056749856,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 142
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/863e95c0d433.jpg",
+      "truth": "defect",
+      "ms": 52.16930597089231,
+      "methods": {
+        "coarse": {
+          "score": 0.3271770499101499,
+          "flagged": true,
+          "peak": [
+            83,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 254
+        },
+        "one": {
+          "score": 0.21073235834880574,
+          "flagged": true,
+          "peak": [
+            62,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 1,
+          "union": 110
+        },
+        "bank": {
+          "score": 0.17819253073596372,
+          "flagged": true,
+          "peak": [
+            62,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 108
+        },
+        "fusion": {
+          "score": 0.19833883125244117,
+          "flagged": true,
+          "peak": [
+            84,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 440
+        },
+        "relative": {
+          "score": 3.571642475884135,
+          "flagged": false,
+          "peak": [
+            62,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        },
+        "adaptive": {
+          "score": 5.760568086693927,
+          "flagged": true,
+          "peak": [
+            83,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 15,
+          "union": 184
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/903a6f524381.jpg",
+      "truth": "defect",
+      "ms": 52.035782020539045,
+      "methods": {
+        "coarse": {
+          "score": 0.2763082773947134,
+          "flagged": true,
+          "peak": [
+            67,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 19,
+          "union": 135
+        },
+        "one": {
+          "score": 0.22740986952331008,
+          "flagged": true,
+          "peak": [
+            62,
+            45
+          ],
+          "mask_hit": false,
+          "intersection": 21,
+          "union": 107
+        },
+        "bank": {
+          "score": 0.16390966814829083,
+          "flagged": false,
+          "peak": [
+            66,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 25
+        },
+        "fusion": {
+          "score": 0.20330892594122305,
+          "flagged": true,
+          "peak": [
+            67,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 21,
+          "union": 150
+        },
+        "relative": {
+          "score": 3.455295261813373,
+          "flagged": false,
+          "peak": [
+            66,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 25
+        },
+        "adaptive": {
+          "score": 5.001606795845962,
+          "flagged": true,
+          "peak": [
+            67,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 19,
+          "union": 104
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9825c2785e98.jpg",
+      "truth": "defect",
+      "ms": 52.06018406897783,
+      "methods": {
+        "coarse": {
+          "score": 0.29119455160164254,
+          "flagged": true,
+          "peak": [
+            68,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 184
+        },
+        "one": {
+          "score": 0.19162964184836642,
+          "flagged": false,
+          "peak": [
+            58,
+            45
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        },
+        "bank": {
+          "score": 0.13591320317511152,
+          "flagged": false,
+          "peak": [
+            5,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        },
+        "fusion": {
+          "score": 0.15125820031616746,
+          "flagged": true,
+          "peak": [
+            69,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 92
+        },
+        "relative": {
+          "score": 2.600009624550982,
+          "flagged": false,
+          "peak": [
+            5,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        },
+        "adaptive": {
+          "score": 4.311564160556328,
+          "flagged": false,
+          "peak": [
+            68,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/998196046da3.jpg",
+      "truth": "defect",
+      "ms": 51.35282292030752,
+      "methods": {
+        "coarse": {
+          "score": 0.3176723869472015,
+          "flagged": true,
+          "peak": [
+            60,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 133,
+          "union": 236
+        },
+        "one": {
+          "score": 0.3353420944838989,
+          "flagged": true,
+          "peak": [
+            66,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 164,
+          "union": 290
+        },
+        "bank": {
+          "score": 0.27495167222691747,
+          "flagged": true,
+          "peak": [
+            66,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 165,
+          "union": 244
+        },
+        "fusion": {
+          "score": 0.28989307645980905,
+          "flagged": true,
+          "peak": [
+            67,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 170,
+          "union": 293
+        },
+        "relative": {
+          "score": 4.859623597889412,
+          "flagged": true,
+          "peak": [
+            66,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 145,
+          "union": 198
+        },
+        "adaptive": {
+          "score": 5.680904283756163,
+          "flagged": true,
+          "peak": [
+            60,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 131,
+          "union": 218
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9acb45c1e985.jpg",
+      "truth": "defect",
+      "ms": 51.99222196824849,
+      "methods": {
+        "coarse": {
+          "score": 0.36374503192378255,
+          "flagged": true,
+          "peak": [
+            83,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 111,
+          "union": 307
+        },
+        "one": {
+          "score": 0.3956627747634562,
+          "flagged": true,
+          "peak": [
+            82,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 116,
+          "union": 288
+        },
+        "bank": {
+          "score": 0.2840691470518345,
+          "flagged": true,
+          "peak": [
+            81,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 116,
+          "union": 289
+        },
+        "fusion": {
+          "score": 0.3144519499889234,
+          "flagged": true,
+          "peak": [
+            82,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 116,
+          "union": 393
+        },
+        "relative": {
+          "score": 5.737173542743776,
+          "flagged": true,
+          "peak": [
+            81,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 112,
+          "union": 238
+        },
+        "adaptive": {
+          "score": 6.419389963150024,
+          "flagged": true,
+          "peak": [
+            83,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 111,
+          "union": 275
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9ae44e40f79f.jpg",
+      "truth": "defect",
+      "ms": 51.56181496568024,
+      "methods": {
+        "coarse": {
+          "score": 0.24226804004936683,
+          "flagged": true,
+          "peak": [
+            52,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 6,
+          "union": 135
+        },
+        "one": {
+          "score": 0.2595762486864881,
+          "flagged": true,
+          "peak": [
+            54,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 23,
+          "union": 160
+        },
+        "bank": {
+          "score": 0.20083080404778805,
+          "flagged": true,
+          "peak": [
+            54,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 23,
+          "union": 84
+        },
+        "fusion": {
+          "score": 0.20735191054097035,
+          "flagged": true,
+          "peak": [
+            52,
+            77
+          ],
+          "mask_hit": false,
+          "intersection": 23,
+          "union": 258
+        },
+        "relative": {
+          "score": 4.045163202576521,
+          "flagged": false,
+          "peak": [
+            54,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        },
+        "adaptive": {
+          "score": 4.573506922256656,
+          "flagged": true,
+          "peak": [
+            54,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 23,
+          "union": 67
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9c9f7426bde0.jpg",
+      "truth": "defect",
+      "ms": 52.01628617942333,
+      "methods": {
+        "coarse": {
+          "score": 0.2925434437830274,
+          "flagged": true,
+          "peak": [
+            52,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 29,
+          "union": 383
+        },
+        "one": {
+          "score": 0.23236489032463328,
+          "flagged": true,
+          "peak": [
+            54,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 29,
+          "union": 126
+        },
+        "bank": {
+          "score": 0.19574120695271144,
+          "flagged": true,
+          "peak": [
+            54,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 29,
+          "union": 124
+        },
+        "fusion": {
+          "score": 0.21502499355048668,
+          "flagged": true,
+          "peak": [
+            53,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 36,
+          "union": 416
+        },
+        "relative": {
+          "score": 3.578011583991167,
+          "flagged": false,
+          "peak": [
+            54,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 76
+        },
+        "adaptive": {
+          "score": 4.236974009653417,
+          "flagged": false,
+          "peak": [
+            54,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 76
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9da15297c8d8.jpg",
+      "truth": "defect",
+      "ms": 52.38795606419444,
+      "methods": {
+        "coarse": {
+          "score": 0.2918332942375323,
+          "flagged": true,
+          "peak": [
+            76,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 40,
+          "union": 205
+        },
+        "one": {
+          "score": 0.2684759767498912,
+          "flagged": true,
+          "peak": [
+            89,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 58,
+          "union": 176
+        },
+        "bank": {
+          "score": 0.23707295836108486,
+          "flagged": true,
+          "peak": [
+            93,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 55,
+          "union": 192
+        },
+        "fusion": {
+          "score": 0.23214649681637928,
+          "flagged": true,
+          "peak": [
+            82,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 58,
+          "union": 443
+        },
+        "relative": {
+          "score": 4.83750918144133,
+          "flagged": true,
+          "peak": [
+            93,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 133
+        },
+        "adaptive": {
+          "score": 5.499687953693111,
+          "flagged": true,
+          "peak": [
+            93,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 163
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9e6021ef1856.jpg",
+      "truth": "defect",
+      "ms": 52.236874820664525,
+      "methods": {
+        "coarse": {
+          "score": 0.1930401812239391,
+          "flagged": false,
+          "peak": [
+            68,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 66
+        },
+        "one": {
+          "score": 0.2122307010903591,
+          "flagged": true,
+          "peak": [
+            61,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 45,
+          "union": 112
+        },
+        "bank": {
+          "score": 0.14726453783308588,
+          "flagged": false,
+          "peak": [
+            61,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 66
+        },
+        "fusion": {
+          "score": 0.1470842407789172,
+          "flagged": true,
+          "peak": [
+            68,
+            85
+          ],
+          "mask_hit": false,
+          "intersection": 30,
+          "union": 108
+        },
+        "relative": {
+          "score": 2.500136821735196,
+          "flagged": false,
+          "peak": [
+            61,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 66
+        },
+        "adaptive": {
+          "score": 3.7214222782995643,
+          "flagged": false,
+          "peak": [
+            68,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 66
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/9ed168f199ab.jpg",
+      "truth": "defect",
+      "ms": 52.07785498350859,
+      "methods": {
+        "coarse": {
+          "score": 0.1794614437513235,
+          "flagged": false,
+          "peak": [
+            124,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 38
+        },
+        "one": {
+          "score": 0.17831291122044005,
+          "flagged": false,
+          "peak": [
+            66,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "bank": {
+          "score": 0.1514114097396775,
+          "flagged": false,
+          "peak": [
+            69,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "fusion": {
+          "score": 0.14388642360160991,
+          "flagged": false,
+          "peak": [
+            67,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "relative": {
+          "score": 3.1053210976647168,
+          "flagged": false,
+          "peak": [
+            69,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "adaptive": {
+          "score": 3.3518211071084187,
+          "flagged": false,
+          "peak": [
+            69,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/a076c124ef9e.jpg",
+      "truth": "defect",
+      "ms": 52.44196020066738,
+      "methods": {
+        "coarse": {
+          "score": 0.35697736482067804,
+          "flagged": true,
+          "peak": [
+            91,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 55,
+          "union": 207
+        },
+        "one": {
+          "score": 0.27480786675360147,
+          "flagged": true,
+          "peak": [
+            90,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 55,
+          "union": 154
+        },
+        "bank": {
+          "score": 0.22971927038416629,
+          "flagged": true,
+          "peak": [
+            90,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 140
+        },
+        "fusion": {
+          "score": 0.28232777990945956,
+          "flagged": true,
+          "peak": [
+            91,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 57,
+          "union": 242
+        },
+        "relative": {
+          "score": 4.633234121450564,
+          "flagged": true,
+          "peak": [
+            90,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 47,
+          "union": 120
+        },
+        "adaptive": {
+          "score": 5.9830198607793665,
+          "flagged": true,
+          "peak": [
+            91,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 55,
+          "union": 151
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/a3c6de84a269.jpg",
+      "truth": "defect",
+      "ms": 52.45755705982447,
+      "methods": {
+        "coarse": {
+          "score": 0.2715071115370204,
+          "flagged": true,
+          "peak": [
+            91,
+            67
+          ],
+          "mask_hit": false,
+          "intersection": 18,
+          "union": 139
+        },
+        "one": {
+          "score": 0.21806153146232046,
+          "flagged": true,
+          "peak": [
+            45,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 43,
+          "union": 82
+        },
+        "bank": {
+          "score": 0.18049993733989028,
+          "flagged": true,
+          "peak": [
+            45,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 46,
+          "union": 77
+        },
+        "fusion": {
+          "score": 0.18315299972891808,
+          "flagged": true,
+          "peak": [
+            44,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 137
+        },
+        "relative": {
+          "score": 3.2153630881774715,
+          "flagged": false,
+          "peak": [
+            45,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 52
+        },
+        "adaptive": {
+          "score": 4.868825223387741,
+          "flagged": true,
+          "peak": [
+            91,
+            67
+          ],
+          "mask_hit": false,
+          "intersection": 36,
+          "union": 107
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/a3dc59825936.jpg",
+      "truth": "defect",
+      "ms": 52.52086790278554,
+      "methods": {
+        "coarse": {
+          "score": 0.11111046982611097,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 27
+        },
+        "one": {
+          "score": 0.17057875680123888,
+          "flagged": false,
+          "peak": [
+            54,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 27
+        },
+        "bank": {
+          "score": 0.12875928997811747,
+          "flagged": false,
+          "peak": [
+            54,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 27
+        },
+        "fusion": {
+          "score": 0.09699643203398077,
+          "flagged": false,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 27
+        },
+        "relative": {
+          "score": 2.6711644108702495,
+          "flagged": false,
+          "peak": [
+            54,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 27
+        },
+        "adaptive": {
+          "score": 2.7301450008299293,
+          "flagged": false,
+          "peak": [
+            54,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 27
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/a478da484573.jpg",
+      "truth": "defect",
+      "ms": 52.62575997039676,
+      "methods": {
+        "coarse": {
+          "score": 0.38559768676030926,
+          "flagged": true,
+          "peak": [
+            75,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 13,
+          "union": 280
+        },
+        "one": {
+          "score": 0.24231003143075036,
+          "flagged": true,
+          "peak": [
+            65,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 13,
+          "union": 152
+        },
+        "bank": {
+          "score": 0.17655616717004194,
+          "flagged": true,
+          "peak": [
+            78,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 13,
+          "union": 92
+        },
+        "fusion": {
+          "score": 0.23239358778043492,
+          "flagged": true,
+          "peak": [
+            77,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 13,
+          "union": 378
+        },
+        "relative": {
+          "score": 3.3309239803290946,
+          "flagged": false,
+          "peak": [
+            78,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 13
+        },
+        "adaptive": {
+          "score": 6.377396060199272,
+          "flagged": true,
+          "peak": [
+            75,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 12,
+          "union": 200
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/a5bd93748ede.jpg",
+      "truth": "defect",
+      "ms": 52.28737904690206,
+      "methods": {
+        "coarse": {
+          "score": 0.21421743029864823,
+          "flagged": false,
+          "peak": [
+            115,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        },
+        "one": {
+          "score": 0.18726288890693246,
+          "flagged": false,
+          "peak": [
+            81,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 19
+        },
+        "bank": {
+          "score": 0.14732440370248584,
+          "flagged": false,
+          "peak": [
+            106,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        },
+        "fusion": {
+          "score": 0.16944043874377157,
+          "flagged": true,
+          "peak": [
+            108,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 144
+        },
+        "relative": {
+          "score": 3.1137403816711613,
+          "flagged": false,
+          "peak": [
+            106,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        },
+        "adaptive": {
+          "score": 4.090745220823986,
+          "flagged": false,
+          "peak": [
+            115,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 19
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/a90d28e7e4e4.jpg",
+      "truth": "defect",
+      "ms": 52.63577401638031,
+      "methods": {
+        "coarse": {
+          "score": 0.127701516149611,
+          "flagged": false,
+          "peak": [
+            91,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "one": {
+          "score": 0.1781878723967366,
+          "flagged": false,
+          "peak": [
+            46,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "bank": {
+          "score": 0.12705928109949682,
+          "flagged": false,
+          "peak": [
+            46,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "fusion": {
+          "score": 0.10624552163772466,
+          "flagged": false,
+          "peak": [
+            92,
+            45
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "relative": {
+          "score": 2.5952037543785282,
+          "flagged": false,
+          "peak": [
+            46,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "adaptive": {
+          "score": 2.787621102681974,
+          "flagged": false,
+          "peak": [
+            46,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/aa214852f129.jpg",
+      "truth": "defect",
+      "ms": 52.42753098718822,
+      "methods": {
+        "coarse": {
+          "score": 0.3082871514304382,
+          "flagged": true,
+          "peak": [
+            76,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 6,
+          "union": 171
+        },
+        "one": {
+          "score": 0.17270218835371295,
+          "flagged": false,
+          "peak": [
+            89,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "bank": {
+          "score": 0.13557499878835388,
+          "flagged": false,
+          "peak": [
+            85,
+            81
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "fusion": {
+          "score": 0.17504150583976652,
+          "flagged": true,
+          "peak": [
+            67,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 7,
+          "union": 169
+        },
+        "relative": {
+          "score": 3.1115930778224294,
+          "flagged": false,
+          "peak": [
+            85,
+            81
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 10
+        },
+        "adaptive": {
+          "score": 6.084338162003494,
+          "flagged": true,
+          "peak": [
+            76,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 6,
+          "union": 165
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/add9f4b99f8a.jpg",
+      "truth": "defect",
+      "ms": 52.07965290173888,
+      "methods": {
+        "coarse": {
+          "score": 0.264133357511061,
+          "flagged": true,
+          "peak": [
+            92,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 43,
+          "union": 122
+        },
+        "one": {
+          "score": 0.25793686418271644,
+          "flagged": true,
+          "peak": [
+            97,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 130
+        },
+        "bank": {
+          "score": 0.21049385445147026,
+          "flagged": true,
+          "peak": [
+            97,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 49,
+          "union": 105
+        },
+        "fusion": {
+          "score": 0.21651383443939975,
+          "flagged": true,
+          "peak": [
+            97,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 222
+        },
+        "relative": {
+          "score": 4.26807320554082,
+          "flagged": true,
+          "peak": [
+            97,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 45,
+          "union": 80
+        },
+        "adaptive": {
+          "score": 4.963793093111457,
+          "flagged": true,
+          "peak": [
+            97,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 47,
+          "union": 106
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/b020bbf738c0.jpg",
+      "truth": "defect",
+      "ms": 53.17477392964065,
+      "methods": {
+        "coarse": {
+          "score": 0.2884067975711532,
+          "flagged": true,
+          "peak": [
+            67,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 163
+        },
+        "one": {
+          "score": 0.2924770782815247,
+          "flagged": true,
+          "peak": [
+            66,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 182
+        },
+        "bank": {
+          "score": 0.24336623872925595,
+          "flagged": true,
+          "peak": [
+            66,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 246
+        },
+        "fusion": {
+          "score": 0.2610696675028743,
+          "flagged": true,
+          "peak": [
+            67,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 451
+        },
+        "relative": {
+          "score": 4.240502332768789,
+          "flagged": true,
+          "peak": [
+            66,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 81
+        },
+        "adaptive": {
+          "score": 4.431135709692792,
+          "flagged": false,
+          "peak": [
+            67,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 27
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/bc7fce3e4804.jpg",
+      "truth": "defect",
+      "ms": 52.97213303856552,
+      "methods": {
+        "coarse": {
+          "score": 0.3119715275015773,
+          "flagged": true,
+          "peak": [
+            83,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 188
+        },
+        "one": {
+          "score": 0.34638063718632955,
+          "flagged": true,
+          "peak": [
+            82,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 276
+        },
+        "bank": {
+          "score": 0.27976132820292215,
+          "flagged": true,
+          "peak": [
+            82,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 315
+        },
+        "fusion": {
+          "score": 0.2898310958975699,
+          "flagged": true,
+          "peak": [
+            83,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 552
+        },
+        "relative": {
+          "score": 5.492536989653983,
+          "flagged": true,
+          "peak": [
+            82,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 207
+        },
+        "adaptive": {
+          "score": 5.523252309822455,
+          "flagged": true,
+          "peak": [
+            82,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 38,
+          "union": 153
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/c3b02b3eed29.jpg",
+      "truth": "defect",
+      "ms": 60.407145880162716,
+      "methods": {
+        "coarse": {
+          "score": 0.3196417397660453,
+          "flagged": true,
+          "peak": [
+            108,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 6,
+          "union": 196
+        },
+        "one": {
+          "score": 0.2343615566993632,
+          "flagged": true,
+          "peak": [
+            106,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 82
+        },
+        "bank": {
+          "score": 0.16642320737606142,
+          "flagged": false,
+          "peak": [
+            106,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.2073442436209539,
+          "flagged": true,
+          "peak": [
+            107,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 157
+        },
+        "relative": {
+          "score": 3.316170945400145,
+          "flagged": false,
+          "peak": [
+            106,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "adaptive": {
+          "score": 5.228152081733796,
+          "flagged": true,
+          "peak": [
+            108,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 5,
+          "union": 123
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/c7555cb808f8.jpg",
+      "truth": "defect",
+      "ms": 51.039226120337844,
+      "methods": {
+        "coarse": {
+          "score": 0.43807972713214594,
+          "flagged": true,
+          "peak": [
+            52,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 1823,
+          "union": 4901
+        },
+        "one": {
+          "score": 0.38521890760194966,
+          "flagged": true,
+          "peak": [
+            70,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 1312,
+          "union": 4818
+        },
+        "bank": {
+          "score": 0.3656062514680188,
+          "flagged": true,
+          "peak": [
+            70,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 1536,
+          "union": 4896
+        },
+        "fusion": {
+          "score": 0.38480144884528183,
+          "flagged": true,
+          "peak": [
+            73,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 3009,
+          "union": 5262
+        },
+        "relative": {
+          "score": 5.351589182528054,
+          "flagged": true,
+          "peak": [
+            70,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 442,
+          "union": 4639
+        },
+        "adaptive": {
+          "score": 5.360314889651973,
+          "flagged": true,
+          "peak": [
+            70,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 431,
+          "union": 4652
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/cd4086cbf0e8.jpg",
+      "truth": "defect",
+      "ms": 52.61135310865939,
+      "methods": {
+        "coarse": {
+          "score": 0.18973159662834027,
+          "flagged": false,
+          "peak": [
+            19,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        },
+        "one": {
+          "score": 0.22063398533841458,
+          "flagged": true,
+          "peak": [
+            50,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 19,
+          "union": 86
+        },
+        "bank": {
+          "score": 0.18306519463658333,
+          "flagged": true,
+          "peak": [
+            50,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 20,
+          "union": 72
+        },
+        "fusion": {
+          "score": 0.145734247138224,
+          "flagged": true,
+          "peak": [
+            51,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 18,
+          "union": 72
+        },
+        "relative": {
+          "score": 3.377068939732342,
+          "flagged": false,
+          "peak": [
+            50,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        },
+        "adaptive": {
+          "score": 3.7423870112837814,
+          "flagged": false,
+          "peak": [
+            50,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/ce3eaf8ddf04.jpg",
+      "truth": "defect",
+      "ms": 52.59579489938915,
+      "methods": {
+        "coarse": {
+          "score": 0.188346699788803,
+          "flagged": false,
+          "peak": [
+            67,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 55
+        },
+        "one": {
+          "score": 0.21366522679241692,
+          "flagged": true,
+          "peak": [
+            62,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 41,
+          "union": 100
+        },
+        "bank": {
+          "score": 0.17172666330163072,
+          "flagged": false,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 55
+        },
+        "fusion": {
+          "score": 0.17612346061846104,
+          "flagged": true,
+          "peak": [
+            62,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 55,
+          "union": 143
+        },
+        "relative": {
+          "score": 3.5434310130956694,
+          "flagged": false,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 55
+        },
+        "adaptive": {
+          "score": 3.6391206747148095,
+          "flagged": false,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 55
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/cf8771a0f2a4.jpg",
+      "truth": "defect",
+      "ms": 52.15657106600702,
+      "methods": {
+        "coarse": {
+          "score": 0.29622751038248946,
+          "flagged": true,
+          "peak": [
+            84,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 171
+        },
+        "one": {
+          "score": 0.24270632481429635,
+          "flagged": true,
+          "peak": [
+            62,
+            106
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 97
+        },
+        "bank": {
+          "score": 0.1340712398381495,
+          "flagged": false,
+          "peak": [
+            89,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.15499249582247035,
+          "flagged": true,
+          "peak": [
+            61,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 5,
+          "union": 89
+        },
+        "relative": {
+          "score": 2.622731980754108,
+          "flagged": false,
+          "peak": [
+            89,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "adaptive": {
+          "score": 5.150514652089375,
+          "flagged": true,
+          "peak": [
+            84,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 2,
+          "union": 117
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/d5bf6c144d13.jpg",
+      "truth": "defect",
+      "ms": 52.329255966469646,
+      "methods": {
+        "coarse": {
+          "score": 0.20979197368752667,
+          "flagged": false,
+          "peak": [
+            67,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        },
+        "one": {
+          "score": 0.2170622587749144,
+          "flagged": true,
+          "peak": [
+            58,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 28,
+          "union": 78
+        },
+        "bank": {
+          "score": 0.1744204097222991,
+          "flagged": true,
+          "peak": [
+            58,
+            81
+          ],
+          "mask_hit": false,
+          "intersection": 25,
+          "union": 77
+        },
+        "fusion": {
+          "score": 0.17311922724290593,
+          "flagged": true,
+          "peak": [
+            66,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 29,
+          "union": 104
+        },
+        "relative": {
+          "score": 3.3575965035252455,
+          "flagged": false,
+          "peak": [
+            58,
+            81
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        },
+        "adaptive": {
+          "score": 4.139294576354143,
+          "flagged": false,
+          "peak": [
+            67,
+            83
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/d883b44dff3e.jpg",
+      "truth": "defect",
+      "ms": 53.08879492804408,
+      "methods": {
+        "coarse": {
+          "score": 0.27632349075340645,
+          "flagged": true,
+          "peak": [
+            68,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 11,
+          "union": 165
+        },
+        "one": {
+          "score": 0.1811559493767052,
+          "flagged": false,
+          "peak": [
+            49,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 19
+        },
+        "bank": {
+          "score": 0.13054486709397015,
+          "flagged": false,
+          "peak": [
+            77,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 19
+        },
+        "fusion": {
+          "score": 0.174061435297495,
+          "flagged": true,
+          "peak": [
+            67,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 12,
+          "union": 157
+        },
+        "relative": {
+          "score": 2.612255613978316,
+          "flagged": false,
+          "peak": [
+            77,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 19
+        },
+        "adaptive": {
+          "score": 4.692199541301262,
+          "flagged": true,
+          "peak": [
+            68,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 8,
+          "union": 98
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/da40a68adbbf.jpg",
+      "truth": "defect",
+      "ms": 52.05195304006338,
+      "methods": {
+        "coarse": {
+          "score": 0.2679297064499157,
+          "flagged": true,
+          "peak": [
+            83,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 7,
+          "union": 148
+        },
+        "one": {
+          "score": 0.259580712492873,
+          "flagged": true,
+          "peak": [
+            86,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 13,
+          "union": 115
+        },
+        "bank": {
+          "score": 0.22035283668012154,
+          "flagged": true,
+          "peak": [
+            89,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 13,
+          "union": 92
+        },
+        "fusion": {
+          "score": 0.20980012871143294,
+          "flagged": true,
+          "peak": [
+            85,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 13,
+          "union": 283
+        },
+        "relative": {
+          "score": 3.734771414500911,
+          "flagged": false,
+          "peak": [
+            89,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 13
+        },
+        "adaptive": {
+          "score": 4.3359513035634665,
+          "flagged": false,
+          "peak": [
+            89,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 13
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/dd4ebcb7ec2c.jpg",
+      "truth": "defect",
+      "ms": 51.83118302375078,
+      "methods": {
+        "coarse": {
+          "score": 0.3116674830273884,
+          "flagged": true,
+          "peak": [
+            84,
+            44
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 144
+        },
+        "one": {
+          "score": 0.3233349785753867,
+          "flagged": true,
+          "peak": [
+            82,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 199
+        },
+        "bank": {
+          "score": 0.2642685890016032,
+          "flagged": true,
+          "peak": [
+            82,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 150
+        },
+        "fusion": {
+          "score": 0.27967176304721253,
+          "flagged": true,
+          "peak": [
+            83,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 375
+        },
+        "relative": {
+          "score": 4.625617017106312,
+          "flagged": true,
+          "peak": [
+            82,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 83
+        },
+        "adaptive": {
+          "score": 4.775944514972408,
+          "flagged": true,
+          "peak": [
+            82,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 78
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/de90cab9b40c.jpg",
+      "truth": "defect",
+      "ms": 51.589147886261344,
+      "methods": {
+        "coarse": {
+          "score": 0.46324029292275265,
+          "flagged": true,
+          "peak": [
+            44,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 2265,
+          "union": 4324
+        },
+        "one": {
+          "score": 0.46565122393573205,
+          "flagged": true,
+          "peak": [
+            78,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 2506,
+          "union": 4182
+        },
+        "bank": {
+          "score": 0.4304107894621244,
+          "flagged": true,
+          "peak": [
+            78,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 2398,
+          "union": 4198
+        },
+        "fusion": {
+          "score": 0.4357663487515798,
+          "flagged": true,
+          "peak": [
+            70,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 3112,
+          "union": 4627
+        },
+        "relative": {
+          "score": 5.685264061136944,
+          "flagged": true,
+          "peak": [
+            78,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 631,
+          "union": 3936
+        },
+        "adaptive": {
+          "score": 5.686607538200006,
+          "flagged": true,
+          "peak": [
+            78,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 553,
+          "union": 3934
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/e544e206e17e.jpg",
+      "truth": "defect",
+      "ms": 50.55390507914126,
+      "methods": {
+        "coarse": {
+          "score": 0.34798478916650866,
+          "flagged": true,
+          "peak": [
+            59,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 674,
+          "union": 3787
+        },
+        "one": {
+          "score": 0.3800956650478084,
+          "flagged": true,
+          "peak": [
+            69,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 1634,
+          "union": 4005
+        },
+        "bank": {
+          "score": 0.35750957451215604,
+          "flagged": true,
+          "peak": [
+            69,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 1711,
+          "union": 4053
+        },
+        "fusion": {
+          "score": 0.3453535077775397,
+          "flagged": true,
+          "peak": [
+            59,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 2881,
+          "union": 4419
+        },
+        "relative": {
+          "score": 4.713954713286423,
+          "flagged": true,
+          "peak": [
+            69,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 226,
+          "union": 3743
+        },
+        "adaptive": {
+          "score": 4.723824841220204,
+          "flagged": true,
+          "peak": [
+            69,
+            86
+          ],
+          "mask_hit": true,
+          "intersection": 112,
+          "union": 3742
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/eb237ef54c99.jpg",
+      "truth": "defect",
+      "ms": 52.002165000885725,
+      "methods": {
+        "coarse": {
+          "score": 0.3267196684894038,
+          "flagged": true,
+          "peak": [
+            92,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 19,
+          "union": 173
+        },
+        "one": {
+          "score": 0.28584133370257003,
+          "flagged": true,
+          "peak": [
+            94,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 19,
+          "union": 148
+        },
+        "bank": {
+          "score": 0.22812545245013585,
+          "flagged": true,
+          "peak": [
+            94,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 19,
+          "union": 107
+        },
+        "fusion": {
+          "score": 0.25879038961195366,
+          "flagged": true,
+          "peak": [
+            94,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 19,
+          "union": 191
+        },
+        "relative": {
+          "score": 4.505010894158992,
+          "flagged": true,
+          "peak": [
+            94,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 19,
+          "union": 69
+        },
+        "adaptive": {
+          "score": 6.188181379946267,
+          "flagged": true,
+          "peak": [
+            92,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 19,
+          "union": 151
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/f262157a7c8a.jpg",
+      "truth": "defect",
+      "ms": 51.38268694281578,
+      "methods": {
+        "coarse": {
+          "score": 0.37389333582505946,
+          "flagged": true,
+          "peak": [
+            52,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 169,
+          "union": 269
+        },
+        "one": {
+          "score": 0.38343535200124834,
+          "flagged": true,
+          "peak": [
+            50,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 174,
+          "union": 274
+        },
+        "bank": {
+          "score": 0.2971995064034695,
+          "flagged": true,
+          "peak": [
+            50,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 173,
+          "union": 293
+        },
+        "fusion": {
+          "score": 0.3302232893865283,
+          "flagged": true,
+          "peak": [
+            52,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 183,
+          "union": 393
+        },
+        "relative": {
+          "score": 5.862489906752982,
+          "flagged": true,
+          "peak": [
+            50,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 164,
+          "union": 240
+        },
+        "adaptive": {
+          "score": 6.540942026347649,
+          "flagged": true,
+          "peak": [
+            52,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 166,
+          "union": 242
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/f4170fab522c.jpg",
+      "truth": "defect",
+      "ms": 52.24400898441672,
+      "methods": {
+        "coarse": {
+          "score": 0.3620645629196632,
+          "flagged": true,
+          "peak": [
+            92,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 41,
+          "union": 284
+        },
+        "one": {
+          "score": 0.35906918501345125,
+          "flagged": true,
+          "peak": [
+            97,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 42,
+          "union": 214
+        },
+        "bank": {
+          "score": 0.2909742785481418,
+          "flagged": true,
+          "peak": [
+            97,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 40,
+          "union": 185
+        },
+        "fusion": {
+          "score": 0.31581888856684287,
+          "flagged": true,
+          "peak": [
+            97,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 44,
+          "union": 340
+        },
+        "relative": {
+          "score": 5.417280532964846,
+          "flagged": true,
+          "peak": [
+            97,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 40,
+          "union": 140
+        },
+        "adaptive": {
+          "score": 5.996932997936156,
+          "flagged": true,
+          "peak": [
+            97,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 40,
+          "union": 171
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/f46dffdfa476.jpg",
+      "truth": "defect",
+      "ms": 51.76267400383949,
+      "methods": {
+        "coarse": {
+          "score": 0.3288923267547677,
+          "flagged": true,
+          "peak": [
+            60,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 128,
+          "union": 284
+        },
+        "one": {
+          "score": 0.32321422665220934,
+          "flagged": true,
+          "peak": [
+            61,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 132,
+          "union": 200
+        },
+        "bank": {
+          "score": 0.2723245443549098,
+          "flagged": true,
+          "peak": [
+            58,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 131,
+          "union": 200
+        },
+        "fusion": {
+          "score": 0.2926219609997621,
+          "flagged": true,
+          "peak": [
+            60,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 136,
+          "union": 314
+        },
+        "relative": {
+          "score": 5.3060839597771805,
+          "flagged": true,
+          "peak": [
+            58,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 122,
+          "union": 169
+        },
+        "adaptive": {
+          "score": 5.609380280099264,
+          "flagged": true,
+          "peak": [
+            58,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 124,
+          "union": 194
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/f61e9f8f673d.jpg",
+      "truth": "defect",
+      "ms": 51.88788194209337,
+      "methods": {
+        "coarse": {
+          "score": 0.2802274791387523,
+          "flagged": true,
+          "peak": [
+            84,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 30,
+          "union": 135
+        },
+        "one": {
+          "score": 0.28120910176416725,
+          "flagged": true,
+          "peak": [
+            85,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 30,
+          "union": 132
+        },
+        "bank": {
+          "score": 0.2259157145532166,
+          "flagged": true,
+          "peak": [
+            85,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 30,
+          "union": 132
+        },
+        "fusion": {
+          "score": 0.24002695910450889,
+          "flagged": true,
+          "peak": [
+            84,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 30,
+          "union": 198
+        },
+        "relative": {
+          "score": 4.98917143664709,
+          "flagged": true,
+          "peak": [
+            85,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 30,
+          "union": 114
+        },
+        "adaptive": {
+          "score": 5.373340616865856,
+          "flagged": true,
+          "peak": [
+            84,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 30,
+          "union": 121
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/f7966b26167f.jpg",
+      "truth": "defect",
+      "ms": 50.5385659635067,
+      "methods": {
+        "coarse": {
+          "score": 0.32157154862837095,
+          "flagged": true,
+          "peak": [
+            0,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 11,
+          "union": 215
+        },
+        "one": {
+          "score": 0.23210329226240878,
+          "flagged": true,
+          "peak": [
+            5,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "bank": {
+          "score": 0.17615651475583635,
+          "flagged": true,
+          "peak": [
+            5,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 71
+        },
+        "fusion": {
+          "score": 0.22215331818272427,
+          "flagged": true,
+          "peak": [
+            4,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 11,
+          "union": 230
+        },
+        "relative": {
+          "score": 2.962502946213978,
+          "flagged": false,
+          "peak": [
+            5,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 11
+        },
+        "adaptive": {
+          "score": 4.980792994906262,
+          "flagged": true,
+          "peak": [
+            0,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 112
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/fb7b76493ada.jpg",
+      "truth": "defect",
+      "ms": 51.70703795738518,
+      "methods": {
+        "coarse": {
+          "score": 0.16906256996458624,
+          "flagged": false,
+          "peak": [
+            83,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "one": {
+          "score": 0.19115308036164538,
+          "flagged": false,
+          "peak": [
+            85,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "bank": {
+          "score": 0.15304026430154719,
+          "flagged": false,
+          "peak": [
+            85,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "fusion": {
+          "score": 0.14370129248354493,
+          "flagged": false,
+          "peak": [
+            84,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "relative": {
+          "score": 3.1389776744493623,
+          "flagged": false,
+          "peak": [
+            85,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "adaptive": {
+          "score": 3.5506183970265273,
+          "flagged": false,
+          "peak": [
+            85,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/fcd2e7ea068e.jpg",
+      "truth": "defect",
+      "ms": 51.7246681265533,
+      "methods": {
+        "coarse": {
+          "score": 0.2701317359034608,
+          "flagged": true,
+          "peak": [
+            124,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 16,
+          "union": 194
+        },
+        "one": {
+          "score": 0.17326620875335322,
+          "flagged": false,
+          "peak": [
+            94,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 66
+        },
+        "bank": {
+          "score": 0.14580671625529848,
+          "flagged": false,
+          "peak": [
+            97,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 66
+        },
+        "fusion": {
+          "score": 0.16700485103377483,
+          "flagged": true,
+          "peak": [
+            93,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 162
+        },
+        "relative": {
+          "score": 3.120524165106983,
+          "flagged": false,
+          "peak": [
+            97,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 66
+        },
+        "adaptive": {
+          "score": 4.486648303706471,
+          "flagged": true,
+          "peak": [
+            124,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 132
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/ff1eb372aabc.jpg",
+      "truth": "defect",
+      "ms": 51.69450491666794,
+      "methods": {
+        "coarse": {
+          "score": 0.12892438612151436,
+          "flagged": false,
+          "peak": [
+            51,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        },
+        "one": {
+          "score": 0.216743908640815,
+          "flagged": true,
+          "peak": [
+            33,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 122
+        },
+        "bank": {
+          "score": 0.15113150401086342,
+          "flagged": false,
+          "peak": [
+            50,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        },
+        "fusion": {
+          "score": 0.12958833016455173,
+          "flagged": false,
+          "peak": [
+            50,
+            50
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        },
+        "relative": {
+          "score": 2.5727948749937664,
+          "flagged": false,
+          "peak": [
+            50,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        },
+        "adaptive": {
+          "score": 2.6675120548504156,
+          "flagged": false,
+          "peak": [
+            50,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        }
+      },
+      "family": "cashew"
+    },
+    {
+      "image": "test/defect/ff76665e2008.jpg",
+      "truth": "defect",
+      "ms": 51.75855802372098,
+      "methods": {
+        "coarse": {
+          "score": 0.1414779511893668,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 22
+        },
+        "one": {
+          "score": 0.18489077978017854,
+          "flagged": false,
+          "peak": [
+            85,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 22
+        },
+        "bank": {
+          "score": 0.16160487465378715,
+          "flagged": false,
+          "peak": [
+            82,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 22
+        },
+        "fusion": {
+          "score": 0.12964387583296474,
+          "flagged": false,
+          "peak": [
+            83,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 22
+        },
+        "relative": {
+          "score": 3.3838474968584573,
+          "flagged": false,
+          "peak": [
+            82,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 22
+        },
+        "adaptive": {
+          "score": 3.6728623058737777,
+          "flagged": false,
+          "peak": [
+            82,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 22
+        }
+      },
+      "family": "cashew"
+    }
+  ]
+}

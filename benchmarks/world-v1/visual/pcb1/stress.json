@@ -1,0 +1,482 @@
+[
+  {
+    "image": "validation/good/00e84f7f04fa.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.11189282117638646,
+      "one": 0.16092676696617428,
+      "bank": 0.10943406797582056,
+      "fusion": 0.08231483299921198,
+      "relative": 2.8507809929731414,
+      "adaptive": 2.870290821645318
+    }
+  },
+  {
+    "image": "validation/good/00e84f7f04fa.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.10776286726681197,
+      "one": 0.15331069311899384,
+      "bank": 0.11092235770349096,
+      "fusion": 0.08562301926133109,
+      "relative": 2.8978740631080253,
+      "adaptive": 2.927283291409655
+    }
+  },
+  {
+    "image": "validation/good/00e84f7f04fa.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.14394630428131033,
+      "one": 0.14126531280032018,
+      "bank": 0.09716112448311434,
+      "fusion": 0.10510381315721244,
+      "relative": 2.094254939294443,
+      "adaptive": 2.3606964247982676
+    }
+  },
+  {
+    "image": "validation/good/00e84f7f04fa.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.11423617955751536,
+      "one": 0.17916854298332843,
+      "bank": 0.11989973957945661,
+      "fusion": 0.09773115650182818,
+      "relative": 3.0083069990320905,
+      "adaptive": 3.042045806966177
+    }
+  },
+  {
+    "image": "validation/good/02d2765366a8.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.12128168526219159,
+      "one": 0.16334409412087464,
+      "bank": 0.12451176072766142,
+      "fusion": 0.0981869384555555,
+      "relative": 3.237536141058294,
+      "adaptive": 3.267063197566242
+    }
+  },
+  {
+    "image": "validation/good/02d2765366a8.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.12120013465968574,
+      "one": 0.1609360351249939,
+      "bank": 0.1265924040046407,
+      "fusion": 0.10051031338005531,
+      "relative": 2.966770160488966,
+      "adaptive": 3.0596457719802856
+    }
+  },
+  {
+    "image": "validation/good/02d2765366a8.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.1291063432013843,
+      "one": 0.14360021658968636,
+      "bank": 0.11834811723632056,
+      "fusion": 0.09445240498497719,
+      "relative": 2.6307483882438847,
+      "adaptive": 2.771149748709144
+    }
+  },
+  {
+    "image": "validation/good/02d2765366a8.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.10462571108123152,
+      "one": 0.19204584236552075,
+      "bank": 0.14956714608138655,
+      "fusion": 0.0935706404469362,
+      "relative": 3.6321039926715013,
+      "adaptive": 3.6321039926715013
+    }
+  },
+  {
+    "image": "validation/good/05b6d68f2743.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.11541882956900247,
+      "one": 0.16130315530590894,
+      "bank": 0.10456492751836777,
+      "fusion": 0.09505925931763358,
+      "relative": 2.506255074245174,
+      "adaptive": 2.5469627118692166
+    }
+  },
+  {
+    "image": "validation/good/05b6d68f2743.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.11964779783312868,
+      "one": 0.14959913510374906,
+      "bank": 0.11056971527272608,
+      "fusion": 0.0968276724310183,
+      "relative": 2.4046068656735304,
+      "adaptive": 2.5025988759064095
+    }
+  },
+  {
+    "image": "validation/good/05b6d68f2743.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.13412894285851862,
+      "one": 0.15338868738674535,
+      "bank": 0.12250740553547697,
+      "fusion": 0.10730576288045907,
+      "relative": 2.5933349801272882,
+      "adaptive": 2.658726998945562
+    }
+  },
+  {
+    "image": "validation/good/05b6d68f2743.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.13872652873396873,
+      "one": 0.15607623219853495,
+      "bank": 0.1144162000770249,
+      "fusion": 0.10881820580036175,
+      "relative": 2.9261840029460626,
+      "adaptive": 3.2032314422653942
+    }
+  },
+  {
+    "image": "validation/good/0744db32187e.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.12661631914173685,
+      "one": 0.149516266293642,
+      "bank": 0.10540331414014828,
+      "fusion": 0.09431310938444079,
+      "relative": 2.7285927097971845,
+      "adaptive": 2.8853841060545387
+    }
+  },
+  {
+    "image": "validation/good/0744db32187e.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.13779936785378108,
+      "one": 0.15666337338526073,
+      "bank": 0.1113726611635307,
+      "fusion": 0.10266998691893206,
+      "relative": 2.642381655006874,
+      "adaptive": 2.920211842874201
+    }
+  },
+  {
+    "image": "validation/good/0744db32187e.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.14761246277428255,
+      "one": 0.1652354966031342,
+      "bank": 0.11673939954943774,
+      "fusion": 0.10205982570968024,
+      "relative": 2.5944824175136847,
+      "adaptive": 2.812045875119
+    }
+  },
+  {
+    "image": "validation/good/0744db32187e.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.15095793901056778,
+      "one": 0.15457547356079265,
+      "bank": 0.10291976413530547,
+      "fusion": 0.10856698253532736,
+      "relative": 2.670641260903056,
+      "adaptive": 2.9727321964938467
+    }
+  },
+  {
+    "image": "validation/good/0864dc1056b2.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.12656872574149108,
+      "one": 0.269329412499579,
+      "bank": 0.144929644038401,
+      "fusion": 0.1111803917532287,
+      "relative": 3.393831895618904,
+      "adaptive": 3.4264486403000065
+    }
+  },
+  {
+    "image": "validation/good/0864dc1056b2.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.12840284988647555,
+      "one": 0.25870874742182287,
+      "bank": 0.12983304171300517,
+      "fusion": 0.10552747820208712,
+      "relative": 3.0815489481135114,
+      "adaptive": 3.1554129516206135
+    }
+  },
+  {
+    "image": "validation/good/0864dc1056b2.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.12411902976653925,
+      "one": 0.16113294433893227,
+      "bank": 0.1177608512069394,
+      "fusion": 0.10100856259828661,
+      "relative": 2.3164339414456996,
+      "adaptive": 2.37760844172501
+    }
+  },
+  {
+    "image": "validation/good/0864dc1056b2.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.13022920416622627,
+      "one": 0.25287265067056913,
+      "bank": 0.14213912334383988,
+      "fusion": 0.11740967108890778,
+      "relative": 3.2555228515369135,
+      "adaptive": 3.3134885066893043
+    }
+  },
+  {
+    "image": "validation/good/090f64789030.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.1101639398441809,
+      "one": 0.14297365324526298,
+      "bank": 0.11699532090527255,
+      "fusion": 0.09153613811585962,
+      "relative": 2.723666571989292,
+      "adaptive": 2.748550310367491
+    }
+  },
+  {
+    "image": "validation/good/090f64789030.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.10396112315356731,
+      "one": 0.1425699134152837,
+      "bank": 0.11615420278252625,
+      "fusion": 0.09293854827197587,
+      "relative": 2.5816269124426494,
+      "adaptive": 2.5860579435418294
+    }
+  },
+  {
+    "image": "validation/good/090f64789030.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.13815268283573592,
+      "one": 0.1427914260818464,
+      "bank": 0.113067152478346,
+      "fusion": 0.10931122466558363,
+      "relative": 2.1394192387418047,
+      "adaptive": 2.211854551623507
+    }
+  },
+  {
+    "image": "validation/good/090f64789030.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.11503534305204706,
+      "one": 0.15310410696377114,
+      "bank": 0.11267691605338236,
+      "fusion": 0.09444862222526132,
+      "relative": 2.745132492809761,
+      "adaptive": 2.778476289132746
+    }
+  },
+  {
+    "image": "validation/good/0933f30b296b.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.10259361342504257,
+      "one": 0.1640359737524172,
+      "bank": 0.12872864537667938,
+      "fusion": 0.09018808430651339,
+      "relative": 2.7801126692353226,
+      "adaptive": 2.7874953237975517
+    }
+  },
+  {
+    "image": "validation/good/0933f30b296b.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.1054615088988368,
+      "one": 0.16236349049864746,
+      "bank": 0.12673366219713922,
+      "fusion": 0.09548937315802748,
+      "relative": 2.4928155933938374,
+      "adaptive": 2.502700453851281
+    }
+  },
+  {
+    "image": "validation/good/0933f30b296b.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.13380417718393048,
+      "one": 0.16172935940870425,
+      "bank": 0.13073785521271752,
+      "fusion": 0.10347012557634493,
+      "relative": 2.4387157646621147,
+      "adaptive": 2.557112693786621
+    }
+  },
+  {
+    "image": "validation/good/0933f30b296b.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.11673259866855494,
+      "one": 0.19000896139115822,
+      "bank": 0.14067716319568274,
+      "fusion": 0.10014374217972523,
+      "relative": 3.1145566919954812,
+      "adaptive": 3.1171817299796314
+    }
+  },
+  {
+    "image": "validation/good/0dd9d4da41db.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.14066401401125803,
+      "one": 0.17923919175092767,
+      "bank": 0.14181184768676758,
+      "fusion": 0.12798170995239805,
+      "relative": 3.5012333800153033,
+      "adaptive": 3.6090563404850844
+    }
+  },
+  {
+    "image": "validation/good/0dd9d4da41db.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.13874624178903858,
+      "one": 0.17343559570428801,
+      "bank": 0.14358030236894037,
+      "fusion": 0.12774868741086343,
+      "relative": 3.270057640424589,
+      "adaptive": 3.425107050232771
+    }
+  },
+  {
+    "image": "validation/good/0dd9d4da41db.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.1349468326604948,
+      "one": 0.16345392094879616,
+      "bank": 0.13619454050572907,
+      "fusion": 0.12550144483585182,
+      "relative": 3.070073614760143,
+      "adaptive": 3.070073614760143
+    }
+  },
+  {
+    "image": "validation/good/0dd9d4da41db.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.17056194293062862,
+      "one": 0.18037865592575655,
+      "bank": 0.14071923339875733,
+      "fusion": 0.14173083511612763,
+      "relative": 3.545071904252215,
+      "adaptive": 3.629514455795288
+    }
+  },
+  {
+    "image": "validation/good/0ea2392a5a9d.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.129175913724594,
+      "one": 0.15126725795065485,
+      "bank": 0.10126994032321907,
+      "fusion": 0.0938916121859376,
+      "relative": 3.087172434097383,
+      "adaptive": 3.4322200257603717
+    }
+  },
+  {
+    "image": "validation/good/0ea2392a5a9d.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.1295059522750174,
+      "one": 0.16799953134685028,
+      "bank": 0.12479899655573251,
+      "fusion": 0.11508285295127368,
+      "relative": 3.399193096451643,
+      "adaptive": 3.5362569006477913
+    }
+  },
+  {
+    "image": "validation/good/0ea2392a5a9d.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.1258089678225721,
+      "one": 0.1329344678215864,
+      "bank": 0.11895007612865145,
+      "fusion": 0.10749438768479883,
+      "relative": 2.779144375789456,
+      "adaptive": 2.7886409744983767
+    }
+  },
+  {
+    "image": "validation/good/0ea2392a5a9d.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.15106363290148536,
+      "one": 0.15145608973575803,
+      "bank": 0.11018352364984954,
+      "fusion": 0.10825696460357527,
+      "relative": 2.9235315918922424,
+      "adaptive": 3.302344733622016
+    }
+  },
+  {
+    "image": "validation/good/1615d24e7823.jpg",
+    "change": "brightness",
+    "scores": {
+      "coarse": 0.3526835884989762,
+      "one": 0.28496638749067377,
+      "bank": 0.2490279631825482,
+      "fusion": 0.2878791506334049,
+      "relative": 6.4996186960034255,
+      "adaptive": 7.184221831763663
+    }
+  },
+  {
+    "image": "validation/good/1615d24e7823.jpg",
+    "change": "blur",
+    "scores": {
+      "coarse": 0.3620622768634703,
+      "one": 0.2653147494647561,
+      "bank": 0.23263861184440007,
+      "fusion": 0.2795690437097375,
+      "relative": 5.720196722484216,
+      "adaptive": 6.681479186546512
+    }
+  },
+  {
+    "image": "validation/good/1615d24e7823.jpg",
+    "change": "rotation",
+    "scores": {
+      "coarse": 0.3916644506701609,
+      "one": 0.28894373665495615,
+      "bank": 0.26897146071239214,
+      "fusion": 0.319434191668179,
+      "relative": 5.116520105338678,
+      "adaptive": 6.216227993732545
+    }
+  },
+  {
+    "image": "validation/good/1615d24e7823.jpg",
+    "change": "scale",
+    "scores": {
+      "coarse": 0.10704918537379765,
+      "one": 0.1569952706738216,
+      "bank": 0.11565294698244188,
+      "fusion": 0.0907796040268206,
+      "relative": 2.8485635257348783,
+      "adaptive": 2.8949878695534497
+    }
+  }
+]

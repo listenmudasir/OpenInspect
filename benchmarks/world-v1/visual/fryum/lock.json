@@ -1,0 +1,1705 @@
+{
+  "version": 1,
+  "backend": {
+    "device": "cuda",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.56.2",
+    "hardware": "NVIDIA RTX A5000",
+    "models": {
+      "facebook/dinov2-small": "ed25f3a31f01632728cabb09d1542f84ab7b0056"
+    },
+    "adaptive": true
+  },
+  "normal": "",
+  "defect": "",
+  "alpha": 0.05,
+  "roster": [
+    {
+      "product": "fryum",
+      "role": "reference",
+      "image": "fit/good/00449f6ca745.jpg",
+      "group": "fryum/Data/Images/Normal/287.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "e6325c7a49716c4da2332c22d8df180d51f76269ba02826f16f65248965ed2ec"
+    },
+    {
+      "product": "fryum",
+      "role": "reference",
+      "image": "fit/good/00ec9af07a68.jpg",
+      "group": "fryum/Data/Images/Normal/331.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c4dc4c1bbe6ad275f7ff84a8dfe4768d601336d37048167623b037a71134fbef"
+    },
+    {
+      "product": "fryum",
+      "role": "reference",
+      "image": "fit/good/01e9d3ecdca9.jpg",
+      "group": "fryum/Data/Images/Normal/162.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "e3f6db91c389aff628a3eff096a5ce1bc027fc78a9fd9ecbfab41f57f617e0a1"
+    },
+    {
+      "product": "fryum",
+      "role": "reference",
+      "image": "fit/good/01fa0c62242d.jpg",
+      "group": "fryum/Data/Images/Normal/341.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "441f6afe26a691bd1652cb6ba73e7c08cbc82d394775aff73dc51e0ff51ed0b8"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/0520ea7eee2e.jpg",
+      "group": "fryum/Data/Images/Normal/245.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "d42890c01abf725b80e8360530afeb6a748323685bbcf585281346a6c7239c47"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/05388a9a7a36.jpg",
+      "group": "fryum/Data/Images/Normal/377.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "1fad3113220b049c8113b6be0dd57b17441abee658a1a49a8f04bf48fb8fa06e"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/0fe253a15847.jpg",
+      "group": "fryum/Data/Images/Normal/446.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "872aab6e3dcbd647acfe00c52917ba413f1c0efdc352230dc3aefdbfafdc4bb2"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/135c0e9d3110.jpg",
+      "group": "fryum/Data/Images/Normal/098.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "85e89ddf9c346894b6a58e546b80b9cebcab342cb7b2f011f99e506cf0f096ba"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/19613e1f511c.jpg",
+      "group": "fryum/Data/Images/Normal/089.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "26a01f50ddd796e601875228cd570767eddca1993090309949e917a57908a3c5"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/1b2c3a546f5c.jpg",
+      "group": "fryum/Data/Images/Normal/337.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "1faf9fb1966c8859f96b78d63658ea851b9f988b9398a355f09d54b37db595e4"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/1b940a745d4d.jpg",
+      "group": "fryum/Data/Images/Normal/435.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "a4227775b9ae20e2cad322ffe0735597d08a1b2d8ec5302c208c6df588cc1bce"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/1d0788319f9b.jpg",
+      "group": "fryum/Data/Images/Normal/093.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "80fe64758838707d7e94e64c612360154107935a8e21c036c79661ddbc55c6e6"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/1dd62bf039a9.jpg",
+      "group": "fryum/Data/Images/Normal/400.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "6a20b1475d7e035227787df106808474ebc07be0530f10fc8d347f92588d492d"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/231ef241b232.jpg",
+      "group": "fryum/Data/Images/Normal/087.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "5cd8cf26b477b8d6afd778f8394fe9e915cb316660cfcd45ab78f13a2da27837"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/2550c40f34a0.jpg",
+      "group": "fryum/Data/Images/Normal/369.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "989b125a15f5bef9086bba0aab22155c15cd955631f0c5583dacf5e0f0334052"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/2a1197a20097.jpg",
+      "group": "fryum/Data/Images/Normal/239.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "5b1bf851e7b917ec5251d5db0dd89c13ab9270fd2aa1616670fbc4e0c924c3d4"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/2f3696e530c0.jpg",
+      "group": "fryum/Data/Images/Normal/405.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "9be1911119237ac1d65a6d69abd838c7d07eeb2084c3e6edd57f753ae55ed970"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/5159b54470ea.jpg",
+      "group": "fryum/Data/Images/Normal/482.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "1f61bf836ede10fa60771c7f982eba729340ed73f04470e4429e17a70bf6e8df"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/547afff3811d.jpg",
+      "group": "fryum/Data/Images/Normal/284.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "b5d1be27fb34748dde6301193d8fa19eb43bc882bc3a7fe8212cda7ba23ba623"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/55cb550ba1ec.jpg",
+      "group": "fryum/Data/Images/Normal/467.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c8f66a8a4fe18d7cdf8dc5055add8f704548a8ed3fdd1a90a60e217d28136544"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/5734f7fd7c74.jpg",
+      "group": "fryum/Data/Images/Normal/143.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "858a324aaebecc9d45a17f73cbde58dad3c3017a10d7c4aa5ccbda7a45dc0220"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/5f4f5832f978.jpg",
+      "group": "fryum/Data/Images/Normal/367.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "9ec90ed0b5e8b806b220943038f926c6f11731c0109ba5ac0de7634f7e043608"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/61db7ebe870f.jpg",
+      "group": "fryum/Data/Images/Normal/244.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "0248bed99fa3880cf7a77c80cbb2062df772dd48069aeb933e423af2489bbd53"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/68b9d09a43f1.jpg",
+      "group": "fryum/Data/Images/Normal/023.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "db548191207692cbc34dea7dad16eac3d71530a87546aab09618f0256fa73a9a"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/78fa18ec7925.jpg",
+      "group": "fryum/Data/Images/Normal/398.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "a8c37ff17773f2f94c5c2a96f3a9d81797313fa941890cbf5bb426f68a8936c2"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/7b05a497f49b.jpg",
+      "group": "fryum/Data/Images/Normal/384.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "24e63fe54409e4ff4344d1c3c5cc930cfed40e80c44032189c56aecd8f5d14c0"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/8e2bfbef3802.jpg",
+      "group": "fryum/Data/Images/Normal/460.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "892614dd5d2ce2b080136ef54fc175e225931c10adadfe782ff65013849e2bcc"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/8e4589570fec.jpg",
+      "group": "fryum/Data/Images/Normal/013.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "a17f1c2bf885f438f02023b7ebfb78a1bb190c4c8197638dd37e1b0eec84cfd9"
+    },
+    {
+      "product": "fryum",
+      "role": "calibration",
+      "image": "validation/good/8e8762f8592f.jpg",
+      "group": "fryum/Data/Images/Normal/166.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "21b0a448ba35872e140767986947e41d754ee7f1b1023708136567e8dfe738e9"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/8f9e9ff25736.jpg",
+      "group": "fryum/Data/Images/Normal/130.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "3c320badc2d1d94fd131737526dab2b09cbcdd58013f1aa4badf41688cca58d9"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/91d5ff4da491.jpg",
+      "group": "fryum/Data/Images/Normal/484.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "9300491f5b8e48d854c5b877a661990da4f37f351d5ee6571486df73871d920a"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/9bf254976bd6.jpg",
+      "group": "fryum/Data/Images/Normal/012.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "73b16366583abea44b441ea854b3d3a4d3b7e7cd47abc39e8f99698935010248"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/9c73e8c42716.jpg",
+      "group": "fryum/Data/Images/Normal/352.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "ea1de94b932a51357546a394281af1822c2a18dbe00d3a414a1537202f502eeb"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/a06f0668c59d.jpg",
+      "group": "fryum/Data/Images/Normal/272.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "243bed5f1e9dabc291189b5f02ba984902371c44f769513f41ab0490af825dc6"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/a0bc689705f4.jpg",
+      "group": "fryum/Data/Images/Normal/006.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "14645fde04e076f2362aaba6688710c8b29cffe94be14439e880f9cf039f0f83"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/a3cd0e1a9415.jpg",
+      "group": "fryum/Data/Images/Normal/309.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c773b7acb4af58781191b35421b19e6a1460b213c00337f63b5c2c48c8cfa16f"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/a4c652df2fec.jpg",
+      "group": "fryum/Data/Images/Normal/181.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "90469b9e7de6bc454458a2e19ebe0c807d6f9b363ee815e9a939ae216fd2d7ab"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/b0edf101d1ab.jpg",
+      "group": "fryum/Data/Images/Normal/104.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "6766d231ca0dc8ad06c88839ffacd603840f5eba33c58539d50333458500553f"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/b45d6e96600a.jpg",
+      "group": "fryum/Data/Images/Normal/213.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "643915cfe547270336077b43e35e50576733bbb55afa9faafd4b4e6da5b67c84"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/b849246d4c9f.jpg",
+      "group": "fryum/Data/Images/Normal/389.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "3c05dcf1c165cbdbd58c633f4a634ea2f31ff8daa46e496d43adf63bef2d0f89"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/c3154c82a55c.jpg",
+      "group": "fryum/Data/Images/Normal/050.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "dc6eb2c122b8d610d3cf769f8f09fd18b827bb70874addf3cf648c16efe77126"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/c6956649f8c5.jpg",
+      "group": "fryum/Data/Images/Normal/342.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "55f9c1316b76364f5b03d409bf5bd70e24323704ab292084cd25ecf166652e70"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/cceac7109540.jpg",
+      "group": "fryum/Data/Images/Normal/487.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "cd0c3bc013dee5451839a77f6efe99a4840034e58c46a365f2c56fe9157bae6f"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/d694feb655a4.jpg",
+      "group": "fryum/Data/Images/Normal/344.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c467f4eda7c7c2eeafec4c04f08d476c7440df94c2bda2f8571aadda4ed5761d"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/dbcae0927715.jpg",
+      "group": "fryum/Data/Images/Normal/260.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c7396c9623e52789caa318a7343bfd9d11583e5f685b8b1a004e74aa60d085c6"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/dd1baafef878.jpg",
+      "group": "fryum/Data/Images/Normal/392.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "a6b895ebb9acc367ed8458f1c91343275b91a88b308936cf02e2a785ee2b4015"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/e12f97ebecea.jpg",
+      "group": "fryum/Data/Images/Normal/228.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "f4a9c3c0d52a1de0b0172fb1e1c8cae890531a5b06da2d6e711c13be3b54d2b1"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/eaea1e705c6e.jpg",
+      "group": "fryum/Data/Images/Normal/084.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "5bb8b3388658191483923f5b34608e65fba98564addd8e4a52453226ac064605"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/f00b687f76e6.jpg",
+      "group": "fryum/Data/Images/Normal/402.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "236433b470850d6061c9d3cea85ec2be4f3b5d8e6caa2d96a579ab76b37ea42f"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/f11269425434.jpg",
+      "group": "fryum/Data/Images/Normal/276.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "8046428b4e50e7232230b94205e4ddcc4a45318d3da7e66b45d89d915973db77"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/f3b756f1542a.jpg",
+      "group": "fryum/Data/Images/Normal/461.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "901b4a48f87721635f6d475c0c41de9ac80e423d6dd8b2ed035b08da74b4ba85"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/f91f786390eb.jpg",
+      "group": "fryum/Data/Images/Normal/324.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "dd236a16e64fb26875fcfa3ea683b158346aad7195143af37d2d7ce390d1e3e4"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/f98834e9cf0d.jpg",
+      "group": "fryum/Data/Images/Normal/148.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "d4911f579c5222e389b46742589f88627c653ebada78751b3dd9729fb36266ea"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/good/ff9ab3c0b43c.jpg",
+      "group": "fryum/Data/Images/Normal/307.JPG",
+      "truth": "good",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "a276968afd87f4b9dc1a7d9309993336e9c764b4f0055e66396d9fd693f4f11b"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/8c1a472a7f1f.jpg",
+      "group": "fryum/Data/Images/Anomaly/052.JPG",
+      "truth": "defect",
+      "mask": "test/defect/8c1a472a7f1f.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "62fc400c8af0c97d8308fbec64c86c64a14442c62eb550c58b5e75c3d0a51fe8",
+      "mask_sha256": "76168a8123ce5b95065aa1b784ceec0ddc7faa30905060a56564263784ec1d5b"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/97d8dce465da.jpg",
+      "group": "fryum/Data/Images/Anomaly/055.JPG",
+      "truth": "defect",
+      "mask": "test/defect/97d8dce465da.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "0107cb0e7b4e18f1f5e6cb1f49c0e2ea617ff6252cb551bc3a0ebb0819685c7d",
+      "mask_sha256": "b3ee4f2553a07395756e8504c86d31855960d24cbb11deb1bf3ae294bb13473d"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/97f05a618896.jpg",
+      "group": "fryum/Data/Images/Anomaly/072.JPG",
+      "truth": "defect",
+      "mask": "test/defect/97f05a618896.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c0b68650cad1e5283d7337e91662cde67f3ffa58004d69c5437e483b0ce534dc",
+      "mask_sha256": "34473fd60df6fe0f939353ab49d2bb0547b866f4ec1eb0eb1f461a7628663b29"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/9871beb53e08.jpg",
+      "group": "fryum/Data/Images/Anomaly/057.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9871beb53e08.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "dae887ab0208eedef45ce47e3bea543324c47a09a7000648ecc25db646b99807",
+      "mask_sha256": "54ba598d3a2fa1fee53b9522aa43651146343aad66be1a1aba8202001f053d92"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/99f1bd7b98c1.jpg",
+      "group": "fryum/Data/Images/Anomaly/064.JPG",
+      "truth": "defect",
+      "mask": "test/defect/99f1bd7b98c1.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "58a2504fb854b1334ff4ff1e12864798758d50b959166397731ffc9bb00b3fe5",
+      "mask_sha256": "e46dbf1ec67041ea9e0417af20180f169ea4cd943952fa1128c772c2229fea71"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/9de1fe976e8e.jpg",
+      "group": "fryum/Data/Images/Anomaly/069.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9de1fe976e8e.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "0f670a514024e921afe7fe2ef65490cf5537366f243aa8fe0be57dd9212186ee",
+      "mask_sha256": "6efd0f5be8a6d5b41e7f38907363951730727b1a7f26b2732cda0c71ae1cf20a"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/9f96dd302e96.jpg",
+      "group": "fryum/Data/Images/Anomaly/061.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9f96dd302e96.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "2711fe2e4efab6f7dd231c0c3d6a9efd4e1757f29ff3f398fc84382c62e880b3",
+      "mask_sha256": "0d3322f428904430852ff70d22840d48150500a048fbbb8144472d2a16f1edda"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/a24ac669ce14.jpg",
+      "group": "fryum/Data/Images/Anomaly/033.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a24ac669ce14.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "35bc0343954476468151fd010a14f6135b82c5d78aa81a569e82d221940c707b",
+      "mask_sha256": "3637cecf095be490ab282a0d5f6f666a6c420c8f27facc10bc28014669ea800c"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/a2c054efd192.jpg",
+      "group": "fryum/Data/Images/Anomaly/093.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a2c054efd192.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "37dc09ffdca8f77d175d4b53f355183b07ccc3014d8d215d2a6c85b8bcd9b9a3",
+      "mask_sha256": "cb9377d532cbc92c063965db0f211c84d3cc95e484a1d9f0fb3cfcc048cd02e1"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/a30c40f3cf99.jpg",
+      "group": "fryum/Data/Images/Anomaly/016.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a30c40f3cf99.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "cf2705c41cdf35c49892004a3f74f7fa10960125194593aa732cd028c39d3fec",
+      "mask_sha256": "37e21e5c658dcbdad248c6681a8353b69a06892f74029cc21fcd3f2e6e9eaf3d"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/acf32cc006e9.jpg",
+      "group": "fryum/Data/Images/Anomaly/059.JPG",
+      "truth": "defect",
+      "mask": "test/defect/acf32cc006e9.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "882ec5a5c0e15884c24e0698e3e69e048f4bdfdb0f518e229b9ecd27e6f03c75",
+      "mask_sha256": "2b81ceaeaf57b720a4b44658facfc6ca5419354fb5ace63883d35b9e4b439d2c"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/ae409c46adf8.jpg",
+      "group": "fryum/Data/Images/Anomaly/048.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ae409c46adf8.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "f1c76bda08d7432034f7aa9e8cfebf8ce9e1e9ef8425faf7dad5a458ae667f30",
+      "mask_sha256": "f5620e359288657bc13400a767d0b35781cd6d287143054eb0d6c6392e435bf2"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/ae40b6b5058d.jpg",
+      "group": "fryum/Data/Images/Anomaly/002.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ae40b6b5058d.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "e3c2306694b9c2c3e17739cad6db820d2bd6f0eb13eae97edd5311c9f4d5c043",
+      "mask_sha256": "cae52027ad18fcd9ecee27dfdd371742ed7a92cd1a1bf8a1a7e0dbbbdd775c2b"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b02885df0319.jpg",
+      "group": "fryum/Data/Images/Anomaly/085.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b02885df0319.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "5e0ceaeaeb2c02d54a9565f38898f41c4278131788a0c1b4e8fd3c7ddafdcf23",
+      "mask_sha256": "c65b8c4af052b1a922055207dcf63029a05cacedf41927aa5a29dbbdd808cc22"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b0795cf06eca.jpg",
+      "group": "fryum/Data/Images/Anomaly/030.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b0795cf06eca.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "6da40f2a9203bd320c344618b9133d84bcf028ff5e892c00e1dd6740f94b202b",
+      "mask_sha256": "2b0b2365eacb6e8bb755b9a5400cf98b7fe822de97cdfa52bc420e3dafdcf743"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b0ee5c412626.jpg",
+      "group": "fryum/Data/Images/Anomaly/090.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b0ee5c412626.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "3538f10a1d93329b6b3512454f12d304bad710ba16d6f873decf595de8daec7a",
+      "mask_sha256": "9439459fb5365f6b2f9c3ccfdd1c87b56d0de4f20a934ca517e93b82923739ba"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b163012e118c.jpg",
+      "group": "fryum/Data/Images/Anomaly/094.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b163012e118c.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "5ecb5f96a284ce7e220fe09fccf6db0aae3a0a99ae3e2fbac1de5c4b59818ed8",
+      "mask_sha256": "4263970a81da1d485f4090401982f99528c25c1c2776787ebf6f47c4dd86beae"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b287b06cc102.jpg",
+      "group": "fryum/Data/Images/Anomaly/012.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b287b06cc102.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "22d46fe93b56c9c54c70798c09510990dd80427f764469d742ccab3ae19cd22c",
+      "mask_sha256": "1b872e48700a5aace164a6b81d29a98205b8ffe230a4ab5c635c733a613bca11"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b3b0e8f01f6d.jpg",
+      "group": "fryum/Data/Images/Anomaly/080.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b3b0e8f01f6d.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "4c0d962316dc93a3c53c624655526a7d4353e854192774dc39fc7a3dd2e47fc4",
+      "mask_sha256": "bb044181fa246bf670910b60ad9207c2a28e7ea806d7a8d8d27d02454a8aed61"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b48960ea20d7.jpg",
+      "group": "fryum/Data/Images/Anomaly/097.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b48960ea20d7.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "be9c76765abf0972d4b5ded63da1e1d4c4f42776fff67473faa6d1a4164d70e1",
+      "mask_sha256": "b716124f677586517c2c8f0557d23951c795c26372ad0b18363e536a9660f8e0"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/b6d7208c87ae.jpg",
+      "group": "fryum/Data/Images/Anomaly/053.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b6d7208c87ae.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "73abe01b51ef04d24b4bfd6739e0a75630cc922bfa227cfb53ab6a271eeeb94d",
+      "mask_sha256": "be8f15c0bff8d9a1c553832915f1a920adde93d57bd2f72363301e983f19585a"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/bc9b086e9806.jpg",
+      "group": "fryum/Data/Images/Anomaly/044.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bc9b086e9806.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "afde46f9401eb76039499d484cbc412e8ad5542adb9c2341ae5478f24bdbeab2",
+      "mask_sha256": "02232c498d54736d49f779d0dbb375bfcfe2aab902b14b1bfa592c56cae68045"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/bd24dbac034f.jpg",
+      "group": "fryum/Data/Images/Anomaly/081.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bd24dbac034f.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "6f55f9413413d3febdef98b1919cb5882c0df8a9b6d28580ab8665be92be8e60",
+      "mask_sha256": "8fb11fc24c9b0517e2d9115dc0968aad8cdf966c5ae28f360070481d48125d71"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/be6ed16bfdab.jpg",
+      "group": "fryum/Data/Images/Anomaly/046.JPG",
+      "truth": "defect",
+      "mask": "test/defect/be6ed16bfdab.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "9d264247b865ae693b8c6f375dec983d6166404b0b95ee2d2a7e3b36a4b4716c",
+      "mask_sha256": "fd07778b51fd4ec1d2d3ef45247a66bc4e329f4bf72b534979a9ce9139bf491c"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/c261f4aa7269.jpg",
+      "group": "fryum/Data/Images/Anomaly/010.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c261f4aa7269.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "a842b824f3f80526233e61adc8744a5f01088b04f8e99b45d956eb4f82ead9c4",
+      "mask_sha256": "4400879a4369bf0299a9a4c52b4c5fc5b63519e0511c2a75e1badb326812ecd9"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/c2aed72e54a2.jpg",
+      "group": "fryum/Data/Images/Anomaly/007.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c2aed72e54a2.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "cfa6515dcdc9710b79626f67379bc22bebc333d3336d114041ae55911a4cd293",
+      "mask_sha256": "51142b6afe45cb3765b71ef509bee4e3edd2f6e085ae18ab4b167b8ea819bd4d"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/c69db600da57.jpg",
+      "group": "fryum/Data/Images/Anomaly/014.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c69db600da57.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "8267abe3de1d28dbd35b1892e9bcb0e957f78fb15b04a4de787dc3d41e853494",
+      "mask_sha256": "ce6fde70c55168f7cdffbdeda0429041ec123cadd14824ae6e0ef8e689caa88b"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/c9fe48626ed2.jpg",
+      "group": "fryum/Data/Images/Anomaly/042.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c9fe48626ed2.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "0f602414a603886e773421c8eea9efaf7f3963cba56e541adbcbe78dc8f7e9c5",
+      "mask_sha256": "fc539a6074950892c006ac9e6c029aa5d720089d75e89db274becca4412375a7"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/cdac067f3849.jpg",
+      "group": "fryum/Data/Images/Anomaly/045.JPG",
+      "truth": "defect",
+      "mask": "test/defect/cdac067f3849.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "c8f57008611a6cb4a9ba8918fed8cba7facc232d0bc229124719f88462685126",
+      "mask_sha256": "dbffade56cf42a7c7e01d32af9f9583264f6ce6f12711600be104840b2000339"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/ce224ee401db.jpg",
+      "group": "fryum/Data/Images/Anomaly/071.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ce224ee401db.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "d9e0c861832b343dd07240bd13650a59ea4d3a432bd2945af315f27ecb4bd754",
+      "mask_sha256": "0517391b955e9c4cc9adfac8e2ee6b7b8c9750b629aca2ade149ac6adf99ae84"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/ce873dac0bdf.jpg",
+      "group": "fryum/Data/Images/Anomaly/065.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ce873dac0bdf.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "cd8c54d4cf874e75fa50d75b523df8e77b90132ba9987146edcf1c6cd905c2ef",
+      "mask_sha256": "0a496ecd254b700f4a4dc1727ebb78e88cb21ff6d90b1e6807a07d5074ebac5e"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d06256a7517f.jpg",
+      "group": "fryum/Data/Images/Anomaly/062.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d06256a7517f.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "d2ca64c303d4fa89a751ab977bb2d72d97e161906e04a8fdae315f3444262a5e",
+      "mask_sha256": "a0f9192b73c162c1bd595875fdb501411b3ea4467c112e8ab867bbd67bd414ef"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d277136d75f9.jpg",
+      "group": "fryum/Data/Images/Anomaly/079.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d277136d75f9.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "3eced07ae13e4fd6fdcc91f0f3e788992ac6537d2dd09ead123cef6b0ecce95e",
+      "mask_sha256": "8f5ac4eb9f5753c3733cd2393fdaa2aebd4105c8e231eb9c111bf754da2906a8"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d328d6c4024f.jpg",
+      "group": "fryum/Data/Images/Anomaly/026.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d328d6c4024f.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "04dcd932f5483346ad3dbcc58b13ac9dcf9614a854125689ee5488cfeabc831c",
+      "mask_sha256": "457272fc765a9069dbfc13d678c00912fa8e06e924f3597bea7983d7fe42fa04"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d469a52e1e58.jpg",
+      "group": "fryum/Data/Images/Anomaly/025.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d469a52e1e58.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "066acf02798373007ef6a764778045cf7b8326fba1aecb49758a87f47d5b7850",
+      "mask_sha256": "bbfadf7a821067961de33c9a5df8bcfee3b34e3b9f145032c906c3d42b82476e"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d7356ca56cf1.jpg",
+      "group": "fryum/Data/Images/Anomaly/074.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d7356ca56cf1.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "26b22385f1e652ace9e6da708daeaaa2be4e993d9b9ef078f07a50bc189afd7d",
+      "mask_sha256": "8dffa9fc5ecd532a5f03a10b621bd0781c6759a4cad47d7522cdc6513b3d1d38"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d82848ffee5c.jpg",
+      "group": "fryum/Data/Images/Anomaly/058.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d82848ffee5c.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "1b43dd65e0c413a8151af2a01222078eaef16b2eb0656fae1cbcddfd2688fd29",
+      "mask_sha256": "24f4d3a24d1c83fcca3c2091621888b667d2f020bb9e80bfaf517a31cba16609"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/d99381f33c0a.jpg",
+      "group": "fryum/Data/Images/Anomaly/096.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d99381f33c0a.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "73e90979debfe6975f680e272992a31ad1412400402c211a951411bbdb9c87b0",
+      "mask_sha256": "0e7ad04d7d6d9a713a11ba993d8953756792253eac8a578d993b9a8c81752a3c"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/de5688c0b93f.jpg",
+      "group": "fryum/Data/Images/Anomaly/029.JPG",
+      "truth": "defect",
+      "mask": "test/defect/de5688c0b93f.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "133e01f64fedc1027d8e4b424b10af1031cd7722eed0c2e8369c47262ecfa2b3",
+      "mask_sha256": "4a3448ee55e7beca3493d9a630856424719dfed441a20ddf83403d6e3f402050"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/e0377d2905c2.jpg",
+      "group": "fryum/Data/Images/Anomaly/023.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e0377d2905c2.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "ee13f55b345ddd997d31df17d8bcc75a3f0dd31edd2ef53ac232cb72483c4994",
+      "mask_sha256": "acbc34f6b3dfaa1add2e9ee4709ba39a4a8759944812cf9d3671d05995d5b172"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/e181a1c0f606.jpg",
+      "group": "fryum/Data/Images/Anomaly/099.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e181a1c0f606.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "86e42da714c928179061b16e68e462ca16b7a4cd1ac87c4914b404dcdc9bf4bf",
+      "mask_sha256": "f3620a3474e43fe9b94918191b702062ecbd369cda717f663cd45bd952fe1e68"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/e4c78947450c.jpg",
+      "group": "fryum/Data/Images/Anomaly/024.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e4c78947450c.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "d326521b9d6b60bd3bd2a5bba087f09e92b383c2a913430e78d2b41256c05f47",
+      "mask_sha256": "3adb05990ee0e30279d9454656868b358364469f293d4b2a266d41f8ef9ef71b"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/ebac25ff4480.jpg",
+      "group": "fryum/Data/Images/Anomaly/050.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ebac25ff4480.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "06c8479ee0ccff87e15c7e53a46bdbb4548b492231b5e7ac417d11cd18055b1e",
+      "mask_sha256": "2d6f129f148f38011154e4213939acc2660ce12ab0dda5d500f00d94e8588e6a"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/efd093f362df.jpg",
+      "group": "fryum/Data/Images/Anomaly/068.JPG",
+      "truth": "defect",
+      "mask": "test/defect/efd093f362df.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "d09201a77e4190f9519d6aa938e6bbf25c51ab09a4fd7a1d509abbb8e81d9608",
+      "mask_sha256": "f68ab5ade1b2342a7ea8c99f8b54cb9987d0343f0da6cb9b1bacf39e2cbed48f"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/f15c81ce68a5.jpg",
+      "group": "fryum/Data/Images/Anomaly/091.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f15c81ce68a5.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "8f4877d4234da0c03309dd08bea8ef7707baad87ed5b54c8c671664c5571c539",
+      "mask_sha256": "4ee06061b22c5507689bf3c8f8e0dceec542cd81b27eaabd60a30dedb2733123"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/f3ffda4c0f39.jpg",
+      "group": "fryum/Data/Images/Anomaly/021.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f3ffda4c0f39.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "81555cedb96880efecc598c62ceb396abce0fb6515db0ab9099410d558e8680f",
+      "mask_sha256": "f074ba1b43dd0e27cf7648ab326e259db4d90e522ef86846a6f77f9092a5be35"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/f85221926ac7.jpg",
+      "group": "fryum/Data/Images/Anomaly/034.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f85221926ac7.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "4f4b02f647f4a65acc06857a1d808d7b0700934e28f826dcb1148c44efc18fde",
+      "mask_sha256": "8d1ba538e82eee3132f2934be0cfa0c258aae681ffec72097ba549ae1eac0b28"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/f85b94bd4a3d.jpg",
+      "group": "fryum/Data/Images/Anomaly/035.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f85b94bd4a3d.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "811223fac0db994bd92419ba77eea3cd8d69ce7169a49f994b304388201a2982",
+      "mask_sha256": "601f6c328a697b6bfa8b7879300b87327087a2c0c25a1b94441bd71c2b5e10c5"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/faf6c0d77102.jpg",
+      "group": "fryum/Data/Images/Anomaly/009.JPG",
+      "truth": "defect",
+      "mask": "test/defect/faf6c0d77102.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "6228e5c3e4aaa31eb70b47da2354e915e69fd59b3a49405f013531ba126587dc",
+      "mask_sha256": "7945296639d286a88b7637ba137f0329341ddf4433a0391b5bfb0c8a2593cc18"
+    },
+    {
+      "product": "fryum",
+      "role": "test",
+      "image": "test/defect/ff4977b8b80f.jpg",
+      "group": "fryum/Data/Images/Anomaly/098.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ff4977b8b80f.png",
+      "family": "fryum",
+      "shape": [
+        1000,
+        1500
+      ],
+      "sha256": "8bc3cb5c1f6ebea07da719cb26988d8995957210860dff43d172063459bbb86a",
+      "mask_sha256": "49be43c73c6075d339588d4c65f1ff2a0ab5ab3a299a021fede1f3e7bad2c651"
+    }
+  ],
+  "calibration": [
+    {
+      "image": "validation/good/0520ea7eee2e.jpg",
+      "scores": {
+        "coarse": 0.10508561479609187,
+        "one": 0.13586747637245714,
+        "bank": 0.10033584640520375,
+        "fusion": 0.08320398342500372,
+        "relative": 2.843122544811993,
+        "adaptive": 3.061410895208033
+      }
+    },
+    {
+      "image": "validation/good/05388a9a7a36.jpg",
+      "scores": {
+        "coarse": 0.1533202996886358,
+        "one": 0.17034690063901065,
+        "bank": 0.15389074734980013,
+        "fusion": 0.14933754162999188,
+        "relative": 4.21663119444033,
+        "adaptive": 4.23729247581668
+      }
+    },
+    {
+      "image": "validation/good/0fe253a15847.jpg",
+      "scores": {
+        "coarse": 0.09896793139235276,
+        "one": 0.14637843364985978,
+        "bank": 0.11495873872645018,
+        "fusion": 0.09154650064684995,
+        "relative": 2.8042066460702477,
+        "adaptive": 2.808958732500309
+      }
+    },
+    {
+      "image": "validation/good/135c0e9d3110.jpg",
+      "scores": {
+        "coarse": 0.1563965445611535,
+        "one": 0.16542745963102434,
+        "bank": 0.13750171016265705,
+        "fusion": 0.12491340290119009,
+        "relative": 3.249103663898096,
+        "adaptive": 3.429971728383041
+      }
+    },
+    {
+      "image": "validation/good/19613e1f511c.jpg",
+      "scores": {
+        "coarse": 0.14578149458620607,
+        "one": 0.16115111993943773,
+        "bank": 0.12124588195143676,
+        "fusion": 0.10942179936824775,
+        "relative": 3.193313674228947,
+        "adaptive": 3.6768745460161347
+      }
+    },
+    {
+      "image": "validation/good/1b2c3a546f5c.jpg",
+      "scores": {
+        "coarse": 0.12657814986276916,
+        "one": 0.1783579141810173,
+        "bank": 0.1260537140798278,
+        "fusion": 0.09717346387120282,
+        "relative": 3.144919761797277,
+        "adaptive": 3.369021811136385
+      }
+    },
+    {
+      "image": "validation/good/1b940a745d4d.jpg",
+      "scores": {
+        "coarse": 0.1544420731867232,
+        "one": 0.19161332689407395,
+        "bank": 0.17258104736485133,
+        "fusion": 0.13665061480388407,
+        "relative": 4.077748473097638,
+        "adaptive": 4.148631104608861
+      }
+    },
+    {
+      "image": "validation/good/1d0788319f9b.jpg",
+      "scores": {
+        "coarse": 0.10343499018288241,
+        "one": 0.13933172867428967,
+        "bank": 0.09297278219061654,
+        "fusion": 0.08374105589237155,
+        "relative": 2.9494309672495214,
+        "adaptive": 3.1227980997504257
+      }
+    },
+    {
+      "image": "validation/good/1dd62bf039a9.jpg",
+      "scores": {
+        "coarse": 0.17922329484689525,
+        "one": 0.1753755518939437,
+        "bank": 0.14226604834562395,
+        "fusion": 0.14096421175977078,
+        "relative": 3.5346816123985665,
+        "adaptive": 3.967867676804705
+      }
+    },
+    {
+      "image": "validation/good/231ef241b232.jpg",
+      "scores": {
+        "coarse": 0.19082649333811388,
+        "one": 0.139488483120392,
+        "bank": 0.10136867187372069,
+        "fusion": 0.10499953078787501,
+        "relative": 3.0112235371659444,
+        "adaptive": 4.010499311656487
+      }
+    },
+    {
+      "image": "validation/good/2550c40f34a0.jpg",
+      "scores": {
+        "coarse": 0.18203360823596396,
+        "one": 0.1506790189844806,
+        "bank": 0.10233239098111303,
+        "fusion": 0.12297095762702023,
+        "relative": 2.8461862351836227,
+        "adaptive": 4.5902990160918815
+      }
+    },
+    {
+      "image": "validation/good/2a1197a20097.jpg",
+      "scores": {
+        "coarse": 0.2959561845878275,
+        "one": 0.2809004792716445,
+        "bank": 0.2471462244667658,
+        "fusion": 0.26033667774825564,
+        "relative": 4.203176895292794,
+        "adaptive": 4.203176895292794
+      }
+    },
+    {
+      "image": "validation/good/2f3696e530c0.jpg",
+      "scores": {
+        "coarse": 0.20079792309098127,
+        "one": 0.14414935531776127,
+        "bank": 0.11644485988086317,
+        "fusion": 0.13931405621512635,
+        "relative": 2.797413987357442,
+        "adaptive": 3.618139141943397
+      }
+    },
+    {
+      "image": "validation/good/5159b54470ea.jpg",
+      "scores": {
+        "coarse": 0.14445319408323706,
+        "one": 0.15558749273782824,
+        "bank": 0.11019625991764592,
+        "fusion": 0.10867860109159132,
+        "relative": 2.8056764340982205,
+        "adaptive": 2.8942780858132897
+      }
+    },
+    {
+      "image": "validation/good/547afff3811d.jpg",
+      "scores": {
+        "coarse": 0.15372307489557965,
+        "one": 0.1743438857175955,
+        "bank": 0.11833118942634362,
+        "fusion": 0.11491954967197848,
+        "relative": 3.373236095033041,
+        "adaptive": 4.236356634919236
+      }
+    },
+    {
+      "image": "validation/good/55cb550ba1ec.jpg",
+      "scores": {
+        "coarse": 0.15517125505863166,
+        "one": 0.14556134973720805,
+        "bank": 0.12085816968323254,
+        "fusion": 0.13002392822285977,
+        "relative": 3.02927308111656,
+        "adaptive": 3.144470544849954
+      }
+    },
+    {
+      "image": "validation/good/5734f7fd7c74.jpg",
+      "scores": {
+        "coarse": 0.1628263714473422,
+        "one": 0.1563923039087435,
+        "bank": 0.10956009141192204,
+        "fusion": 0.11438003059749197,
+        "relative": 3.08452265146302,
+        "adaptive": 3.4515249525628438
+      }
+    },
+    {
+      "image": "validation/good/5f4f5832f978.jpg",
+      "scores": {
+        "coarse": 0.13234516678423416,
+        "one": 0.18181535674304497,
+        "bank": 0.1360313445329666,
+        "fusion": 0.10093452258989578,
+        "relative": 3.3054170274152987,
+        "adaptive": 3.3822472400781587
+      }
+    },
+    {
+      "image": "validation/good/61db7ebe870f.jpg",
+      "scores": {
+        "coarse": 0.13107208953034588,
+        "one": 0.1717637879092519,
+        "bank": 0.12297202546785517,
+        "fusion": 0.10781432070383211,
+        "relative": 3.8420271350116266,
+        "adaptive": 3.9505819969060942
+      }
+    },
+    {
+      "image": "validation/good/68b9d09a43f1.jpg",
+      "scores": {
+        "coarse": 0.17932261272174557,
+        "one": 0.19188351838327036,
+        "bank": 0.12823319235226002,
+        "fusion": 0.13958805781312106,
+        "relative": 2.924433369462083,
+        "adaptive": 3.0131763597814047
+      }
+    },
+    {
+      "image": "validation/good/78fa18ec7925.jpg",
+      "scores": {
+        "coarse": 0.11823212718818246,
+        "one": 0.16724633770744976,
+        "bank": 0.10898624015290563,
+        "fusion": 0.0996030325115454,
+        "relative": 2.871804285340193,
+        "adaptive": 3.150193090845899
+      }
+    },
+    {
+      "image": "validation/good/7b05a497f49b.jpg",
+      "scores": {
+        "coarse": 0.14785866293965316,
+        "one": 0.14730708982522894,
+        "bank": 0.12076519552345683,
+        "fusion": 0.1100993613008319,
+        "relative": 2.7856864798359755,
+        "adaptive": 3.1053495988613222
+      }
+    },
+    {
+      "image": "validation/good/8e2bfbef3802.jpg",
+      "scores": {
+        "coarse": 0.26225328999685077,
+        "one": 0.18834109704305485,
+        "bank": 0.17792256121955266,
+        "fusion": 0.20836156724793156,
+        "relative": 4.908199143118974,
+        "adaptive": 5.725849613910768
+      }
+    },
+    {
+      "image": "validation/good/8e4589570fec.jpg",
+      "scores": {
+        "coarse": 0.17315681578546036,
+        "one": 0.190011731008204,
+        "bank": 0.15641814688356911,
+        "fusion": 0.15022113919258118,
+        "relative": 3.526171531619095,
+        "adaptive": 3.5547818105395246
+      }
+    },
+    {
+      "image": "validation/good/8e8762f8592f.jpg",
+      "scores": {
+        "coarse": 0.09650405219233618,
+        "one": 0.1474346309536841,
+        "bank": 0.10942532144850348,
+        "fusion": 0.08463555856085406,
+        "relative": 2.9032650575405214,
+        "adaptive": 2.907068332520927
+      }
+    }
+  ],
+  "thresholds": {
+    "coarse": 0.2959561845878275,
+    "one": 0.2809004792716445,
+    "bank": 0.2471462244667658,
+    "fusion": 0.26033667774825564,
+    "relative": 4.908199143118974,
+    "adaptive": 5.725849613910768
+  },
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "resolution": 128,
+  "paired": false
+}

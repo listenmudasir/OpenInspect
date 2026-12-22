@@ -1,0 +1,5249 @@
+{
+  "lock": "56ebfa73433202837035db5c337b1d095318686cf388183c5e92f6327b428c37",
+  "status": "SHADOW_ONLY",
+  "operating": {
+    "coarse": {
+      "tp": 48,
+      "fp": 3,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.96,
+      "escape": 0.04,
+      "false_call": 0.12,
+      "precision": 0.9411764705882353,
+      "f1": 0.9504950495049505,
+      "recall_lower": 0.8793858445779636,
+      "false_upper": 0.28172250797771403,
+      "auroc": 0.9784,
+      "masks": 50,
+      "miou": 0.22365007165095385,
+      "families": {
+        "chewinggum": {
+          "flagged": 48,
+          "total": 50
+        }
+      },
+      "mask_hits": 38,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "one": {
+      "tp": 47,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.94,
+      "escape": 0.06,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.9690721649484536,
+      "recall_lower": 0.8521628236358276,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.996,
+      "masks": 50,
+      "miou": 0.38802466387231005,
+      "families": {
+        "chewinggum": {
+          "flagged": 47,
+          "total": 50
+        }
+      },
+      "mask_hits": 41,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "bank": {
+      "tp": 46,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.92,
+      "escape": 0.08,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.9583333333333334,
+      "recall_lower": 0.8262088418358176,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.9688,
+      "masks": 50,
+      "miou": 0.3687938111178542,
+      "families": {
+        "chewinggum": {
+          "flagged": 46,
+          "total": 50
+        }
+      },
+      "mask_hits": 41,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "fusion": {
+      "tp": 47,
+      "fp": 4,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.94,
+      "escape": 0.06,
+      "false_call": 0.16,
+      "precision": 0.9215686274509803,
+      "f1": 0.9306930693069307,
+      "recall_lower": 0.8521628236358276,
+      "false_upper": 0.3296082980655891,
+      "auroc": 0.9688,
+      "masks": 50,
+      "miou": 0.19704477766029665,
+      "families": {
+        "chewinggum": {
+          "flagged": 47,
+          "total": 50
+        }
+      },
+      "mask_hits": 44,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "relative": {
+      "tp": 45,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.9,
+      "escape": 0.1,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.9473684210526315,
+      "recall_lower": 0.8011669974835931,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.9688,
+      "masks": 50,
+      "miou": 0.3990614105846821,
+      "families": {
+        "chewinggum": {
+          "flagged": 45,
+          "total": 50
+        }
+      },
+      "mask_hits": 40,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "adaptive": {
+      "tp": 45,
+      "fp": 0,
+      "defects": 50,
+      "good": 25,
+      "recall": 0.9,
+      "escape": 0.1,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.9473684210526315,
+      "recall_lower": 0.8011669974835931,
+      "false_upper": 0.1129281450068432,
+      "auroc": 0.988,
+      "masks": 50,
+      "miou": 0.3913354727223276,
+      "families": {
+        "chewinggum": {
+          "flagged": 45,
+          "total": 50
+        }
+      },
+      "mask_hits": 40,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    }
+  },
+  "aupro30": {
+    "coarse": 0.8083042240385651,
+    "one": 0.8899127521395619,
+    "bank": 0.8711475197240198,
+    "fusion": 0.8569701651819175,
+    "relative": 0.8798727386548848,
+    "adaptive": 0.8789635076748485
+  },
+  "p95_ms": 56.09646828379482,
+  "images_per_sec": 18.880813626191014,
+  "records": [
+    {
+      "image": "test/good/820e654af3d1.jpg",
+      "truth": "good",
+      "ms": 55.59816211462021,
+      "methods": {
+        "coarse": {
+          "score": 0.14926102766539992,
+          "flagged": false,
+          "peak": [
+            36,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.24590016701599446,
+          "flagged": false,
+          "peak": [
+            33,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.19433133004278672,
+          "flagged": false,
+          "peak": [
+            34,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.1596274372281098,
+          "flagged": true,
+          "peak": [
+            34,
+            92
+          ]
+        },
+        "relative": {
+          "score": 3.351036177902687,
+          "flagged": false,
+          "peak": [
+            34,
+            93
+          ]
+        },
+        "adaptive": {
+          "score": 3.354250851200848,
+          "flagged": false,
+          "peak": [
+            34,
+            93
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/92d7447aa7ad.jpg",
+      "truth": "good",
+      "ms": 53.41024091467261,
+      "methods": {
+        "coarse": {
+          "score": 0.17827432111995975,
+          "flagged": true,
+          "peak": [
+            100,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.14605450439380435,
+          "flagged": false,
+          "peak": [
+            70,
+            105
+          ]
+        },
+        "bank": {
+          "score": 0.1100251440231393,
+          "flagged": false,
+          "peak": [
+            18,
+            14
+          ]
+        },
+        "fusion": {
+          "score": 0.12486291758534385,
+          "flagged": false,
+          "peak": [
+            101,
+            85
+          ]
+        },
+        "relative": {
+          "score": 1.977467088437662,
+          "flagged": false,
+          "peak": [
+            18,
+            14
+          ]
+        },
+        "adaptive": {
+          "score": 2.2526335890700175,
+          "flagged": false,
+          "peak": [
+            100,
+            83
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/963649c8bdae.jpg",
+      "truth": "good",
+      "ms": 56.12697498872876,
+      "methods": {
+        "coarse": {
+          "score": 0.1677452701984382,
+          "flagged": false,
+          "peak": [
+            67,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.17247474020937595,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        },
+        "bank": {
+          "score": 0.1436128587711875,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        },
+        "fusion": {
+          "score": 0.13203920973692,
+          "flagged": false,
+          "peak": [
+            77,
+            126
+          ]
+        },
+        "relative": {
+          "score": 2.595316056798144,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        },
+        "adaptive": {
+          "score": 2.702093730612499,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9b460827c0e4.jpg",
+      "truth": "good",
+      "ms": 56.566852843388915,
+      "methods": {
+        "coarse": {
+          "score": 0.13834681034815022,
+          "flagged": false,
+          "peak": [
+            124,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.1437650941675756,
+          "flagged": false,
+          "peak": [
+            0,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.1129633226409191,
+          "flagged": false,
+          "peak": [
+            73,
+            65
+          ]
+        },
+        "fusion": {
+          "score": 0.11424246371337553,
+          "flagged": false,
+          "peak": [
+            126,
+            49
+          ]
+        },
+        "relative": {
+          "score": 1.6995402930713281,
+          "flagged": false,
+          "peak": [
+            73,
+            65
+          ]
+        },
+        "adaptive": {
+          "score": 1.7090010933759736,
+          "flagged": false,
+          "peak": [
+            73,
+            65
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a37e0216cb5f.jpg",
+      "truth": "good",
+      "ms": 53.35480021312833,
+      "methods": {
+        "coarse": {
+          "score": 0.1769085548272947,
+          "flagged": false,
+          "peak": [
+            115,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.18518069749925195,
+          "flagged": false,
+          "peak": [
+            90,
+            42
+          ]
+        },
+        "bank": {
+          "score": 0.12007861679828749,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        },
+        "fusion": {
+          "score": 0.12596405733649324,
+          "flagged": false,
+          "peak": [
+            90,
+            42
+          ]
+        },
+        "relative": {
+          "score": 2.277546094685066,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        },
+        "adaptive": {
+          "score": 2.4355086378934905,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a3a6fbb88b9b.jpg",
+      "truth": "good",
+      "ms": 52.499718964099884,
+      "methods": {
+        "coarse": {
+          "score": 0.13044631894587017,
+          "flagged": false,
+          "peak": [
+            76,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.1642701428656171,
+          "flagged": false,
+          "peak": [
+            22,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.13317676533649608,
+          "flagged": false,
+          "peak": [
+            46,
+            29
+          ]
+        },
+        "fusion": {
+          "score": 0.12353829694230382,
+          "flagged": false,
+          "peak": [
+            76,
+            57
+          ]
+        },
+        "relative": {
+          "score": 2.726641579372127,
+          "flagged": false,
+          "peak": [
+            46,
+            29
+          ]
+        },
+        "adaptive": {
+          "score": 2.7478768999983623,
+          "flagged": false,
+          "peak": [
+            46,
+            29
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a8431d132646.jpg",
+      "truth": "good",
+      "ms": 53.254418075084686,
+      "methods": {
+        "coarse": {
+          "score": 0.18655431688558766,
+          "flagged": true,
+          "peak": [
+            59,
+            60
+          ]
+        },
+        "one": {
+          "score": 0.1877134647674677,
+          "flagged": false,
+          "peak": [
+            74,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.14728615051362573,
+          "flagged": false,
+          "peak": [
+            74,
+            89
+          ]
+        },
+        "fusion": {
+          "score": 0.14944186325116857,
+          "flagged": true,
+          "peak": [
+            58,
+            59
+          ]
+        },
+        "relative": {
+          "score": 2.8023048450307146,
+          "flagged": false,
+          "peak": [
+            74,
+            89
+          ]
+        },
+        "adaptive": {
+          "score": 2.9211531921130853,
+          "flagged": false,
+          "peak": [
+            59,
+            60
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b3e68dd0dc52.jpg",
+      "truth": "good",
+      "ms": 56.073541985824704,
+      "methods": {
+        "coarse": {
+          "score": 0.16082046308168552,
+          "flagged": false,
+          "peak": [
+            12,
+            11
+          ]
+        },
+        "one": {
+          "score": 0.16040990428953636,
+          "flagged": false,
+          "peak": [
+            53,
+            50
+          ]
+        },
+        "bank": {
+          "score": 0.11575090680725691,
+          "flagged": false,
+          "peak": [
+            53,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.10980621161984234,
+          "flagged": false,
+          "peak": [
+            53,
+            52
+          ]
+        },
+        "relative": {
+          "score": 2.125181639339866,
+          "flagged": false,
+          "peak": [
+            53,
+            53
+          ]
+        },
+        "adaptive": {
+          "score": 2.3929057949926795,
+          "flagged": false,
+          "peak": [
+            53,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b7b715aa3c14.jpg",
+      "truth": "good",
+      "ms": 53.53397689759731,
+      "methods": {
+        "coarse": {
+          "score": 0.13480904652941517,
+          "flagged": false,
+          "peak": [
+            100,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.15183142881567885,
+          "flagged": false,
+          "peak": [
+            46,
+            101
+          ]
+        },
+        "bank": {
+          "score": 0.11299166710274976,
+          "flagged": false,
+          "peak": [
+            37,
+            58
+          ]
+        },
+        "fusion": {
+          "score": 0.10076756162069193,
+          "flagged": false,
+          "peak": [
+            101,
+            35
+          ]
+        },
+        "relative": {
+          "score": 2.100299548812029,
+          "flagged": false,
+          "peak": [
+            37,
+            58
+          ]
+        },
+        "adaptive": {
+          "score": 2.217549642411674,
+          "flagged": false,
+          "peak": [
+            37,
+            58
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b7bf2b4f83b3.jpg",
+      "truth": "good",
+      "ms": 52.39192605949938,
+      "methods": {
+        "coarse": {
+          "score": 0.11029044384273087,
+          "flagged": false,
+          "peak": [
+            0,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.18181300581228443,
+          "flagged": false,
+          "peak": [
+            93,
+            102
+          ]
+        },
+        "bank": {
+          "score": 0.11780343095703823,
+          "flagged": false,
+          "peak": [
+            89,
+            105
+          ]
+        },
+        "fusion": {
+          "score": 0.09629261857125818,
+          "flagged": false,
+          "peak": [
+            97,
+            114
+          ]
+        },
+        "relative": {
+          "score": 2.4064811148294587,
+          "flagged": false,
+          "peak": [
+            89,
+            105
+          ]
+        },
+        "adaptive": {
+          "score": 2.4097263994740277,
+          "flagged": false,
+          "peak": [
+            89,
+            105
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b7f64adc545c.jpg",
+      "truth": "good",
+      "ms": 53.8753280416131,
+      "methods": {
+        "coarse": {
+          "score": 0.1475676306318946,
+          "flagged": false,
+          "peak": [
+            92,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.16749306359305616,
+          "flagged": false,
+          "peak": [
+            94,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.12096362233888812,
+          "flagged": false,
+          "peak": [
+            94,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.11615977477191425,
+          "flagged": false,
+          "peak": [
+            122,
+            114
+          ]
+        },
+        "relative": {
+          "score": 1.9782604226251927,
+          "flagged": false,
+          "peak": [
+            94,
+            70
+          ]
+        },
+        "adaptive": {
+          "score": 2.0374392256504152,
+          "flagged": false,
+          "peak": [
+            94,
+            70
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ba08463f4215.jpg",
+      "truth": "good",
+      "ms": 53.36038884706795,
+      "methods": {
+        "coarse": {
+          "score": 0.1444620949829497,
+          "flagged": false,
+          "peak": [
+            76,
+            11
+          ]
+        },
+        "one": {
+          "score": 0.14682497747424172,
+          "flagged": false,
+          "peak": [
+            25,
+            26
+          ]
+        },
+        "bank": {
+          "score": 0.1140415934709514,
+          "flagged": false,
+          "peak": [
+            77,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.1097438821069351,
+          "flagged": false,
+          "peak": [
+            118,
+            0
+          ]
+        },
+        "relative": {
+          "score": 2.317091248384336,
+          "flagged": false,
+          "peak": [
+            77,
+            33
+          ]
+        },
+        "adaptive": {
+          "score": 2.321613848209381,
+          "flagged": false,
+          "peak": [
+            77,
+            33
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bb972efe4578.jpg",
+      "truth": "good",
+      "ms": 56.150517892092466,
+      "methods": {
+        "coarse": {
+          "score": 0.17822125681289813,
+          "flagged": true,
+          "peak": [
+            35,
+            76
+          ]
+        },
+        "one": {
+          "score": 0.18928815651594139,
+          "flagged": false,
+          "peak": [
+            30,
+            69
+          ]
+        },
+        "bank": {
+          "score": 0.1483513423491542,
+          "flagged": false,
+          "peak": [
+            33,
+            78
+          ]
+        },
+        "fusion": {
+          "score": 0.1507082868640016,
+          "flagged": true,
+          "peak": [
+            34,
+            78
+          ]
+        },
+        "relative": {
+          "score": 2.7123529358607965,
+          "flagged": false,
+          "peak": [
+            33,
+            78
+          ]
+        },
+        "adaptive": {
+          "score": 2.806843654411595,
+          "flagged": false,
+          "peak": [
+            33,
+            78
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/be040464e80c.jpg",
+      "truth": "good",
+      "ms": 54.44468301720917,
+      "methods": {
+        "coarse": {
+          "score": 0.137161512654729,
+          "flagged": false,
+          "peak": [
+            60,
+            108
+          ]
+        },
+        "one": {
+          "score": 0.14973215658853695,
+          "flagged": false,
+          "peak": [
+            97,
+            73
+          ]
+        },
+        "bank": {
+          "score": 0.11034073321739347,
+          "flagged": false,
+          "peak": [
+            97,
+            73
+          ]
+        },
+        "fusion": {
+          "score": 0.09999079120958723,
+          "flagged": false,
+          "peak": [
+            9,
+            69
+          ]
+        },
+        "relative": {
+          "score": 1.9163331818289873,
+          "flagged": false,
+          "peak": [
+            97,
+            73
+          ]
+        },
+        "adaptive": {
+          "score": 2.2496539005419103,
+          "flagged": false,
+          "peak": [
+            97,
+            73
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c957dc7c3d93.jpg",
+      "truth": "good",
+      "ms": 55.874699959531426,
+      "methods": {
+        "coarse": {
+          "score": 0.13616540301136854,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.170077870168337,
+          "flagged": false,
+          "peak": [
+            17,
+            50
+          ]
+        },
+        "bank": {
+          "score": 0.1201424647304343,
+          "flagged": false,
+          "peak": [
+            18,
+            85
+          ]
+        },
+        "fusion": {
+          "score": 0.11293049479221426,
+          "flagged": false,
+          "peak": [
+            50,
+            59
+          ]
+        },
+        "relative": {
+          "score": 2.4325611809404886,
+          "flagged": false,
+          "peak": [
+            18,
+            85
+          ]
+        },
+        "adaptive": {
+          "score": 2.4479309436751575,
+          "flagged": false,
+          "peak": [
+            18,
+            85
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d96a4d62aff3.jpg",
+      "truth": "good",
+      "ms": 53.64377796649933,
+      "methods": {
+        "coarse": {
+          "score": 0.12629126416655576,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.16158302019282086,
+          "flagged": false,
+          "peak": [
+            26,
+            78
+          ]
+        },
+        "bank": {
+          "score": 0.13140917310445774,
+          "flagged": false,
+          "peak": [
+            26,
+            78
+          ]
+        },
+        "fusion": {
+          "score": 0.11289363849635531,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ]
+        },
+        "relative": {
+          "score": 2.343506785427652,
+          "flagged": false,
+          "peak": [
+            26,
+            78
+          ]
+        },
+        "adaptive": {
+          "score": 2.43720917658108,
+          "flagged": false,
+          "peak": [
+            26,
+            78
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e4bec4d3cf78.jpg",
+      "truth": "good",
+      "ms": 53.4768239594996,
+      "methods": {
+        "coarse": {
+          "score": 0.14908306836718466,
+          "flagged": false,
+          "peak": [
+            27,
+            83
+          ]
+        },
+        "one": {
+          "score": 0.1859945956526733,
+          "flagged": false,
+          "peak": [
+            26,
+            82
+          ]
+        },
+        "bank": {
+          "score": 0.13526375732589058,
+          "flagged": false,
+          "peak": [
+            26,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.1298754092578481,
+          "flagged": false,
+          "peak": [
+            26,
+            83
+          ]
+        },
+        "relative": {
+          "score": 2.5323319449657347,
+          "flagged": false,
+          "peak": [
+            26,
+            82
+          ]
+        },
+        "adaptive": {
+          "score": 2.543580056690588,
+          "flagged": false,
+          "peak": [
+            26,
+            82
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e87c464ee666.jpg",
+      "truth": "good",
+      "ms": 53.774856962263584,
+      "methods": {
+        "coarse": {
+          "score": 0.13121126478583348,
+          "flagged": false,
+          "peak": [
+            68,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.16030282118335004,
+          "flagged": false,
+          "peak": [
+            77,
+            29
+          ]
+        },
+        "bank": {
+          "score": 0.13210337241066666,
+          "flagged": false,
+          "peak": [
+            77,
+            29
+          ]
+        },
+        "fusion": {
+          "score": 0.10600265842385409,
+          "flagged": false,
+          "peak": [
+            67,
+            126
+          ]
+        },
+        "relative": {
+          "score": 2.1560194354231763,
+          "flagged": false,
+          "peak": [
+            77,
+            29
+          ]
+        },
+        "adaptive": {
+          "score": 2.3559754069258525,
+          "flagged": false,
+          "peak": [
+            77,
+            29
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e9248c42a30a.jpg",
+      "truth": "good",
+      "ms": 54.249243810772896,
+      "methods": {
+        "coarse": {
+          "score": 0.14973322720062443,
+          "flagged": false,
+          "peak": [
+            68,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.2091804506575189,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        },
+        "bank": {
+          "score": 0.1425223036601049,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.1244122656743701,
+          "flagged": false,
+          "peak": [
+            66,
+            53
+          ]
+        },
+        "relative": {
+          "score": 2.639844735948051,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        },
+        "adaptive": {
+          "score": 2.7764733608176067,
+          "flagged": false,
+          "peak": [
+            66,
+            54
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/eb2aa43d97d7.jpg",
+      "truth": "good",
+      "ms": 54.17589098215103,
+      "methods": {
+        "coarse": {
+          "score": 0.13035809798393308,
+          "flagged": false,
+          "peak": [
+            75,
+            115
+          ]
+        },
+        "one": {
+          "score": 0.14892885007145928,
+          "flagged": false,
+          "peak": [
+            94,
+            41
+          ]
+        },
+        "bank": {
+          "score": 0.10457773910971677,
+          "flagged": false,
+          "peak": [
+            29,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.10261176140388338,
+          "flagged": false,
+          "peak": [
+            93,
+            41
+          ]
+        },
+        "relative": {
+          "score": 1.958216510894822,
+          "flagged": false,
+          "peak": [
+            29,
+            74
+          ]
+        },
+        "adaptive": {
+          "score": 1.9643574458796804,
+          "flagged": false,
+          "peak": [
+            29,
+            74
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f5d5479cd596.jpg",
+      "truth": "good",
+      "ms": 53.96390496753156,
+      "methods": {
+        "coarse": {
+          "score": 0.15575990180780247,
+          "flagged": false,
+          "peak": [
+            0,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.1819072127705667,
+          "flagged": false,
+          "peak": [
+            0,
+            109
+          ]
+        },
+        "bank": {
+          "score": 0.16864321526230835,
+          "flagged": false,
+          "peak": [
+            9,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.15438321559894375,
+          "flagged": true,
+          "peak": [
+            0,
+            101
+          ]
+        },
+        "relative": {
+          "score": 2.8416090273275607,
+          "flagged": false,
+          "peak": [
+            9,
+            90
+          ]
+        },
+        "adaptive": {
+          "score": 2.8416090273275607,
+          "flagged": false,
+          "peak": [
+            9,
+            90
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/fa4bc8994afc.jpg",
+      "truth": "good",
+      "ms": 53.308086935430765,
+      "methods": {
+        "coarse": {
+          "score": 0.13575435588817772,
+          "flagged": false,
+          "peak": [
+            92,
+            43
+          ]
+        },
+        "one": {
+          "score": 0.18461267259426234,
+          "flagged": false,
+          "peak": [
+            85,
+            49
+          ]
+        },
+        "bank": {
+          "score": 0.11341453534437389,
+          "flagged": false,
+          "peak": [
+            85,
+            49
+          ]
+        },
+        "fusion": {
+          "score": 0.10568465292453766,
+          "flagged": false,
+          "peak": [
+            92,
+            42
+          ]
+        },
+        "relative": {
+          "score": 2.2320816691328837,
+          "flagged": false,
+          "peak": [
+            85,
+            49
+          ]
+        },
+        "adaptive": {
+          "score": 2.6051963131602216,
+          "flagged": false,
+          "peak": [
+            92,
+            43
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/fa5e951edf4f.jpg",
+      "truth": "good",
+      "ms": 53.960914025083184,
+      "methods": {
+        "coarse": {
+          "score": 0.13216548013251003,
+          "flagged": false,
+          "peak": [
+            76,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.15741075738901045,
+          "flagged": false,
+          "peak": [
+            86,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.10103861687750351,
+          "flagged": false,
+          "peak": [
+            93,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.09246433803402795,
+          "flagged": false,
+          "peak": [
+            21,
+            106
+          ]
+        },
+        "relative": {
+          "score": 2.1194715180048127,
+          "flagged": false,
+          "peak": [
+            93,
+            126
+          ]
+        },
+        "adaptive": {
+          "score": 2.3798335187318846,
+          "flagged": false,
+          "peak": [
+            93,
+            126
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/feb501b4fbed.jpg",
+      "truth": "good",
+      "ms": 53.94920310936868,
+      "methods": {
+        "coarse": {
+          "score": 0.1664437895140997,
+          "flagged": false,
+          "peak": [
+            68,
+            27
+          ]
+        },
+        "one": {
+          "score": 0.1581313241182304,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ]
+        },
+        "bank": {
+          "score": 0.12344880674670382,
+          "flagged": false,
+          "peak": [
+            69,
+            69
+          ]
+        },
+        "fusion": {
+          "score": 0.11809268716450144,
+          "flagged": false,
+          "peak": [
+            66,
+            26
+          ]
+        },
+        "relative": {
+          "score": 2.1011128025810892,
+          "flagged": false,
+          "peak": [
+            69,
+            69
+          ]
+        },
+        "adaptive": {
+          "score": 2.305374942174772,
+          "flagged": false,
+          "peak": [
+            68,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ff0089c536ae.jpg",
+      "truth": "good",
+      "ms": 55.060575949028134,
+      "methods": {
+        "coarse": {
+          "score": 0.16216323406594554,
+          "flagged": false,
+          "peak": [
+            67,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.18717553939034298,
+          "flagged": false,
+          "peak": [
+            29,
+            77
+          ]
+        },
+        "bank": {
+          "score": 0.11771201669442945,
+          "flagged": false,
+          "peak": [
+            98,
+            98
+          ]
+        },
+        "fusion": {
+          "score": 0.11798815756309323,
+          "flagged": false,
+          "peak": [
+            99,
+            98
+          ]
+        },
+        "relative": {
+          "score": 2.2009579343039816,
+          "flagged": false,
+          "peak": [
+            98,
+            98
+          ]
+        },
+        "adaptive": {
+          "score": 2.2009579343039816,
+          "flagged": false,
+          "peak": [
+            98,
+            98
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/defect/84a7afc22a1c.jpg",
+      "truth": "defect",
+      "ms": 54.9617069773376,
+      "methods": {
+        "coarse": {
+          "score": 0.4455883528401212,
+          "flagged": true,
+          "peak": [
+            60,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 260,
+          "union": 1139
+        },
+        "one": {
+          "score": 0.558122405918633,
+          "flagged": true,
+          "peak": [
+            61,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 260,
+          "union": 793
+        },
+        "bank": {
+          "score": 0.5406998999235106,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 260,
+          "union": 675
+        },
+        "fusion": {
+          "score": 0.48895233342560324,
+          "flagged": true,
+          "peak": [
+            61,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 260,
+          "union": 1545
+        },
+        "relative": {
+          "score": 6.685797662269779,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 260,
+          "union": 445
+        },
+        "adaptive": {
+          "score": 6.685797662269779,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 260,
+          "union": 444
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/869bb180c6aa.jpg",
+      "truth": "defect",
+      "ms": 55.79320783726871,
+      "methods": {
+        "coarse": {
+          "score": 0.38630391766385336,
+          "flagged": true,
+          "peak": [
+            36,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 106,
+          "union": 356
+        },
+        "one": {
+          "score": 0.5039076083680478,
+          "flagged": true,
+          "peak": [
+            34,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 109,
+          "union": 249
+        },
+        "bank": {
+          "score": 0.49340037474545034,
+          "flagged": true,
+          "peak": [
+            34,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 109,
+          "union": 250
+        },
+        "fusion": {
+          "score": 0.4283009500401776,
+          "flagged": true,
+          "peak": [
+            36,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 109,
+          "union": 379
+        },
+        "relative": {
+          "score": 7.927841698251119,
+          "flagged": true,
+          "peak": [
+            34,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 108,
+          "union": 231
+        },
+        "adaptive": {
+          "score": 7.942418851503512,
+          "flagged": true,
+          "peak": [
+            34,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 107,
+          "union": 243
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/883983e69716.jpg",
+      "truth": "defect",
+      "ms": 54.08997996710241,
+      "methods": {
+        "coarse": {
+          "score": 0.39742068019582005,
+          "flagged": true,
+          "peak": [
+            52,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 112,
+          "union": 428
+        },
+        "one": {
+          "score": 0.392645830243099,
+          "flagged": true,
+          "peak": [
+            54,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 97,
+          "union": 193
+        },
+        "bank": {
+          "score": 0.35873561316147085,
+          "flagged": true,
+          "peak": [
+            54,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 106,
+          "union": 193
+        },
+        "fusion": {
+          "score": 0.37129882595888,
+          "flagged": true,
+          "peak": [
+            51,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 112,
+          "union": 693
+        },
+        "relative": {
+          "score": 5.579076391894643,
+          "flagged": true,
+          "peak": [
+            54,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 96,
+          "union": 174
+        },
+        "adaptive": {
+          "score": 5.640837576331162,
+          "flagged": true,
+          "peak": [
+            54,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 102,
+          "union": 172
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/8c96d8361043.jpg",
+      "truth": "defect",
+      "ms": 52.74942913092673,
+      "methods": {
+        "coarse": {
+          "score": 0.2850446291267872,
+          "flagged": true,
+          "peak": [
+            60,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 42,
+          "union": 242
+        },
+        "one": {
+          "score": 0.3163151505698518,
+          "flagged": true,
+          "peak": [
+            61,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 41,
+          "union": 100
+        },
+        "bank": {
+          "score": 0.29257157299576736,
+          "flagged": true,
+          "peak": [
+            58,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 42,
+          "union": 109
+        },
+        "fusion": {
+          "score": 0.2776512543602688,
+          "flagged": true,
+          "peak": [
+            60,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 42,
+          "union": 229
+        },
+        "relative": {
+          "score": 5.403764477590236,
+          "flagged": true,
+          "peak": [
+            58,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 42,
+          "union": 118
+        },
+        "adaptive": {
+          "score": 5.433929385208502,
+          "flagged": true,
+          "peak": [
+            58,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 42,
+          "union": 114
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/8e5401f052d7.jpg",
+      "truth": "defect",
+      "ms": 55.69657008163631,
+      "methods": {
+        "coarse": {
+          "score": 0.49933054806982596,
+          "flagged": true,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 205,
+          "union": 715
+        },
+        "one": {
+          "score": 0.6148493395345968,
+          "flagged": true,
+          "peak": [
+            50,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 201,
+          "union": 400
+        },
+        "bank": {
+          "score": 0.599813023354949,
+          "flagged": true,
+          "peak": [
+            50,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 200,
+          "union": 419
+        },
+        "fusion": {
+          "score": 0.5442262037498194,
+          "flagged": true,
+          "peak": [
+            49,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 206,
+          "union": 742
+        },
+        "relative": {
+          "score": 9.416134712172717,
+          "flagged": true,
+          "peak": [
+            50,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 199,
+          "union": 370
+        },
+        "adaptive": {
+          "score": 9.416134712172717,
+          "flagged": true,
+          "peak": [
+            50,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 198,
+          "union": 388
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/8e8fbbb759fb.jpg",
+      "truth": "defect",
+      "ms": 54.283736972138286,
+      "methods": {
+        "coarse": {
+          "score": 0.5757463737958814,
+          "flagged": true,
+          "peak": [
+            83,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 128,
+          "union": 600
+        },
+        "one": {
+          "score": 0.5666723865561369,
+          "flagged": true,
+          "peak": [
+            82,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 127,
+          "union": 385
+        },
+        "bank": {
+          "score": 0.5661092342399969,
+          "flagged": true,
+          "peak": [
+            82,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 127,
+          "union": 396
+        },
+        "fusion": {
+          "score": 0.5671058687858466,
+          "flagged": true,
+          "peak": [
+            82,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 128,
+          "union": 669
+        },
+        "relative": {
+          "score": 8.485620818487028,
+          "flagged": true,
+          "peak": [
+            82,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 124,
+          "union": 363
+        },
+        "adaptive": {
+          "score": 8.485620818487028,
+          "flagged": true,
+          "peak": [
+            82,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 124,
+          "union": 369
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/9111183a8947.jpg",
+      "truth": "defect",
+      "ms": 54.506971035152674,
+      "methods": {
+        "coarse": {
+          "score": 0.3944209645070681,
+          "flagged": true,
+          "peak": [
+            83,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 334
+        },
+        "one": {
+          "score": 0.40042692822654075,
+          "flagged": true,
+          "peak": [
+            82,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 162
+        },
+        "bank": {
+          "score": 0.3849202309076379,
+          "flagged": true,
+          "peak": [
+            82,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 178
+        },
+        "fusion": {
+          "score": 0.3859254879558959,
+          "flagged": true,
+          "peak": [
+            83,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 364
+        },
+        "relative": {
+          "score": 6.564639106029418,
+          "flagged": true,
+          "peak": [
+            82,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 172
+        },
+        "adaptive": {
+          "score": 6.577575573107091,
+          "flagged": true,
+          "peak": [
+            82,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 56,
+          "union": 174
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/91244abe834e.jpg",
+      "truth": "defect",
+      "ms": 54.602417862042785,
+      "methods": {
+        "coarse": {
+          "score": 0.22481437972406063,
+          "flagged": true,
+          "peak": [
+            91,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 61,
+          "union": 151
+        },
+        "one": {
+          "score": 0.35109971209270197,
+          "flagged": true,
+          "peak": [
+            93,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 63,
+          "union": 152
+        },
+        "bank": {
+          "score": 0.3283697601135184,
+          "flagged": true,
+          "peak": [
+            93,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 156
+        },
+        "fusion": {
+          "score": 0.2652130728451217,
+          "flagged": true,
+          "peak": [
+            92,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 220
+        },
+        "relative": {
+          "score": 5.871606713388024,
+          "flagged": true,
+          "peak": [
+            93,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 160
+        },
+        "adaptive": {
+          "score": 5.871606713388024,
+          "flagged": true,
+          "peak": [
+            93,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 157
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/937f5450863e.jpg",
+      "truth": "defect",
+      "ms": 55.88315497152507,
+      "methods": {
+        "coarse": {
+          "score": 0.49376121908426285,
+          "flagged": true,
+          "peak": [
+            67,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 247,
+          "union": 783
+        },
+        "one": {
+          "score": 0.6127661361200053,
+          "flagged": true,
+          "peak": [
+            54,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 243,
+          "union": 596
+        },
+        "bank": {
+          "score": 0.6062129525149741,
+          "flagged": true,
+          "peak": [
+            54,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 241,
+          "union": 614
+        },
+        "fusion": {
+          "score": 0.5417696255736235,
+          "flagged": true,
+          "peak": [
+            65,
+            92
+          ],
+          "mask_hit": true,
+          "intersection": 247,
+          "union": 930
+        },
+        "relative": {
+          "score": 8.352712631225586,
+          "flagged": true,
+          "peak": [
+            54,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 239,
+          "union": 531
+        },
+        "adaptive": {
+          "score": 8.352712631225586,
+          "flagged": true,
+          "peak": [
+            54,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 239,
+          "union": 536
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/94686fd1ea89.jpg",
+      "truth": "defect",
+      "ms": 56.337888119742274,
+      "methods": {
+        "coarse": {
+          "score": 0.5694546201607076,
+          "flagged": true,
+          "peak": [
+            68,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 351,
+          "union": 1233
+        },
+        "one": {
+          "score": 0.6106772513651266,
+          "flagged": true,
+          "peak": [
+            69,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 358,
+          "union": 673
+        },
+        "bank": {
+          "score": 0.6014134774847728,
+          "flagged": true,
+          "peak": [
+            70,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 362,
+          "union": 693
+        },
+        "fusion": {
+          "score": 0.5837801200587575,
+          "flagged": true,
+          "peak": [
+            69,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 368,
+          "union": 1419
+        },
+        "relative": {
+          "score": 8.873173521786201,
+          "flagged": true,
+          "peak": [
+            70,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 355,
+          "union": 611
+        },
+        "adaptive": {
+          "score": 8.873173521786201,
+          "flagged": true,
+          "peak": [
+            70,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 355,
+          "union": 617
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/94fd45955d19.jpg",
+      "truth": "defect",
+      "ms": 56.083393981680274,
+      "methods": {
+        "coarse": {
+          "score": 0.5426150822057957,
+          "flagged": true,
+          "peak": [
+            52,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 368,
+          "union": 1697
+        },
+        "one": {
+          "score": 0.5630274313252147,
+          "flagged": true,
+          "peak": [
+            53,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 364,
+          "union": 902
+        },
+        "bank": {
+          "score": 0.5596799752334269,
+          "flagged": true,
+          "peak": [
+            54,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 366,
+          "union": 997
+        },
+        "fusion": {
+          "score": 0.5442144910736781,
+          "flagged": true,
+          "peak": [
+            57,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 370,
+          "union": 2173
+        },
+        "relative": {
+          "score": 7.370020151138306,
+          "flagged": true,
+          "peak": [
+            54,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 708
+        },
+        "adaptive": {
+          "score": 7.370020151138306,
+          "flagged": true,
+          "peak": [
+            54,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 736
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/966e8e050ab9.jpg",
+      "truth": "defect",
+      "ms": 54.58192201331258,
+      "methods": {
+        "coarse": {
+          "score": 0.16034433999803008,
+          "flagged": false,
+          "peak": [
+            92,
+            115
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "one": {
+          "score": 0.2034829323429887,
+          "flagged": false,
+          "peak": [
+            98,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "bank": {
+          "score": 0.11837542770294154,
+          "flagged": false,
+          "peak": [
+            26,
+            66
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "fusion": {
+          "score": 0.110176463861291,
+          "flagged": false,
+          "peak": [
+            98,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "relative": {
+          "score": 2.1951334883527056,
+          "flagged": false,
+          "peak": [
+            26,
+            66
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "adaptive": {
+          "score": 2.441373986441915,
+          "flagged": false,
+          "peak": [
+            26,
+            66
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/99f9700d3573.jpg",
+      "truth": "defect",
+      "ms": 55.746059864759445,
+      "methods": {
+        "coarse": {
+          "score": 0.4986717544677781,
+          "flagged": true,
+          "peak": [
+            60,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 208,
+          "union": 861
+        },
+        "one": {
+          "score": 0.5998054811867272,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 208,
+          "union": 488
+        },
+        "bank": {
+          "score": 0.5977964888258678,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 208,
+          "union": 511
+        },
+        "fusion": {
+          "score": 0.5447302417057317,
+          "flagged": true,
+          "peak": [
+            61,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 208,
+          "union": 972
+        },
+        "relative": {
+          "score": 8.587457028830924,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 208,
+          "union": 437
+        },
+        "adaptive": {
+          "score": 8.587457028830924,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 208,
+          "union": 434
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/9ae00c031163.jpg",
+      "truth": "defect",
+      "ms": 53.83214307948947,
+      "methods": {
+        "coarse": {
+          "score": 0.40185212253070457,
+          "flagged": true,
+          "peak": [
+            44,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 536
+        },
+        "one": {
+          "score": 0.3702614961600885,
+          "flagged": true,
+          "peak": [
+            42,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 158
+        },
+        "bank": {
+          "score": 0.36467462069377665,
+          "flagged": true,
+          "peak": [
+            42,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 180
+        },
+        "fusion": {
+          "score": 0.3759677199328818,
+          "flagged": true,
+          "peak": [
+            44,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 578
+        },
+        "relative": {
+          "score": 6.0841854054753375,
+          "flagged": true,
+          "peak": [
+            42,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 169
+        },
+        "adaptive": {
+          "score": 6.0841854054753375,
+          "flagged": true,
+          "peak": [
+            42,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 167
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/9af3a99256de.jpg",
+      "truth": "defect",
+      "ms": 54.097723914310336,
+      "methods": {
+        "coarse": {
+          "score": 0.4560129973219662,
+          "flagged": true,
+          "peak": [
+            60,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 371,
+          "union": 945
+        },
+        "one": {
+          "score": 0.5895044047658037,
+          "flagged": true,
+          "peak": [
+            62,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 371,
+          "union": 665
+        },
+        "bank": {
+          "score": 0.5679257744696082,
+          "flagged": true,
+          "peak": [
+            62,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 371,
+          "union": 681
+        },
+        "fusion": {
+          "score": 0.5064419351699876,
+          "flagged": true,
+          "peak": [
+            60,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 371,
+          "union": 1070
+        },
+        "relative": {
+          "score": 9.304188303831147,
+          "flagged": true,
+          "peak": [
+            62,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 371,
+          "union": 664
+        },
+        "adaptive": {
+          "score": 9.304188303831147,
+          "flagged": true,
+          "peak": [
+            62,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 371,
+          "union": 666
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/9e504dd126b7.jpg",
+      "truth": "defect",
+      "ms": 55.80636695958674,
+      "methods": {
+        "coarse": {
+          "score": 0.28395885356315753,
+          "flagged": true,
+          "peak": [
+            91,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 43,
+          "union": 401
+        },
+        "one": {
+          "score": 0.34831838200731974,
+          "flagged": true,
+          "peak": [
+            69,
+            81
+          ],
+          "mask_hit": false,
+          "intersection": 45,
+          "union": 200
+        },
+        "bank": {
+          "score": 0.32569222624708966,
+          "flagged": true,
+          "peak": [
+            90,
+            74
+          ],
+          "mask_hit": false,
+          "intersection": 48,
+          "union": 220
+        },
+        "fusion": {
+          "score": 0.2822756531035028,
+          "flagged": true,
+          "peak": [
+            91,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 49,
+          "union": 661
+        },
+        "relative": {
+          "score": 5.621413771699115,
+          "flagged": true,
+          "peak": [
+            90,
+            74
+          ],
+          "mask_hit": false,
+          "intersection": 48,
+          "union": 216
+        },
+        "adaptive": {
+          "score": 5.628599858865505,
+          "flagged": true,
+          "peak": [
+            90,
+            74
+          ],
+          "mask_hit": false,
+          "intersection": 48,
+          "union": 219
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/a5d21af8fa8b.jpg",
+      "truth": "defect",
+      "ms": 53.36056905798614,
+      "methods": {
+        "coarse": {
+          "score": 0.5193942401830743,
+          "flagged": true,
+          "peak": [
+            52,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 228,
+          "union": 647
+        },
+        "one": {
+          "score": 0.5968091800445463,
+          "flagged": true,
+          "peak": [
+            53,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 228,
+          "union": 463
+        },
+        "bank": {
+          "score": 0.5963761962768508,
+          "flagged": true,
+          "peak": [
+            53,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 228,
+          "union": 459
+        },
+        "fusion": {
+          "score": 0.5549762310778222,
+          "flagged": true,
+          "peak": [
+            52,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 228,
+          "union": 671
+        },
+        "relative": {
+          "score": 11.072253959934885,
+          "flagged": true,
+          "peak": [
+            53,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 228,
+          "union": 467
+        },
+        "adaptive": {
+          "score": 11.072253959934885,
+          "flagged": true,
+          "peak": [
+            53,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 228,
+          "union": 471
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/a7176505f648.jpg",
+      "truth": "defect",
+      "ms": 54.01808302849531,
+      "methods": {
+        "coarse": {
+          "score": 0.6663429842489522,
+          "flagged": true,
+          "peak": [
+            76,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 372,
+          "union": 1524
+        },
+        "one": {
+          "score": 0.6664687551376296,
+          "flagged": true,
+          "peak": [
+            74,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 360,
+          "union": 917
+        },
+        "bank": {
+          "score": 0.6595742666139836,
+          "flagged": true,
+          "peak": [
+            85,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 361,
+          "union": 927
+        },
+        "fusion": {
+          "score": 0.6606653452646442,
+          "flagged": true,
+          "peak": [
+            83,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 377,
+          "union": 1827
+        },
+        "relative": {
+          "score": 9.95139103400998,
+          "flagged": true,
+          "peak": [
+            85,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 359,
+          "union": 836
+        },
+        "adaptive": {
+          "score": 9.95139103400998,
+          "flagged": true,
+          "peak": [
+            85,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 359,
+          "union": 867
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/a86f1c44eb00.jpg",
+      "truth": "defect",
+      "ms": 50.378601998090744,
+      "methods": {
+        "coarse": {
+          "score": 0.4910805376201141,
+          "flagged": true,
+          "peak": [
+            60,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 235,
+          "union": 1040
+        },
+        "one": {
+          "score": 0.6004918508413362,
+          "flagged": true,
+          "peak": [
+            62,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 221,
+          "union": 526
+        },
+        "bank": {
+          "score": 0.6001980391944327,
+          "flagged": true,
+          "peak": [
+            62,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 225,
+          "union": 572
+        },
+        "fusion": {
+          "score": 0.540818535700077,
+          "flagged": true,
+          "peak": [
+            61,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 235,
+          "union": 1587
+        },
+        "relative": {
+          "score": 7.930218068564811,
+          "flagged": true,
+          "peak": [
+            62,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 209,
+          "union": 435
+        },
+        "adaptive": {
+          "score": 7.930218068564811,
+          "flagged": true,
+          "peak": [
+            62,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 209,
+          "union": 434
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/ac2f0c9ba45f.jpg",
+      "truth": "defect",
+      "ms": 50.732094096019864,
+      "methods": {
+        "coarse": {
+          "score": 0.3580316441451631,
+          "flagged": true,
+          "peak": [
+            92,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 58,
+          "union": 1029
+        },
+        "one": {
+          "score": 0.3846305347070461,
+          "flagged": true,
+          "peak": [
+            93,
+            97
+          ],
+          "mask_hit": true,
+          "intersection": 60,
+          "union": 160
+        },
+        "bank": {
+          "score": 0.32676584437126066,
+          "flagged": true,
+          "peak": [
+            90,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 61,
+          "union": 167
+        },
+        "fusion": {
+          "score": 0.32928070962065603,
+          "flagged": true,
+          "peak": [
+            92,
+            94
+          ],
+          "mask_hit": true,
+          "intersection": 70,
+          "union": 945
+        },
+        "relative": {
+          "score": 4.456796868545253,
+          "flagged": true,
+          "peak": [
+            90,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 46,
+          "union": 114
+        },
+        "adaptive": {
+          "score": 4.478276777558211,
+          "flagged": true,
+          "peak": [
+            90,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 45,
+          "union": 112
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/b0c4633d2a85.jpg",
+      "truth": "defect",
+      "ms": 55.69570302031934,
+      "methods": {
+        "coarse": {
+          "score": 0.3290513352286525,
+          "flagged": true,
+          "peak": [
+            67,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 99,
+          "union": 564
+        },
+        "one": {
+          "score": 0.41606877635164957,
+          "flagged": true,
+          "peak": [
+            65,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 95,
+          "union": 285
+        },
+        "bank": {
+          "score": 0.39340222626924515,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 94,
+          "union": 291
+        },
+        "fusion": {
+          "score": 0.3505515207241221,
+          "flagged": true,
+          "peak": [
+            66,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 99,
+          "union": 665
+        },
+        "relative": {
+          "score": 6.389886196066693,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 94,
+          "union": 266
+        },
+        "adaptive": {
+          "score": 6.389886196066693,
+          "flagged": true,
+          "peak": [
+            61,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 94,
+          "union": 263
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/b18a3dca2bb6.jpg",
+      "truth": "defect",
+      "ms": 53.65070607513189,
+      "methods": {
+        "coarse": {
+          "score": 0.5203758619907426,
+          "flagged": true,
+          "peak": [
+            67,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 204,
+          "union": 898
+        },
+        "one": {
+          "score": 0.6896017084761363,
+          "flagged": true,
+          "peak": [
+            69,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 204,
+          "union": 531
+        },
+        "bank": {
+          "score": 0.6734664469230466,
+          "flagged": true,
+          "peak": [
+            65,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 204,
+          "union": 570
+        },
+        "fusion": {
+          "score": 0.5861155347126287,
+          "flagged": true,
+          "peak": [
+            65,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 204,
+          "union": 1654
+        },
+        "relative": {
+          "score": 8.76561418393763,
+          "flagged": true,
+          "peak": [
+            65,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 432
+        },
+        "adaptive": {
+          "score": 8.76561418393763,
+          "flagged": true,
+          "peak": [
+            65,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 204,
+          "union": 428
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/b4c612d4bd3e.jpg",
+      "truth": "defect",
+      "ms": 51.57442903146148,
+      "methods": {
+        "coarse": {
+          "score": 0.37675520705013743,
+          "flagged": true,
+          "peak": [
+            68,
+            91
+          ],
+          "mask_hit": false,
+          "intersection": 50,
+          "union": 424
+        },
+        "one": {
+          "score": 0.39605936753313714,
+          "flagged": true,
+          "peak": [
+            77,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 210
+        },
+        "bank": {
+          "score": 0.39071439551870996,
+          "flagged": true,
+          "peak": [
+            77,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 231
+        },
+        "fusion": {
+          "score": 0.37738931724211067,
+          "flagged": true,
+          "peak": [
+            75,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 475
+        },
+        "relative": {
+          "score": 6.225276132909263,
+          "flagged": true,
+          "peak": [
+            77,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 214
+        },
+        "adaptive": {
+          "score": 6.225276132909263,
+          "flagged": true,
+          "peak": [
+            77,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 50,
+          "union": 219
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/b55d92af9d28.jpg",
+      "truth": "defect",
+      "ms": 50.97697791643441,
+      "methods": {
+        "coarse": {
+          "score": 0.5239890524890365,
+          "flagged": true,
+          "peak": [
+            51,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 423,
+          "union": 1323
+        },
+        "one": {
+          "score": 0.673261310632636,
+          "flagged": true,
+          "peak": [
+            54,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 423,
+          "union": 938
+        },
+        "bank": {
+          "score": 0.6686914337844383,
+          "flagged": true,
+          "peak": [
+            57,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 423,
+          "union": 926
+        },
+        "fusion": {
+          "score": 0.5894156603551493,
+          "flagged": true,
+          "peak": [
+            52,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 423,
+          "union": 1706
+        },
+        "relative": {
+          "score": 9.251982543526626,
+          "flagged": true,
+          "peak": [
+            57,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 423,
+          "union": 818
+        },
+        "adaptive": {
+          "score": 9.251982543526626,
+          "flagged": true,
+          "peak": [
+            57,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 423,
+          "union": 824
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/b6027b4e99aa.jpg",
+      "truth": "defect",
+      "ms": 50.6661650724709,
+      "methods": {
+        "coarse": {
+          "score": 0.3475834961707999,
+          "flagged": true,
+          "peak": [
+            60,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 454
+        },
+        "one": {
+          "score": 0.4807087308386477,
+          "flagged": true,
+          "peak": [
+            65,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 286
+        },
+        "bank": {
+          "score": 0.48032537611519416,
+          "flagged": true,
+          "peak": [
+            65,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 330
+        },
+        "fusion": {
+          "score": 0.4071165792098859,
+          "flagged": true,
+          "peak": [
+            65,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 576
+        },
+        "relative": {
+          "score": 8.604193553691957,
+          "flagged": true,
+          "peak": [
+            65,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 338
+        },
+        "adaptive": {
+          "score": 8.604193553691957,
+          "flagged": true,
+          "peak": [
+            65,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 86,
+          "union": 334
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/b9d57ebc9fa9.jpg",
+      "truth": "defect",
+      "ms": 50.63790502026677,
+      "methods": {
+        "coarse": {
+          "score": 0.6999448374277208,
+          "flagged": true,
+          "peak": [
+            67,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 269,
+          "union": 1513
+        },
+        "one": {
+          "score": 0.5746612421623091,
+          "flagged": true,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 269,
+          "union": 738
+        },
+        "bank": {
+          "score": 0.5594475541899844,
+          "flagged": true,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 269,
+          "union": 766
+        },
+        "fusion": {
+          "score": 0.6215197821942772,
+          "flagged": true,
+          "peak": [
+            66,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 269,
+          "union": 2201
+        },
+        "relative": {
+          "score": 6.891217377127671,
+          "flagged": true,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 269,
+          "union": 547
+        },
+        "adaptive": {
+          "score": 6.899392366409302,
+          "flagged": true,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 269,
+          "union": 602
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/ba8127768885.jpg",
+      "truth": "defect",
+      "ms": 50.88559817522764,
+      "methods": {
+        "coarse": {
+          "score": 0.532862613477358,
+          "flagged": true,
+          "peak": [
+            44,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 586,
+          "union": 1022
+        },
+        "one": {
+          "score": 0.6196294812167563,
+          "flagged": true,
+          "peak": [
+            46,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 606,
+          "union": 855
+        },
+        "bank": {
+          "score": 0.6063490913408559,
+          "flagged": true,
+          "peak": [
+            46,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 605,
+          "union": 879
+        },
+        "fusion": {
+          "score": 0.5669598335899958,
+          "flagged": true,
+          "peak": [
+            46,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 616,
+          "union": 1132
+        },
+        "relative": {
+          "score": 10.072506113750178,
+          "flagged": true,
+          "peak": [
+            46,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 600,
+          "union": 865
+        },
+        "adaptive": {
+          "score": 10.072506113750178,
+          "flagged": true,
+          "peak": [
+            46,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 598,
+          "union": 861
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/bab184d57219.jpg",
+      "truth": "defect",
+      "ms": 50.72725983336568,
+      "methods": {
+        "coarse": {
+          "score": 0.26781006320947554,
+          "flagged": true,
+          "peak": [
+            51,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 35,
+          "union": 306
+        },
+        "one": {
+          "score": 0.3018952955196543,
+          "flagged": true,
+          "peak": [
+            94,
+            89
+          ],
+          "mask_hit": false,
+          "intersection": 28,
+          "union": 112
+        },
+        "bank": {
+          "score": 0.2782077128749068,
+          "flagged": true,
+          "peak": [
+            46,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 29,
+          "union": 143
+        },
+        "fusion": {
+          "score": 0.25720362029061083,
+          "flagged": true,
+          "peak": [
+            51,
+            74
+          ],
+          "mask_hit": false,
+          "intersection": 37,
+          "union": 467
+        },
+        "relative": {
+          "score": 4.166739523410797,
+          "flagged": false,
+          "peak": [
+            46,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 37
+        },
+        "adaptive": {
+          "score": 4.178087461285475,
+          "flagged": false,
+          "peak": [
+            46,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 37
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/bcd21e6f5371.jpg",
+      "truth": "defect",
+      "ms": 51.34719191119075,
+      "methods": {
+        "coarse": {
+          "score": 0.3974934411121578,
+          "flagged": true,
+          "peak": [
+            60,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 716
+        },
+        "one": {
+          "score": 0.41036360729031446,
+          "flagged": true,
+          "peak": [
+            58,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 378
+        },
+        "bank": {
+          "score": 0.4058634718743766,
+          "flagged": true,
+          "peak": [
+            58,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 398
+        },
+        "fusion": {
+          "score": 0.39946046035464217,
+          "flagged": true,
+          "peak": [
+            59,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 867
+        },
+        "relative": {
+          "score": 6.591016560066037,
+          "flagged": true,
+          "peak": [
+            58,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 359
+        },
+        "adaptive": {
+          "score": 6.591016560066037,
+          "flagged": true,
+          "peak": [
+            58,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 353
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/bce969e2213c.jpg",
+      "truth": "defect",
+      "ms": 50.34526507370174,
+      "methods": {
+        "coarse": {
+          "score": 0.3611085972771412,
+          "flagged": true,
+          "peak": [
+            59,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 285
+        },
+        "one": {
+          "score": 0.417553021050081,
+          "flagged": true,
+          "peak": [
+            58,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 158
+        },
+        "bank": {
+          "score": 0.4113521614089245,
+          "flagged": true,
+          "peak": [
+            58,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 175
+        },
+        "fusion": {
+          "score": 0.38092212070052217,
+          "flagged": true,
+          "peak": [
+            59,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 334
+        },
+        "relative": {
+          "score": 7.068220330447685,
+          "flagged": true,
+          "peak": [
+            58,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 169
+        },
+        "adaptive": {
+          "score": 7.075621988715195,
+          "flagged": true,
+          "peak": [
+            58,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 72,
+          "union": 170
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/bd42c9ad2658.jpg",
+      "truth": "defect",
+      "ms": 50.04837899468839,
+      "methods": {
+        "coarse": {
+          "score": 0.370212667235514,
+          "flagged": true,
+          "peak": [
+            43,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 277
+        },
+        "one": {
+          "score": 0.3522606856394105,
+          "flagged": true,
+          "peak": [
+            38,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 63,
+          "union": 115
+        },
+        "bank": {
+          "score": 0.3411645016110525,
+          "flagged": true,
+          "peak": [
+            38,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 65,
+          "union": 121
+        },
+        "fusion": {
+          "score": 0.3442281069370305,
+          "flagged": true,
+          "peak": [
+            38,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 261
+        },
+        "relative": {
+          "score": 6.392948897873483,
+          "flagged": true,
+          "peak": [
+            38,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 65,
+          "union": 128
+        },
+        "adaptive": {
+          "score": 6.64541047666131,
+          "flagged": true,
+          "peak": [
+            38,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 66,
+          "union": 144
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/c1d5ed188201.jpg",
+      "truth": "defect",
+      "ms": 50.784640945494175,
+      "methods": {
+        "coarse": {
+          "score": 0.3340201659536943,
+          "flagged": true,
+          "peak": [
+            60,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 343
+        },
+        "one": {
+          "score": 0.3970075760309289,
+          "flagged": true,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 172
+        },
+        "bank": {
+          "score": 0.3886992951355329,
+          "flagged": true,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 184
+        },
+        "fusion": {
+          "score": 0.3585136412847333,
+          "flagged": true,
+          "peak": [
+            61,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 361
+        },
+        "relative": {
+          "score": 6.493237187222737,
+          "flagged": true,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 177
+        },
+        "adaptive": {
+          "score": 6.493237187222737,
+          "flagged": true,
+          "peak": [
+            62,
+            78
+          ],
+          "mask_hit": true,
+          "intersection": 59,
+          "union": 174
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/c72e12e0a2cc.jpg",
+      "truth": "defect",
+      "ms": 50.75679603032768,
+      "methods": {
+        "coarse": {
+          "score": 0.5340154207334286,
+          "flagged": true,
+          "peak": [
+            43,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 211,
+          "union": 1257
+        },
+        "one": {
+          "score": 0.6139974147081375,
+          "flagged": true,
+          "peak": [
+            54,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 206,
+          "union": 832
+        },
+        "bank": {
+          "score": 0.5969127216717092,
+          "flagged": true,
+          "peak": [
+            54,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 207,
+          "union": 904
+        },
+        "fusion": {
+          "score": 0.5568238445898381,
+          "flagged": true,
+          "peak": [
+            54,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 222,
+          "union": 1741
+        },
+        "relative": {
+          "score": 7.751859798664,
+          "flagged": true,
+          "peak": [
+            54,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 703
+        },
+        "adaptive": {
+          "score": 7.751859798664,
+          "flagged": true,
+          "peak": [
+            54,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 203,
+          "union": 749
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/c77f1445fc13.jpg",
+      "truth": "defect",
+      "ms": 51.207998069003224,
+      "methods": {
+        "coarse": {
+          "score": 0.4111459905781397,
+          "flagged": true,
+          "peak": [
+            52,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 479,
+          "union": 1051
+        },
+        "one": {
+          "score": 0.5035954817402654,
+          "flagged": true,
+          "peak": [
+            50,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 474,
+          "union": 701
+        },
+        "bank": {
+          "score": 0.46950410960651023,
+          "flagged": true,
+          "peak": [
+            50,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 470,
+          "union": 706
+        },
+        "fusion": {
+          "score": 0.43490563969059687,
+          "flagged": true,
+          "peak": [
+            52,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 480,
+          "union": 1295
+        },
+        "relative": {
+          "score": 7.111558402456889,
+          "flagged": true,
+          "peak": [
+            50,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 465,
+          "union": 622
+        },
+        "adaptive": {
+          "score": 7.111558402456889,
+          "flagged": true,
+          "peak": [
+            50,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 472,
+          "union": 629
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/ce105ffc8025.jpg",
+      "truth": "defect",
+      "ms": 50.434399861842394,
+      "methods": {
+        "coarse": {
+          "score": 0.5929259287147988,
+          "flagged": true,
+          "peak": [
+            68,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 239,
+          "union": 1146
+        },
+        "one": {
+          "score": 0.6415717863455052,
+          "flagged": true,
+          "peak": [
+            69,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 245,
+          "union": 733
+        },
+        "bank": {
+          "score": 0.6353478326303202,
+          "flagged": true,
+          "peak": [
+            69,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 246,
+          "union": 733
+        },
+        "fusion": {
+          "score": 0.6115815541366252,
+          "flagged": true,
+          "peak": [
+            68,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 248,
+          "union": 1196
+        },
+        "relative": {
+          "score": 10.186309860973823,
+          "flagged": true,
+          "peak": [
+            69,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 242,
+          "union": 685
+        },
+        "adaptive": {
+          "score": 10.186309860973823,
+          "flagged": true,
+          "peak": [
+            69,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 242,
+          "union": 812
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/cf2be764fe03.jpg",
+      "truth": "defect",
+      "ms": 50.39263400249183,
+      "methods": {
+        "coarse": {
+          "score": 0.38205331309539514,
+          "flagged": true,
+          "peak": [
+            43,
+            68
+          ],
+          "mask_hit": false,
+          "intersection": 48,
+          "union": 421
+        },
+        "one": {
+          "score": 0.3987666822788192,
+          "flagged": true,
+          "peak": [
+            38,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 183
+        },
+        "bank": {
+          "score": 0.37086017357140055,
+          "flagged": true,
+          "peak": [
+            41,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 177
+        },
+        "fusion": {
+          "score": 0.3608168667046035,
+          "flagged": true,
+          "peak": [
+            42,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 464
+        },
+        "relative": {
+          "score": 5.816946877212059,
+          "flagged": true,
+          "peak": [
+            41,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 140
+        },
+        "adaptive": {
+          "score": 5.981096477043338,
+          "flagged": true,
+          "peak": [
+            41,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 164
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/d1d47f0277b9.jpg",
+      "truth": "defect",
+      "ms": 50.47690588980913,
+      "methods": {
+        "coarse": {
+          "score": 0.34467673955894096,
+          "flagged": true,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 65,
+          "union": 415
+        },
+        "one": {
+          "score": 0.34166717838223387,
+          "flagged": true,
+          "peak": [
+            50,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 67,
+          "union": 168
+        },
+        "bank": {
+          "score": 0.33803114095112174,
+          "flagged": true,
+          "peak": [
+            50,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 67,
+          "union": 205
+        },
+        "fusion": {
+          "score": 0.3266979886627779,
+          "flagged": true,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 67,
+          "union": 460
+        },
+        "relative": {
+          "score": 6.229738555303434,
+          "flagged": true,
+          "peak": [
+            50,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 67,
+          "union": 222
+        },
+        "adaptive": {
+          "score": 6.241847349376213,
+          "flagged": true,
+          "peak": [
+            50,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 67,
+          "union": 248
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/d36a31e5ccf1.jpg",
+      "truth": "defect",
+      "ms": 50.77327089384198,
+      "methods": {
+        "coarse": {
+          "score": 0.332670848907494,
+          "flagged": true,
+          "peak": [
+            91,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 84,
+          "union": 283
+        },
+        "one": {
+          "score": 0.33709970580005066,
+          "flagged": true,
+          "peak": [
+            93,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 83,
+          "union": 121
+        },
+        "bank": {
+          "score": 0.331144916393408,
+          "flagged": true,
+          "peak": [
+            90,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 84,
+          "union": 143
+        },
+        "fusion": {
+          "score": 0.32633121720537905,
+          "flagged": true,
+          "peak": [
+            91,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 84,
+          "union": 308
+        },
+        "relative": {
+          "score": 6.019627355947727,
+          "flagged": true,
+          "peak": [
+            90,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 84,
+          "union": 151
+        },
+        "adaptive": {
+          "score": 6.0693655740924,
+          "flagged": true,
+          "peak": [
+            90,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 84,
+          "union": 159
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/d5cca1e37db9.jpg",
+      "truth": "defect",
+      "ms": 51.05516593903303,
+      "methods": {
+        "coarse": {
+          "score": 0.3151841348991161,
+          "flagged": true,
+          "peak": [
+            92,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 123,
+          "union": 452
+        },
+        "one": {
+          "score": 0.37873097454629295,
+          "flagged": true,
+          "peak": [
+            90,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 98,
+          "union": 255
+        },
+        "bank": {
+          "score": 0.3641670945940948,
+          "flagged": true,
+          "peak": [
+            90,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 109,
+          "union": 289
+        },
+        "fusion": {
+          "score": 0.32383951344868034,
+          "flagged": true,
+          "peak": [
+            92,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 165,
+          "union": 551
+        },
+        "relative": {
+          "score": 6.646774344327973,
+          "flagged": true,
+          "peak": [
+            90,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 111,
+          "union": 298
+        },
+        "adaptive": {
+          "score": 6.646774344327973,
+          "flagged": true,
+          "peak": [
+            90,
+            93
+          ],
+          "mask_hit": true,
+          "intersection": 111,
+          "union": 295
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/df944e0104d0.jpg",
+      "truth": "defect",
+      "ms": 50.53802486509085,
+      "methods": {
+        "coarse": {
+          "score": 0.18985991034565902,
+          "flagged": true,
+          "peak": [
+            75,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 229
+        },
+        "one": {
+          "score": 0.20844391951473748,
+          "flagged": false,
+          "peak": [
+            74,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 145
+        },
+        "bank": {
+          "score": 0.10878900234110472,
+          "flagged": false,
+          "peak": [
+            22,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 145
+        },
+        "fusion": {
+          "score": 0.12392197485740591,
+          "flagged": false,
+          "peak": [
+            76,
+            77
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 145
+        },
+        "relative": {
+          "score": 1.9675555534479094,
+          "flagged": false,
+          "peak": [
+            22,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 145
+        },
+        "adaptive": {
+          "score": 2.8800179275070747,
+          "flagged": false,
+          "peak": [
+            75,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 145
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/e27d467f6b4f.jpg",
+      "truth": "defect",
+      "ms": 50.09591905400157,
+      "methods": {
+        "coarse": {
+          "score": 0.5881441697114851,
+          "flagged": true,
+          "peak": [
+            83,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 524,
+          "union": 1599
+        },
+        "one": {
+          "score": 0.6497253488476683,
+          "flagged": true,
+          "peak": [
+            97,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 475,
+          "union": 1092
+        },
+        "bank": {
+          "score": 0.621444887867788,
+          "flagged": true,
+          "peak": [
+            97,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 483,
+          "union": 1122
+        },
+        "fusion": {
+          "score": 0.5994434098644954,
+          "flagged": true,
+          "peak": [
+            83,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 561,
+          "union": 1749
+        },
+        "relative": {
+          "score": 8.93917213416681,
+          "flagged": true,
+          "peak": [
+            97,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 464,
+          "union": 993
+        },
+        "adaptive": {
+          "score": 8.93917213416681,
+          "flagged": true,
+          "peak": [
+            97,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 463,
+          "union": 986
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/e81cb5412cc9.jpg",
+      "truth": "defect",
+      "ms": 50.69984798319638,
+      "methods": {
+        "coarse": {
+          "score": 0.13407305428167668,
+          "flagged": false,
+          "peak": [
+            19,
+            115
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 60
+        },
+        "one": {
+          "score": 0.22663902427728583,
+          "flagged": false,
+          "peak": [
+            90,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 60
+        },
+        "bank": {
+          "score": 0.16626895528014113,
+          "flagged": false,
+          "peak": [
+            90,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 60
+        },
+        "fusion": {
+          "score": 0.11322411086137701,
+          "flagged": false,
+          "peak": [
+            89,
+            45
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 60
+        },
+        "relative": {
+          "score": 2.8174288810753243,
+          "flagged": false,
+          "peak": [
+            90,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 60
+        },
+        "adaptive": {
+          "score": 2.8174288810753243,
+          "flagged": false,
+          "peak": [
+            90,
+            46
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 60
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/e8b369025cd2.jpg",
+      "truth": "defect",
+      "ms": 50.74358102865517,
+      "methods": {
+        "coarse": {
+          "score": 0.5515706586401637,
+          "flagged": true,
+          "peak": [
+            75,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 416,
+          "union": 1202
+        },
+        "one": {
+          "score": 0.5157244572552239,
+          "flagged": true,
+          "peak": [
+            77,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 416,
+          "union": 585
+        },
+        "bank": {
+          "score": 0.5030079162338885,
+          "flagged": true,
+          "peak": [
+            77,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 416,
+          "union": 624
+        },
+        "fusion": {
+          "score": 0.5254528426179071,
+          "flagged": true,
+          "peak": [
+            75,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 416,
+          "union": 985
+        },
+        "relative": {
+          "score": 7.576303819330727,
+          "flagged": true,
+          "peak": [
+            77,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 416,
+          "union": 568
+        },
+        "adaptive": {
+          "score": 7.576303819330727,
+          "flagged": true,
+          "peak": [
+            77,
+            81
+          ],
+          "mask_hit": true,
+          "intersection": 416,
+          "union": 561
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/e9885e4aa4d9.jpg",
+      "truth": "defect",
+      "ms": 51.29323690198362,
+      "methods": {
+        "coarse": {
+          "score": 0.3458684610157478,
+          "flagged": true,
+          "peak": [
+            67,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 26,
+          "union": 397
+        },
+        "one": {
+          "score": 0.3090881018376932,
+          "flagged": true,
+          "peak": [
+            62,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 26,
+          "union": 101
+        },
+        "bank": {
+          "score": 0.2977636651840152,
+          "flagged": true,
+          "peak": [
+            62,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 26,
+          "union": 117
+        },
+        "fusion": {
+          "score": 0.3073831581306167,
+          "flagged": true,
+          "peak": [
+            62,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 26,
+          "union": 368
+        },
+        "relative": {
+          "score": 5.081081819243547,
+          "flagged": true,
+          "peak": [
+            62,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 26,
+          "union": 112
+        },
+        "adaptive": {
+          "score": 5.482396591000441,
+          "flagged": true,
+          "peak": [
+            62,
+            77
+          ],
+          "mask_hit": true,
+          "intersection": 26,
+          "union": 158
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/e9e7b581d8c3.jpg",
+      "truth": "defect",
+      "ms": 50.492421025410295,
+      "methods": {
+        "coarse": {
+          "score": 0.541677812250649,
+          "flagged": true,
+          "peak": [
+            84,
+            91
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 748
+        },
+        "one": {
+          "score": 0.5956703082817357,
+          "flagged": true,
+          "peak": [
+            85,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 454
+        },
+        "bank": {
+          "score": 0.591212634633227,
+          "flagged": true,
+          "peak": [
+            85,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 457
+        },
+        "fusion": {
+          "score": 0.5618076916874909,
+          "flagged": true,
+          "peak": [
+            84,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 1008
+        },
+        "relative": {
+          "score": 10.15743220143202,
+          "flagged": true,
+          "peak": [
+            85,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 453
+        },
+        "adaptive": {
+          "score": 10.15743220143202,
+          "flagged": true,
+          "peak": [
+            85,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 472
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/ef2624029924.jpg",
+      "truth": "defect",
+      "ms": 49.43333799019456,
+      "methods": {
+        "coarse": {
+          "score": 0.5074985390756188,
+          "flagged": true,
+          "peak": [
+            59,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 313,
+          "union": 1146
+        },
+        "one": {
+          "score": 0.5523128593113364,
+          "flagged": true,
+          "peak": [
+            38,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 323,
+          "union": 804
+        },
+        "bank": {
+          "score": 0.5521873737253794,
+          "flagged": true,
+          "peak": [
+            38,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 324,
+          "union": 846
+        },
+        "fusion": {
+          "score": 0.5259776642409767,
+          "flagged": true,
+          "peak": [
+            59,
+            76
+          ],
+          "mask_hit": true,
+          "intersection": 324,
+          "union": 1450
+        },
+        "relative": {
+          "score": 8.901862679458246,
+          "flagged": true,
+          "peak": [
+            38,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 323,
+          "union": 790
+        },
+        "adaptive": {
+          "score": 8.901862679458246,
+          "flagged": true,
+          "peak": [
+            38,
+            73
+          ],
+          "mask_hit": false,
+          "intersection": 323,
+          "union": 781
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/ef32e682a4d7.jpg",
+      "truth": "defect",
+      "ms": 50.8066329639405,
+      "methods": {
+        "coarse": {
+          "score": 0.5247021751796327,
+          "flagged": true,
+          "peak": [
+            83,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 981
+        },
+        "one": {
+          "score": 0.6030222381033549,
+          "flagged": true,
+          "peak": [
+            82,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 635
+        },
+        "bank": {
+          "score": 0.5991374486830177,
+          "flagged": true,
+          "peak": [
+            82,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 627
+        },
+        "fusion": {
+          "score": 0.5601061346327386,
+          "flagged": true,
+          "peak": [
+            83,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 1050
+        },
+        "relative": {
+          "score": 9.291993990177062,
+          "flagged": true,
+          "peak": [
+            82,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 582
+        },
+        "adaptive": {
+          "score": 9.291993990177062,
+          "flagged": true,
+          "peak": [
+            82,
+            73
+          ],
+          "mask_hit": true,
+          "intersection": 363,
+          "union": 580
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/ef95f204efbd.jpg",
+      "truth": "defect",
+      "ms": 50.83749094046652,
+      "methods": {
+        "coarse": {
+          "score": 0.40424485050323533,
+          "flagged": true,
+          "peak": [
+            76,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 77,
+          "union": 1161
+        },
+        "one": {
+          "score": 0.43836759884909887,
+          "flagged": true,
+          "peak": [
+            81,
+            101
+          ],
+          "mask_hit": false,
+          "intersection": 74,
+          "union": 518
+        },
+        "bank": {
+          "score": 0.42023668165613964,
+          "flagged": true,
+          "peak": [
+            81,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 74,
+          "union": 475
+        },
+        "fusion": {
+          "score": 0.39454983229317314,
+          "flagged": true,
+          "peak": [
+            75,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 82,
+          "union": 1567
+        },
+        "relative": {
+          "score": 6.424474640590389,
+          "flagged": true,
+          "peak": [
+            81,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 74,
+          "union": 344
+        },
+        "adaptive": {
+          "score": 6.424474640590389,
+          "flagged": true,
+          "peak": [
+            81,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 74,
+          "union": 352
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/f4ed1ccd6abe.jpg",
+      "truth": "defect",
+      "ms": 50.911837024614215,
+      "methods": {
+        "coarse": {
+          "score": 0.6106661049331107,
+          "flagged": true,
+          "peak": [
+            67,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 232,
+          "union": 825
+        },
+        "one": {
+          "score": 0.5960730434190936,
+          "flagged": true,
+          "peak": [
+            66,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 225,
+          "union": 504
+        },
+        "bank": {
+          "score": 0.5801666342630619,
+          "flagged": true,
+          "peak": [
+            69,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 226,
+          "union": 474
+        },
+        "fusion": {
+          "score": 0.5865990043413348,
+          "flagged": true,
+          "peak": [
+            68,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 234,
+          "union": 945
+        },
+        "relative": {
+          "score": 7.666853201098558,
+          "flagged": true,
+          "peak": [
+            69,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 213,
+          "union": 388
+        },
+        "adaptive": {
+          "score": 7.691074068953351,
+          "flagged": true,
+          "peak": [
+            69,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 232,
+          "union": 437
+        }
+      },
+      "family": "chewinggum"
+    },
+    {
+      "image": "test/defect/fa4f06f26552.jpg",
+      "truth": "defect",
+      "ms": 50.375191029161215,
+      "methods": {
+        "coarse": {
+          "score": 0.284912010155073,
+          "flagged": true,
+          "peak": [
+            52,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 35,
+          "union": 271
+        },
+        "one": {
+          "score": 0.3239058661388188,
+          "flagged": true,
+          "peak": [
+            29,
+            101
+          ],
+          "mask_hit": false,
+          "intersection": 34,
+          "union": 134
+        },
+        "bank": {
+          "score": 0.23461872611830875,
+          "flagged": false,
+          "peak": [
+            29,
+            101
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        },
+        "fusion": {
+          "score": 0.23772613477052712,
+          "flagged": true,
+          "peak": [
+            54,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 50,
+          "union": 297
+        },
+        "relative": {
+          "score": 3.67518759791444,
+          "flagged": false,
+          "peak": [
+            29,
+            101
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        },
+        "adaptive": {
+          "score": 4.264512171105641,
+          "flagged": false,
+          "peak": [
+            52,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 61
+        }
+      },
+      "family": "chewinggum"
+    }
+  ]
+}

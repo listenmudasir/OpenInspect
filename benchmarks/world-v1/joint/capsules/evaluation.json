@@ -1,0 +1,4707 @@
+{
+  "lock": "3e535ad7eeefddb93b599cf3c4fbd654efcfd4b630fa7bf098f3dca455272827",
+  "status": "SHADOW_ONLY",
+  "operating": {
+    "coarse": {
+      "tp": 16,
+      "fp": 0,
+      "defects": 50,
+      "good": 30,
+      "recall": 0.32,
+      "escape": 0.68,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.48484848484848486,
+      "recall_lower": 0.21210409790461426,
+      "false_upper": 0.09503385285530411,
+      "auroc": 0.8366666666666667,
+      "masks": 50,
+      "miou": 0.08663577580539362,
+      "families": {
+        "capsules": {
+          "flagged": 16,
+          "total": 50
+        }
+      },
+      "mask_hits": 10,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "one": {
+      "tp": 21,
+      "fp": 1,
+      "defects": 50,
+      "good": 30,
+      "recall": 0.42,
+      "escape": 0.58,
+      "false_call": 0.03333333333333333,
+      "precision": 0.9545454545454546,
+      "f1": 0.5833333333333334,
+      "recall_lower": 0.30138437701980436,
+      "false_upper": 0.14859606865911362,
+      "auroc": 0.9339999999999999,
+      "masks": 50,
+      "miou": 0.12538331632520508,
+      "families": {
+        "capsules": {
+          "flagged": 21,
+          "total": 50
+        }
+      },
+      "mask_hits": 16,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "bank": {
+      "tp": 30,
+      "fp": 2,
+      "defects": 50,
+      "good": 30,
+      "recall": 0.6,
+      "escape": 0.4,
+      "false_call": 0.06666666666666667,
+      "precision": 0.9375,
+      "f1": 0.7317073170731707,
+      "recall_lower": 0.4738802511303559,
+      "false_upper": 0.1953260436549265,
+      "auroc": 0.9346666666666666,
+      "masks": 50,
+      "miou": 0.15280218626750602,
+      "families": {
+        "capsules": {
+          "flagged": 30,
+          "total": 50
+        }
+      },
+      "mask_hits": 19,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "fusion": {
+      "tp": 17,
+      "fp": 1,
+      "defects": 50,
+      "good": 30,
+      "recall": 0.34,
+      "escape": 0.66,
+      "false_call": 0.03333333333333333,
+      "precision": 0.9444444444444444,
+      "f1": 0.5,
+      "recall_lower": 0.2295479615913552,
+      "false_upper": 0.14859606865911362,
+      "auroc": 0.9046666666666667,
+      "masks": 50,
+      "miou": 0.12018562595318161,
+      "families": {
+        "capsules": {
+          "flagged": 17,
+          "total": 50
+        }
+      },
+      "mask_hits": 12,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "text": {
+      "tp": 12,
+      "fp": 1,
+      "defects": 50,
+      "good": 30,
+      "recall": 0.24,
+      "escape": 0.76,
+      "false_call": 0.03333333333333333,
+      "precision": 0.9230769230769231,
+      "f1": 0.38095238095238093,
+      "recall_lower": 0.14471815520805853,
+      "false_upper": 0.14859606865911362,
+      "auroc": 0.7646666666666667,
+      "masks": 50,
+      "miou": 0.003417015076022582,
+      "families": {
+        "capsules": {
+          "flagged": 12,
+          "total": 50
+        }
+      },
+      "mask_hits": 0,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    }
+  },
+  "aupro30": {
+    "coarse": 0.7030642010594372,
+    "one": 0.9234307376935391,
+    "bank": 0.9447069378946015,
+    "fusion": 0.9271435363798886,
+    "text": 0.34846353138785424
+  },
+  "p95_ms": 116.70280074467883,
+  "images_per_sec": 8.745188528011688,
+  "records": [
+    {
+      "image": "test/good/762c616b16d0.jpg",
+      "truth": "good",
+      "ms": 112.88663907907903,
+      "methods": {
+        "coarse": {
+          "score": 0.14123956073166394,
+          "flagged": false,
+          "peak": [
+            108,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.14765703587270365,
+          "flagged": false,
+          "peak": [
+            105,
+            122
+          ]
+        },
+        "bank": {
+          "score": 0.11741507221467612,
+          "flagged": false,
+          "peak": [
+            105,
+            122
+          ]
+        },
+        "fusion": {
+          "score": 0.10706235363897754,
+          "flagged": false,
+          "peak": [
+            106,
+            124
+          ]
+        },
+        "text": {
+          "score": 0.014569461345672607,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/78e52285a01f.jpg",
+      "truth": "good",
+      "ms": 114.2609769012779,
+      "methods": {
+        "coarse": {
+          "score": 0.11131211215766465,
+          "flagged": false,
+          "peak": [
+            20,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.18169194723411305,
+          "flagged": false,
+          "peak": [
+            69,
+            5
+          ]
+        },
+        "bank": {
+          "score": 0.1252971741757015,
+          "flagged": false,
+          "peak": [
+            69,
+            6
+          ]
+        },
+        "fusion": {
+          "score": 0.1024682708538887,
+          "flagged": false,
+          "peak": [
+            41,
+            12
+          ]
+        },
+        "text": {
+          "score": 0.015080744457408422,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/7aaaa31b5665.jpg",
+      "truth": "good",
+      "ms": 113.51183895021677,
+      "methods": {
+        "coarse": {
+          "score": 0.12121859315510203,
+          "flagged": false,
+          "peak": [
+            12,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.173484864122257,
+          "flagged": false,
+          "peak": [
+            77,
+            82
+          ]
+        },
+        "bank": {
+          "score": 0.1192448731602692,
+          "flagged": false,
+          "peak": [
+            78,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.09624024912169794,
+          "flagged": false,
+          "peak": [
+            78,
+            81
+          ]
+        },
+        "text": {
+          "score": 0.015599768881390735,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/803dce48f7c0.jpg",
+      "truth": "good",
+      "ms": 113.52003901265562,
+      "methods": {
+        "coarse": {
+          "score": 0.12493096010350599,
+          "flagged": false,
+          "peak": [
+            12,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.15158557355767344,
+          "flagged": false,
+          "peak": [
+            18,
+            65
+          ]
+        },
+        "bank": {
+          "score": 0.11020734188396757,
+          "flagged": false,
+          "peak": [
+            18,
+            65
+          ]
+        },
+        "fusion": {
+          "score": 0.09754295928812609,
+          "flagged": false,
+          "peak": [
+            74,
+            77
+          ]
+        },
+        "text": {
+          "score": 0.014930125893797816,
+          "flagged": false,
+          "peak": [
+            1,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/83fe730d5d3a.jpg",
+      "truth": "good",
+      "ms": 114.95603993535042,
+      "methods": {
+        "coarse": {
+          "score": 0.10658184961393112,
+          "flagged": false,
+          "peak": [
+            11,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.1466231511496916,
+          "flagged": false,
+          "peak": [
+            70,
+            34
+          ]
+        },
+        "bank": {
+          "score": 0.10449775285655405,
+          "flagged": false,
+          "peak": [
+            113,
+            9
+          ]
+        },
+        "fusion": {
+          "score": 0.09308021411117984,
+          "flagged": false,
+          "peak": [
+            12,
+            45
+          ]
+        },
+        "text": {
+          "score": 0.013141546466546814,
+          "flagged": false,
+          "peak": [
+            9,
+            101
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/8e68305c6b41.jpg",
+      "truth": "good",
+      "ms": 114.67344593256712,
+      "methods": {
+        "coarse": {
+          "score": 0.12538816302833034,
+          "flagged": false,
+          "peak": [
+            12,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.1553772482566717,
+          "flagged": false,
+          "peak": [
+            14,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.1156965496881706,
+          "flagged": false,
+          "peak": [
+            14,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.10401501497480928,
+          "flagged": false,
+          "peak": [
+            13,
+            93
+          ]
+        },
+        "text": {
+          "score": 0.016208823770284653,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/91ae24edd505.jpg",
+      "truth": "good",
+      "ms": 115.9241939894855,
+      "methods": {
+        "coarse": {
+          "score": 0.12928082862096588,
+          "flagged": false,
+          "peak": [
+            12,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.17378526698888802,
+          "flagged": false,
+          "peak": [
+            50,
+            70
+          ]
+        },
+        "bank": {
+          "score": 0.13115310250985912,
+          "flagged": false,
+          "peak": [
+            66,
+            102
+          ]
+        },
+        "fusion": {
+          "score": 0.1116393624191604,
+          "flagged": false,
+          "peak": [
+            66,
+            101
+          ]
+        },
+        "text": {
+          "score": 0.01665206253528595,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/93e25398cbed.jpg",
+      "truth": "good",
+      "ms": 115.03669805824757,
+      "methods": {
+        "coarse": {
+          "score": 0.1316928623198736,
+          "flagged": false,
+          "peak": [
+            28,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.15723533873877873,
+          "flagged": false,
+          "peak": [
+            6,
+            45
+          ]
+        },
+        "bank": {
+          "score": 0.11793033278933386,
+          "flagged": false,
+          "peak": [
+            57,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.10420054074649404,
+          "flagged": false,
+          "peak": [
+            108,
+            37
+          ]
+        },
+        "text": {
+          "score": 0.013244163290393062,
+          "flagged": false,
+          "peak": [
+            1,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9e0633bc8e18.jpg",
+      "truth": "good",
+      "ms": 114.61888207122684,
+      "methods": {
+        "coarse": {
+          "score": 0.1541254978808688,
+          "flagged": false,
+          "peak": [
+            36,
+            116
+          ]
+        },
+        "one": {
+          "score": 0.15379525630212412,
+          "flagged": false,
+          "peak": [
+            93,
+            6
+          ]
+        },
+        "bank": {
+          "score": 0.1199753014597951,
+          "flagged": false,
+          "peak": [
+            89,
+            50
+          ]
+        },
+        "fusion": {
+          "score": 0.10595560228315795,
+          "flagged": false,
+          "peak": [
+            37,
+            114
+          ]
+        },
+        "text": {
+          "score": 0.015447583435693892,
+          "flagged": false,
+          "peak": [
+            101,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b087b17855f0.jpg",
+      "truth": "good",
+      "ms": 113.4837381541729,
+      "methods": {
+        "coarse": {
+          "score": 0.14561884314185236,
+          "flagged": false,
+          "peak": [
+            124,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.1789008786947262,
+          "flagged": false,
+          "peak": [
+            65,
+            121
+          ]
+        },
+        "bank": {
+          "score": 0.13917035795748234,
+          "flagged": false,
+          "peak": [
+            65,
+            121
+          ]
+        },
+        "fusion": {
+          "score": 0.116865606160789,
+          "flagged": false,
+          "peak": [
+            65,
+            122
+          ]
+        },
+        "text": {
+          "score": 0.020291753113269806,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c0c5d35c207e.jpg",
+      "truth": "good",
+      "ms": 114.16291096247733,
+      "methods": {
+        "coarse": {
+          "score": 0.12549214028730626,
+          "flagged": false,
+          "peak": [
+            124,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.15022298121234265,
+          "flagged": false,
+          "peak": [
+            113,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.11089499094864218,
+          "flagged": false,
+          "peak": [
+            45,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.09916526960527025,
+          "flagged": false,
+          "peak": [
+            53,
+            117
+          ]
+        },
+        "text": {
+          "score": 0.010765562617651573,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c445f675a921.jpg",
+      "truth": "good",
+      "ms": 115.6146670691669,
+      "methods": {
+        "coarse": {
+          "score": 0.14360066321564885,
+          "flagged": false,
+          "peak": [
+            99,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.1761272952142285,
+          "flagged": false,
+          "peak": [
+            22,
+            90
+          ]
+        },
+        "bank": {
+          "score": 0.15724660865053897,
+          "flagged": false,
+          "peak": [
+            109,
+            0
+          ]
+        },
+        "fusion": {
+          "score": 0.13914771164517578,
+          "flagged": false,
+          "peak": [
+            107,
+            0
+          ]
+        },
+        "text": {
+          "score": 0.013449717562918255,
+          "flagged": false,
+          "peak": [
+            107,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c46640d95684.jpg",
+      "truth": "good",
+      "ms": 114.60460582748055,
+      "methods": {
+        "coarse": {
+          "score": 0.1087233821248136,
+          "flagged": false,
+          "peak": [
+            115,
+            100
+          ]
+        },
+        "one": {
+          "score": 0.1883751545555708,
+          "flagged": false,
+          "peak": [
+            118,
+            102
+          ]
+        },
+        "bank": {
+          "score": 0.1480391341284281,
+          "flagged": false,
+          "peak": [
+            118,
+            102
+          ]
+        },
+        "fusion": {
+          "score": 0.10944925007841937,
+          "flagged": false,
+          "peak": [
+            117,
+            102
+          ]
+        },
+        "text": {
+          "score": 0.016622230410575867,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c8a5513e196d.jpg",
+      "truth": "good",
+      "ms": 115.87477498687804,
+      "methods": {
+        "coarse": {
+          "score": 0.21611755940972305,
+          "flagged": false,
+          "peak": [
+            124,
+            43
+          ]
+        },
+        "one": {
+          "score": 0.18227277269087186,
+          "flagged": false,
+          "peak": [
+            90,
+            25
+          ]
+        },
+        "bank": {
+          "score": 0.13134966677100193,
+          "flagged": false,
+          "peak": [
+            90,
+            25
+          ]
+        },
+        "fusion": {
+          "score": 0.14089599860514082,
+          "flagged": false,
+          "peak": [
+            122,
+            42
+          ]
+        },
+        "text": {
+          "score": 0.023582901896500006,
+          "flagged": true,
+          "peak": [
+            17,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cd49a2cb9da1.jpg",
+      "truth": "good",
+      "ms": 134.59493312984705,
+      "methods": {
+        "coarse": {
+          "score": 0.1088986230968702,
+          "flagged": false,
+          "peak": [
+            83,
+            51
+          ]
+        },
+        "one": {
+          "score": 0.14598174311402368,
+          "flagged": false,
+          "peak": [
+            73,
+            13
+          ]
+        },
+        "bank": {
+          "score": 0.11048174699450411,
+          "flagged": false,
+          "peak": [
+            106,
+            10
+          ]
+        },
+        "fusion": {
+          "score": 0.09545031526103252,
+          "flagged": false,
+          "peak": [
+            9,
+            19
+          ]
+        },
+        "text": {
+          "score": 0.017024356871843338,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d7107eaa5ee3.jpg",
+      "truth": "good",
+      "ms": 120.37580413743854,
+      "methods": {
+        "coarse": {
+          "score": 0.1679055738012965,
+          "flagged": false,
+          "peak": [
+            124,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.1594958242664977,
+          "flagged": false,
+          "peak": [
+            62,
+            101
+          ]
+        },
+        "bank": {
+          "score": 0.10995332796762629,
+          "flagged": false,
+          "peak": [
+            62,
+            101
+          ]
+        },
+        "fusion": {
+          "score": 0.12001932121631576,
+          "flagged": false,
+          "peak": [
+            126,
+            69
+          ]
+        },
+        "text": {
+          "score": 0.016889791935682297,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d7eb7b72bb8c.jpg",
+      "truth": "good",
+      "ms": 114.89661387167871,
+      "methods": {
+        "coarse": {
+          "score": 0.17120046554723892,
+          "flagged": false,
+          "peak": [
+            124,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.16876340775591572,
+          "flagged": false,
+          "peak": [
+            42,
+            61
+          ]
+        },
+        "bank": {
+          "score": 0.13816479348191402,
+          "flagged": false,
+          "peak": [
+            13,
+            89
+          ]
+        },
+        "fusion": {
+          "score": 0.1057125531682154,
+          "flagged": false,
+          "peak": [
+            5,
+            77
+          ]
+        },
+        "text": {
+          "score": 0.01753617450594902,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d837fffa9fed.jpg",
+      "truth": "good",
+      "ms": 119.56165195442736,
+      "methods": {
+        "coarse": {
+          "score": 0.15286640550305203,
+          "flagged": false,
+          "peak": [
+            0,
+            115
+          ]
+        },
+        "one": {
+          "score": 0.153605700084349,
+          "flagged": false,
+          "peak": [
+            126,
+            53
+          ]
+        },
+        "bank": {
+          "score": 0.10986027239662845,
+          "flagged": false,
+          "peak": [
+            113,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.11297022087908373,
+          "flagged": false,
+          "peak": [
+            0,
+            116
+          ]
+        },
+        "text": {
+          "score": 0.01197313167518232,
+          "flagged": false,
+          "peak": [
+            97,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d9ad4978034d.jpg",
+      "truth": "good",
+      "ms": 116.3136069662869,
+      "methods": {
+        "coarse": {
+          "score": 0.1093074762512271,
+          "flagged": false,
+          "peak": [
+            19,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.22434049245060944,
+          "flagged": false,
+          "peak": [
+            70,
+            86
+          ]
+        },
+        "bank": {
+          "score": 0.1968962370259006,
+          "flagged": true,
+          "peak": [
+            70,
+            86
+          ]
+        },
+        "fusion": {
+          "score": 0.12440603894249695,
+          "flagged": false,
+          "peak": [
+            73,
+            85
+          ]
+        },
+        "text": {
+          "score": 0.013291232287883759,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ddebd600ac19.jpg",
+      "truth": "good",
+      "ms": 113.89789707027376,
+      "methods": {
+        "coarse": {
+          "score": 0.10387192925483715,
+          "flagged": false,
+          "peak": [
+            52,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.14814551992387306,
+          "flagged": false,
+          "peak": [
+            98,
+            73
+          ]
+        },
+        "bank": {
+          "score": 0.11947792977458094,
+          "flagged": false,
+          "peak": [
+            98,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.09268186368593355,
+          "flagged": false,
+          "peak": [
+            98,
+            74
+          ]
+        },
+        "text": {
+          "score": 0.008564577665089107,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e072550b6099.jpg",
+      "truth": "good",
+      "ms": 112.363426014781,
+      "methods": {
+        "coarse": {
+          "score": 0.10912265183358658,
+          "flagged": false,
+          "peak": [
+            28,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.1572911498568407,
+          "flagged": false,
+          "peak": [
+            126,
+            77
+          ]
+        },
+        "bank": {
+          "score": 0.11483809447324858,
+          "flagged": false,
+          "peak": [
+            126,
+            77
+          ]
+        },
+        "fusion": {
+          "score": 0.09589226734710903,
+          "flagged": false,
+          "peak": [
+            126,
+            77
+          ]
+        },
+        "text": {
+          "score": 0.01021687706886995,
+          "flagged": false,
+          "peak": [
+            105,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e08b3205af17.jpg",
+      "truth": "good",
+      "ms": 113.89504792168736,
+      "methods": {
+        "coarse": {
+          "score": 0.1713045644687443,
+          "flagged": false,
+          "peak": [
+            84,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.16136451710651561,
+          "flagged": false,
+          "peak": [
+            33,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.1343951194842414,
+          "flagged": false,
+          "peak": [
+            34,
+            30
+          ]
+        },
+        "fusion": {
+          "score": 0.13017169604214227,
+          "flagged": false,
+          "peak": [
+            84,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.01276291200391403,
+          "flagged": false,
+          "peak": [
+            101,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e0f539d10bd7.jpg",
+      "truth": "good",
+      "ms": 113.32266312092543,
+      "methods": {
+        "coarse": {
+          "score": 0.12020352546398233,
+          "flagged": false,
+          "peak": [
+            91,
+            11
+          ]
+        },
+        "one": {
+          "score": 0.15089424081691882,
+          "flagged": false,
+          "peak": [
+            85,
+            110
+          ]
+        },
+        "bank": {
+          "score": 0.11888326104821229,
+          "flagged": false,
+          "peak": [
+            85,
+            110
+          ]
+        },
+        "fusion": {
+          "score": 0.09529070624309342,
+          "flagged": false,
+          "peak": [
+            85,
+            109
+          ]
+        },
+        "text": {
+          "score": 0.009066466242074966,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ec7b1767048d.jpg",
+      "truth": "good",
+      "ms": 113.98515105247498,
+      "methods": {
+        "coarse": {
+          "score": 0.15346487588817026,
+          "flagged": false,
+          "peak": [
+            12,
+            99
+          ]
+        },
+        "one": {
+          "score": 0.1619896778791416,
+          "flagged": false,
+          "peak": [
+            62,
+            42
+          ]
+        },
+        "bank": {
+          "score": 0.14071857811110774,
+          "flagged": false,
+          "peak": [
+            62,
+            42
+          ]
+        },
+        "fusion": {
+          "score": 0.116004964473044,
+          "flagged": false,
+          "peak": [
+            0,
+            108
+          ]
+        },
+        "text": {
+          "score": 0.01884334534406662,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/eea930833410.jpg",
+      "truth": "good",
+      "ms": 113.03969193249941,
+      "methods": {
+        "coarse": {
+          "score": 0.10983163150163686,
+          "flagged": false,
+          "peak": [
+            60,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.14482433294377675,
+          "flagged": false,
+          "peak": [
+            6,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.09827759412185448,
+          "flagged": false,
+          "peak": [
+            18,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.08801941287408514,
+          "flagged": false,
+          "peak": [
+            18,
+            34
+          ]
+        },
+        "text": {
+          "score": 0.009199388325214386,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ef834d5c5568.jpg",
+      "truth": "good",
+      "ms": 112.09796485491097,
+      "methods": {
+        "coarse": {
+          "score": 0.1288933807575121,
+          "flagged": false,
+          "peak": [
+            36,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.1834017380890323,
+          "flagged": false,
+          "peak": [
+            94,
+            62
+          ]
+        },
+        "bank": {
+          "score": 0.1472018531909803,
+          "flagged": false,
+          "peak": [
+            118,
+            61
+          ]
+        },
+        "fusion": {
+          "score": 0.11918722938110189,
+          "flagged": false,
+          "peak": [
+            34,
+            126
+          ]
+        },
+        "text": {
+          "score": 0.015412235235023062,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f36aec79d6ad.jpg",
+      "truth": "good",
+      "ms": 113.36702480912209,
+      "methods": {
+        "coarse": {
+          "score": 0.12155154592743735,
+          "flagged": false,
+          "peak": [
+            12,
+            91
+          ]
+        },
+        "one": {
+          "score": 0.16820251069417813,
+          "flagged": false,
+          "peak": [
+            10,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.13144973974402357,
+          "flagged": false,
+          "peak": [
+            10,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.11591344930958457,
+          "flagged": false,
+          "peak": [
+            11,
+            92
+          ]
+        },
+        "text": {
+          "score": 0.01568598672747612,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f9ce75944776.jpg",
+      "truth": "good",
+      "ms": 112.91564907878637,
+      "methods": {
+        "coarse": {
+          "score": 0.13524202202878347,
+          "flagged": false,
+          "peak": [
+            20,
+            115
+          ]
+        },
+        "one": {
+          "score": 0.15480401021678272,
+          "flagged": false,
+          "peak": [
+            17,
+            113
+          ]
+        },
+        "bank": {
+          "score": 0.11455674583046901,
+          "flagged": false,
+          "peak": [
+            0,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.10712955306034262,
+          "flagged": false,
+          "peak": [
+            18,
+            115
+          ]
+        },
+        "text": {
+          "score": 0.012954283596538916,
+          "flagged": false,
+          "peak": [
+            11,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/fabb8d29e0d8.jpg",
+      "truth": "good",
+      "ms": 113.1373280659318,
+      "methods": {
+        "coarse": {
+          "score": 0.12236286168236558,
+          "flagged": false,
+          "peak": [
+            108,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.15193146340003827,
+          "flagged": false,
+          "peak": [
+            69,
+            6
+          ]
+        },
+        "bank": {
+          "score": 0.10960011711207832,
+          "flagged": false,
+          "peak": [
+            117,
+            74
+          ]
+        },
+        "fusion": {
+          "score": 0.10161197299092281,
+          "flagged": false,
+          "peak": [
+            118,
+            75
+          ]
+        },
+        "text": {
+          "score": 0.01715219020843506,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/fb08728b8066.jpg",
+      "truth": "good",
+      "ms": 112.88355779834092,
+      "methods": {
+        "coarse": {
+          "score": 0.21049503900292443,
+          "flagged": false,
+          "peak": [
+            0,
+            43
+          ]
+        },
+        "one": {
+          "score": 0.24326108677721606,
+          "flagged": true,
+          "peak": [
+            0,
+            41
+          ]
+        },
+        "bank": {
+          "score": 0.2326017986165314,
+          "flagged": true,
+          "peak": [
+            0,
+            38
+          ]
+        },
+        "fusion": {
+          "score": 0.21400532153684917,
+          "flagged": true,
+          "peak": [
+            0,
+            38
+          ]
+        },
+        "text": {
+          "score": 0.014117121764617721,
+          "flagged": false,
+          "peak": [
+            99,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/defect/867ecbc91e37.jpg",
+      "truth": "defect",
+      "ms": 112.91309609077871,
+      "methods": {
+        "coarse": {
+          "score": 0.13440293718765423,
+          "flagged": false,
+          "peak": [
+            19,
+            19
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        },
+        "one": {
+          "score": 0.1833540882642676,
+          "flagged": false,
+          "peak": [
+            65,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "bank": {
+          "score": 0.15455479774533248,
+          "flagged": false,
+          "peak": [
+            65,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "fusion": {
+          "score": 0.13670060683677837,
+          "flagged": false,
+          "peak": [
+            66,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "text": {
+          "score": 0.020323749631643295,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/875f2356c72e.jpg",
+      "truth": "defect",
+      "ms": 113.2285469211638,
+      "methods": {
+        "coarse": {
+          "score": 0.18149848345939706,
+          "flagged": false,
+          "peak": [
+            44,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "one": {
+          "score": 0.19761234194767185,
+          "flagged": false,
+          "peak": [
+            41,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 21
+        },
+        "bank": {
+          "score": 0.13794648983493085,
+          "flagged": false,
+          "peak": [
+            42,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 21
+        },
+        "fusion": {
+          "score": 0.14000217053221492,
+          "flagged": false,
+          "peak": [
+            42,
+            90
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 21
+        },
+        "text": {
+          "score": 0.01903713730777182,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/88d0f5f56ec6.jpg",
+      "truth": "defect",
+      "ms": 116.12163204699755,
+      "methods": {
+        "coarse": {
+          "score": 0.4092378329213073,
+          "flagged": true,
+          "peak": [
+            67,
+            28
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 386
+        },
+        "one": {
+          "score": 0.29026896951765546,
+          "flagged": true,
+          "peak": [
+            62,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 209
+        },
+        "bank": {
+          "score": 0.27076318641988245,
+          "flagged": true,
+          "peak": [
+            66,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 231
+        },
+        "fusion": {
+          "score": 0.3230475912370333,
+          "flagged": true,
+          "peak": [
+            67,
+            41
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 274
+        },
+        "text": {
+          "score": 0.01626153662800789,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 58
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/8ac1ec046abe.jpg",
+      "truth": "defect",
+      "ms": 112.69208998419344,
+      "methods": {
+        "coarse": {
+          "score": 0.33819716587299253,
+          "flagged": true,
+          "peak": [
+            36,
+            19
+          ],
+          "mask_hit": true,
+          "intersection": 210,
+          "union": 364
+        },
+        "one": {
+          "score": 0.3455943407081976,
+          "flagged": true,
+          "peak": [
+            41,
+            17
+          ],
+          "mask_hit": true,
+          "intersection": 184,
+          "union": 687
+        },
+        "bank": {
+          "score": 0.3225359824009058,
+          "flagged": true,
+          "peak": [
+            37,
+            14
+          ],
+          "mask_hit": true,
+          "intersection": 220,
+          "union": 954
+        },
+        "fusion": {
+          "score": 0.31534680342528876,
+          "flagged": true,
+          "peak": [
+            36,
+            14
+          ],
+          "mask_hit": true,
+          "intersection": 238,
+          "union": 541
+        },
+        "text": {
+          "score": 0.02052406221628189,
+          "flagged": true,
+          "peak": [
+            95,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1387
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/8eaffb47498f.jpg",
+      "truth": "defect",
+      "ms": 113.28031099401414,
+      "methods": {
+        "coarse": {
+          "score": 0.2130203015375428,
+          "flagged": false,
+          "peak": [
+            44,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "one": {
+          "score": 0.21063230877242436,
+          "flagged": false,
+          "peak": [
+            33,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "bank": {
+          "score": 0.2049562926517754,
+          "flagged": true,
+          "peak": [
+            33,
+            18
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 128
+        },
+        "fusion": {
+          "score": 0.18061451913743484,
+          "flagged": false,
+          "peak": [
+            42,
+            50
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 35
+        },
+        "text": {
+          "score": 0.0328654870390892,
+          "flagged": true,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 17,
+          "union": 3095
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/913fb67a9ec4.jpg",
+      "truth": "defect",
+      "ms": 112.81259101815522,
+      "methods": {
+        "coarse": {
+          "score": 0.2280307869177039,
+          "flagged": false,
+          "peak": [
+            52,
+            20
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "one": {
+          "score": 0.20023094317535076,
+          "flagged": false,
+          "peak": [
+            54,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "bank": {
+          "score": 0.1825439020446161,
+          "flagged": false,
+          "peak": [
+            54,
+            22
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "fusion": {
+          "score": 0.1834466913487853,
+          "flagged": false,
+          "peak": [
+            53,
+            21
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 17
+        },
+        "text": {
+          "score": 0.01636580377817154,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 17
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/929f586e6fd3.jpg",
+      "truth": "defect",
+      "ms": 114.82600192539394,
+      "methods": {
+        "coarse": {
+          "score": 0.17339214582632229,
+          "flagged": false,
+          "peak": [
+            44,
+            67
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        },
+        "one": {
+          "score": 0.20941300644743732,
+          "flagged": false,
+          "peak": [
+            57,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        },
+        "bank": {
+          "score": 0.1790232303120741,
+          "flagged": false,
+          "peak": [
+            45,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 7
+        },
+        "fusion": {
+          "score": 0.1453420246337972,
+          "flagged": false,
+          "peak": [
+            18,
+            67
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        },
+        "text": {
+          "score": 0.015228543453281972,
+          "flagged": false,
+          "peak": [
+            101,
+            9
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 7
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/94680f0b7d62.jpg",
+      "truth": "defect",
+      "ms": 112.673259107396,
+      "methods": {
+        "coarse": {
+          "score": 0.16711769307531962,
+          "flagged": false,
+          "peak": [
+            36,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 337
+        },
+        "one": {
+          "score": 0.2604135477506533,
+          "flagged": true,
+          "peak": [
+            46,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 24,
+          "union": 377
+        },
+        "bank": {
+          "score": 0.2427749362115453,
+          "flagged": true,
+          "peak": [
+            46,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 101,
+          "union": 395
+        },
+        "fusion": {
+          "score": 0.18654554628017472,
+          "flagged": false,
+          "peak": [
+            45,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 337
+        },
+        "text": {
+          "score": 0.02041456380450144,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 473
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/9635579cdfa2.jpg",
+      "truth": "defect",
+      "ms": 112.07925505004823,
+      "methods": {
+        "coarse": {
+          "score": 0.3907471628087323,
+          "flagged": true,
+          "peak": [
+            124,
+            35
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 451
+        },
+        "one": {
+          "score": 0.32196552669856604,
+          "flagged": true,
+          "peak": [
+            69,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 31,
+          "union": 392
+        },
+        "bank": {
+          "score": 0.32003219734604765,
+          "flagged": true,
+          "peak": [
+            69,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 477
+        },
+        "fusion": {
+          "score": 0.3448721103188468,
+          "flagged": true,
+          "peak": [
+            118,
+            19
+          ],
+          "mask_hit": false,
+          "intersection": 31,
+          "union": 467
+        },
+        "text": {
+          "score": 0.019009913704017313,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 34
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/9bbb84658c19.jpg",
+      "truth": "defect",
+      "ms": 113.69783384725451,
+      "methods": {
+        "coarse": {
+          "score": 0.4549942103827872,
+          "flagged": true,
+          "peak": [
+            68,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 140,
+          "union": 379
+        },
+        "one": {
+          "score": 0.4121526837712381,
+          "flagged": true,
+          "peak": [
+            70,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 139,
+          "union": 416
+        },
+        "bank": {
+          "score": 0.39099337869301076,
+          "flagged": true,
+          "peak": [
+            70,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 155,
+          "union": 506
+        },
+        "fusion": {
+          "score": 0.4127648567281118,
+          "flagged": true,
+          "peak": [
+            70,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 155,
+          "union": 422
+        },
+        "text": {
+          "score": 0.022429570283104733,
+          "flagged": true,
+          "peak": [
+            63,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 157,
+          "union": 3749
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/9c3a4d1e76a4.jpg",
+      "truth": "defect",
+      "ms": 114.03607088141143,
+      "methods": {
+        "coarse": {
+          "score": 0.3866459565555177,
+          "flagged": true,
+          "peak": [
+            92,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 206,
+          "union": 449
+        },
+        "one": {
+          "score": 0.47150155302228,
+          "flagged": true,
+          "peak": [
+            93,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 192,
+          "union": 469
+        },
+        "bank": {
+          "score": 0.4554851791117249,
+          "flagged": true,
+          "peak": [
+            93,
+            29
+          ],
+          "mask_hit": true,
+          "intersection": 241,
+          "union": 483
+        },
+        "fusion": {
+          "score": 0.40761127159362887,
+          "flagged": true,
+          "peak": [
+            92,
+            30
+          ],
+          "mask_hit": true,
+          "intersection": 241,
+          "union": 467
+        },
+        "text": {
+          "score": 0.016961567103862762,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 343
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/9de40dfff372.jpg",
+      "truth": "defect",
+      "ms": 115.17012189142406,
+      "methods": {
+        "coarse": {
+          "score": 0.18643410349401032,
+          "flagged": false,
+          "peak": [
+            124,
+            124
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "one": {
+          "score": 0.22645075219433483,
+          "flagged": false,
+          "peak": [
+            86,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.20303488095722547,
+          "flagged": true,
+          "peak": [
+            86,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 106
+        },
+        "fusion": {
+          "score": 0.16132321553986248,
+          "flagged": false,
+          "peak": [
+            78,
+            5
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "text": {
+          "score": 0.01802819065477063,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/a109b72f3e93.jpg",
+      "truth": "defect",
+      "ms": 114.93606003932655,
+      "methods": {
+        "coarse": {
+          "score": 0.2792944244858695,
+          "flagged": true,
+          "peak": [
+            11,
+            12
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 252
+        },
+        "one": {
+          "score": 0.22160656223209893,
+          "flagged": false,
+          "peak": [
+            46,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 42
+        },
+        "bank": {
+          "score": 0.2159271953491176,
+          "flagged": true,
+          "peak": [
+            46,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 7,
+          "union": 326
+        },
+        "fusion": {
+          "score": 0.23440612598163327,
+          "flagged": true,
+          "peak": [
+            12,
+            12
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 301
+        },
+        "text": {
+          "score": 0.02008659392595291,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 42
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/a1ed3461c998.jpg",
+      "truth": "defect",
+      "ms": 114.37053000554442,
+      "methods": {
+        "coarse": {
+          "score": 0.3448240589804766,
+          "flagged": true,
+          "peak": [
+            67,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 118,
+          "union": 240
+        },
+        "one": {
+          "score": 0.3431574756779322,
+          "flagged": true,
+          "peak": [
+            62,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 123,
+          "union": 201
+        },
+        "bank": {
+          "score": 0.3229408391365191,
+          "flagged": true,
+          "peak": [
+            62,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 131,
+          "union": 220
+        },
+        "fusion": {
+          "score": 0.33011122883819954,
+          "flagged": true,
+          "peak": [
+            66,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 129,
+          "union": 235
+        },
+        "text": {
+          "score": 0.029443390894590353,
+          "flagged": true,
+          "peak": [
+            5,
+            5
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 2442
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/a3c4302768db.jpg",
+      "truth": "defect",
+      "ms": 117.67065594904125,
+      "methods": {
+        "coarse": {
+          "score": 0.1324233714400268,
+          "flagged": false,
+          "peak": [
+            20,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "one": {
+          "score": 0.21778857026521753,
+          "flagged": false,
+          "peak": [
+            58,
+            50
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "bank": {
+          "score": 0.1760783099183222,
+          "flagged": false,
+          "peak": [
+            57,
+            50
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "fusion": {
+          "score": 0.12335710463727392,
+          "flagged": false,
+          "peak": [
+            58,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        },
+        "text": {
+          "score": 0.015893906354904175,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 21
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/a769d532c340.jpg",
+      "truth": "defect",
+      "ms": 114.49615191668272,
+      "methods": {
+        "coarse": {
+          "score": 0.49035857018174195,
+          "flagged": true,
+          "peak": [
+            84,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 189,
+          "union": 598
+        },
+        "one": {
+          "score": 0.4872743752671451,
+          "flagged": true,
+          "peak": [
+            82,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 127,
+          "union": 408
+        },
+        "bank": {
+          "score": 0.471643143129058,
+          "flagged": true,
+          "peak": [
+            82,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 167,
+          "union": 486
+        },
+        "fusion": {
+          "score": 0.4731153733119732,
+          "flagged": true,
+          "peak": [
+            84,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 189,
+          "union": 544
+        },
+        "text": {
+          "score": 0.017103934524262825,
+          "flagged": false,
+          "peak": [
+            95,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 189
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/aa3f4b5896b2.jpg",
+      "truth": "defect",
+      "ms": 114.22119592316449,
+      "methods": {
+        "coarse": {
+          "score": 0.17040665720294162,
+          "flagged": false,
+          "peak": [
+            52,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        },
+        "one": {
+          "score": 0.21475078092842567,
+          "flagged": false,
+          "peak": [
+            50,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        },
+        "bank": {
+          "score": 0.18882870474239674,
+          "flagged": false,
+          "peak": [
+            50,
+            70
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        },
+        "fusion": {
+          "score": 0.1556245258941156,
+          "flagged": false,
+          "peak": [
+            51,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 23
+        },
+        "text": {
+          "score": 0.019838906824588776,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/aa93501e66d0.jpg",
+      "truth": "defect",
+      "ms": 114.91399793885648,
+      "methods": {
+        "coarse": {
+          "score": 0.3254539985664007,
+          "flagged": true,
+          "peak": [
+            20,
+            100
+          ],
+          "mask_hit": true,
+          "intersection": 108,
+          "union": 192
+        },
+        "one": {
+          "score": 0.2396022484796803,
+          "flagged": true,
+          "peak": [
+            25,
+            102
+          ],
+          "mask_hit": true,
+          "intersection": 75,
+          "union": 124
+        },
+        "bank": {
+          "score": 0.20751437036002554,
+          "flagged": true,
+          "peak": [
+            22,
+            101
+          ],
+          "mask_hit": true,
+          "intersection": 83,
+          "union": 125
+        },
+        "fusion": {
+          "score": 0.24898549914360046,
+          "flagged": true,
+          "peak": [
+            21,
+            101
+          ],
+          "mask_hit": true,
+          "intersection": 104,
+          "union": 134
+        },
+        "text": {
+          "score": 0.036818657161259066,
+          "flagged": true,
+          "peak": [
+            7,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 119,
+          "union": 2813
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/aefd47f74df3.jpg",
+      "truth": "defect",
+      "ms": 114.35596295632422,
+      "methods": {
+        "coarse": {
+          "score": 0.1669857852706095,
+          "flagged": false,
+          "peak": [
+            108,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        },
+        "one": {
+          "score": 0.258490998207069,
+          "flagged": true,
+          "peak": [
+            102,
+            30
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 141
+        },
+        "bank": {
+          "score": 0.2503131340916564,
+          "flagged": true,
+          "peak": [
+            102,
+            30
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 190
+        },
+        "fusion": {
+          "score": 0.18350227413381018,
+          "flagged": false,
+          "peak": [
+            106,
+            44
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        },
+        "text": {
+          "score": 0.01636414279843249,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/afbf687dacf6.jpg",
+      "truth": "defect",
+      "ms": 114.24002703279257,
+      "methods": {
+        "coarse": {
+          "score": 0.1588746677720692,
+          "flagged": false,
+          "peak": [
+            100,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "one": {
+          "score": 0.21033659877210129,
+          "flagged": false,
+          "peak": [
+            98,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "bank": {
+          "score": 0.18013061714790216,
+          "flagged": false,
+          "peak": [
+            101,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "fusion": {
+          "score": 0.15988198440612816,
+          "flagged": false,
+          "peak": [
+            100,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 47
+        },
+        "text": {
+          "score": 0.01583753526210785,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 47
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/afd28cf51ae0.jpg",
+      "truth": "defect",
+      "ms": 113.06009697727859,
+      "methods": {
+        "coarse": {
+          "score": 0.3738642124141135,
+          "flagged": true,
+          "peak": [
+            84,
+            107
+          ],
+          "mask_hit": true,
+          "intersection": 97,
+          "union": 243
+        },
+        "one": {
+          "score": 0.4134508160556235,
+          "flagged": true,
+          "peak": [
+            86,
+            106
+          ],
+          "mask_hit": true,
+          "intersection": 97,
+          "union": 229
+        },
+        "bank": {
+          "score": 0.4070273196188415,
+          "flagged": true,
+          "peak": [
+            86,
+            106
+          ],
+          "mask_hit": true,
+          "intersection": 97,
+          "union": 278
+        },
+        "fusion": {
+          "score": 0.3806280139379385,
+          "flagged": true,
+          "peak": [
+            85,
+            107
+          ],
+          "mask_hit": true,
+          "intersection": 97,
+          "union": 258
+        },
+        "text": {
+          "score": 0.023485388743077835,
+          "flagged": true,
+          "peak": [
+            101,
+            99
+          ],
+          "mask_hit": false,
+          "intersection": 97,
+          "union": 2417
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/b39dc55d43cf.jpg",
+      "truth": "defect",
+      "ms": 113.6839878745377,
+      "methods": {
+        "coarse": {
+          "score": 0.2297873685091007,
+          "flagged": false,
+          "peak": [
+            91,
+            108
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 301
+        },
+        "one": {
+          "score": 0.2993559136805011,
+          "flagged": true,
+          "peak": [
+            93,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 144,
+          "union": 326
+        },
+        "bank": {
+          "score": 0.27257349378452067,
+          "flagged": true,
+          "peak": [
+            93,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 189,
+          "union": 329
+        },
+        "fusion": {
+          "score": 0.24535708501935005,
+          "flagged": true,
+          "peak": [
+            91,
+            109
+          ],
+          "mask_hit": true,
+          "intersection": 156,
+          "union": 301
+        },
+        "text": {
+          "score": 0.013888573137725272,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 301
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/b4a10292ba09.jpg",
+      "truth": "defect",
+      "ms": 112.4689718708396,
+      "methods": {
+        "coarse": {
+          "score": 0.2849734641793298,
+          "flagged": true,
+          "peak": [
+            19,
+            28
+          ],
+          "mask_hit": true,
+          "intersection": 46,
+          "union": 575
+        },
+        "one": {
+          "score": 0.2828819406468694,
+          "flagged": true,
+          "peak": [
+            21,
+            17
+          ],
+          "mask_hit": true,
+          "intersection": 108,
+          "union": 502
+        },
+        "bank": {
+          "score": 0.2645089147476161,
+          "flagged": true,
+          "peak": [
+            69,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 149,
+          "union": 885
+        },
+        "fusion": {
+          "score": 0.25361987039810274,
+          "flagged": true,
+          "peak": [
+            67,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 92,
+          "union": 584
+        },
+        "text": {
+          "score": 0.01802084594964981,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 318
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/b6992a8d8dcf.jpg",
+      "truth": "defect",
+      "ms": 113.4558729827404,
+      "methods": {
+        "coarse": {
+          "score": 0.14300763743316255,
+          "flagged": false,
+          "peak": [
+            67,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "one": {
+          "score": 0.19858944461476513,
+          "flagged": false,
+          "peak": [
+            89,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "bank": {
+          "score": 0.17036508341751447,
+          "flagged": false,
+          "peak": [
+            89,
+            85
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "fusion": {
+          "score": 0.1412222558496202,
+          "flagged": false,
+          "peak": [
+            65,
+            3
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "text": {
+          "score": 0.01507697633762912,
+          "flagged": false,
+          "peak": [
+            1,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/bbe19a287211.jpg",
+      "truth": "defect",
+      "ms": 112.59656888432801,
+      "methods": {
+        "coarse": {
+          "score": 0.13308417792545585,
+          "flagged": false,
+          "peak": [
+            59,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        },
+        "one": {
+          "score": 0.1727873729314746,
+          "flagged": false,
+          "peak": [
+            57,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 31
+        },
+        "bank": {
+          "score": 0.1409132042672576,
+          "flagged": false,
+          "peak": [
+            58,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 31
+        },
+        "fusion": {
+          "score": 0.11626897788629299,
+          "flagged": false,
+          "peak": [
+            58,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 31
+        },
+        "text": {
+          "score": 0.013811963258265721,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 31
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/bc45cf4bc5d1.jpg",
+      "truth": "defect",
+      "ms": 111.84369307011366,
+      "methods": {
+        "coarse": {
+          "score": 0.37107047983785957,
+          "flagged": true,
+          "peak": [
+            0,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 51,
+          "union": 1027
+        },
+        "one": {
+          "score": 0.4227891224550038,
+          "flagged": true,
+          "peak": [
+            70,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 98,
+          "union": 415
+        },
+        "bank": {
+          "score": 0.40470846996801657,
+          "flagged": true,
+          "peak": [
+            70,
+            82
+          ],
+          "mask_hit": true,
+          "intersection": 104,
+          "union": 885
+        },
+        "fusion": {
+          "score": 0.32294862699217913,
+          "flagged": true,
+          "peak": [
+            70,
+            84
+          ],
+          "mask_hit": true,
+          "intersection": 98,
+          "union": 821
+        },
+        "text": {
+          "score": 0.019381877034902573,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 107
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/bee86aa1224a.jpg",
+      "truth": "defect",
+      "ms": 113.03675197996199,
+      "methods": {
+        "coarse": {
+          "score": 0.15928255403187216,
+          "flagged": false,
+          "peak": [
+            11,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "one": {
+          "score": 0.30937368704414947,
+          "flagged": true,
+          "peak": [
+            66,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 8,
+          "union": 184
+        },
+        "bank": {
+          "score": 0.3016484954008242,
+          "flagged": true,
+          "peak": [
+            66,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 8,
+          "union": 218
+        },
+        "fusion": {
+          "score": 0.1839719035821717,
+          "flagged": false,
+          "peak": [
+            67,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "text": {
+          "score": 0.01895446702837944,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/c2a61cee3df3.jpg",
+      "truth": "defect",
+      "ms": 114.90718415006995,
+      "methods": {
+        "coarse": {
+          "score": 0.13260698141303004,
+          "flagged": false,
+          "peak": [
+            60,
+            115
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        },
+        "one": {
+          "score": 0.17523450149995526,
+          "flagged": false,
+          "peak": [
+            37,
+            85
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        },
+        "bank": {
+          "score": 0.13393683427172462,
+          "flagged": false,
+          "peak": [
+            77,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        },
+        "fusion": {
+          "score": 0.11864609407579027,
+          "flagged": false,
+          "peak": [
+            77,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        },
+        "text": {
+          "score": 0.015426754020154476,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 23
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/c42fd4eb7aaf.jpg",
+      "truth": "defect",
+      "ms": 115.04606087692082,
+      "methods": {
+        "coarse": {
+          "score": 0.12879031751214004,
+          "flagged": false,
+          "peak": [
+            12,
+            27
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        },
+        "one": {
+          "score": 0.2036374739212234,
+          "flagged": false,
+          "peak": [
+            50,
+            50
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "bank": {
+          "score": 0.1533642562515125,
+          "flagged": false,
+          "peak": [
+            50,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        },
+        "fusion": {
+          "score": 0.11529918823663782,
+          "flagged": false,
+          "peak": [
+            50,
+            50
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "text": {
+          "score": 0.013903990660498782,
+          "flagged": false,
+          "peak": [
+            9,
+            99
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/c5bb64f25721.jpg",
+      "truth": "defect",
+      "ms": 112.95054201036692,
+      "methods": {
+        "coarse": {
+          "score": 0.19345470317980137,
+          "flagged": false,
+          "peak": [
+            115,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        },
+        "one": {
+          "score": 0.2306650990574825,
+          "flagged": false,
+          "peak": [
+            37,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 30
+        },
+        "bank": {
+          "score": 0.2182401017990054,
+          "flagged": true,
+          "peak": [
+            34,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 30,
+          "union": 82
+        },
+        "fusion": {
+          "score": 0.17021847216457855,
+          "flagged": false,
+          "peak": [
+            116,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        },
+        "text": {
+          "score": 0.01652692742191437,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 30
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/c6a3aa99f497.jpg",
+      "truth": "defect",
+      "ms": 112.97448491677642,
+      "methods": {
+        "coarse": {
+          "score": 0.16946102733292231,
+          "flagged": false,
+          "peak": [
+            99,
+            124
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 294
+        },
+        "one": {
+          "score": 0.25190824679121737,
+          "flagged": true,
+          "peak": [
+            78,
+            13
+          ],
+          "mask_hit": true,
+          "intersection": 74,
+          "union": 295
+        },
+        "bank": {
+          "score": 0.24044032385799943,
+          "flagged": true,
+          "peak": [
+            78,
+            13
+          ],
+          "mask_hit": true,
+          "intersection": 112,
+          "union": 429
+        },
+        "fusion": {
+          "score": 0.18268708021539012,
+          "flagged": false,
+          "peak": [
+            84,
+            19
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 294
+        },
+        "text": {
+          "score": 0.015809453319667315,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 294
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/c9b20cb1da1f.jpg",
+      "truth": "defect",
+      "ms": 113.8075499329716,
+      "methods": {
+        "coarse": {
+          "score": 0.2645211774946713,
+          "flagged": true,
+          "peak": [
+            67,
+            51
+          ],
+          "mask_hit": true,
+          "intersection": 71,
+          "union": 156
+        },
+        "one": {
+          "score": 0.402983934050653,
+          "flagged": true,
+          "peak": [
+            65,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 119,
+          "union": 238
+        },
+        "bank": {
+          "score": 0.38702999818615796,
+          "flagged": true,
+          "peak": [
+            65,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 127,
+          "union": 264
+        },
+        "fusion": {
+          "score": 0.3112423255494455,
+          "flagged": true,
+          "peak": [
+            67,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 121,
+          "union": 209
+        },
+        "text": {
+          "score": 0.020714248144408552,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 408
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/ca6f44dca920.jpg",
+      "truth": "defect",
+      "ms": 116.61990894936025,
+      "methods": {
+        "coarse": {
+          "score": 0.11644505718495787,
+          "flagged": false,
+          "peak": [
+            67,
+            99
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        },
+        "one": {
+          "score": 0.16908313997271585,
+          "flagged": false,
+          "peak": [
+            18,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "bank": {
+          "score": 0.1252816328551711,
+          "flagged": false,
+          "peak": [
+            18,
+            25
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "fusion": {
+          "score": 0.10287532750971434,
+          "flagged": false,
+          "peak": [
+            18,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 8
+        },
+        "text": {
+          "score": 0.015050575591442062,
+          "flagged": false,
+          "peak": [
+            97,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/cba4fcc74562.jpg",
+      "truth": "defect",
+      "ms": 114.64271508157253,
+      "methods": {
+        "coarse": {
+          "score": 0.1358467186006104,
+          "flagged": false,
+          "peak": [
+            12,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "one": {
+          "score": 0.19667412168005619,
+          "flagged": false,
+          "peak": [
+            65,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "bank": {
+          "score": 0.16410048733033786,
+          "flagged": false,
+          "peak": [
+            65,
+            37
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 20
+        },
+        "fusion": {
+          "score": 0.1246875963832547,
+          "flagged": false,
+          "peak": [
+            117,
+            35
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        },
+        "text": {
+          "score": 0.017361808568239212,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 20
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/ccc65b1ea3dc.jpg",
+      "truth": "defect",
+      "ms": 113.34447399713099,
+      "methods": {
+        "coarse": {
+          "score": 0.1241387656276546,
+          "flagged": false,
+          "peak": [
+            91,
+            28
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "one": {
+          "score": 0.197864919264869,
+          "flagged": false,
+          "peak": [
+            38,
+            97
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.14493267097305962,
+          "flagged": false,
+          "peak": [
+            38,
+            97
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.1056950839645252,
+          "flagged": false,
+          "peak": [
+            93,
+            25
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "text": {
+          "score": 0.024750296889645296,
+          "flagged": true,
+          "peak": [
+            3,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 6,
+          "union": 2377
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/cd730c901c7d.jpg",
+      "truth": "defect",
+      "ms": 114.34138379991055,
+      "methods": {
+        "coarse": {
+          "score": 0.2451172073076411,
+          "flagged": true,
+          "peak": [
+            100,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 74
+        },
+        "one": {
+          "score": 0.195030358869855,
+          "flagged": false,
+          "peak": [
+            66,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "bank": {
+          "score": 0.1554420066134232,
+          "flagged": false,
+          "peak": [
+            66,
+            57
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "fusion": {
+          "score": 0.15949152650811324,
+          "flagged": false,
+          "peak": [
+            101,
+            3
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6
+        },
+        "text": {
+          "score": 0.02287931395013158,
+          "flagged": true,
+          "peak": [
+            107,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 1873
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/cd921da335ec.jpg",
+      "truth": "defect",
+      "ms": 113.05988603271544,
+      "methods": {
+        "coarse": {
+          "score": 0.1111385930420422,
+          "flagged": false,
+          "peak": [
+            20,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "one": {
+          "score": 0.17118459730976965,
+          "flagged": false,
+          "peak": [
+            62,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 35
+        },
+        "bank": {
+          "score": 0.13761339004991985,
+          "flagged": false,
+          "peak": [
+            61,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 35
+        },
+        "fusion": {
+          "score": 0.10361498071834808,
+          "flagged": false,
+          "peak": [
+            53,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        },
+        "text": {
+          "score": 0.013968370900284953,
+          "flagged": false,
+          "peak": [
+            1,
+            105
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 35
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/d5ddaceb8e8c.jpg",
+      "truth": "defect",
+      "ms": 113.47760399803519,
+      "methods": {
+        "coarse": {
+          "score": 0.329122955479273,
+          "flagged": true,
+          "peak": [
+            19,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 154,
+          "union": 269
+        },
+        "one": {
+          "score": 0.3692244164100507,
+          "flagged": true,
+          "peak": [
+            17,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 140,
+          "union": 263
+        },
+        "bank": {
+          "score": 0.3520635069325203,
+          "flagged": true,
+          "peak": [
+            17,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 157,
+          "union": 287
+        },
+        "fusion": {
+          "score": 0.3285848787281571,
+          "flagged": true,
+          "peak": [
+            17,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 162,
+          "union": 283
+        },
+        "text": {
+          "score": 0.017836440354585648,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 196
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/dbf37b62ed6d.jpg",
+      "truth": "defect",
+      "ms": 116.6518609970808,
+      "methods": {
+        "coarse": {
+          "score": 0.19485374930791738,
+          "flagged": false,
+          "peak": [
+            107,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 294
+        },
+        "one": {
+          "score": 0.30540041043990995,
+          "flagged": true,
+          "peak": [
+            109,
+            77
+          ],
+          "mask_hit": false,
+          "intersection": 44,
+          "union": 472
+        },
+        "bank": {
+          "score": 0.2557589095540163,
+          "flagged": true,
+          "peak": [
+            74,
+            34
+          ],
+          "mask_hit": false,
+          "intersection": 48,
+          "union": 536
+        },
+        "fusion": {
+          "score": 0.18357338183900204,
+          "flagged": false,
+          "peak": [
+            107,
+            77
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 294
+        },
+        "text": {
+          "score": 0.019907400012016296,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 294
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/ddc0181ebab8.jpg",
+      "truth": "defect",
+      "ms": 113.77488193102181,
+      "methods": {
+        "coarse": {
+          "score": 0.20347948136126123,
+          "flagged": false,
+          "peak": [
+            124,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        },
+        "one": {
+          "score": 0.22848000622740605,
+          "flagged": false,
+          "peak": [
+            46,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 37
+        },
+        "bank": {
+          "score": 0.21650637032055273,
+          "flagged": true,
+          "peak": [
+            45,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 34,
+          "union": 115
+        },
+        "fusion": {
+          "score": 0.18854318132124295,
+          "flagged": false,
+          "peak": [
+            45,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 37
+        },
+        "text": {
+          "score": 0.01430672735384688,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 37
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/e02c1521fb47.jpg",
+      "truth": "defect",
+      "ms": 112.4970878008753,
+      "methods": {
+        "coarse": {
+          "score": 0.11201418104876833,
+          "flagged": false,
+          "peak": [
+            12,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "one": {
+          "score": 0.179688617768811,
+          "flagged": false,
+          "peak": [
+            70,
+            109
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "bank": {
+          "score": 0.14055291822225582,
+          "flagged": false,
+          "peak": [
+            70,
+            109
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "fusion": {
+          "score": 0.10176106228879313,
+          "flagged": false,
+          "peak": [
+            69,
+            110
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        },
+        "text": {
+          "score": 0.014086291284822836,
+          "flagged": false,
+          "peak": [
+            5,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 18
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/e5ff7b7be2ae.jpg",
+      "truth": "defect",
+      "ms": 113.3095440454781,
+      "methods": {
+        "coarse": {
+          "score": 0.2150596555594991,
+          "flagged": false,
+          "peak": [
+            68,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 304
+        },
+        "one": {
+          "score": 0.22726642494884933,
+          "flagged": false,
+          "peak": [
+            73,
+            41
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 304
+        },
+        "bank": {
+          "score": 0.20810646282100095,
+          "flagged": true,
+          "peak": [
+            102,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 61,
+          "union": 344
+        },
+        "fusion": {
+          "score": 0.19236817856023952,
+          "flagged": false,
+          "peak": [
+            74,
+            41
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 304
+        },
+        "text": {
+          "score": 0.01601957529783249,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 304
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/e77c65dc5337.jpg",
+      "truth": "defect",
+      "ms": 114.79012598283589,
+      "methods": {
+        "coarse": {
+          "score": 0.2535206680981124,
+          "flagged": true,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 101
+        },
+        "one": {
+          "score": 0.22577707460377275,
+          "flagged": false,
+          "peak": [
+            70,
+            78
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        },
+        "bank": {
+          "score": 0.20864668624793611,
+          "flagged": true,
+          "peak": [
+            0,
+            5
+          ],
+          "mask_hit": false,
+          "intersection": 3,
+          "union": 111
+        },
+        "fusion": {
+          "score": 0.20600192912104653,
+          "flagged": true,
+          "peak": [
+            0,
+            3
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "text": {
+          "score": 0.011437983774557346,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 8
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/ee20e1581114.jpg",
+      "truth": "defect",
+      "ms": 113.5423278901726,
+      "methods": {
+        "coarse": {
+          "score": 0.1628818153971579,
+          "flagged": false,
+          "peak": [
+            52,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "one": {
+          "score": 0.21540477862808763,
+          "flagged": false,
+          "peak": [
+            42,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 33
+        },
+        "bank": {
+          "score": 0.2088277284510252,
+          "flagged": true,
+          "peak": [
+            42,
+            42
+          ],
+          "mask_hit": true,
+          "intersection": 15,
+          "union": 131
+        },
+        "fusion": {
+          "score": 0.1699544951864859,
+          "flagged": false,
+          "peak": [
+            52,
+            3
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 33
+        },
+        "text": {
+          "score": 0.022189561323058313,
+          "flagged": true,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1457
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/ee225812daa9.jpg",
+      "truth": "defect",
+      "ms": 114.22682693228126,
+      "methods": {
+        "coarse": {
+          "score": 0.23527682163729902,
+          "flagged": false,
+          "peak": [
+            36,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 223
+        },
+        "one": {
+          "score": 0.4968329767991857,
+          "flagged": true,
+          "peak": [
+            41,
+            45
+          ],
+          "mask_hit": true,
+          "intersection": 195,
+          "union": 377
+        },
+        "bank": {
+          "score": 0.48258626188446835,
+          "flagged": true,
+          "peak": [
+            38,
+            45
+          ],
+          "mask_hit": true,
+          "intersection": 207,
+          "union": 453
+        },
+        "fusion": {
+          "score": 0.32868643141374354,
+          "flagged": true,
+          "peak": [
+            41,
+            43
+          ],
+          "mask_hit": true,
+          "intersection": 198,
+          "union": 317
+        },
+        "text": {
+          "score": 0.03442635387182236,
+          "flagged": true,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 223,
+          "union": 6129
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/f071f319e8a8.jpg",
+      "truth": "defect",
+      "ms": 112.9195699468255,
+      "methods": {
+        "coarse": {
+          "score": 0.15637688284240117,
+          "flagged": false,
+          "peak": [
+            51,
+            107
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 270
+        },
+        "one": {
+          "score": 0.1714522672317377,
+          "flagged": false,
+          "peak": [
+            46,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 270
+        },
+        "bank": {
+          "score": 0.14413513374946466,
+          "flagged": false,
+          "peak": [
+            46,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 270
+        },
+        "fusion": {
+          "score": 0.13208189520348862,
+          "flagged": false,
+          "peak": [
+            46,
+            98
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 270
+        },
+        "text": {
+          "score": 0.014741106992360295,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 270
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/f59507c3a31c.jpg",
+      "truth": "defect",
+      "ms": 115.14727608300745,
+      "methods": {
+        "coarse": {
+          "score": 0.187622540607685,
+          "flagged": false,
+          "peak": [
+            107,
+            12
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        },
+        "one": {
+          "score": 0.2125182956820581,
+          "flagged": false,
+          "peak": [
+            45,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 36
+        },
+        "bank": {
+          "score": 0.1897870219517045,
+          "flagged": true,
+          "peak": [
+            46,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 17,
+          "union": 96
+        },
+        "fusion": {
+          "score": 0.1551534751566445,
+          "flagged": false,
+          "peak": [
+            106,
+            10
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        },
+        "text": {
+          "score": 0.018695183098316193,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 36
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/f783b1fa0972.jpg",
+      "truth": "defect",
+      "ms": 112.85874689929187,
+      "methods": {
+        "coarse": {
+          "score": 0.13186820514681863,
+          "flagged": false,
+          "peak": [
+            124,
+            124
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 38
+        },
+        "one": {
+          "score": 0.19945894999475014,
+          "flagged": false,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "bank": {
+          "score": 0.16868910075324337,
+          "flagged": false,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "fusion": {
+          "score": 0.12434172780230278,
+          "flagged": false,
+          "peak": [
+            66,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 38
+        },
+        "text": {
+          "score": 0.017780194558748384,
+          "flagged": false,
+          "peak": [
+            63,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 38
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/f967f4eae4b2.jpg",
+      "truth": "defect",
+      "ms": 113.40857297182083,
+      "methods": {
+        "coarse": {
+          "score": 0.2114105994199834,
+          "flagged": false,
+          "peak": [
+            27,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 317
+        },
+        "one": {
+          "score": 0.18915289376930491,
+          "flagged": false,
+          "peak": [
+            29,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 317
+        },
+        "bank": {
+          "score": 0.15980320632821177,
+          "flagged": false,
+          "peak": [
+            29,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 317
+        },
+        "fusion": {
+          "score": 0.18045552138511728,
+          "flagged": false,
+          "peak": [
+            28,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 317
+        },
+        "text": {
+          "score": 0.014256429154334999,
+          "flagged": false,
+          "peak": [
+            9,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 317
+        }
+      },
+      "family": "capsules"
+    },
+    {
+      "image": "test/defect/fc8870c92954.jpg",
+      "truth": "defect",
+      "ms": 112.92999307624996,
+      "methods": {
+        "coarse": {
+          "score": 0.14391330697732727,
+          "flagged": false,
+          "peak": [
+            91,
+            124
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 32
+        },
+        "one": {
+          "score": 0.24240941154520687,
+          "flagged": true,
+          "peak": [
+            50,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 25,
+          "union": 75
+        },
+        "bank": {
+          "score": 0.20536461626974548,
+          "flagged": true,
+          "peak": [
+            49,
+            26
+          ],
+          "mask_hit": true,
+          "intersection": 27,
+          "union": 80
+        },
+        "fusion": {
+          "score": 0.1496944594673994,
+          "flagged": false,
+          "peak": [
+            50,
+            27
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 32
+        },
+        "text": {
+          "score": 0.017578810453414917,
+          "flagged": false,
+          "peak": [
+            95,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 32
+        }
+      },
+      "family": "capsules"
+    }
+  ]
+}

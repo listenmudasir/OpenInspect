@@ -1,0 +1,5694 @@
+{
+  "lock": "7b7811a900dfa9e8d055a9f8237d1cc63ba9433a03d98e756fb8bb369a41292d",
+  "status": "SHADOW_ONLY",
+  "operating": {
+    "coarse": {
+      "tp": 11,
+      "fp": 4,
+      "defects": 50,
+      "good": 51,
+      "recall": 0.22,
+      "escape": 0.78,
+      "false_call": 0.0784313725490196,
+      "precision": 0.7333333333333333,
+      "f1": 0.3384615384615385,
+      "recall_lower": 0.12855737888034646,
+      "false_upper": 0.17055902294011582,
+      "auroc": 0.7980392156862746,
+      "masks": 50,
+      "miou": 0.03269961492348749,
+      "families": {
+        "pcb4": {
+          "flagged": 11,
+          "total": 50
+        }
+      },
+      "mask_hits": 4,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "one": {
+      "tp": 11,
+      "fp": 2,
+      "defects": 50,
+      "good": 51,
+      "recall": 0.22,
+      "escape": 0.78,
+      "false_call": 0.0392156862745098,
+      "precision": 0.8461538461538461,
+      "f1": 0.3492063492063492,
+      "recall_lower": 0.12855737888034646,
+      "false_upper": 0.11834909903946314,
+      "auroc": 0.9035294117647058,
+      "masks": 50,
+      "miou": 0.03556375480551178,
+      "families": {
+        "pcb4": {
+          "flagged": 11,
+          "total": 50
+        }
+      },
+      "mask_hits": 8,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "bank": {
+      "tp": 7,
+      "fp": 2,
+      "defects": 50,
+      "good": 51,
+      "recall": 0.14,
+      "escape": 0.86,
+      "false_call": 0.0392156862745098,
+      "precision": 0.7777777777777778,
+      "f1": 0.23728813559322035,
+      "recall_lower": 0.06759669900356258,
+      "false_upper": 0.11834909903946314,
+      "auroc": 0.9152941176470588,
+      "masks": 50,
+      "miou": 0.02171691212858426,
+      "families": {
+        "pcb4": {
+          "flagged": 7,
+          "total": 50
+        }
+      },
+      "mask_hits": 2,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "fusion": {
+      "tp": 7,
+      "fp": 1,
+      "defects": 50,
+      "good": 51,
+      "recall": 0.14,
+      "escape": 0.86,
+      "false_call": 0.0196078431372549,
+      "precision": 0.875,
+      "f1": 0.2413793103448276,
+      "recall_lower": 0.06759669900356258,
+      "false_upper": 0.08967153829142743,
+      "auroc": 0.8886274509803922,
+      "masks": 50,
+      "miou": 0.026342292159014576,
+      "families": {
+        "pcb4": {
+          "flagged": 7,
+          "total": 50
+        }
+      },
+      "mask_hits": 3,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    },
+    "text": {
+      "tp": 18,
+      "fp": 0,
+      "defects": 50,
+      "good": 51,
+      "recall": 0.36,
+      "escape": 0.64,
+      "false_call": 0.0,
+      "precision": 1.0,
+      "f1": 0.5294117647058824,
+      "recall_lower": 0.24720589361714945,
+      "false_upper": 0.05704795236044276,
+      "auroc": 0.908235294117647,
+      "masks": 50,
+      "miou": 0.012135268652674159,
+      "families": {
+        "pcb4": {
+          "flagged": 18,
+          "total": 50
+        }
+      },
+      "mask_hits": 0,
+      "mask_count": 50,
+      "box_hits": 0,
+      "box_count": 0
+    }
+  },
+  "aupro30": {
+    "coarse": 0.5935493320734196,
+    "one": 0.7673910216909756,
+    "bank": 0.8271862016901342,
+    "fusion": 0.8087098830583617,
+    "text": 0.30856407352790627
+  },
+  "p95_ms": 115.43274787254632,
+  "images_per_sec": 8.831796012414838,
+  "records": [
+    {
+      "image": "test/good/7d24edddebb1.jpg",
+      "truth": "good",
+      "ms": 111.53581412509084,
+      "methods": {
+        "coarse": {
+          "score": 0.22169096586180898,
+          "flagged": true,
+          "peak": [
+            76,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.25311939972566394,
+          "flagged": false,
+          "peak": [
+            77,
+            9
+          ]
+        },
+        "bank": {
+          "score": 0.21942334313218187,
+          "flagged": false,
+          "peak": [
+            34,
+            0
+          ]
+        },
+        "fusion": {
+          "score": 0.20150892790861247,
+          "flagged": false,
+          "peak": [
+            109,
+            12
+          ]
+        },
+        "text": {
+          "score": -0.005098678148919489,
+          "flagged": false,
+          "peak": [
+            9,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/807c0ac31842.jpg",
+      "truth": "good",
+      "ms": 112.58242512121797,
+      "methods": {
+        "coarse": {
+          "score": 0.15850686718051027,
+          "flagged": false,
+          "peak": [
+            20,
+            11
+          ]
+        },
+        "one": {
+          "score": 0.14952113815560575,
+          "flagged": false,
+          "peak": [
+            77,
+            73
+          ]
+        },
+        "bank": {
+          "score": 0.1160823646024233,
+          "flagged": false,
+          "peak": [
+            21,
+            10
+          ]
+        },
+        "fusion": {
+          "score": 0.12281780817159792,
+          "flagged": false,
+          "peak": [
+            21,
+            10
+          ]
+        },
+        "text": {
+          "score": -0.0030706748366355896,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/80a8b6b6f739.jpg",
+      "truth": "good",
+      "ms": 111.77656101062894,
+      "methods": {
+        "coarse": {
+          "score": 0.13904247033159908,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.16079564129070537,
+          "flagged": false,
+          "peak": [
+            58,
+            33
+          ]
+        },
+        "bank": {
+          "score": 0.1183528056504523,
+          "flagged": false,
+          "peak": [
+            58,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.10124061501971106,
+          "flagged": false,
+          "peak": [
+            58,
+            33
+          ]
+        },
+        "text": {
+          "score": -0.0045100855981794795,
+          "flagged": false,
+          "peak": [
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/80d128249686.jpg",
+      "truth": "good",
+      "ms": 113.82978199981153,
+      "methods": {
+        "coarse": {
+          "score": 0.08997702344161708,
+          "flagged": false,
+          "peak": [
+            12,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.12010500943515359,
+          "flagged": false,
+          "peak": [
+            90,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.08579654019416832,
+          "flagged": false,
+          "peak": [
+            53,
+            45
+          ]
+        },
+        "fusion": {
+          "score": 0.07258765799243276,
+          "flagged": false,
+          "peak": [
+            42,
+            74
+          ]
+        },
+        "text": {
+          "score": -0.008474666625261307,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/814b52bc099c.jpg",
+      "truth": "good",
+      "ms": 113.84701798669994,
+      "methods": {
+        "coarse": {
+          "score": 0.1132427906481231,
+          "flagged": false,
+          "peak": [
+            28,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.1647020561120859,
+          "flagged": false,
+          "peak": [
+            53,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.1316770346517243,
+          "flagged": false,
+          "peak": [
+            53,
+            58
+          ]
+        },
+        "fusion": {
+          "score": 0.10100678831520604,
+          "flagged": false,
+          "peak": [
+            53,
+            59
+          ]
+        },
+        "text": {
+          "score": -0.006809711456298828,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/82318d859fd6.jpg",
+      "truth": "good",
+      "ms": 116.63455190137029,
+      "methods": {
+        "coarse": {
+          "score": 0.13445729757772712,
+          "flagged": false,
+          "peak": [
+            107,
+            0
+          ]
+        },
+        "one": {
+          "score": 0.17107566636873456,
+          "flagged": false,
+          "peak": [
+            106,
+            98
+          ]
+        },
+        "bank": {
+          "score": 0.11803376969949501,
+          "flagged": false,
+          "peak": [
+            106,
+            98
+          ]
+        },
+        "fusion": {
+          "score": 0.11048086005740049,
+          "flagged": false,
+          "peak": [
+            108,
+            0
+          ]
+        },
+        "text": {
+          "score": -0.00224767234630701,
+          "flagged": false,
+          "peak": [
+            11,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/88209448719a.jpg",
+      "truth": "good",
+      "ms": 112.92361584492028,
+      "methods": {
+        "coarse": {
+          "score": 0.10108132137939697,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.15570595896825556,
+          "flagged": false,
+          "peak": [
+            42,
+            53
+          ]
+        },
+        "bank": {
+          "score": 0.09718557751578528,
+          "flagged": false,
+          "peak": [
+            102,
+            69
+          ]
+        },
+        "fusion": {
+          "score": 0.08122724044795443,
+          "flagged": false,
+          "peak": [
+            51,
+            74
+          ]
+        },
+        "text": {
+          "score": -0.009019434452056885,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/905bd6ba16ce.jpg",
+      "truth": "good",
+      "ms": 112.77084611356258,
+      "methods": {
+        "coarse": {
+          "score": 0.11103984786242974,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.1498847245806601,
+          "flagged": false,
+          "peak": [
+            42,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.1158131873916562,
+          "flagged": false,
+          "peak": [
+            114,
+            70
+          ]
+        },
+        "fusion": {
+          "score": 0.08756405315021189,
+          "flagged": false,
+          "peak": [
+            91,
+            126
+          ]
+        },
+        "text": {
+          "score": -0.006007779344189458,
+          "flagged": false,
+          "peak": [
+            1,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/93afc64fd7a7.jpg",
+      "truth": "good",
+      "ms": 113.06259804405272,
+      "methods": {
+        "coarse": {
+          "score": 0.1354135882291125,
+          "flagged": false,
+          "peak": [
+            11,
+            19
+          ]
+        },
+        "one": {
+          "score": 0.1255572566807997,
+          "flagged": false,
+          "peak": [
+            49,
+            25
+          ]
+        },
+        "bank": {
+          "score": 0.0977327454290012,
+          "flagged": false,
+          "peak": [
+            70,
+            50
+          ]
+        },
+        "fusion": {
+          "score": 0.09310699358764218,
+          "flagged": false,
+          "peak": [
+            9,
+            20
+          ]
+        },
+        "text": {
+          "score": -0.010257627815008163,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/95166122547a.jpg",
+      "truth": "good",
+      "ms": 112.94976412318647,
+      "methods": {
+        "coarse": {
+          "score": 0.13554468410225903,
+          "flagged": false,
+          "peak": [
+            116,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.18400628492236137,
+          "flagged": false,
+          "peak": [
+            114,
+            77
+          ]
+        },
+        "bank": {
+          "score": 0.16315079598528584,
+          "flagged": false,
+          "peak": [
+            114,
+            77
+          ]
+        },
+        "fusion": {
+          "score": 0.13492044851910778,
+          "flagged": false,
+          "peak": [
+            116,
+            77
+          ]
+        },
+        "text": {
+          "score": -0.009289700537919998,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9691591d78b7.jpg",
+      "truth": "good",
+      "ms": 112.75247484445572,
+      "methods": {
+        "coarse": {
+          "score": 0.11690823343105433,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.13108974622517097,
+          "flagged": false,
+          "peak": [
+            46,
+            21
+          ]
+        },
+        "bank": {
+          "score": 0.11037196650555949,
+          "flagged": false,
+          "peak": [
+            46,
+            21
+          ]
+        },
+        "fusion": {
+          "score": 0.09172048115330499,
+          "flagged": false,
+          "peak": [
+            45,
+            21
+          ]
+        },
+        "text": {
+          "score": -0.010044626891613007,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/98a8508273fa.jpg",
+      "truth": "good",
+      "ms": 111.5238550119102,
+      "methods": {
+        "coarse": {
+          "score": 0.196365507001557,
+          "flagged": false,
+          "peak": [
+            19,
+            124
+          ]
+        },
+        "one": {
+          "score": 0.21528564048249546,
+          "flagged": false,
+          "peak": [
+            110,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.1472812980049994,
+          "flagged": false,
+          "peak": [
+            110,
+            82
+          ]
+        },
+        "fusion": {
+          "score": 0.15376431890195463,
+          "flagged": false,
+          "peak": [
+            19,
+            122
+          ]
+        },
+        "text": {
+          "score": -0.010221809148788452,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/999da579416e.jpg",
+      "truth": "good",
+      "ms": 113.18047600798309,
+      "methods": {
+        "coarse": {
+          "score": 0.12226307464808953,
+          "flagged": false,
+          "peak": [
+            59,
+            35
+          ]
+        },
+        "one": {
+          "score": 0.12703850924423554,
+          "flagged": false,
+          "peak": [
+            73,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.10155720749824512,
+          "flagged": false,
+          "peak": [
+            46,
+            34
+          ]
+        },
+        "fusion": {
+          "score": 0.09251540049728824,
+          "flagged": false,
+          "peak": [
+            61,
+            34
+          ]
+        },
+        "text": {
+          "score": -0.011512860655784607,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9cd1e23793fb.jpg",
+      "truth": "good",
+      "ms": 114.15288015268743,
+      "methods": {
+        "coarse": {
+          "score": 0.18707091970051207,
+          "flagged": false,
+          "peak": [
+            0,
+            60
+          ]
+        },
+        "one": {
+          "score": 0.1802087850505259,
+          "flagged": false,
+          "peak": [
+            102,
+            121
+          ]
+        },
+        "bank": {
+          "score": 0.1319489205574117,
+          "flagged": false,
+          "peak": [
+            69,
+            21
+          ]
+        },
+        "fusion": {
+          "score": 0.12976008935309039,
+          "flagged": false,
+          "peak": [
+            0,
+            65
+          ]
+        },
+        "text": {
+          "score": -0.006857670707310118,
+          "flagged": false,
+          "peak": [
+            9,
+            97
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/9ce4359ef0df.jpg",
+      "truth": "good",
+      "ms": 113.48635400645435,
+      "methods": {
+        "coarse": {
+          "score": 0.1272712587492495,
+          "flagged": false,
+          "peak": [
+            124,
+            107
+          ]
+        },
+        "one": {
+          "score": 0.15682752457697216,
+          "flagged": false,
+          "peak": [
+            126,
+            106
+          ]
+        },
+        "bank": {
+          "score": 0.13696123664153786,
+          "flagged": false,
+          "peak": [
+            126,
+            106
+          ]
+        },
+        "fusion": {
+          "score": 0.12041742768047786,
+          "flagged": false,
+          "peak": [
+            126,
+            107
+          ]
+        },
+        "text": {
+          "score": -0.004474230087930109,
+          "flagged": false,
+          "peak": [
+            1,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a24ab9fb7ecf.jpg",
+      "truth": "good",
+      "ms": 115.30245584435761,
+      "methods": {
+        "coarse": {
+          "score": 0.17397611442862487,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.1787938639158156,
+          "flagged": false,
+          "peak": [
+            38,
+            74
+          ]
+        },
+        "bank": {
+          "score": 0.1389089097700468,
+          "flagged": false,
+          "peak": [
+            38,
+            73
+          ]
+        },
+        "fusion": {
+          "score": 0.11484461863775079,
+          "flagged": false,
+          "peak": [
+            53,
+            37
+          ]
+        },
+        "text": {
+          "score": -0.004524316411556267,
+          "flagged": false,
+          "peak": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a4c0f12c71d4.jpg",
+      "truth": "good",
+      "ms": 113.4676260408014,
+      "methods": {
+        "coarse": {
+          "score": 0.13807512433608857,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.1218804158270359,
+          "flagged": false,
+          "peak": [
+            70,
+            53
+          ]
+        },
+        "bank": {
+          "score": 0.09252199707779943,
+          "flagged": false,
+          "peak": [
+            70,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.08930229132131833,
+          "flagged": false,
+          "peak": [
+            51,
+            74
+          ]
+        },
+        "text": {
+          "score": -0.009198985993862152,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/a9be0c8152c6.jpg",
+      "truth": "good",
+      "ms": 113.34488308057189,
+      "methods": {
+        "coarse": {
+          "score": 0.16337398766744426,
+          "flagged": false,
+          "peak": [
+            12,
+            76
+          ]
+        },
+        "one": {
+          "score": 0.17897370857436481,
+          "flagged": false,
+          "peak": [
+            122,
+            38
+          ]
+        },
+        "bank": {
+          "score": 0.14048353201005517,
+          "flagged": false,
+          "peak": [
+            114,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.13851126496929947,
+          "flagged": false,
+          "peak": [
+            115,
+            34
+          ]
+        },
+        "text": {
+          "score": -0.004428971331657433,
+          "flagged": false,
+          "peak": [
+            105,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/aa39341a742c.jpg",
+      "truth": "good",
+      "ms": 114.40693703480065,
+      "methods": {
+        "coarse": {
+          "score": 0.1289333053296659,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.1319036040364242,
+          "flagged": false,
+          "peak": [
+            90,
+            85
+          ]
+        },
+        "bank": {
+          "score": 0.10266320907124658,
+          "flagged": false,
+          "peak": [
+            58,
+            33
+          ]
+        },
+        "fusion": {
+          "score": 0.09484703125568425,
+          "flagged": false,
+          "peak": [
+            0,
+            81
+          ]
+        },
+        "text": {
+          "score": -0.006382692605257034,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ac8f50816dfe.jpg",
+      "truth": "good",
+      "ms": 113.70130581781268,
+      "methods": {
+        "coarse": {
+          "score": 0.10093050595463776,
+          "flagged": false,
+          "peak": [
+            43,
+            107
+          ]
+        },
+        "one": {
+          "score": 0.16805510295600426,
+          "flagged": false,
+          "peak": [
+            34,
+            106
+          ]
+        },
+        "bank": {
+          "score": 0.12698627176989868,
+          "flagged": false,
+          "peak": [
+            34,
+            105
+          ]
+        },
+        "fusion": {
+          "score": 0.09607137875949465,
+          "flagged": false,
+          "peak": [
+            34,
+            107
+          ]
+        },
+        "text": {
+          "score": -0.007110040634870529,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/aeb2d7b0dcb1.jpg",
+      "truth": "good",
+      "ms": 111.67576909065247,
+      "methods": {
+        "coarse": {
+          "score": 0.1933253038583732,
+          "flagged": false,
+          "peak": [
+            107,
+            115
+          ]
+        },
+        "one": {
+          "score": 0.16477495568191133,
+          "flagged": false,
+          "peak": [
+            73,
+            74
+          ]
+        },
+        "bank": {
+          "score": 0.13494971112870588,
+          "flagged": false,
+          "peak": [
+            105,
+            114
+          ]
+        },
+        "fusion": {
+          "score": 0.15317758454418764,
+          "flagged": false,
+          "peak": [
+            105,
+            115
+          ]
+        },
+        "text": {
+          "score": -0.012553665786981583,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b1b7f6855d9c.jpg",
+      "truth": "good",
+      "ms": 111.56706395559013,
+      "methods": {
+        "coarse": {
+          "score": 0.11517742530601781,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.14242656610724402,
+          "flagged": false,
+          "peak": [
+            90,
+            126
+          ]
+        },
+        "bank": {
+          "score": 0.11625838661339225,
+          "flagged": false,
+          "peak": [
+            90,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.09507409505909536,
+          "flagged": false,
+          "peak": [
+            90,
+            126
+          ]
+        },
+        "text": {
+          "score": -0.00909973680973053,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b61c49fbfdc7.jpg",
+      "truth": "good",
+      "ms": 129.6032788231969,
+      "methods": {
+        "coarse": {
+          "score": 0.09854491223104117,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ]
+        },
+        "one": {
+          "score": 0.13325914227199265,
+          "flagged": false,
+          "peak": [
+            86,
+            86
+          ]
+        },
+        "bank": {
+          "score": 0.10010276153320219,
+          "flagged": false,
+          "peak": [
+            65,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.07858405889170926,
+          "flagged": false,
+          "peak": [
+            53,
+            53
+          ]
+        },
+        "text": {
+          "score": -0.008914560079574585,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b856782e28c9.jpg",
+      "truth": "good",
+      "ms": 119.10056206397712,
+      "methods": {
+        "coarse": {
+          "score": 0.2702166763384168,
+          "flagged": true,
+          "peak": [
+            19,
+            19
+          ]
+        },
+        "one": {
+          "score": 0.27614224447709756,
+          "flagged": true,
+          "peak": [
+            9,
+            45
+          ]
+        },
+        "bank": {
+          "score": 0.2682222316904766,
+          "flagged": true,
+          "peak": [
+            9,
+            45
+          ]
+        },
+        "fusion": {
+          "score": 0.2508784945054752,
+          "flagged": true,
+          "peak": [
+            12,
+            37
+          ]
+        },
+        "text": {
+          "score": -0.009290818125009537,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/b86f79700c55.jpg",
+      "truth": "good",
+      "ms": 111.04812589474022,
+      "methods": {
+        "coarse": {
+          "score": 0.20781387143382213,
+          "flagged": true,
+          "peak": [
+            44,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.21308522825924361,
+          "flagged": false,
+          "peak": [
+            70,
+            5
+          ]
+        },
+        "bank": {
+          "score": 0.16821243123310367,
+          "flagged": false,
+          "peak": [
+            45,
+            25
+          ]
+        },
+        "fusion": {
+          "score": 0.165644942623813,
+          "flagged": false,
+          "peak": [
+            57,
+            12
+          ]
+        },
+        "text": {
+          "score": -0.008225619792938232,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bd7094aace36.jpg",
+      "truth": "good",
+      "ms": 111.57851596362889,
+      "methods": {
+        "coarse": {
+          "score": 0.15667060971623514,
+          "flagged": false,
+          "peak": [
+            52,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.14672741593747604,
+          "flagged": false,
+          "peak": [
+            73,
+            22
+          ]
+        },
+        "bank": {
+          "score": 0.12160457443536782,
+          "flagged": false,
+          "peak": [
+            73,
+            22
+          ]
+        },
+        "fusion": {
+          "score": 0.10557896066911338,
+          "flagged": false,
+          "peak": [
+            77,
+            9
+          ]
+        },
+        "text": {
+          "score": -0.008124157740938954,
+          "flagged": false,
+          "peak": [
+            21,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/bdd04ce91861.jpg",
+      "truth": "good",
+      "ms": 112.18204093165696,
+      "methods": {
+        "coarse": {
+          "score": 0.21456974990120747,
+          "flagged": true,
+          "peak": [
+            52,
+            20
+          ]
+        },
+        "one": {
+          "score": 0.20296508001118171,
+          "flagged": false,
+          "peak": [
+            54,
+            22
+          ]
+        },
+        "bank": {
+          "score": 0.17252027384209923,
+          "flagged": false,
+          "peak": [
+            50,
+            22
+          ]
+        },
+        "fusion": {
+          "score": 0.16455074108955337,
+          "flagged": false,
+          "peak": [
+            52,
+            21
+          ]
+        },
+        "text": {
+          "score": -0.008441813290119171,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c304f9fc959d.jpg",
+      "truth": "good",
+      "ms": 112.16616397723556,
+      "methods": {
+        "coarse": {
+          "score": 0.11173792955715482,
+          "flagged": false,
+          "peak": [
+            115,
+            67
+          ]
+        },
+        "one": {
+          "score": 0.17008714005351067,
+          "flagged": false,
+          "peak": [
+            82,
+            26
+          ]
+        },
+        "bank": {
+          "score": 0.13522350324726687,
+          "flagged": false,
+          "peak": [
+            82,
+            26
+          ]
+        },
+        "fusion": {
+          "score": 0.07747221120247026,
+          "flagged": false,
+          "peak": [
+            41,
+            74
+          ]
+        },
+        "text": {
+          "score": -0.009998586028814316,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c91bd0fc2106.jpg",
+      "truth": "good",
+      "ms": 114.40028320066631,
+      "methods": {
+        "coarse": {
+          "score": 0.10013145689920681,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ]
+        },
+        "one": {
+          "score": 0.1519478283277372,
+          "flagged": false,
+          "peak": [
+            34,
+            61
+          ]
+        },
+        "bank": {
+          "score": 0.1075897425322271,
+          "flagged": false,
+          "peak": [
+            65,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.0777805218609368,
+          "flagged": false,
+          "peak": [
+            50,
+            60
+          ]
+        },
+        "text": {
+          "score": -0.008956987410783768,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/c9248f0cde9f.jpg",
+      "truth": "good",
+      "ms": 113.01444191485643,
+      "methods": {
+        "coarse": {
+          "score": 0.17066864514859711,
+          "flagged": false,
+          "peak": [
+            20,
+            19
+          ]
+        },
+        "one": {
+          "score": 0.22163052802405706,
+          "flagged": false,
+          "peak": [
+            18,
+            25
+          ]
+        },
+        "bank": {
+          "score": 0.21570148428038852,
+          "flagged": false,
+          "peak": [
+            22,
+            17
+          ]
+        },
+        "fusion": {
+          "score": 0.17822960927719023,
+          "flagged": false,
+          "peak": [
+            20,
+            19
+          ]
+        },
+        "text": {
+          "score": -0.007395178022817141,
+          "flagged": false,
+          "peak": [
+            11,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ccc974be5fee.jpg",
+      "truth": "good",
+      "ms": 113.00583882257342,
+      "methods": {
+        "coarse": {
+          "score": 0.10503831051471757,
+          "flagged": false,
+          "peak": [
+            51,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.15828063075498836,
+          "flagged": false,
+          "peak": [
+            22,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.13072805638175186,
+          "flagged": false,
+          "peak": [
+            22,
+            89
+          ]
+        },
+        "fusion": {
+          "score": 0.09553298345062791,
+          "flagged": false,
+          "peak": [
+            19,
+            85
+          ]
+        },
+        "text": {
+          "score": -0.006392586828641049,
+          "flagged": false,
+          "peak": [
+            9,
+            101
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cd2160d16406.jpg",
+      "truth": "good",
+      "ms": 111.21080396696925,
+      "methods": {
+        "coarse": {
+          "score": 0.09975061670127439,
+          "flagged": false,
+          "peak": [
+            43,
+            108
+          ]
+        },
+        "one": {
+          "score": 0.1702910963355041,
+          "flagged": false,
+          "peak": [
+            105,
+            101
+          ]
+        },
+        "bank": {
+          "score": 0.10662321405621564,
+          "flagged": false,
+          "peak": [
+            30,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.09304958286627037,
+          "flagged": false,
+          "peak": [
+            45,
+            109
+          ]
+        },
+        "text": {
+          "score": -0.010811969637870789,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/cda76e42cc31.jpg",
+      "truth": "good",
+      "ms": 117.33999312855303,
+      "methods": {
+        "coarse": {
+          "score": 0.13969739131266024,
+          "flagged": false,
+          "peak": [
+            43,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.13047993310341022,
+          "flagged": false,
+          "peak": [
+            73,
+            69
+          ]
+        },
+        "bank": {
+          "score": 0.10225924499696348,
+          "flagged": false,
+          "peak": [
+            65,
+            53
+          ]
+        },
+        "fusion": {
+          "score": 0.09506659382363646,
+          "flagged": false,
+          "peak": [
+            20,
+            116
+          ]
+        },
+        "text": {
+          "score": -0.010877158492803574,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d9a6858d9146.jpg",
+      "truth": "good",
+      "ms": 111.57846311107278,
+      "methods": {
+        "coarse": {
+          "score": 0.11439478183846648,
+          "flagged": false,
+          "peak": [
+            11,
+            107
+          ]
+        },
+        "one": {
+          "score": 0.15459980524894668,
+          "flagged": false,
+          "peak": [
+            93,
+            102
+          ]
+        },
+        "bank": {
+          "score": 0.10963028387689008,
+          "flagged": false,
+          "peak": [
+            57,
+            42
+          ]
+        },
+        "fusion": {
+          "score": 0.09024850042854868,
+          "flagged": false,
+          "peak": [
+            26,
+            18
+          ]
+        },
+        "text": {
+          "score": -0.003937158665460784,
+          "flagged": false,
+          "peak": [
+            9,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/d9c880b66e75.jpg",
+      "truth": "good",
+      "ms": 110.88051018305123,
+      "methods": {
+        "coarse": {
+          "score": 0.11930402554571629,
+          "flagged": false,
+          "peak": [
+            28,
+            27
+          ]
+        },
+        "one": {
+          "score": 0.1698128186711451,
+          "flagged": false,
+          "peak": [
+            114,
+            117
+          ]
+        },
+        "bank": {
+          "score": 0.11348305628975718,
+          "flagged": false,
+          "peak": [
+            113,
+            110
+          ]
+        },
+        "fusion": {
+          "score": 0.1032260223859694,
+          "flagged": false,
+          "peak": [
+            114,
+            115
+          ]
+        },
+        "text": {
+          "score": -0.009860064834356308,
+          "flagged": false,
+          "peak": [
+            95,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/da66de106b6a.jpg",
+      "truth": "good",
+      "ms": 111.29624885506928,
+      "methods": {
+        "coarse": {
+          "score": 0.1280222762739513,
+          "flagged": false,
+          "peak": [
+            36,
+            100
+          ]
+        },
+        "one": {
+          "score": 0.1548924119915904,
+          "flagged": false,
+          "peak": [
+            61,
+            57
+          ]
+        },
+        "bank": {
+          "score": 0.11034530137733715,
+          "flagged": false,
+          "peak": [
+            69,
+            50
+          ]
+        },
+        "fusion": {
+          "score": 0.0988482809739142,
+          "flagged": false,
+          "peak": [
+            34,
+            98
+          ]
+        },
+        "text": {
+          "score": -0.003898207052815251,
+          "flagged": false,
+          "peak": [
+            1,
+            109
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dd40280b8afa.jpg",
+      "truth": "good",
+      "ms": 113.69562800973654,
+      "methods": {
+        "coarse": {
+          "score": 0.1210561182077338,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.15339870269342168,
+          "flagged": false,
+          "peak": [
+            41,
+            57
+          ]
+        },
+        "bank": {
+          "score": 0.1005914478403766,
+          "flagged": false,
+          "peak": [
+            78,
+            114
+          ]
+        },
+        "fusion": {
+          "score": 0.08297789337613233,
+          "flagged": false,
+          "peak": [
+            50,
+            41
+          ]
+        },
+        "text": {
+          "score": -0.008789587765932083,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/de20e32b52a0.jpg",
+      "truth": "good",
+      "ms": 115.06204796023667,
+      "methods": {
+        "coarse": {
+          "score": 0.11672640328363675,
+          "flagged": false,
+          "peak": [
+            0,
+            67
+          ]
+        },
+        "one": {
+          "score": 0.16121852843136322,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.11208659133351431,
+          "flagged": false,
+          "peak": [
+            81,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.0962413991460713,
+          "flagged": false,
+          "peak": [
+            82,
+            93
+          ]
+        },
+        "text": {
+          "score": -0.006936859316760447,
+          "flagged": false,
+          "peak": [
+            25,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dfd5d7532029.jpg",
+      "truth": "good",
+      "ms": 110.70238705724478,
+      "methods": {
+        "coarse": {
+          "score": 0.10777456081676774,
+          "flagged": false,
+          "peak": [
+            108,
+            100
+          ]
+        },
+        "one": {
+          "score": 0.19098873545483844,
+          "flagged": false,
+          "peak": [
+            61,
+            26
+          ]
+        },
+        "bank": {
+          "score": 0.1683469056719687,
+          "flagged": false,
+          "peak": [
+            61,
+            26
+          ]
+        },
+        "fusion": {
+          "score": 0.09235867153762317,
+          "flagged": false,
+          "peak": [
+            69,
+            26
+          ]
+        },
+        "text": {
+          "score": -0.006014727033311274,
+          "flagged": false,
+          "peak": [
+            5,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/dfdcc537bb3e.jpg",
+      "truth": "good",
+      "ms": 110.6184150557965,
+      "methods": {
+        "coarse": {
+          "score": 0.1171240541266232,
+          "flagged": false,
+          "peak": [
+            36,
+            12
+          ]
+        },
+        "one": {
+          "score": 0.14788255059137578,
+          "flagged": false,
+          "peak": [
+            78,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.11176948181194503,
+          "flagged": false,
+          "peak": [
+            78,
+            89
+          ]
+        },
+        "fusion": {
+          "score": 0.09097108372100969,
+          "flagged": false,
+          "peak": [
+            37,
+            13
+          ]
+        },
+        "text": {
+          "score": -0.005162417820495803,
+          "flagged": false,
+          "peak": [
+            21,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e31732cc316f.jpg",
+      "truth": "good",
+      "ms": 114.75593410432339,
+      "methods": {
+        "coarse": {
+          "score": 0.12431798852616693,
+          "flagged": false,
+          "peak": [
+            52,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.1468750594592676,
+          "flagged": false,
+          "peak": [
+            38,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.12089714848595422,
+          "flagged": false,
+          "peak": [
+            38,
+            58
+          ]
+        },
+        "fusion": {
+          "score": 0.10554249984462087,
+          "flagged": false,
+          "peak": [
+            27,
+            101
+          ]
+        },
+        "text": {
+          "score": 0.0003945790231227875,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e4694453b2d0.jpg",
+      "truth": "good",
+      "ms": 114.12222613580525,
+      "methods": {
+        "coarse": {
+          "score": 0.14039443006239286,
+          "flagged": false,
+          "peak": [
+            51,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.17996536976680522,
+          "flagged": false,
+          "peak": [
+            77,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.13281902243814817,
+          "flagged": false,
+          "peak": [
+            65,
+            126
+          ]
+        },
+        "fusion": {
+          "score": 0.10409629463059146,
+          "flagged": false,
+          "peak": [
+            61,
+            126
+          ]
+        },
+        "text": {
+          "score": -0.007650453483731281,
+          "flagged": false,
+          "peak": [
+            19,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/e7ee36cbf033.jpg",
+      "truth": "good",
+      "ms": 110.74445093981922,
+      "methods": {
+        "coarse": {
+          "score": 0.10111192218595888,
+          "flagged": false,
+          "peak": [
+            108,
+            68
+          ]
+        },
+        "one": {
+          "score": 0.14447763116984833,
+          "flagged": false,
+          "peak": [
+            50,
+            78
+          ]
+        },
+        "bank": {
+          "score": 0.10476387233087202,
+          "flagged": false,
+          "peak": [
+            106,
+            18
+          ]
+        },
+        "fusion": {
+          "score": 0.0883758291147831,
+          "flagged": false,
+          "peak": [
+            106,
+            19
+          ]
+        },
+        "text": {
+          "score": -0.004055127274335884,
+          "flagged": false,
+          "peak": [
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/ed689899499b.jpg",
+      "truth": "good",
+      "ms": 111.15418304689229,
+      "methods": {
+        "coarse": {
+          "score": 0.11450487057246812,
+          "flagged": false,
+          "peak": [
+            43,
+            52
+          ]
+        },
+        "one": {
+          "score": 0.13678150237878647,
+          "flagged": false,
+          "peak": [
+            98,
+            46
+          ]
+        },
+        "bank": {
+          "score": 0.10269704224859796,
+          "flagged": false,
+          "peak": [
+            65,
+            54
+          ]
+        },
+        "fusion": {
+          "score": 0.09172914581509625,
+          "flagged": false,
+          "peak": [
+            38,
+            109
+          ]
+        },
+        "text": {
+          "score": -0.007771667093038559,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f07f993e6df3.jpg",
+      "truth": "good",
+      "ms": 115.43274787254632,
+      "methods": {
+        "coarse": {
+          "score": 0.15321750003026752,
+          "flagged": false,
+          "peak": [
+            52,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.12995610713231853,
+          "flagged": false,
+          "peak": [
+            93,
+            89
+          ]
+        },
+        "bank": {
+          "score": 0.10326083540553,
+          "flagged": false,
+          "peak": [
+            94,
+            90
+          ]
+        },
+        "fusion": {
+          "score": 0.10177898416068495,
+          "flagged": false,
+          "peak": [
+            52,
+            76
+          ]
+        },
+        "text": {
+          "score": -0.004857234406943728,
+          "flagged": false,
+          "peak": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f08a66468d5b.jpg",
+      "truth": "good",
+      "ms": 113.63678588531911,
+      "methods": {
+        "coarse": {
+          "score": 0.12751979894209198,
+          "flagged": false,
+          "peak": [
+            43,
+            92
+          ]
+        },
+        "one": {
+          "score": 0.16837584645282933,
+          "flagged": false,
+          "peak": [
+            53,
+            30
+          ]
+        },
+        "bank": {
+          "score": 0.13666253368847253,
+          "flagged": false,
+          "peak": [
+            54,
+            58
+          ]
+        },
+        "fusion": {
+          "score": 0.11110120939045418,
+          "flagged": false,
+          "peak": [
+            53,
+            58
+          ]
+        },
+        "text": {
+          "score": -0.006266057400441751,
+          "flagged": false,
+          "peak": [
+            11,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f434c16cbe37.jpg",
+      "truth": "good",
+      "ms": 112.71857493557036,
+      "methods": {
+        "coarse": {
+          "score": 0.17200327346601138,
+          "flagged": false,
+          "peak": [
+            68,
+            19
+          ]
+        },
+        "one": {
+          "score": 0.28677733369716785,
+          "flagged": true,
+          "peak": [
+            73,
+            22
+          ]
+        },
+        "bank": {
+          "score": 0.27573066395593854,
+          "flagged": true,
+          "peak": [
+            73,
+            22
+          ]
+        },
+        "fusion": {
+          "score": 0.16135731439401463,
+          "flagged": false,
+          "peak": [
+            69,
+            21
+          ]
+        },
+        "text": {
+          "score": -0.008174020797014236,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f4fcd839feb0.jpg",
+      "truth": "good",
+      "ms": 113.36406203918159,
+      "methods": {
+        "coarse": {
+          "score": 0.12214929860357832,
+          "flagged": false,
+          "peak": [
+            44,
+            44
+          ]
+        },
+        "one": {
+          "score": 0.12446917757028486,
+          "flagged": false,
+          "peak": [
+            41,
+            45
+          ]
+        },
+        "bank": {
+          "score": 0.10007489940560446,
+          "flagged": false,
+          "peak": [
+            41,
+            45
+          ]
+        },
+        "fusion": {
+          "score": 0.09787742679984104,
+          "flagged": false,
+          "peak": [
+            42,
+            45
+          ]
+        },
+        "text": {
+          "score": -0.0106285959482193,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f56fea37f22b.jpg",
+      "truth": "good",
+      "ms": 112.84259683452547,
+      "methods": {
+        "coarse": {
+          "score": 0.10150371896239316,
+          "flagged": false,
+          "peak": [
+            115,
+            36
+          ]
+        },
+        "one": {
+          "score": 0.15982624615837887,
+          "flagged": false,
+          "peak": [
+            38,
+            58
+          ]
+        },
+        "bank": {
+          "score": 0.11994667969098906,
+          "flagged": false,
+          "peak": [
+            66,
+            57
+          ]
+        },
+        "fusion": {
+          "score": 0.08458235014866038,
+          "flagged": false,
+          "peak": [
+            41,
+            58
+          ]
+        },
+        "text": {
+          "score": -0.008952617951918667,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f873887801de.jpg",
+      "truth": "good",
+      "ms": 112.39202111028135,
+      "methods": {
+        "coarse": {
+          "score": 0.10190329523529948,
+          "flagged": false,
+          "peak": [
+            91,
+            27
+          ]
+        },
+        "one": {
+          "score": 0.1780535270709817,
+          "flagged": false,
+          "peak": [
+            86,
+            93
+          ]
+        },
+        "bank": {
+          "score": 0.1466761763412051,
+          "flagged": false,
+          "peak": [
+            86,
+            93
+          ]
+        },
+        "fusion": {
+          "score": 0.09828627109527588,
+          "flagged": false,
+          "peak": [
+            84,
+            93
+          ]
+        },
+        "text": {
+          "score": -0.004047956294948008,
+          "flagged": false,
+          "peak": [
+            11,
+            21
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/good/f9ad48f05f31.jpg",
+      "truth": "good",
+      "ms": 112.77528782375157,
+      "methods": {
+        "coarse": {
+          "score": 0.14964497807185825,
+          "flagged": false,
+          "peak": [
+            52,
+            75
+          ]
+        },
+        "one": {
+          "score": 0.16396811322831525,
+          "flagged": false,
+          "peak": [
+            53,
+            22
+          ]
+        },
+        "bank": {
+          "score": 0.11691557647796666,
+          "flagged": false,
+          "peak": [
+            25,
+            21
+          ]
+        },
+        "fusion": {
+          "score": 0.10615868098670389,
+          "flagged": false,
+          "peak": [
+            57,
+            75
+          ]
+        },
+        "text": {
+          "score": -0.006471272421682753,
+          "flagged": false,
+          "peak": [
+            11,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "image": "test/defect/7e23b7ff2276.jpg",
+      "truth": "defect",
+      "ms": 112.58820910006762,
+      "methods": {
+        "coarse": {
+          "score": 0.154653726009334,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "one": {
+          "score": 0.2361936571031082,
+          "flagged": false,
+          "peak": [
+            37,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "bank": {
+          "score": 0.19287502929204847,
+          "flagged": false,
+          "peak": [
+            78,
+            70
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "fusion": {
+          "score": 0.15952562168240547,
+          "flagged": false,
+          "peak": [
+            35,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "text": {
+          "score": 0.0029219762853732924,
+          "flagged": true,
+          "peak": [
+            21,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 4,
+          "union": 1721
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/82e4b0f79156.jpg",
+      "truth": "defect",
+      "ms": 112.10706201381981,
+      "methods": {
+        "coarse": {
+          "score": 0.20687700771703954,
+          "flagged": true,
+          "peak": [
+            51,
+            35
+          ],
+          "mask_hit": true,
+          "intersection": 53,
+          "union": 142
+        },
+        "one": {
+          "score": 0.22002703596542522,
+          "flagged": false,
+          "peak": [
+            50,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 125
+        },
+        "bank": {
+          "score": 0.18546023892193306,
+          "flagged": false,
+          "peak": [
+            53,
+            34
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 125
+        },
+        "fusion": {
+          "score": 0.18402337528220036,
+          "flagged": false,
+          "peak": [
+            51,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 125
+        },
+        "text": {
+          "score": 0.000382803948368968,
+          "flagged": false,
+          "peak": [
+            3,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 125
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/84545aa13459.jpg",
+      "truth": "defect",
+      "ms": 111.56989214941859,
+      "methods": {
+        "coarse": {
+          "score": 0.17926553427809622,
+          "flagged": false,
+          "peak": [
+            83,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "one": {
+          "score": 0.2424093742923039,
+          "flagged": false,
+          "peak": [
+            82,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "bank": {
+          "score": 0.20887530158932616,
+          "flagged": false,
+          "peak": [
+            82,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "fusion": {
+          "score": 0.1787829141064388,
+          "flagged": false,
+          "peak": [
+            83,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "text": {
+          "score": -0.007214587170448972,
+          "flagged": false,
+          "peak": [
+            5,
+            17
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/847fd5710eaf.jpg",
+      "truth": "defect",
+      "ms": 112.12943098507822,
+      "methods": {
+        "coarse": {
+          "score": 0.18062576015548007,
+          "flagged": false,
+          "peak": [
+            35,
+            51
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 611
+        },
+        "one": {
+          "score": 0.20837012151392495,
+          "flagged": false,
+          "peak": [
+            38,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 611
+        },
+        "bank": {
+          "score": 0.1859100387408966,
+          "flagged": false,
+          "peak": [
+            38,
+            49
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 611
+        },
+        "fusion": {
+          "score": 0.17156820126423022,
+          "flagged": false,
+          "peak": [
+            37,
+            50
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 611
+        },
+        "text": {
+          "score": -0.006214769267499811,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 611
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/858c6207c78d.jpg",
+      "truth": "defect",
+      "ms": 113.81341610103846,
+      "methods": {
+        "coarse": {
+          "score": 0.1290851320798804,
+          "flagged": false,
+          "peak": [
+            59,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "one": {
+          "score": 0.16196989695109973,
+          "flagged": false,
+          "peak": [
+            58,
+            30
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "bank": {
+          "score": 0.13995675679023672,
+          "flagged": false,
+          "peak": [
+            54,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "fusion": {
+          "score": 0.1212642248265627,
+          "flagged": false,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "text": {
+          "score": -0.006399847533008675,
+          "flagged": false,
+          "peak": [
+            5,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/871fbfdffec9.jpg",
+      "truth": "defect",
+      "ms": 113.06993779726326,
+      "methods": {
+        "coarse": {
+          "score": 0.18105511131083094,
+          "flagged": false,
+          "peak": [
+            91,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 102
+        },
+        "one": {
+          "score": 0.21729421343018368,
+          "flagged": false,
+          "peak": [
+            90,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 102
+        },
+        "bank": {
+          "score": 0.20273109770766118,
+          "flagged": false,
+          "peak": [
+            90,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 102
+        },
+        "fusion": {
+          "score": 0.17326569130144467,
+          "flagged": false,
+          "peak": [
+            92,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 102
+        },
+        "text": {
+          "score": -0.004334166191700028,
+          "flagged": false,
+          "peak": [
+            1,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 102
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/89f7b596ebb6.jpg",
+      "truth": "defect",
+      "ms": 112.81362688168883,
+      "methods": {
+        "coarse": {
+          "score": 0.21541093498831843,
+          "flagged": true,
+          "peak": [
+            36,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 60,
+          "union": 514
+        },
+        "one": {
+          "score": 0.32129646092653275,
+          "flagged": true,
+          "peak": [
+            37,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 64,
+          "union": 546
+        },
+        "bank": {
+          "score": 0.27637119146018496,
+          "flagged": true,
+          "peak": [
+            78,
+            25
+          ],
+          "mask_hit": false,
+          "intersection": 41,
+          "union": 566
+        },
+        "fusion": {
+          "score": 0.220216213203058,
+          "flagged": true,
+          "peak": [
+            36,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 51,
+          "union": 500
+        },
+        "text": {
+          "score": 0.0005518906954221609,
+          "flagged": true,
+          "peak": [
+            11,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1811
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/8bafc6149443.jpg",
+      "truth": "defect",
+      "ms": 113.62998001277447,
+      "methods": {
+        "coarse": {
+          "score": 0.16449037430489935,
+          "flagged": false,
+          "peak": [
+            92,
+            99
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 429
+        },
+        "one": {
+          "score": 0.2759771446084104,
+          "flagged": true,
+          "peak": [
+            33,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 58,
+          "union": 438
+        },
+        "bank": {
+          "score": 0.20859882480851033,
+          "flagged": false,
+          "peak": [
+            33,
+            65
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 429
+        },
+        "fusion": {
+          "score": 0.17327650981705364,
+          "flagged": false,
+          "peak": [
+            36,
+            62
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 429
+        },
+        "text": {
+          "score": -0.000449040495767826,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 429
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/9595a22a8e60.jpg",
+      "truth": "defect",
+      "ms": 113.87524707242846,
+      "methods": {
+        "coarse": {
+          "score": 0.19451742819169673,
+          "flagged": false,
+          "peak": [
+            36,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 442
+        },
+        "one": {
+          "score": 0.3468975699165972,
+          "flagged": true,
+          "peak": [
+            37,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 108,
+          "union": 541
+        },
+        "bank": {
+          "score": 0.3054697440891731,
+          "flagged": true,
+          "peak": [
+            49,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 107,
+          "union": 547
+        },
+        "fusion": {
+          "score": 0.2249245699949381,
+          "flagged": true,
+          "peak": [
+            36,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 79,
+          "union": 468
+        },
+        "text": {
+          "score": 0.0036236196756362915,
+          "flagged": true,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 236,
+          "union": 3887
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/9643139e564a.jpg",
+      "truth": "defect",
+      "ms": 113.37710614316165,
+      "methods": {
+        "coarse": {
+          "score": 0.14710503544022396,
+          "flagged": false,
+          "peak": [
+            52,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 275
+        },
+        "one": {
+          "score": 0.24869468035857853,
+          "flagged": false,
+          "peak": [
+            74,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 275
+        },
+        "bank": {
+          "score": 0.21347820086450112,
+          "flagged": false,
+          "peak": [
+            74,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 275
+        },
+        "fusion": {
+          "score": 0.14358354986804286,
+          "flagged": false,
+          "peak": [
+            75,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 275
+        },
+        "text": {
+          "score": -0.0022316723607662247,
+          "flagged": false,
+          "peak": [
+            1,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 275
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/9c23f526fa71.jpg",
+      "truth": "defect",
+      "ms": 112.43527801707387,
+      "methods": {
+        "coarse": {
+          "score": 0.12981861693466581,
+          "flagged": false,
+          "peak": [
+            28,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 361
+        },
+        "one": {
+          "score": 0.19021329074734594,
+          "flagged": false,
+          "peak": [
+            70,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 361
+        },
+        "bank": {
+          "score": 0.17217295825844858,
+          "flagged": false,
+          "peak": [
+            70,
+            25
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 361
+        },
+        "fusion": {
+          "score": 0.12917372838753025,
+          "flagged": false,
+          "peak": [
+            29,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 361
+        },
+        "text": {
+          "score": -0.00252605602145195,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 361
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/a057948f5b36.jpg",
+      "truth": "defect",
+      "ms": 112.74800705723464,
+      "methods": {
+        "coarse": {
+          "score": 0.19296576573354443,
+          "flagged": false,
+          "peak": [
+            67,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 78
+        },
+        "one": {
+          "score": 0.3101200973842202,
+          "flagged": true,
+          "peak": [
+            90,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 199
+        },
+        "bank": {
+          "score": 0.2779364681280241,
+          "flagged": true,
+          "peak": [
+            90,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 198
+        },
+        "fusion": {
+          "score": 0.200592232822645,
+          "flagged": false,
+          "peak": [
+            67,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 78
+        },
+        "text": {
+          "score": 0.003343448815185849,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 6974
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/adcd93ebd8b8.jpg",
+      "truth": "defect",
+      "ms": 112.50425013713539,
+      "methods": {
+        "coarse": {
+          "score": 0.18980735603992532,
+          "flagged": false,
+          "peak": [
+            43,
+            19
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "one": {
+          "score": 0.19691332266098116,
+          "flagged": false,
+          "peak": [
+            57,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "bank": {
+          "score": 0.18100519378374264,
+          "flagged": false,
+          "peak": [
+            57,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "fusion": {
+          "score": 0.16140538472227933,
+          "flagged": false,
+          "peak": [
+            43,
+            21
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        },
+        "text": {
+          "score": -0.004301208525714351,
+          "flagged": false,
+          "peak": [
+            3,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 85
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/ae25db0b11c0.jpg",
+      "truth": "defect",
+      "ms": 111.62086809054017,
+      "methods": {
+        "coarse": {
+          "score": 0.18158774986499693,
+          "flagged": false,
+          "peak": [
+            43,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 662
+        },
+        "one": {
+          "score": 0.18083983123665903,
+          "flagged": false,
+          "peak": [
+            94,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 662
+        },
+        "bank": {
+          "score": 0.16526034528889308,
+          "flagged": false,
+          "peak": [
+            93,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 662
+        },
+        "fusion": {
+          "score": 0.14993509695660778,
+          "flagged": false,
+          "peak": [
+            53,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 662
+        },
+        "text": {
+          "score": -0.00830557086027977,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 662
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/afdd06849885.jpg",
+      "truth": "defect",
+      "ms": 112.05497290939093,
+      "methods": {
+        "coarse": {
+          "score": 0.19873408718806942,
+          "flagged": true,
+          "peak": [
+            27,
+            36
+          ],
+          "mask_hit": false,
+          "intersection": 20,
+          "union": 226
+        },
+        "one": {
+          "score": 0.24547194389671814,
+          "flagged": false,
+          "peak": [
+            26,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 176
+        },
+        "bank": {
+          "score": 0.19659525419517263,
+          "flagged": false,
+          "peak": [
+            26,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 176
+        },
+        "fusion": {
+          "score": 0.18336684620235025,
+          "flagged": false,
+          "peak": [
+            27,
+            38
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 176
+        },
+        "text": {
+          "score": 0.0029309242963790894,
+          "flagged": true,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 30,
+          "union": 1713
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/b48ce08c2c07.jpg",
+      "truth": "defect",
+      "ms": 112.48332099057734,
+      "methods": {
+        "coarse": {
+          "score": 0.2259987983398321,
+          "flagged": true,
+          "peak": [
+            51,
+            92
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 534
+        },
+        "one": {
+          "score": 0.2945290117002115,
+          "flagged": true,
+          "peak": [
+            57,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 6,
+          "union": 479
+        },
+        "bank": {
+          "score": 0.26137542043153833,
+          "flagged": true,
+          "peak": [
+            57,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 10,
+          "union": 482
+        },
+        "fusion": {
+          "score": 0.21665260631863664,
+          "flagged": true,
+          "peak": [
+            52,
+            93
+          ],
+          "mask_hit": false,
+          "intersection": 1,
+          "union": 462
+        },
+        "text": {
+          "score": -0.005395067117472247,
+          "flagged": false,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 385
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/b60857b07b69.jpg",
+      "truth": "defect",
+      "ms": 112.94476082548499,
+      "methods": {
+        "coarse": {
+          "score": 0.13351232045125672,
+          "flagged": false,
+          "peak": [
+            28,
+            76
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 133
+        },
+        "one": {
+          "score": 0.17413971591286542,
+          "flagged": false,
+          "peak": [
+            42,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 133
+        },
+        "bank": {
+          "score": 0.15704121204411112,
+          "flagged": false,
+          "peak": [
+            42,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 133
+        },
+        "fusion": {
+          "score": 0.1269620835508515,
+          "flagged": false,
+          "peak": [
+            43,
+            53
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 133
+        },
+        "text": {
+          "score": -0.0035222244971409074,
+          "flagged": false,
+          "peak": [
+            3,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 133
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/b9c64e1e61b2.jpg",
+      "truth": "defect",
+      "ms": 112.36172704957426,
+      "methods": {
+        "coarse": {
+          "score": 0.13817769270844577,
+          "flagged": false,
+          "peak": [
+            35,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 376
+        },
+        "one": {
+          "score": 0.2490576601973394,
+          "flagged": false,
+          "peak": [
+            33,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 376
+        },
+        "bank": {
+          "score": 0.20028963212559864,
+          "flagged": false,
+          "peak": [
+            33,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 376
+        },
+        "fusion": {
+          "score": 0.15775497212279133,
+          "flagged": false,
+          "peak": [
+            34,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 376
+        },
+        "text": {
+          "score": 0.00148556292874784,
+          "flagged": true,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 122,
+          "union": 1120
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/bbf1ae714677.jpg",
+      "truth": "defect",
+      "ms": 112.3303750064224,
+      "methods": {
+        "coarse": {
+          "score": 0.18228709307022212,
+          "flagged": false,
+          "peak": [
+            28,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 436
+        },
+        "one": {
+          "score": 0.23198559235145405,
+          "flagged": false,
+          "peak": [
+            37,
+            30
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 436
+        },
+        "bank": {
+          "score": 0.20589956986468014,
+          "flagged": false,
+          "peak": [
+            50,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 436
+        },
+        "fusion": {
+          "score": 0.1819991948219334,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 436
+        },
+        "text": {
+          "score": -4.8357993364334106e-05,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 436
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/bd6b2e144d05.jpg",
+      "truth": "defect",
+      "ms": 112.92623193003237,
+      "methods": {
+        "coarse": {
+          "score": 0.14571646273863026,
+          "flagged": false,
+          "peak": [
+            108,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 527
+        },
+        "one": {
+          "score": 0.1861371904066423,
+          "flagged": false,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 527
+        },
+        "bank": {
+          "score": 0.17221071589283826,
+          "flagged": false,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 527
+        },
+        "fusion": {
+          "score": 0.14237861980388805,
+          "flagged": false,
+          "peak": [
+            53,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 527
+        },
+        "text": {
+          "score": -0.0011150718484891624,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 527
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/be093a8489fc.jpg",
+      "truth": "defect",
+      "ms": 113.07266517542303,
+      "methods": {
+        "coarse": {
+          "score": 0.16857326257883049,
+          "flagged": false,
+          "peak": [
+            35,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 399
+        },
+        "one": {
+          "score": 0.2598255449315397,
+          "flagged": false,
+          "peak": [
+            37,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 399
+        },
+        "bank": {
+          "score": 0.22544237189903493,
+          "flagged": false,
+          "peak": [
+            37,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 399
+        },
+        "fusion": {
+          "score": 0.18267162643918178,
+          "flagged": false,
+          "peak": [
+            36,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 399
+        },
+        "text": {
+          "score": 0.004221983276671026,
+          "flagged": true,
+          "peak": [
+            5,
+            17
+          ],
+          "mask_hit": false,
+          "intersection": 170,
+          "union": 5431
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/c3c27e790605.jpg",
+      "truth": "defect",
+      "ms": 113.05085709318519,
+      "methods": {
+        "coarse": {
+          "score": 0.129508273085443,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 325
+        },
+        "one": {
+          "score": 0.22860919166265464,
+          "flagged": false,
+          "peak": [
+            54,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 325
+        },
+        "bank": {
+          "score": 0.1883692680517348,
+          "flagged": false,
+          "peak": [
+            54,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 325
+        },
+        "fusion": {
+          "score": 0.12948883383921006,
+          "flagged": false,
+          "peak": [
+            52,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 325
+        },
+        "text": {
+          "score": 0.004529927539207586,
+          "flagged": true,
+          "peak": [
+            1,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 16,
+          "union": 4991
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/cbbbe922cbd6.jpg",
+      "truth": "defect",
+      "ms": 112.47728392481804,
+      "methods": {
+        "coarse": {
+          "score": 0.1665997483381411,
+          "flagged": false,
+          "peak": [
+            36,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 75
+        },
+        "one": {
+          "score": 0.21523533970481012,
+          "flagged": false,
+          "peak": [
+            38,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 75
+        },
+        "bank": {
+          "score": 0.19472648303319767,
+          "flagged": false,
+          "peak": [
+            38,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 75
+        },
+        "fusion": {
+          "score": 0.1698720197125179,
+          "flagged": false,
+          "peak": [
+            36,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 75
+        },
+        "text": {
+          "score": -0.007438603538747241,
+          "flagged": false,
+          "peak": [
+            1,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 75
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/ceba4c05a024.jpg",
+      "truth": "defect",
+      "ms": 113.17800194956362,
+      "methods": {
+        "coarse": {
+          "score": 0.1449166935209821,
+          "flagged": false,
+          "peak": [
+            51,
+            60
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 98
+        },
+        "one": {
+          "score": 0.2074742247236938,
+          "flagged": false,
+          "peak": [
+            70,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 98
+        },
+        "bank": {
+          "score": 0.17416576123455677,
+          "flagged": false,
+          "peak": [
+            70,
+            74
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 98
+        },
+        "fusion": {
+          "score": 0.1468763312370312,
+          "flagged": false,
+          "peak": [
+            73,
+            75
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 98
+        },
+        "text": {
+          "score": -0.003625724305648629,
+          "flagged": false,
+          "peak": [
+            7,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 98
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/d2198201755b.jpg",
+      "truth": "defect",
+      "ms": 114.76094997487962,
+      "methods": {
+        "coarse": {
+          "score": 0.1474023354126186,
+          "flagged": false,
+          "peak": [
+            75,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 124
+        },
+        "one": {
+          "score": 0.2243939501846709,
+          "flagged": false,
+          "peak": [
+            34,
+            57
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 124
+        },
+        "bank": {
+          "score": 0.17879455055042012,
+          "flagged": false,
+          "peak": [
+            34,
+            57
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 124
+        },
+        "fusion": {
+          "score": 0.1444924797226743,
+          "flagged": false,
+          "peak": [
+            52,
+            83
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 124
+        },
+        "text": {
+          "score": -0.005764424732727248,
+          "flagged": false,
+          "peak": [
+            3,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 124
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/d3163d4e68bd.jpg",
+      "truth": "defect",
+      "ms": 118.84655291214585,
+      "methods": {
+        "coarse": {
+          "score": 0.19768105465464475,
+          "flagged": true,
+          "peak": [
+            75,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 117
+        },
+        "one": {
+          "score": 0.20448787228726759,
+          "flagged": false,
+          "peak": [
+            62,
+            25
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "bank": {
+          "score": 0.17214467276523754,
+          "flagged": false,
+          "peak": [
+            62,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "fusion": {
+          "score": 0.1417857045989211,
+          "flagged": false,
+          "peak": [
+            93,
+            45
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        },
+        "text": {
+          "score": -0.004557531327009201,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 48
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/d7247b7cf05d.jpg",
+      "truth": "defect",
+      "ms": 112.45568888261914,
+      "methods": {
+        "coarse": {
+          "score": 0.15380544315387562,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        },
+        "one": {
+          "score": 0.17656920959309833,
+          "flagged": false,
+          "peak": [
+            34,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        },
+        "bank": {
+          "score": 0.14387610482006538,
+          "flagged": false,
+          "peak": [
+            69,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 109
+        },
+        "fusion": {
+          "score": 0.12608343957946067,
+          "flagged": false,
+          "peak": [
+            53,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        },
+        "text": {
+          "score": -0.0022226495713722413,
+          "flagged": false,
+          "peak": [
+            5,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 109
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/d885c162e79e.jpg",
+      "truth": "defect",
+      "ms": 112.34683683142066,
+      "methods": {
+        "coarse": {
+          "score": 0.23619567157655227,
+          "flagged": true,
+          "peak": [
+            51,
+            36
+          ],
+          "mask_hit": true,
+          "intersection": 54,
+          "union": 383
+        },
+        "one": {
+          "score": 0.3039235283688801,
+          "flagged": true,
+          "peak": [
+            46,
+            33
+          ],
+          "mask_hit": true,
+          "intersection": 74,
+          "union": 275
+        },
+        "bank": {
+          "score": 0.2841220570773613,
+          "flagged": true,
+          "peak": [
+            49,
+            33
+          ],
+          "mask_hit": true,
+          "intersection": 76,
+          "union": 329
+        },
+        "fusion": {
+          "score": 0.2290378023938435,
+          "flagged": true,
+          "peak": [
+            50,
+            36
+          ],
+          "mask_hit": false,
+          "intersection": 63,
+          "union": 287
+        },
+        "text": {
+          "score": 0.004617586777341075,
+          "flagged": true,
+          "peak": [
+            7,
+            11
+          ],
+          "mask_hit": false,
+          "intersection": 98,
+          "union": 3541
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/d9382d1a6658.jpg",
+      "truth": "defect",
+      "ms": 112.90691699832678,
+      "methods": {
+        "coarse": {
+          "score": 0.15056235352303923,
+          "flagged": false,
+          "peak": [
+            84,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 148
+        },
+        "one": {
+          "score": 0.19561559352569463,
+          "flagged": false,
+          "peak": [
+            85,
+            66
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 148
+        },
+        "bank": {
+          "score": 0.1888767399984162,
+          "flagged": false,
+          "peak": [
+            85,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 148
+        },
+        "fusion": {
+          "score": 0.16150186533426367,
+          "flagged": false,
+          "peak": [
+            84,
+            67
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 148
+        },
+        "text": {
+          "score": -0.003561395811053311,
+          "flagged": false,
+          "peak": [
+            1,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 148
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/dc2c051d9a1f.jpg",
+      "truth": "defect",
+      "ms": 112.9098329693079,
+      "methods": {
+        "coarse": {
+          "score": 0.142839877798063,
+          "flagged": false,
+          "peak": [
+            36,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 561
+        },
+        "one": {
+          "score": 0.2266549358098972,
+          "flagged": false,
+          "peak": [
+            37,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 561
+        },
+        "bank": {
+          "score": 0.17412860527998064,
+          "flagged": false,
+          "peak": [
+            53,
+            33
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 561
+        },
+        "fusion": {
+          "score": 0.13564057943479316,
+          "flagged": false,
+          "peak": [
+            37,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 561
+        },
+        "text": {
+          "score": -0.004640604323911958,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 561
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e07d7490ebef.jpg",
+      "truth": "defect",
+      "ms": 113.7985719833523,
+      "methods": {
+        "coarse": {
+          "score": 0.17005886119313357,
+          "flagged": false,
+          "peak": [
+            91,
+            19
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 449
+        },
+        "one": {
+          "score": 0.22575115021772502,
+          "flagged": false,
+          "peak": [
+            37,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 449
+        },
+        "bank": {
+          "score": 0.1865170820638901,
+          "flagged": false,
+          "peak": [
+            37,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 449
+        },
+        "fusion": {
+          "score": 0.14425233697018972,
+          "flagged": false,
+          "peak": [
+            53,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 449
+        },
+        "text": {
+          "score": 0.0015974828473678448,
+          "flagged": true,
+          "peak": [
+            9,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 2300
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e6fc55337934.jpg",
+      "truth": "defect",
+      "ms": 113.00961300730705,
+      "methods": {
+        "coarse": {
+          "score": 0.14912776194694566,
+          "flagged": false,
+          "peak": [
+            84,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 650
+        },
+        "one": {
+          "score": 0.17783451071236192,
+          "flagged": false,
+          "peak": [
+            33,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 650
+        },
+        "bank": {
+          "score": 0.14343963690647266,
+          "flagged": false,
+          "peak": [
+            85,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 650
+        },
+        "fusion": {
+          "score": 0.12782662062019837,
+          "flagged": false,
+          "peak": [
+            84,
+            82
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 650
+        },
+        "text": {
+          "score": -0.0006334669888019562,
+          "flagged": false,
+          "peak": [
+            0,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 650
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e6ff16c8d782.jpg",
+      "truth": "defect",
+      "ms": 113.01813088357449,
+      "methods": {
+        "coarse": {
+          "score": 0.18736701095249594,
+          "flagged": false,
+          "peak": [
+            43,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 504
+        },
+        "one": {
+          "score": 0.2048798898552976,
+          "flagged": false,
+          "peak": [
+            49,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 504
+        },
+        "bank": {
+          "score": 0.18043925822144602,
+          "flagged": false,
+          "peak": [
+            49,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 504
+        },
+        "fusion": {
+          "score": 0.1542539251286809,
+          "flagged": false,
+          "peak": [
+            49,
+            54
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 504
+        },
+        "text": {
+          "score": -0.0016958898887401673,
+          "flagged": false,
+          "peak": [
+            5,
+            107
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 504
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e7de53ac5bd1.jpg",
+      "truth": "defect",
+      "ms": 113.33293002098799,
+      "methods": {
+        "coarse": {
+          "score": 0.19518691764735593,
+          "flagged": false,
+          "peak": [
+            107,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 349
+        },
+        "one": {
+          "score": 0.3186393992566481,
+          "flagged": true,
+          "peak": [
+            41,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 91,
+          "union": 429
+        },
+        "bank": {
+          "score": 0.2782333567738533,
+          "flagged": true,
+          "peak": [
+            105,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 80,
+          "union": 437
+        },
+        "fusion": {
+          "score": 0.218493038561286,
+          "flagged": true,
+          "peak": [
+            106,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 47,
+          "union": 394
+        },
+        "text": {
+          "score": 0.005664898695923933,
+          "flagged": true,
+          "peak": [
+            63,
+            95
+          ],
+          "mask_hit": false,
+          "intersection": 349,
+          "union": 6745
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e86b13ac9a70.jpg",
+      "truth": "defect",
+      "ms": 113.83220483548939,
+      "methods": {
+        "coarse": {
+          "score": 0.2355908318082007,
+          "flagged": true,
+          "peak": [
+            51,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 63,
+          "union": 186
+        },
+        "one": {
+          "score": 0.3129443867904384,
+          "flagged": true,
+          "peak": [
+            53,
+            85
+          ],
+          "mask_hit": false,
+          "intersection": 56,
+          "union": 148
+        },
+        "bank": {
+          "score": 0.2624750061914688,
+          "flagged": true,
+          "peak": [
+            42,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 54,
+          "union": 141
+        },
+        "fusion": {
+          "score": 0.24047519075797824,
+          "flagged": true,
+          "peak": [
+            51,
+            84
+          ],
+          "mask_hit": false,
+          "intersection": 66,
+          "union": 153
+        },
+        "text": {
+          "score": 0.00305520793105044,
+          "flagged": true,
+          "peak": [
+            1,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1603
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e985588c1d38.jpg",
+      "truth": "defect",
+      "ms": 113.5832630097866,
+      "methods": {
+        "coarse": {
+          "score": 0.18283917654941723,
+          "flagged": false,
+          "peak": [
+            52,
+            52
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 562
+        },
+        "one": {
+          "score": 0.2968862013119023,
+          "flagged": true,
+          "peak": [
+            54,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 48,
+          "union": 618
+        },
+        "bank": {
+          "score": 0.2323174947282163,
+          "flagged": false,
+          "peak": [
+            54,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 562
+        },
+        "fusion": {
+          "score": 0.18578114705841717,
+          "flagged": false,
+          "peak": [
+            54,
+            54
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 562
+        },
+        "text": {
+          "score": 0.00521525060303691,
+          "flagged": true,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 548,
+          "union": 5541
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/e9becc0c1f1b.jpg",
+      "truth": "defect",
+      "ms": 112.62866808101535,
+      "methods": {
+        "coarse": {
+          "score": 0.1549368257202753,
+          "flagged": false,
+          "peak": [
+            43,
+            75
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 631
+        },
+        "one": {
+          "score": 0.2029654365487215,
+          "flagged": false,
+          "peak": [
+            97,
+            45
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 631
+        },
+        "bank": {
+          "score": 0.16820107582138805,
+          "flagged": false,
+          "peak": [
+            30,
+            45
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 631
+        },
+        "fusion": {
+          "score": 0.13546833713970532,
+          "flagged": false,
+          "peak": [
+            98,
+            44
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 631
+        },
+        "text": {
+          "score": -0.0028442250700985512,
+          "flagged": false,
+          "peak": [
+            1,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 631
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/eb6ee1cf7930.jpg",
+      "truth": "defect",
+      "ms": 113.3612859994173,
+      "methods": {
+        "coarse": {
+          "score": 0.137341328510424,
+          "flagged": false,
+          "peak": [
+            76,
+            68
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 308
+        },
+        "one": {
+          "score": 0.21568802289846467,
+          "flagged": false,
+          "peak": [
+            98,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 308
+        },
+        "bank": {
+          "score": 0.17478589459163388,
+          "flagged": false,
+          "peak": [
+            97,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 308
+        },
+        "fusion": {
+          "score": 0.13588091617495549,
+          "flagged": false,
+          "peak": [
+            98,
+            65
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 308
+        },
+        "text": {
+          "score": -0.0012018497601696632,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 308
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/ec1ce58c907a.jpg",
+      "truth": "defect",
+      "ms": 112.61086910963058,
+      "methods": {
+        "coarse": {
+          "score": 0.15338269275862995,
+          "flagged": false,
+          "peak": [
+            35,
+            52
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 84
+        },
+        "one": {
+          "score": 0.2356580862911736,
+          "flagged": false,
+          "peak": [
+            38,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "bank": {
+          "score": 0.20284580648308848,
+          "flagged": false,
+          "peak": [
+            30,
+            49
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        },
+        "fusion": {
+          "score": 0.16872197253311552,
+          "flagged": false,
+          "peak": [
+            35,
+            51
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 84
+        },
+        "text": {
+          "score": -0.0020807004965296607,
+          "flagged": false,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 84
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/eda697550fac.jpg",
+      "truth": "defect",
+      "ms": 112.33144020661712,
+      "methods": {
+        "coarse": {
+          "score": 0.1865086096634225,
+          "flagged": false,
+          "peak": [
+            28,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 319
+        },
+        "one": {
+          "score": 0.28180489443787715,
+          "flagged": true,
+          "peak": [
+            29,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 47,
+          "union": 344
+        },
+        "bank": {
+          "score": 0.23924970136183063,
+          "flagged": false,
+          "peak": [
+            29,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 319
+        },
+        "fusion": {
+          "score": 0.18838496978689984,
+          "flagged": false,
+          "peak": [
+            29,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 319
+        },
+        "text": {
+          "score": 0.002200841926401708,
+          "flagged": true,
+          "peak": [
+            5,
+            9
+          ],
+          "mask_hit": false,
+          "intersection": 9,
+          "union": 2453
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/ee93de4ea63d.jpg",
+      "truth": "defect",
+      "ms": 112.5787841156125,
+      "methods": {
+        "coarse": {
+          "score": 0.17454260778499814,
+          "flagged": false,
+          "peak": [
+            20,
+            43
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 691
+        },
+        "one": {
+          "score": 0.18732661163298095,
+          "flagged": false,
+          "peak": [
+            45,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 691
+        },
+        "bank": {
+          "score": 0.17260142788290977,
+          "flagged": false,
+          "peak": [
+            45,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 691
+        },
+        "fusion": {
+          "score": 0.15264103661586598,
+          "flagged": false,
+          "peak": [
+            45,
+            53
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 691
+        },
+        "text": {
+          "score": -0.003499686558980767,
+          "flagged": false,
+          "peak": [
+            3,
+            105
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 691
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/eee2b37f684e.jpg",
+      "truth": "defect",
+      "ms": 113.4176030755043,
+      "methods": {
+        "coarse": {
+          "score": 0.1270880621471783,
+          "flagged": false,
+          "peak": [
+            99,
+            67
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 232
+        },
+        "one": {
+          "score": 0.18436909276174335,
+          "flagged": false,
+          "peak": [
+            25,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 232
+        },
+        "bank": {
+          "score": 0.1559359622982944,
+          "flagged": false,
+          "peak": [
+            25,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 232
+        },
+        "fusion": {
+          "score": 0.11955812687008846,
+          "flagged": false,
+          "peak": [
+            25,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 232
+        },
+        "text": {
+          "score": -0.003715351201230433,
+          "flagged": false,
+          "peak": [
+            1,
+            125
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 232
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/f4a32899a570.jpg",
+      "truth": "defect",
+      "ms": 112.85141599364579,
+      "methods": {
+        "coarse": {
+          "score": 0.13318653908989778,
+          "flagged": false,
+          "peak": [
+            51,
+            59
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 530
+        },
+        "one": {
+          "score": 0.17911491997358275,
+          "flagged": false,
+          "peak": [
+            30,
+            57
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 530
+        },
+        "bank": {
+          "score": 0.14194823360842904,
+          "flagged": false,
+          "peak": [
+            93,
+            69
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 530
+        },
+        "fusion": {
+          "score": 0.12695462097663704,
+          "flagged": false,
+          "peak": [
+            50,
+            58
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 530
+        },
+        "text": {
+          "score": 0.003625027926229849,
+          "flagged": true,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 217,
+          "union": 1527
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/f5c4a136585b.jpg",
+      "truth": "defect",
+      "ms": 114.14441606029868,
+      "methods": {
+        "coarse": {
+          "score": 0.1475496451120551,
+          "flagged": false,
+          "peak": [
+            36,
+            19
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 80
+        },
+        "one": {
+          "score": 0.19081134094697674,
+          "flagged": false,
+          "peak": [
+            30,
+            62
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 80
+        },
+        "bank": {
+          "score": 0.15928442603567752,
+          "flagged": false,
+          "peak": [
+            82,
+            94
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 80
+        },
+        "fusion": {
+          "score": 0.1183403536859082,
+          "flagged": false,
+          "peak": [
+            30,
+            62
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 80
+        },
+        "text": {
+          "score": -0.002174991932584018,
+          "flagged": false,
+          "peak": [
+            1,
+            3
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 80
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/f74f6a545ca0.jpg",
+      "truth": "defect",
+      "ms": 113.14093694090843,
+      "methods": {
+        "coarse": {
+          "score": 0.16554918149259032,
+          "flagged": false,
+          "peak": [
+            52,
+            108
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 114
+        },
+        "one": {
+          "score": 0.17995708626581403,
+          "flagged": false,
+          "peak": [
+            97,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 114
+        },
+        "bank": {
+          "score": 0.14848326155688704,
+          "flagged": false,
+          "peak": [
+            97,
+            61
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 114
+        },
+        "fusion": {
+          "score": 0.11660530368184172,
+          "flagged": false,
+          "peak": [
+            126,
+            51
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 114
+        },
+        "text": {
+          "score": -0.006378047100109298,
+          "flagged": false,
+          "peak": [
+            121,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 114
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/f9d4eff57bad.jpg",
+      "truth": "defect",
+      "ms": 112.99182404763997,
+      "methods": {
+        "coarse": {
+          "score": 0.20203118571420994,
+          "flagged": true,
+          "peak": [
+            83,
+            91
+          ],
+          "mask_hit": false,
+          "intersection": 50,
+          "union": 412
+        },
+        "one": {
+          "score": 0.24583838325811597,
+          "flagged": false,
+          "peak": [
+            34,
+            58
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 389
+        },
+        "bank": {
+          "score": 0.21198366764115123,
+          "flagged": false,
+          "peak": [
+            85,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 389
+        },
+        "fusion": {
+          "score": 0.19951662811927678,
+          "flagged": false,
+          "peak": [
+            84,
+            89
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 389
+        },
+        "text": {
+          "score": 0.0065842793754688125,
+          "flagged": true,
+          "peak": [
+            5,
+            97
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 3440
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/fcdd210495c3.jpg",
+      "truth": "defect",
+      "ms": 113.8298821169883,
+      "methods": {
+        "coarse": {
+          "score": 0.16776559347423112,
+          "flagged": false,
+          "peak": [
+            52,
+            20
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 126
+        },
+        "one": {
+          "score": 0.2427436235110934,
+          "flagged": false,
+          "peak": [
+            50,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 126
+        },
+        "bank": {
+          "score": 0.21281726085921612,
+          "flagged": false,
+          "peak": [
+            50,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 126
+        },
+        "fusion": {
+          "score": 0.17284325719243143,
+          "flagged": false,
+          "peak": [
+            51,
+            22
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 126
+        },
+        "text": {
+          "score": -0.004143446683883667,
+          "flagged": false,
+          "peak": [
+            0,
+            0
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 126
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/fe6e21dc35a4.jpg",
+      "truth": "defect",
+      "ms": 113.62814996391535,
+      "methods": {
+        "coarse": {
+          "score": 0.21880138029412524,
+          "flagged": true,
+          "peak": [
+            51,
+            36
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 210
+        },
+        "one": {
+          "score": 0.25772358440771337,
+          "flagged": false,
+          "peak": [
+            46,
+            85
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "bank": {
+          "score": 0.22212134474297848,
+          "flagged": false,
+          "peak": [
+            54,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "fusion": {
+          "score": 0.2000162150801682,
+          "flagged": false,
+          "peak": [
+            52,
+            38
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 79
+        },
+        "text": {
+          "score": 0.0010177349762582198,
+          "flagged": true,
+          "peak": [
+            1,
+            1
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 1436
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/fecc1a0987dd.jpg",
+      "truth": "defect",
+      "ms": 113.17477817647159,
+      "methods": {
+        "coarse": {
+          "score": 0.252948093705061,
+          "flagged": true,
+          "peak": [
+            36,
+            59
+          ],
+          "mask_hit": true,
+          "intersection": 158,
+          "union": 372
+        },
+        "one": {
+          "score": 0.29912478603967807,
+          "flagged": true,
+          "peak": [
+            37,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 89,
+          "union": 367
+        },
+        "bank": {
+          "score": 0.22892997141291455,
+          "flagged": false,
+          "peak": [
+            37,
+            61
+          ],
+          "mask_hit": true,
+          "intersection": 0,
+          "union": 361
+        },
+        "fusion": {
+          "score": 0.23345419037632825,
+          "flagged": true,
+          "peak": [
+            36,
+            60
+          ],
+          "mask_hit": true,
+          "intersection": 100,
+          "union": 365
+        },
+        "text": {
+          "score": 0.008960302090045155,
+          "flagged": true,
+          "peak": [
+            0,
+            63
+          ],
+          "mask_hit": false,
+          "intersection": 361,
+          "union": 6152
+        }
+      },
+      "family": "pcb4"
+    },
+    {
+      "image": "test/defect/ffa0768a23ce.jpg",
+      "truth": "defect",
+      "ms": 112.40080394782126,
+      "methods": {
+        "coarse": {
+          "score": 0.21366728097200394,
+          "flagged": true,
+          "peak": [
+            99,
+            124
+          ],
+          "mask_hit": false,
+          "intersection": 20,
+          "union": 651
+        },
+        "one": {
+          "score": 0.2249059503580012,
+          "flagged": false,
+          "peak": [
+            101,
+            126
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 509
+        },
+        "bank": {
+          "score": 0.1784814287249635,
+          "flagged": false,
+          "peak": [
+            86,
+            25
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 509
+        },
+        "fusion": {
+          "score": 0.17116710334652807,
+          "flagged": false,
+          "peak": [
+            92,
+            26
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 509
+        },
+        "text": {
+          "score": -0.0027955471333570596,
+          "flagged": false,
+          "peak": [
+            11,
+            105
+          ],
+          "mask_hit": false,
+          "intersection": 0,
+          "union": 509
+        }
+      },
+      "family": "pcb4"
+    }
+  ]
+}

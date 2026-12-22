@@ -2,7 +2,7 @@
 
 **Teach a visual inspector using known-good parts.** OpenInspect aligns new captures, marks unexpected changes and saves the evidence for review. It runs locally on a CPU with NumPy and OpenCV.
 
-[Teach your own product](docs/teach.md) · [PCB results](benchmarks/teach-v1/scores.md) · [Plan a physical trial](docs/teach.md#physical-pcb-shadow-trial) · [Compare learned methods](docs/localize.md) · [Architecture](ARCHITECTURE.md)
+[Teach your own product](docs/teach.md) · [PCB results](benchmarks/teach-v1/scores.md) · [Reference-guided research](docs/world.md) · [Plan a physical trial](docs/teach.md#physical-pcb-shadow-trial) · [Compare learned methods](docs/localize.md) · [Architecture](ARCHITECTURE.md)
 
 ## Start locally
 
@@ -88,6 +88,7 @@ For your own parts, [prepare separate fit, validation and test groups](docs/data
 | Engineering question | What to try |
 | --- | --- |
 | Can I inspect a stable view without collecting defective examples? | [Teach from good parts](docs/teach.md), review aligned responses and reconcile repeated captures with independent QA. |
+| Can I rank unfamiliar captures before defect labels exist? | [Reference-guided open-world research](docs/world.md) compares good views or fixed text prompts. Results are uncalibrated review evidence, not pass/fail decisions. |
 | Where is the response and does it overlap the labeled defect? | [Train and replay a CPU localizer](docs/localize.md) with mask overlays, connected regions, reporting zones and a paired error audit. |
 | Which detector misses fewer defects at my false-call budget? | [Compare six normal-only methods and a supervised texture classifier](docs/methods.md). Add [ONNX patch memory](docs/learned.md) for a learned baseline. |
 | Is a component missing, displaced or reversed? | [Check a top-side assembly](docs/pcba.md) using a BOM, placements or Gerber X3, fiducials and taught board images. Review offsets in mm and visual marking matches. Synthetic evaluation only. |

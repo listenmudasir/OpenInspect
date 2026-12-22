@@ -1,0 +1,1705 @@
+{
+  "version": 1,
+  "backend": {
+    "device": "cuda",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.56.2",
+    "hardware": "NVIDIA RTX A5000",
+    "models": {
+      "facebook/dinov2-small": "ed25f3a31f01632728cabb09d1542f84ab7b0056"
+    },
+    "adaptive": true
+  },
+  "normal": "",
+  "defect": "",
+  "alpha": 0.05,
+  "roster": [
+    {
+      "product": "chewinggum",
+      "role": "reference",
+      "image": "fit/good/00402dace082.jpg",
+      "group": "chewinggum/Data/Images/Normal/020.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "cd2c09771c86926b57d2f148bd966597aeb9881651326fa20f47184727670788"
+    },
+    {
+      "product": "chewinggum",
+      "role": "reference",
+      "image": "fit/good/015aa7b486cb.jpg",
+      "group": "chewinggum/Data/Images/Normal/334.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "0257787f437a35871aa9e12df7fe19535d89e5bdebfd1b3cc54a8f72ede04308"
+    },
+    {
+      "product": "chewinggum",
+      "role": "reference",
+      "image": "fit/good/022e6074c657.jpg",
+      "group": "chewinggum/Data/Images/Normal/064.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e24ffc3c4f02c4821250a55b4dba8cacb1e96b6075687bf1b222847b66cb340b"
+    },
+    {
+      "product": "chewinggum",
+      "role": "reference",
+      "image": "fit/good/025ebb731733.jpg",
+      "group": "chewinggum/Data/Images/Normal/464.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ffb12fd202a96554a2c98e79477109c90745e656eb438a13077bfc9aecec14d4"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/0c89fa01338c.jpg",
+      "group": "chewinggum/Data/Images/Normal/342.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ff1818f5d5f95c4d8d36064026dcf9bf9ea6a4978a433df3ebe2f468e2723eb1"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/0eb30c674cb4.jpg",
+      "group": "chewinggum/Data/Images/Normal/367.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "389eb645e2357cb669aeb56401dda0707dfc2ea1053d2d31e6896bb2c71da274"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/1c81396694d0.jpg",
+      "group": "chewinggum/Data/Images/Normal/402.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "64c6fe0b36f6e80749157b4b9fce15fa198b8e1cae7e609d84971c5745f57826"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/2097e83c627c.jpg",
+      "group": "chewinggum/Data/Images/Normal/143.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e251e8c621362e598b33a3f031ac024c8cf5bfa0b33ae17331490fe79db5a0f7"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/245c4cd7ee5a.jpg",
+      "group": "chewinggum/Data/Images/Normal/307.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "8f57745f329ef7ba6bea29dcbcbcf18a309b4b96f7d9a448e55b42b1090ba269"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/31ea00ffa3a7.jpg",
+      "group": "chewinggum/Data/Images/Normal/166.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "21676fef1e8a79ab0f51946b099ccb96842ecf04c2019d95d4cbca0d99a5154f"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/36a73018ab22.jpg",
+      "group": "chewinggum/Data/Images/Normal/352.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "5938970329c93a6d493ec8169a7c2477bf4999f5681be59d214454b6e164db55"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/377ea0d4bed0.jpg",
+      "group": "chewinggum/Data/Images/Normal/482.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "f00dfe435fbb67b9fbfc8856634a05260a1114812bcea0e1cb27ab66329118ed"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/37c4497c46c4.jpg",
+      "group": "chewinggum/Data/Images/Normal/398.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "f5de8448fb721942d5bcb90aef60e19be4945f1c2fd986f8344c33163554baf1"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/38f710f0d1f2.jpg",
+      "group": "chewinggum/Data/Images/Normal/012.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e4cd61bf9e689c6cc1ca6cf148a93db0afdb3db045ebe8db4a6a643cb403aaae"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/3f5563202893.jpg",
+      "group": "chewinggum/Data/Images/Normal/013.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "5ae0cd4a9c6badd03709f2b9f567474f5069f003b9b073ed6b00c93aaf48118e"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/3f5ffad74e5a.jpg",
+      "group": "chewinggum/Data/Images/Normal/461.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "29250e8cd7e863cf1efcc7b3347f4ec9b6ffc93a435f17a0aecadf92e1a30807"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/4c409e4ff9f3.jpg",
+      "group": "chewinggum/Data/Images/Normal/486.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "3095ae3e77e23cc58a1a819d14e488748d0a0288c32d57e2675b70f6c674e70c"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/568df1ae8018.jpg",
+      "group": "chewinggum/Data/Images/Normal/050.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ad96d1884c9368807caa57a36880abb7c0de37f76a54281109c881546bc80a8f"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/637d0cd54b86.jpg",
+      "group": "chewinggum/Data/Images/Normal/405.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e435eb83acd21b69044f75debfcb789d6a33a8e54106a11be8fae51dc4b3f716"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/6d2b028a0f6a.jpg",
+      "group": "chewinggum/Data/Images/Normal/276.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e8532143b4bce4c4aa7298fa3c664bd1c439130d6f7ee7dc359f1630a7a52251"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7057d8c013fb.jpg",
+      "group": "chewinggum/Data/Images/Normal/084.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "3e75aa4a0e911a836e66d28f9a3ba2500d8f5da7d5b523f4755b30af0998198a"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/745bbbf6b20f.jpg",
+      "group": "chewinggum/Data/Images/Normal/377.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "46cbf6cdf0ddf607d53914918aeed4d6a8e3a3c44c2f30b06aa88fd477065dee"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7630c3364ea7.jpg",
+      "group": "chewinggum/Data/Images/Normal/006.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "0744bba52b948a7f30051e1633bb2b1e1e88e11c56c8c24acd5fac347a165172"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7770e2f8ddba.jpg",
+      "group": "chewinggum/Data/Images/Normal/446.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "64931256a7a59938ba32cd826fdea9be9c7a4bef4f2569e741e7ba47e44b6c2e"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/777eda401619.jpg",
+      "group": "chewinggum/Data/Images/Normal/344.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "9a4d2854c7cc57bd1698af5ad8dd73fdce70e85bc9d6cf80c93216c4dff040ed"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7b44f20127f3.jpg",
+      "group": "chewinggum/Data/Images/Normal/497.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "c96aed53c80301e222173839973b5a44f6ccd37c47ce923e42ae3a37c188a526"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7b84ef6d14fe.jpg",
+      "group": "chewinggum/Data/Images/Normal/384.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "295baff280c681719e9360bbc1dc9e0a088ff95f51299a6d42e35c833593557d"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7e42a5162ec6.jpg",
+      "group": "chewinggum/Data/Images/Normal/245.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "7a4ce420e43e6d332b7779e5164590e1c29c5dff9b93423b2dce2a6684cfb832"
+    },
+    {
+      "product": "chewinggum",
+      "role": "calibration",
+      "image": "validation/good/7fe1c6d6ed60.jpg",
+      "group": "chewinggum/Data/Images/Normal/104.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "2e89b017c354dc39555f646dbb26dad298f8e4dbd1ae14193ac11b970fd9e0ac"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/820e654af3d1.jpg",
+      "group": "chewinggum/Data/Images/Normal/467.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "90d914badc4d3adfde5792ad0824c1292b2a1b987199b30bfcc680add4d5c801"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/92d7447aa7ad.jpg",
+      "group": "chewinggum/Data/Images/Normal/213.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "a13cf904a0b3f42ebb3817f4dcfe521f2de4fbfb8232c4681d946fb7337d8a19"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/963649c8bdae.jpg",
+      "group": "chewinggum/Data/Images/Normal/228.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e6c078d64db157dc6e510b92ca9a3f8785de01944549f292aa747d1f636e1aff"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/9b460827c0e4.jpg",
+      "group": "chewinggum/Data/Images/Normal/272.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "d89e021e1a8469aea05baecc51f98ec95b509f2a9e85bad56714d269b78a0881"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/a37e0216cb5f.jpg",
+      "group": "chewinggum/Data/Images/Normal/389.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "30034185675972e867710dff5435fd5ae3786e50823f9e657f1814e138a5f5a4"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/a3a6fbb88b9b.jpg",
+      "group": "chewinggum/Data/Images/Normal/244.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ac5b7d0f06023c833e904a8a4ce645dc9cc1ff0a901eae1699ace803da9fde8b"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/a8431d132646.jpg",
+      "group": "chewinggum/Data/Images/Normal/487.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "04e2e3e6ee06f9a68d732a51af67127f3f37d251bb373509df594a40e2aafe72"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/b3e68dd0dc52.jpg",
+      "group": "chewinggum/Data/Images/Normal/337.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "86cee199031d50236be6ebb2e3a4d73d0f2a9509ac498ef41bd01566b7d8f83f"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/b7b715aa3c14.jpg",
+      "group": "chewinggum/Data/Images/Normal/098.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "44cf4c303f26252acff7b0b36a8fd8409bf708574dd109db6f8324afc62b4ca5"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/b7bf2b4f83b3.jpg",
+      "group": "chewinggum/Data/Images/Normal/309.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "d5b468b1eb93ab43c89abbfd36a6e717eb703e4db4b497f4aed35f7926fd0809"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/b7f64adc545c.jpg",
+      "group": "chewinggum/Data/Images/Normal/093.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "b712b34d4ab2d25e9bbad1e8d4421b6f1d180380a2b4c2b797fc48264006565b"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/ba08463f4215.jpg",
+      "group": "chewinggum/Data/Images/Normal/260.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "25ca6b9e7dacb933246ebcb8667bdc88c9df266cb0860815bb5c5c8f50d43afe"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/bb972efe4578.jpg",
+      "group": "chewinggum/Data/Images/Normal/148.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "7a640f61d9ea9ec28e6eda5f70bd4dc7a965f1cb7de24f7a894c64ebb98c5127"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/be040464e80c.jpg",
+      "group": "chewinggum/Data/Images/Normal/435.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "cfc212a26d172ee355322392902312fa44cd5d07b11462421ef9c04d68b7e2dd"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/c957dc7c3d93.jpg",
+      "group": "chewinggum/Data/Images/Normal/392.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "f2212df1ec02a4c8662418832cfaa713904e5150231f84d7a7f9ba7e82dfb6fa"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/d96a4d62aff3.jpg",
+      "group": "chewinggum/Data/Images/Normal/369.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e8206305849dd893128e0e0b8517926098f41398d133776282e29d41e73d4d05"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/e4bec4d3cf78.jpg",
+      "group": "chewinggum/Data/Images/Normal/284.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "7db6ad0b627f0cf3bdb5c4edfe05c14903a81111ad902eb8b4c2f0f0ae5cad18"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/e87c464ee666.jpg",
+      "group": "chewinggum/Data/Images/Normal/239.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "a347df192e85044046e36c6c74045565772c2b4f6b4db6027826d06681e1dce5"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/e9248c42a30a.jpg",
+      "group": "chewinggum/Data/Images/Normal/087.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "0dd3b78b0bf61d37423cb5a27d87754b7c8ce3b8e4b63208a0736f86b3b57593"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/eb2aa43d97d7.jpg",
+      "group": "chewinggum/Data/Images/Normal/181.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "9ec1c1dbde155ac70c1fd83cc3708253daa20c4d152e38d1c4d6a95844bde006"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/f5d5479cd596.jpg",
+      "group": "chewinggum/Data/Images/Normal/400.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "7bddf632a183542c7e39d073e946e67ddf436e2d3b8a2f198fc40d7f7388ce93"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/fa4bc8994afc.jpg",
+      "group": "chewinggum/Data/Images/Normal/130.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "08f28f520c7e2bbec8353c84a3fb569756b9c304999854ae56983fd753f595e2"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/fa5e951edf4f.jpg",
+      "group": "chewinggum/Data/Images/Normal/460.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "0d674d7823a28c5d158dcd5b82955a369008aebfe45e7d5252155e38443b9677"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/feb501b4fbed.jpg",
+      "group": "chewinggum/Data/Images/Normal/324.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "0cf0fd704c149c068e8c029f3a6adcb0bcecb07aa5c8f4f82ad53b4d83a986d9"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/good/ff0089c536ae.jpg",
+      "group": "chewinggum/Data/Images/Normal/089.JPG",
+      "truth": "good",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "1282286569ec48920d9edb7de48f956435f45b83372a2b224f154cc9eafd5b53"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/84a7afc22a1c.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/040.JPG",
+      "truth": "defect",
+      "mask": "test/defect/84a7afc22a1c.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "d2f4a72a58458b620e8e53a95dfc864cf86cde86f7978eb5427a01348cc0d6b8",
+      "mask_sha256": "690c587127c1e8cf85d5393a0a543581c7ac90d2a180ee74bd3ed0cb74aed467"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/869bb180c6aa.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/022.JPG",
+      "truth": "defect",
+      "mask": "test/defect/869bb180c6aa.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ead0183f4d239e83567f8652215cdbbf822211ae43841d84f78acf63d03a8395",
+      "mask_sha256": "0295600a5766a71308030313b28ea015df18589e082809276768e3df7e37c8b4"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/883983e69716.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/097.JPG",
+      "truth": "defect",
+      "mask": "test/defect/883983e69716.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "88709f2b9550041f51e9ea3b321a5aa39242306f336eee934e988c4503a28b42",
+      "mask_sha256": "c23bcb6b7b224be9346026a89ed81ccdb0995fa351dac824c7a3e282cc676758"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/8c96d8361043.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/089.JPG",
+      "truth": "defect",
+      "mask": "test/defect/8c96d8361043.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "1dbd72c588de4510c6acc5ba5cf2e237c205e6022cca07bb110573c20ffad622",
+      "mask_sha256": "4d4115dc6ac922bc0b83855a591f3ee62b9d157ba18b32f6e8f95755710eb4e9"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/8e5401f052d7.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/001.JPG",
+      "truth": "defect",
+      "mask": "test/defect/8e5401f052d7.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e47e6d72e8f55160d0d47273ae6f7670b5b308e53c1ccf601726b4daf2d24ada",
+      "mask_sha256": "b010b7513dbbf2986b78be97b0958fdfb1cf0630f349abb0f2feab005b5b787a"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/8e8fbbb759fb.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/024.JPG",
+      "truth": "defect",
+      "mask": "test/defect/8e8fbbb759fb.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e2c005d8f51d5a3656a540acec32bfe1f91edb287356b57b6bed47c015acd05c",
+      "mask_sha256": "d1340fab0a09f06e9021be4462e243d58b5285dffd3749f26d987e8ded22aae6"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/9111183a8947.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/083.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9111183a8947.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ad2e4d173597fc1bc09dd4c73b99a766c1a52aa78b8ab77ca5f8f4d9958c5714",
+      "mask_sha256": "cbfb03217b0ab735fbad2c09f9409809b34d3e343b279b3b62cbf2de8fd6224b"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/91244abe834e.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/091.JPG",
+      "truth": "defect",
+      "mask": "test/defect/91244abe834e.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e6247fcf3929002695cf0dceccc3ca050db4d2f9a3263b4d706f1c527b59033c",
+      "mask_sha256": "97ec422921157b9721ef458df8ab93ea082d43ef12b9ecd2471d67073565e0e9"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/937f5450863e.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/007.JPG",
+      "truth": "defect",
+      "mask": "test/defect/937f5450863e.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "57f4b52a9b4c21091c9721ef57a4bff32492d883301f7af62919537f50eaca8e",
+      "mask_sha256": "d133b3f3d567fe5f38013ce2d9e07ce5312706c3c7b2c6f0765b32872a645f24"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/94686fd1ea89.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/045.JPG",
+      "truth": "defect",
+      "mask": "test/defect/94686fd1ea89.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "bfdc5e2c0592dd805680c7955a7180538f1cdc2429e833207cffcbb89447ae27",
+      "mask_sha256": "d44e8162a5a30223bf0e63dac52687c80baaa5cbcd7d0934aae45ca52ed71be0"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/94fd45955d19.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/006.JPG",
+      "truth": "defect",
+      "mask": "test/defect/94fd45955d19.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "b81a85941ba79e2767f90bf712c6b6a09871dc960a78b1e7030aaae82d6c4320",
+      "mask_sha256": "4a02b8e5a4b445798a94dab2623731c285542f079f0c09309cc44cc2c6bcc591"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/966e8e050ab9.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/031.JPG",
+      "truth": "defect",
+      "mask": "test/defect/966e8e050ab9.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "8b7ebfd7420c3946bc78ed8632e79a557177c0d55277175cb45aa24255e229ff",
+      "mask_sha256": "b22c7270f2f8fd86dbe70a521c88f292da592a44b3ae05456c61b1c1bd2fad9d"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/99f9700d3573.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/047.JPG",
+      "truth": "defect",
+      "mask": "test/defect/99f9700d3573.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "780ca71c967832799575a1365c22fe884cbd8fa2f698c1b3392e5eee08115b13",
+      "mask_sha256": "80a5acd4fd5f5cf411f9dd50e340acf0e750b0d8d1fd9be64611e58e6896c873"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/9ae00c031163.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/076.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9ae00c031163.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "914bce5b250e3928e16f147374f8e55629caf63082a972ce5cf773e0c0676783",
+      "mask_sha256": "e43c4893df9e886edc401f6db6c8ef58626769ce995ae1d4818b37b66ff481e7"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/9af3a99256de.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/049.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9af3a99256de.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "ce697f14ebf94ff7ab68aafd1c0fd033893021c53504051de8595a2a952dbafa",
+      "mask_sha256": "090eabd14470e60feeaa2815394c380f96cdddc06073053e54cf459fe564a07c"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/9e504dd126b7.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/068.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9e504dd126b7.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "3ce0f3e42125d6cc3a08e8c9333cd9c7d3075c504ac41cb88fa58f5bc7752a67",
+      "mask_sha256": "b189d19712ff56293a4c1ba775941a778573c689cee1eef1c0f2ba1a7f4aae39"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/a5d21af8fa8b.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/056.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a5d21af8fa8b.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "87b3161d7f9e7d318610d841b8917ce370f2a49783594646b6396f9c83cbacfb",
+      "mask_sha256": "6117e7f78660e34fd0f4fb34fa8bfa90f862ede847fcf132799872d8e8c43841"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/a7176505f648.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/021.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a7176505f648.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "9d9ef290f8a3b70806fa8cfdb443cc826a712bf814695ccd10e6235bf97442e5",
+      "mask_sha256": "2ba7149359c53ec51cbafb8a545f37bd2eb8b1a508e68b1f39e817fa8ea4e339"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/a86f1c44eb00.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/048.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a86f1c44eb00.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e69dfd1fd8e12537fd45955109f4309100da4a327c3c20b5bdbff2fd0ede1f78",
+      "mask_sha256": "58efee042fde0ecb4e2f1775620edb4585589e9ca3314132f87e801d841dee82"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/ac2f0c9ba45f.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/035.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ac2f0c9ba45f.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "fc7654bb37811246aba72b99656b5bffb0791e490246dec337c5edce6ff02371",
+      "mask_sha256": "77150c190c69ed19e742a361151d821eee8e9e1637cc6f9f61b24c244541fc6e"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/b0c4633d2a85.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/065.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b0c4633d2a85.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "2e75e13a34c8921e5f8c786d46254793747cfe662e192d7f0fea44051c19349d",
+      "mask_sha256": "b0c413b611ba305e0cf3db4a20d60cd824a5621268ba53cfc442e8a3ad4b24ae"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/b18a3dca2bb6.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/020.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b18a3dca2bb6.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "9615ceccb567682c8b69fa87bea18b6bee42f195eb3c43bea836ace7bc47cd9a",
+      "mask_sha256": "93ed21da48226914a8f24b21862662b0204538d1b4fbe586128ff613a78ea67a"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/b4c612d4bd3e.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/090.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b4c612d4bd3e.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "c3a9e70314569e89ac5cb5e96e8db1396cb641f39d913238d6c427806d44c535",
+      "mask_sha256": "7c013820d683f8730bdba6a22c41d522f2ca5f6516f97e2018cab282a1452a01"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/b55d92af9d28.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/050.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b55d92af9d28.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "42fed712555376761b8c14182c0aa99cc6a307a3d0d06864ecb34f413261d60c",
+      "mask_sha256": "19ed9942f4e751f727197c94d0abea3903762b4ad5e5acc0666595d441e3fc16"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/b6027b4e99aa.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/054.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b6027b4e99aa.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "65f4be0362b2ca3fae482efa598fd409c38fb7665f71bb0f1101a6c9a0c6acaa",
+      "mask_sha256": "862a8a6860aed578cff25dec0d355fc9e57b2e3bd39e6a3b130208578272f459"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/b9d57ebc9fa9.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/004.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b9d57ebc9fa9.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "7e4273f341bf58d008036ac9f187d4835ea628560e597872f95c34b1e3bc292f",
+      "mask_sha256": "abf88151f9602b995fba59bbed042f3a102b9dd91afcf52ab8e5125b01840ba3"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/ba8127768885.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/015.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ba8127768885.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "00831be0b21b0f48f9c09950caf0811e0fa245e229ad548fda3b8008fcfa77f8",
+      "mask_sha256": "3b8a05c4b88a4ae9ea7e7bb98e9c1128583e09067b6a8de16d03640967c6d92e"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/bab184d57219.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/070.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bab184d57219.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "085bf1931c80651ce31c066b7415e9e41bd93a153eca5c875204280d0f1ec4ee",
+      "mask_sha256": "c829d3aa3700359fa4423570de09a79b4f5e83eb000052e97d334c4c80387ec3"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/bcd21e6f5371.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/041.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bcd21e6f5371.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "b77823a8c8ae83f3ffaa046b0b081c34addc03a930ff5bc5d78b98dad4754437",
+      "mask_sha256": "406bcac60794597c24b91219a39101f8e38ce95fa0db239790a37a6d24d6d340"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/bce969e2213c.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/099.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bce969e2213c.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "2714d0b0e4eee98f8e4419c8f7f4b476469d7b207d219308cc9b6c57dcb740a6",
+      "mask_sha256": "c5db2677c200600c68ba2c9c903e75319bb14913606395095988bdff8dd93e29"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/bd42c9ad2658.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/092.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bd42c9ad2658.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "9224d618fea6d292ca9c4f959303751304d32a63a2cd56465534a2f15452fb54",
+      "mask_sha256": "04a13d8fe4d01241121117207f2692434c0d0d5511743f0033f84c1bd59596ef"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/c1d5ed188201.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/088.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c1d5ed188201.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "cf3a3d78b9f97639927063ffdd832b2b9beb2e7c7dc5cb25b12ecade4ad60762",
+      "mask_sha256": "e895e43ac0f6cc92f033e93f8811691a14d56170d5d80eaecc853a076ea18824"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/c72e12e0a2cc.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/009.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c72e12e0a2cc.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "b507be60980e0ea3fdd190b40ada3a34e8156014bf4009f846a85b0d4144d874",
+      "mask_sha256": "1d84303762273327d098f0c84009653f8c4d0272ecc07b66edd5cd75ff8fcc6e"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/c77f1445fc13.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/058.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c77f1445fc13.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "aee76fb8b46988be09be5958cba31785124377041c96e59472552f8ae88773ef",
+      "mask_sha256": "56ffa929314812c9aac1b96df92c1d5910c3c2e43474d9dc918920bbbbc12d36"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/ce105ffc8025.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/055.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ce105ffc8025.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "51c61c33f78c060c638a401560950116a50015f7aa823139f3f335af793e9b6f",
+      "mask_sha256": "f5efae086a8087f470dd2207c32c7b763fa706d3339aa747ae0709a48e4402d7"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/cf2be764fe03.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/082.JPG",
+      "truth": "defect",
+      "mask": "test/defect/cf2be764fe03.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "3ab16eea64147181e8d950da802ca0d8181838f6b08f3b77fb74dfbf9cce3a21",
+      "mask_sha256": "1e6a826cebb912728148340d44e4b720e8365e228fabaca9d826fce0540eb078"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/d1d47f0277b9.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/074.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d1d47f0277b9.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "8765af5e09c593b0fd56d1f5100e66d641a7e8fd294673dfa714aec58a820823",
+      "mask_sha256": "b1753acde9b62cd60080d7e40c1e92a5678a8054fc83525affa030a096b9d7e8"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/d36a31e5ccf1.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/096.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d36a31e5ccf1.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "f6ab9b92c6df04961f07c9ca1865736360f1b435cebf1f5fabbbe109a0034439",
+      "mask_sha256": "87d58edc3730b5e2ab7cec33aa35589c545c0e799225a3b4db3c488c14b713c4"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/d5cca1e37db9.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/038.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d5cca1e37db9.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "f0f1bd1c13831abb4a85936dd68541d72465cd9e4ee3bb7356b8c482db573ece",
+      "mask_sha256": "58717e9a3c678150b90258ed1fba0b45ff5a6893910eff293517875657f2b585"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/df944e0104d0.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/032.JPG",
+      "truth": "defect",
+      "mask": "test/defect/df944e0104d0.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "e2d478026faeb2436c97d55adf37db0a96ddafcca630ff1af604e3557946b691",
+      "mask_sha256": "656a19cc2b68decfdc374976f20cac2afd79247b232b8e616e7391caa0fe62f9"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/e27d467f6b4f.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/053.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e27d467f6b4f.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "1f490f56a701b58080fc5af12e2a7ec901e61b46ac2d98d1edccc78d50db1d2b",
+      "mask_sha256": "ad814041e49147ae8a9d3726bda108e835ad3ef5374eec7929fabbf87a68b96c"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/e81cb5412cc9.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/034.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e81cb5412cc9.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "0af3af1b6af3f46de86317a5efc27a6fc1be1a55faf05a9cb08d4cb7b287a22d",
+      "mask_sha256": "e0240f7d90a2d18280603cb05e12f7257a3a0bdbd1f6f69b73bae21f76787d96"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/e8b369025cd2.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/062.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e8b369025cd2.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "8c5e1096fc23386468c52a2e5b8453d829dd5a3dfc9b3ec824f78f4d1dfc7064",
+      "mask_sha256": "c7446ca7226a05400d75703ea39ba7c457982bc32de3ae8ff24a6916af666272"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/e9885e4aa4d9.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/067.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e9885e4aa4d9.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "68818c27ae66bcd4aee993b0bb19cf12226efb77e54114ac4af69295f44df886",
+      "mask_sha256": "e7af476716ccd516f796eb7af8ce14be6e6cecce9631d4763e1fcea552c480d1"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/e9e7b581d8c3.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/013.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e9e7b581d8c3.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "3328d59953cbb9ed64c24ab5a1e9053613e4cb349549785196aa7546e4ce6e43",
+      "mask_sha256": "eac3b5d59c820ddcae8c3e40f945bdab074d6ff98d2fb9e6b76eed5c9bb1f55c"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/ef2624029924.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/061.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ef2624029924.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "1a0749f79e85a552d78da9ca9d3b04bf788d5d87d483b62658841a9529ae7831",
+      "mask_sha256": "25aa34acf3b4c18bba487136d5744bc8cac6a18749011b1cded5f1e48d576075"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/ef32e682a4d7.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/043.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ef32e682a4d7.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "85068e102eb56f46bf5e67355e8e1321f2140458764ae8facea516c0a8adc834",
+      "mask_sha256": "6628ed4f85dfb0175fac45be1072b17466066489f5b7a9f60e0e0c224fffb29c"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/ef95f204efbd.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/093.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ef95f204efbd.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "a930873aae6d225aad123d8079b750e3669cdb3e3056c7bd3d4e3d5201fc31c2",
+      "mask_sha256": "4619238271620311b5204c87b61c2c5736dcb0b6a12f1b294e6ab333f4580f97"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/f4ed1ccd6abe.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/010.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f4ed1ccd6abe.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "a0b0c3b9b754bfd769b60e3b32eba021d4950bfd1e0ea1eb5ff9b0bcb916c4db",
+      "mask_sha256": "164692bfbb0d77bae5f505fbb906257659c58849819431c43b840bdfa5d68ec4"
+    },
+    {
+      "product": "chewinggum",
+      "role": "test",
+      "image": "test/defect/fa4f06f26552.jpg",
+      "group": "chewinggum/Data/Images/Anomaly/027.JPG",
+      "truth": "defect",
+      "mask": "test/defect/fa4f06f26552.png",
+      "family": "chewinggum",
+      "shape": [
+        1118,
+        1342
+      ],
+      "sha256": "97e7c5d9177751241147ebdba09ae3b4e5bc86bd3eec2ea719c79b22f99e44bf",
+      "mask_sha256": "93ab884c4c835d662abe1a5a7d9f6b6542e30640c7cb76dd6d0a4c68b607f701"
+    }
+  ],
+  "calibration": [
+    {
+      "image": "validation/good/0c89fa01338c.jpg",
+      "scores": {
+        "coarse": 0.17021101649578024,
+        "one": 0.2820095790595543,
+        "bank": 0.24280986980330654,
+        "fusion": 0.12834657315255665,
+        "relative": 4.246454977407688,
+        "adaptive": 4.302595720058534
+      }
+    },
+    {
+      "image": "validation/good/0eb30c674cb4.jpg",
+      "scores": {
+        "coarse": 0.14537864505517772,
+        "one": 0.22943388670682907,
+        "bank": 0.14433583653554682,
+        "fusion": 0.11697742256631212,
+        "relative": 2.397278519665323,
+        "adaptive": 2.433753150265391
+      }
+    },
+    {
+      "image": "validation/good/1c81396694d0.jpg",
+      "scores": {
+        "coarse": 0.12458960502976324,
+        "one": 0.16846269505416475,
+        "bank": 0.1210233202067817,
+        "fusion": 0.1021602819787293,
+        "relative": 2.298671203415568,
+        "adaptive": 2.457472686360522
+      }
+    },
+    {
+      "image": "validation/good/2097e83c627c.jpg",
+      "scores": {
+        "coarse": 0.14768283459834936,
+        "one": 0.18448054572431052,
+        "bank": 0.12921298595099914,
+        "fusion": 0.11013721633793377,
+        "relative": 2.4217827661735254,
+        "adaptive": 2.587835250831232
+      }
+    },
+    {
+      "image": "validation/good/245c4cd7ee5a.jpg",
+      "scores": {
+        "coarse": 0.1448186926725434,
+        "one": 0.1637684933659507,
+        "bank": 0.11417964623286957,
+        "fusion": 0.1058569717697981,
+        "relative": 2.347086847555347,
+        "adaptive": 2.4346683534180245
+      }
+    },
+    {
+      "image": "validation/good/31ea00ffa3a7.jpg",
+      "scores": {
+        "coarse": 0.14545281785653857,
+        "one": 0.1617703503224908,
+        "bank": 0.1075791622080454,
+        "fusion": 0.10118743014044879,
+        "relative": 2.091095283990953,
+        "adaptive": 2.3102553879342427
+      }
+    },
+    {
+      "image": "validation/good/36a73018ab22.jpg",
+      "scores": {
+        "coarse": 0.13554527147150622,
+        "one": 0.16936888336771871,
+        "bank": 0.12268114321660704,
+        "fusion": 0.10478123191108064,
+        "relative": 2.5021063932558385,
+        "adaptive": 2.5082263205109574
+      }
+    },
+    {
+      "image": "validation/good/377ea0d4bed0.jpg",
+      "scores": {
+        "coarse": 0.11960375272646183,
+        "one": 0.19181851270358738,
+        "bank": 0.1498441039698153,
+        "fusion": 0.11771262250840664,
+        "relative": 2.933088788172094,
+        "adaptive": 2.933088788172094
+      }
+    },
+    {
+      "image": "validation/good/37c4497c46c4.jpg",
+      "scores": {
+        "coarse": 0.12108506616659281,
+        "one": 0.1590432922651128,
+        "bank": 0.11766428386837971,
+        "fusion": 0.10399142421055131,
+        "relative": 2.232234518702437,
+        "adaptive": 2.232234518702437
+      }
+    },
+    {
+      "image": "validation/good/38f710f0d1f2.jpg",
+      "scores": {
+        "coarse": 0.15211519707993762,
+        "one": 0.1655621012536491,
+        "bank": 0.12487248440341252,
+        "fusion": 0.11799353579195535,
+        "relative": 2.1918895099221207,
+        "adaptive": 2.230398650576429
+      }
+    },
+    {
+      "image": "validation/good/3f5563202893.jpg",
+      "scores": {
+        "coarse": 0.14797561806513043,
+        "one": 0.18180364997285167,
+        "bank": 0.11331661427166403,
+        "fusion": 0.11807193638893163,
+        "relative": 1.9017546743881413,
+        "adaptive": 2.052526386772714
+      }
+    },
+    {
+      "image": "validation/good/3f5ffad74e5a.jpg",
+      "scores": {
+        "coarse": 0.1529820742221867,
+        "one": 0.21140517785054883,
+        "bank": 0.1706858769786067,
+        "fusion": 0.1332528306307589,
+        "relative": 3.177664106938897,
+        "adaptive": 3.177664106938897
+      }
+    },
+    {
+      "image": "validation/good/4c409e4ff9f3.jpg",
+      "scores": {
+        "coarse": 0.16562552550217,
+        "one": 0.17400090232854937,
+        "bank": 0.11775407299581098,
+        "fusion": 0.12214864690492792,
+        "relative": 2.2922065810459418,
+        "adaptive": 2.5254412351585014
+      }
+    },
+    {
+      "image": "validation/good/568df1ae8018.jpg",
+      "scores": {
+        "coarse": 0.145412365837795,
+        "one": 0.15022114982328763,
+        "bank": 0.11610271518186825,
+        "fusion": 0.10646438516858148,
+        "relative": 2.2223839069285045,
+        "adaptive": 2.442226007217314
+      }
+    },
+    {
+      "image": "validation/good/637d0cd54b86.jpg",
+      "scores": {
+        "coarse": 0.13235041312873363,
+        "one": 0.15518006328039052,
+        "bank": 0.10247283760549092,
+        "fusion": 0.09755233120990962,
+        "relative": 2.061327453066663,
+        "adaptive": 2.1539737436829545
+      }
+    },
+    {
+      "image": "validation/good/6d2b028a0f6a.jpg",
+      "scores": {
+        "coarse": 0.12378765229226613,
+        "one": 0.14591114459241308,
+        "bank": 0.10615057575448257,
+        "fusion": 0.09813244649913253,
+        "relative": 2.0988721811189883,
+        "adaptive": 2.1068629629728273
+      }
+    },
+    {
+      "image": "validation/good/7057d8c013fb.jpg",
+      "scores": {
+        "coarse": 0.15123482257491205,
+        "one": 0.16920208903711018,
+        "bank": 0.1188262364395508,
+        "fusion": 0.10994220197927661,
+        "relative": 2.113956932614489,
+        "adaptive": 2.1175084041386114
+      }
+    },
+    {
+      "image": "validation/good/745bbbf6b20f.jpg",
+      "scores": {
+        "coarse": 0.177399058985274,
+        "one": 0.16111081602369867,
+        "bank": 0.12521462019805502,
+        "fusion": 0.1331475683283515,
+        "relative": 1.997874906150306,
+        "adaptive": 2.048563815471603
+      }
+    },
+    {
+      "image": "validation/good/7630c3364ea7.jpg",
+      "scores": {
+        "coarse": 0.17747647687792778,
+        "one": 0.20106314068160405,
+        "bank": 0.13644948579007532,
+        "fusion": 0.1258709794137536,
+        "relative": 2.254215922297501,
+        "adaptive": 2.4836402230146453
+      }
+    },
+    {
+      "image": "validation/good/7770e2f8ddba.jpg",
+      "scores": {
+        "coarse": 0.15824134965858808,
+        "one": 0.17657695201838888,
+        "bank": 0.11165742907763981,
+        "fusion": 0.10587813550742661,
+        "relative": 2.326218802754472,
+        "adaptive": 2.5898697943222233
+      }
+    },
+    {
+      "image": "validation/good/777eda401619.jpg",
+      "scores": {
+        "coarse": 0.16518560488049577,
+        "one": 0.14695026770960995,
+        "bank": 0.11785593465334032,
+        "fusion": 0.12168081177443993,
+        "relative": 1.9765615281535358,
+        "adaptive": 2.304277539253235
+      }
+    },
+    {
+      "image": "validation/good/7b44f20127f3.jpg",
+      "scores": {
+        "coarse": 0.14452695092413484,
+        "one": 0.21328251499955247,
+        "bank": 0.12099587880983585,
+        "fusion": 0.11276232946391512,
+        "relative": 2.467176289093204,
+        "adaptive": 2.4678027077419
+      }
+    },
+    {
+      "image": "validation/good/7b84ef6d14fe.jpg",
+      "scores": {
+        "coarse": 0.15318043021167196,
+        "one": 0.18273573913952199,
+        "bank": 0.14449194119107434,
+        "fusion": 0.12841637800561218,
+        "relative": 2.5293374475909443,
+        "adaptive": 2.613683185926298
+      }
+    },
+    {
+      "image": "validation/good/7e42a5162ec6.jpg",
+      "scores": {
+        "coarse": 0.13761182792666482,
+        "one": 0.15640990072634162,
+        "bank": 0.10320258167822187,
+        "fusion": 0.10234273343188006,
+        "relative": 2.1783476442825505,
+        "adaptive": 2.240769706121305
+      }
+    },
+    {
+      "image": "validation/good/7fe1c6d6ed60.jpg",
+      "scores": {
+        "coarse": 0.13364055493801105,
+        "one": 0.1617352861638476,
+        "bank": 0.12493249810323483,
+        "fusion": 0.1011316817617271,
+        "relative": 2.3872469343790192,
+        "adaptive": 2.4282000210227035
+      }
+    }
+  ],
+  "thresholds": {
+    "coarse": 0.17747647687792778,
+    "one": 0.2820095790595543,
+    "bank": 0.24280986980330654,
+    "fusion": 0.1332528306307589,
+    "relative": 4.246454977407688,
+    "adaptive": 4.302595720058534
+  },
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "resolution": 128,
+  "paired": false
+}

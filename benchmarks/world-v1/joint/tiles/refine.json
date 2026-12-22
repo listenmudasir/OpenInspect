@@ -1,0 +1,110 @@
+{
+  "study": "5f6fe0dd5bf3a607ca9a276a815bf0b1c7dd5c216baa5b73f821578e93af0af1",
+  "method": "bank",
+  "checkpoint": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "records": [
+    {
+      "image": "test/good/exp3_num_39447.png",
+      "changed": true,
+      "ms": 268.988607916981
+    },
+    {
+      "image": "test/defect/exp3_num_116541.png",
+      "changed": true,
+      "ms": 263.24552204459906,
+      "before": 0.30293159609120524,
+      "after": 0.25770308123249297
+    },
+    {
+      "image": "test/defect/exp3_num_136351.png",
+      "changed": true,
+      "ms": 267.99977105110884,
+      "before": 0.3694176491604144,
+      "after": 0.8941504178272981
+    },
+    {
+      "image": "test/defect/exp3_num_148977.png",
+      "changed": false,
+      "ms": 277.77827018871903,
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "image": "test/defect/exp3_num_155360.png",
+      "changed": false,
+      "ms": 269.68825911171734,
+      "before": 0.027475592747559275,
+      "after": 0.027475592747559275
+    },
+    {
+      "image": "test/defect/exp3_num_186885.png",
+      "changed": true,
+      "ms": 273.0799429118633,
+      "before": 0.11517925247902365,
+      "after": 0.11715160796324656
+    },
+    {
+      "image": "test/defect/exp3_num_249637.png",
+      "changed": false,
+      "ms": 260.03256579861045,
+      "before": 0.6673984632272228,
+      "after": 0.6673984632272228
+    },
+    {
+      "image": "test/defect/exp3_num_284520.png",
+      "changed": true,
+      "ms": 260.0147440098226,
+      "before": 0.23963868225292242,
+      "after": 0.2429193899782135
+    },
+    {
+      "image": "test/defect/exp3_num_32171.png",
+      "changed": true,
+      "ms": 275.35577095113695,
+      "before": 0.6678966789667896,
+      "after": 0.26359832635983266
+    },
+    {
+      "image": "test/defect/exp3_num_33395.png",
+      "changed": true,
+      "ms": 273.39466102421284,
+      "before": 0.0015037593984962407,
+      "after": 0.0005
+    },
+    {
+      "image": "test/defect/exp3_num_36246.png",
+      "changed": true,
+      "ms": 274.15194106288254,
+      "before": 0.4208860759493671,
+      "after": 0.4176829268292683
+    },
+    {
+      "image": "test/defect/exp3_num_3710.png",
+      "changed": true,
+      "ms": 270.9317859262228,
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "image": "test/defect/exp3_num_4978.png",
+      "changed": false,
+      "ms": 272.2944039851427,
+      "before": 0.016772269847185987,
+      "after": 0.016772269847185987
+    },
+    {
+      "image": "test/defect/exp3_num_51711.png",
+      "changed": true,
+      "ms": 279.52017402276397,
+      "before": 0.2698412698412698,
+      "after": 0.2170212765957447
+    },
+    {
+      "image": "test/defect/exp3_num_98116.png",
+      "changed": true,
+      "ms": 279.1039668954909,
+      "before": 0.27931596091205213,
+      "after": 0.2991107518189167
+    }
+  ]
+}

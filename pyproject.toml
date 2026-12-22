@@ -12,6 +12,7 @@ requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9,<5"]
 
 [project.optional-dependencies]
+foundation = ["torch>=2.5,<3", "torchvision>=0.20,<1", "transformers==4.56.2", "safetensors>=0.4", "sentencepiece>=0.2"]
 gerber = ["gerbonara==1.5.0"]
 learned = ["onnxruntime>=1.20,<2"]
 cameras = [
@@ -21,6 +22,7 @@ cameras = [
 uvc = ["opencv-python-headless>=4.9,<5"]
 
 [project.scripts]
+openinspect-world = "openinspect.world:main"
 openinspect-pilot = "openinspect.pilot:main"
 openinspect-localize = "openinspect.localize:main"
 openinspect-compare = "openinspect.compare:main"

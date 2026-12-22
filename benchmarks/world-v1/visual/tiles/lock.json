@@ -1,0 +1,2074 @@
+{
+  "version": 1,
+  "backend": {
+    "device": "cuda",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.56.2",
+    "hardware": "NVIDIA RTX A5000",
+    "models": {
+      "facebook/dinov2-small": "ed25f3a31f01632728cabb09d1542f84ab7b0056"
+    },
+    "adaptive": true
+  },
+  "normal": "",
+  "defect": "",
+  "alpha": 0.05,
+  "roster": [
+    {
+      "product": "tiles",
+      "role": "reference",
+      "image": "fit/good/exp3_num_10448.png",
+      "group": "exp3_num_10448",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "84a49838227dac5b238b29a6dd7526ee4bfc0a2bf6743f7a366b010e16037376"
+    },
+    {
+      "product": "tiles",
+      "role": "reference",
+      "image": "fit/good/exp3_num_106186.png",
+      "group": "exp3_num_106186",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "18f7ba38a1d95988c196b68e8e84985310acc22a992335a0b70c25dfc8e050ec"
+    },
+    {
+      "product": "tiles",
+      "role": "reference",
+      "image": "fit/good/exp3_num_10945.png",
+      "group": "exp3_num_10945",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "06878df6da37b1f22fdb068cfdb671e7ec1e55f8592e9d4635a9891a94a22557"
+    },
+    {
+      "product": "tiles",
+      "role": "reference",
+      "image": "fit/good/exp3_num_114419.png",
+      "group": "exp3_num_114419",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "7a21e7c5a67ccdc7d413e06689d79aa4a5c76f54f7fbe66ff3d1b24be4f16a3d"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_110136.png",
+      "group": "exp3_num_110136",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "769db1e391f053cd9631ef4fe97649faabf5aed83e432ebc9e894f5fccf05be5"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_11304.png",
+      "group": "exp3_num_11304",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "0cd1706204b504746427d53176798bcf6cb3eef5bd1e4407e0cd62ad9393de3a"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_116991.png",
+      "group": "exp3_num_116991",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "c11df5cf1b4bc67327e907a0152a09f8f0d54d775cf53770d877aaa947fca856"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_118911.png",
+      "group": "exp3_num_118911",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "0d321d25fa33e8808bc5ac46d8c45b89792ee2a0f35263c03473644be1b2135b"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_154595.png",
+      "group": "exp3_num_154595",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ee0838e1e93accdf2310cf1769ac7ec51da838dfc9fb1b765141a926a04efdcf"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_165409.png",
+      "group": "exp3_num_165409",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8668c95a0205b8c9719b014a2c1b3474f9d5b09c46e917c8c43299d884590854"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_180885.png",
+      "group": "exp3_num_180885",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "c2efa0069a2b244f0cfad91062d4938c2867e12ce37728c1dfe449c7fe7b468c"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_183846.png",
+      "group": "exp3_num_183846",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d79cedb41d95373d0ccc6c7333af8588373304ed6a69483aa30f339be67d1109"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_187556.png",
+      "group": "exp3_num_187556",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "e7b04de942a81dee033d29b784e380799bda87e3f34927455aba6c0bdeb36815"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_193139.png",
+      "group": "exp3_num_193139",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "c301512e08f6fdbf91f6a78555d2344572ed454a28c0939cb57c9dcf5fac0489"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_246338.png",
+      "group": "exp3_num_246338",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "e18f0b9a71937d4b4390163216dbf71ef5fccf2900f8f2cb4af9ad502ce5f17e"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_256305.png",
+      "group": "exp3_num_256305",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8636418863a6bb8a4f678b17012229a4393d1a839330e7c1c975bd899c70b26b"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_262246.png",
+      "group": "exp3_num_262246",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "4b149c47f2c066aec4195bbad8dca247c7c42cc437f57910b8bec1eb46c9e06a"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_263864.png",
+      "group": "exp3_num_263864",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "29d2f8655bf67ed683678356bec13f18a6833e324118f74b50ad742478936b42"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_2642.png",
+      "group": "exp3_num_2642",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "341059692d7640b21d9f910e5e3eb00fc845c4d8ce6d914d0cacec2c52430aba"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_266316.png",
+      "group": "exp3_num_266316",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "476ac70ea9af6516b481bf6e90c6f99038accb849b6e987b07dac234d6fe1fd9"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_269668.png",
+      "group": "exp3_num_269668",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "2e44a55871f58db01e1850e6fa7d0d1f8574828dfc6130ad22c6639cb54995fb"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_275407.png",
+      "group": "exp3_num_275407",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "566db9e7e9d249237c1a117ebb1501e27dff849e73fed9b7fa79c83220c88ae3"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_279122.png",
+      "group": "exp3_num_279122",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "722be31b406cfa99d54cfebc875a0aa538fb35c7aafb2f0e335862d8433b1c3f"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_280977.png",
+      "group": "exp3_num_280977",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "09c4b9f541221f36cda97408d79fdbe601e6502beb37400b1aba776c47bcae19"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_292124.png",
+      "group": "exp3_num_292124",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "3e51eab65f3ffe573aca4f137aa59da5250a64d55755d12d7d819f5420d80dbb"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_293289.png",
+      "group": "exp3_num_293289",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d7260352496e10521430fea3f4039ad4e12285d194a30d50eeeb86dc3020b7b1"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_293742.png",
+      "group": "exp3_num_293742",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "02ca46d23a91c403af9f6f0fe2a90f567dd0c9eb37033ad878910a2ea1c8e069"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_299758.png",
+      "group": "exp3_num_299758",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "76f1378ef59a02da4c0ad1881a6efca06c4154c597edf3cb686e435028417ea2"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_301511.png",
+      "group": "exp3_num_301511",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "4520e39a922d0a07a1262cb403c689f5e152ad19beea53a5b860cefa6c1a238f"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_309379.png",
+      "group": "exp3_num_309379",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "0747dfb41b1c15d74e24e22bd8100cabd5eb54705d89d75d82d66a6c339e5766"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_309681.png",
+      "group": "exp3_num_309681",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "a2da53e4eb882db83fad137f5d7e7609f073d9cfee1755ed8b2b2136bee46ae7"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_31138.png",
+      "group": "exp3_num_31138",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "bce0c66bc26bd6ad71fbf68f9476cb377b2b260fce8a0d194502f06e1fb40811"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_316726.png",
+      "group": "exp3_num_316726",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d410564bd3cb718014c11a5a7bc4d45ef488c6086f857d97ca4827089693d40f"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_320486.png",
+      "group": "exp3_num_320486",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ce36b90cd1655a00a8aa0ee4bd333844cee520b643dca10a9b8c297e3e9ae81e"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_321466.png",
+      "group": "exp3_num_321466",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "89dd3e09a084930585ee7d3401c0ffd21ca71a7152ade20293bcba7208ef97eb"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_331190.png",
+      "group": "exp3_num_331190",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "13645034a8a8dede6936cfa595984b040486ae3b79b563041d3526fe59bef3a0"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_349856.png",
+      "group": "exp3_num_349856",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "20e178a76ce050f3593fcc1334d421721d8ef500e13daeb4eb4a1d2c4500608c"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_43853.png",
+      "group": "exp3_num_43853",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "9982a4d421be38bd8eb6f55dc6405e6cd26bdf0c16138009b59528ac17897f35"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_50415.png",
+      "group": "exp3_num_50415",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "0ba1959b84c00fb72b0bb029e3f7c1d7b4829191513b8899e46615a5b6a5a41c"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_51112.png",
+      "group": "exp3_num_51112",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "9f9590207a55e9f13515eec0cd0ed17873627fd170e80a0a82218d6a85ed97e2"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_61338.png",
+      "group": "exp3_num_61338",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8737c6bfc1017e2d5627bf45b1cd57530ee16bf1816137bed3ed95078a2e005c"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_68398.png",
+      "group": "exp3_num_68398",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "45ca2b065923f38f335111b1f0c9b387071fc1c6feab71638e69cecc7a62f8e9"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_71224.png",
+      "group": "exp3_num_71224",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d250c9f35f3fcfec07865367580326e5c7f2df6c1436b7cfee20fc6a64919773"
+    },
+    {
+      "product": "tiles",
+      "role": "calibration",
+      "image": "validation/good/exp3_num_913.png",
+      "group": "exp3_num_913",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "1c226bd86a4ce95885b8bcc1aa272c730dd010242d56d820f61323b2034331ca"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_10215.png",
+      "group": "exp3_num_10215",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "11dc9e42b16f174c243cc38ec370fe02a65e98f54b330808836660a3f67e733a"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_106779.png",
+      "group": "exp3_num_106779",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "79db1ba1e0ad38967f39143e83682fa8234b8ca26763a14eabaf06ff47e11cde"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_116299.png",
+      "group": "exp3_num_116299",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "1a7486e6849b8793e47ca684efbbb7fafe082a86324a6c7371ac94a57e3a6ab9"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_127677.png",
+      "group": "exp3_num_127677",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "c39bb5360a407c355b8ec4ea771f5a2464cd7ebe79ea3930599cf0a7b924f787"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_144210.png",
+      "group": "exp3_num_144210",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "cb111d3407acd05cfc5c0dda24add39cd422ca63d4f216347d42fae346c1644e"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_166221.png",
+      "group": "exp3_num_166221",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "14a9e8bc1c850823e09b3163d00acf25899a469d104095d9bd1430f390c32db8"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_177963.png",
+      "group": "exp3_num_177963",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "25ebb08b2b79d6ed28126feb20de8d860a5ddfc6e1af22247e97e2219abb72fc"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_178510.png",
+      "group": "exp3_num_178510",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ab0975a09d2b9b22e5350c9047a31666fa02c5347ec1299a509d0d9523ccbcf4"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_180350.png",
+      "group": "exp3_num_180350",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ac378c007c411b3661db3a0e3d385e0243000365550d00948705c07420a4caf3"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_18185.png",
+      "group": "exp3_num_18185",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "bc243e06bad2e34aedd597b9ce6ad230df61a969c7b8c622f75956081b5b19be"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_183198.png",
+      "group": "exp3_num_183198",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "dfe34ccd24073c7b02d854a1713618f8099f531be6a1d274e6fec581c989e821"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_19753.png",
+      "group": "exp3_num_19753",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d9d385d8538570085b495b17d0e07f4328344b2782d945469ab9abfeaec14025"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_240077.png",
+      "group": "exp3_num_240077",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "332c7151d7570e1f859eccdc3c423ba41c33cfde6b9d0ebd34120107c3f91dae"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_251473.png",
+      "group": "exp3_num_251473",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "6286f8af096054808e4823549fea1023366d3a47270bbc8b2141e66d0e638762"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_257158.png",
+      "group": "exp3_num_257158",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d421e031987942faae7f87d68f4c3515808cbca06f26d4cebadf41de063deaa0"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_260963.png",
+      "group": "exp3_num_260963",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "9ece80bd7691448757459457d0686799f1e3767ffdb32f6bbbe97ae1911497f6"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_262674.png",
+      "group": "exp3_num_262674",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "f9a6efbcdc5c5834bbf7db72e47fcb4a7b706dbb9b2711dc80116e93b79792bc"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_264225.png",
+      "group": "exp3_num_264225",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "eab7887f20b29d2199e6a09ba2a3413bfb135dc7f0bc8049c0ecc2410954a597"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_266831.png",
+      "group": "exp3_num_266831",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ba69ab4e8d243b64ce3b41454dbcc09db217f8a3513a37921c4b30a2782b9f56"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_278595.png",
+      "group": "exp3_num_278595",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "7c1fcc17b8fe41ed8c3cb05bf82b3dd9c67367580f1bebe5d88ff74efa40f263"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_280246.png",
+      "group": "exp3_num_280246",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "07798877cfb07b68fc6d1747dec48391f46342b27cfe64e4e9cfe70a11ba912e"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_282911.png",
+      "group": "exp3_num_282911",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "3d3d95c2f9e999b228919fe996b87001a4bad39e7c1ad786cc29368c7f751378"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_286265.png",
+      "group": "exp3_num_286265",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "bd62feb6c9873ed9b3dfa22e07ec0676edad4ed757fe06fc3c53015263230577"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_296668.png",
+      "group": "exp3_num_296668",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "f7d4e081a4595d66b15ed58ec3b757a45feaedb81dd102edc3f05398686f7661"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_297311.png",
+      "group": "exp3_num_297311",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "eea8b132c25a769730c3a358d5545cbbc8f43af35fd7e957448138fa5df041ac"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_304701.png",
+      "group": "exp3_num_304701",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "75a9ea21bf5596fe0d32e32268c2cad9f93a830dd8fe02b7fd95676fee853133"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_304882.png",
+      "group": "exp3_num_304882",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "3b17faa4f1cfb0b348de74ff965207c4791bc66b183a9b160976db632cea3463"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_306622.png",
+      "group": "exp3_num_306622",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8e566c9dcf4434d0f062224a0fc6e241196e00be36c5e0365006a1719bd78a47"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_311344.png",
+      "group": "exp3_num_311344",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d521723bc8ab8d34047ea4354b919adf83616f060bd6ee485b6eccad2ca82050"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_317925.png",
+      "group": "exp3_num_317925",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "72381120e81a1fd43afc2508cb8b1ee0839d1b4b23cb1b6e8c3381b8dfe8ee77"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_319456.png",
+      "group": "exp3_num_319456",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "878b73ac7e2a06d1de1741f7645ff426297275df1fff3a63a8120613c8d108e9"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_323352.png",
+      "group": "exp3_num_323352",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "814510c404ea7921142ad9af4dec45535d4dcc3a41648c72ac7e3c0d90d773e1"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_326938.png",
+      "group": "exp3_num_326938",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "75f7bf87d96342d88ab52009da47257253b053a4e8926b9722243238bd002475"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_34117.png",
+      "group": "exp3_num_34117",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8a1e1bc93e32ca2bd2d0fb2ff0775e5c46be26df6e5a0fb7f26bb643e040fb6f"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_351078.png",
+      "group": "exp3_num_351078",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "96dccf10e96205cc15a91f5ce710760b2c0e012aaa8fc9ce293eb047cc803802"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_351463.png",
+      "group": "exp3_num_351463",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "6518f11ce6f64398df25851b928669d2c85f40e2dd6ad46d2fcee3ae7062ddf4"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_3539.png",
+      "group": "exp3_num_3539",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "02ab8cf674917736a025f76ccb2ab6309ad8c7fcee629148941d4683a775724c"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_354417.png",
+      "group": "exp3_num_354417",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ddb00f2092f0b3b80278b3c6a59e52bbd212d7a67b597792cfe32bf17fe2336a"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_37278.png",
+      "group": "exp3_num_37278",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "9ba737aa3a8d3366a4afc580e8d77646cab4fb3b2eeb4f569b973ea9bef2a5f7"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_38023.png",
+      "group": "exp3_num_38023",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "84f87d27c4e48804b37faab5c614adc8e602b4ea85119e2a68e8114288098de7"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_3828.png",
+      "group": "exp3_num_3828",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ee5c2ce121c4594d5e6e50ea21994757ccd34c2a20bf45d792ca64cd2cfabdc3"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_39447.png",
+      "group": "exp3_num_39447",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "ed0e156235a9b8ab70a4d4419042801ce32b80cc21b3091669f95e6a39adc8b3"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_53038.png",
+      "group": "exp3_num_53038",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "a8e89733eaa041b843d8f2ce9a39084418bff4297cccde1786278200d5cd50c8"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_65031.png",
+      "group": "exp3_num_65031",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8c5d1036ebaae42c83bec166d41934d4442656a0fbeb46eef5b045132e7e1239"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_69845.png",
+      "group": "exp3_num_69845",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "80f00fa60d12ed0c8d1ae38771421bd0dbc19b5d065f4bc215ddddaf6e574e08"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_75119.png",
+      "group": "exp3_num_75119",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "5a82f809144939566414646626df7ac0b807d7cec18c67d752baf291bc36ced2"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/good/exp3_num_7899.png",
+      "group": "exp3_num_7899",
+      "truth": "good",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "9e65cedca3a2911980101931e7756c1766a1cc96c7ffc86468f8c0e303cd2c0a"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_105826.png",
+      "group": "exp3_num_105826",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_105826.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "092bea86182b138ff9d3a98d986c3bdd944978f44911e7e914774c2a8917ea41",
+      "mask_sha256": "36d32564ce0b4de48f11b49022eb32db6d119f99f9b3bd39dee7dcbeb850b619"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_116541.png",
+      "group": "exp3_num_116541",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_116541.png",
+      "family": "Crack",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "f559692bdfdb387cfd4cc286a665a689718c6ac94ec732f4878c57f99c25e5f2",
+      "mask_sha256": "31a53f892656b61099cbbe3e330e4abed96e192fa791c80187a1f4e9001837f8"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_116981.png",
+      "group": "exp3_num_116981",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_116981.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "364283389d5612447511b6dd257cee9a632005ef3f06ac5b002c268bef7c8b8f",
+      "mask_sha256": "e4e6c691c0e4dd5e52bbe0ec32148c7c983521737e81a3b3db7e486158264902"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_135593.png",
+      "group": "exp3_num_135593",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_135593.png",
+      "family": "Fray",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "a1cb6122b8584d07c7e183b7e1c336c75cd61062b7cbd341fa9be4601d53f98d",
+      "mask_sha256": "989092e19cc4fc98fab58511f4a69697ced867b8bd7df6ebfaaa24bc4f1e2219"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_136351.png",
+      "group": "exp3_num_136351",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_136351.png",
+      "family": "Fray",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "e998516d6cbc07d24e3b776c281b857bd1430d401a1e9f15b6634896e4a0a7d6",
+      "mask_sha256": "b3db85ba893d5365013d12e1d33ba367f63e6f9ce0b09bad4d1ff746120a9f5a"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_148977.png",
+      "group": "exp3_num_148977",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_148977.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "addbe03c4565c79c9e01d0b4e289dbb9903b5cfa03647ab8b17450d6f55e3e69",
+      "mask_sha256": "bb608bc5353c4d7b2eb0d10c23c7ecc01c893c34c5ce5e9be23473301bccd46a"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_155360.png",
+      "group": "exp3_num_155360",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_155360.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "2a990870f52fc6ad3a72351180bb2ed8d33d1210047cd52b93c161c56aff60ba",
+      "mask_sha256": "6abbca438ad8f59ed876266c8938f60bdc66d7d6a9b607ccd5a09613a857f0d1"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_172286.png",
+      "group": "exp3_num_172286",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_172286.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "fdde8b6f3a80a025802bf1fff287cc137835a62fe6c2b0298af48d7b7918db6f",
+      "mask_sha256": "8fbf909d720ba970b113ef2aa3114eec79e56089df7071ae9e5e10cbc36841ea"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_186885.png",
+      "group": "exp3_num_186885",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_186885.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "7b9683ec95dfd6b8c75fa279caa82f2f7172386aacb9f77b50de4de4e96dfdb9",
+      "mask_sha256": "3d8e77d5e7197b0220c1bdb53b6cadc7d9b319207acd669fc39b26e52c818926"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_249637.png",
+      "group": "exp3_num_249637",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_249637.png",
+      "family": "Crack",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "e99541471c92cc6dde8d37e4e03a5faef63f0c4e2f4ed628cd0f5249379c632b",
+      "mask_sha256": "5df1cf368a442410f755a7b579b4eb1f5693e4315e05c5ddb52dfd40adeee09a"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_262601.png",
+      "group": "exp3_num_262601",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_262601.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "0ee0b86ee7f227723960edbe9a23047d319410db4776e7b02d1b04488f759216",
+      "mask_sha256": "2d2f5675d6bd95543abb7c23c2dd244a9b06fc772c0f10ba906be4b5c9f5a8dc"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_28373.png",
+      "group": "exp3_num_28373",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_28373.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "87fb22d09e7975d0bcc25521ae2dd36503588686b2ba328c6d4066d74f4bf881",
+      "mask_sha256": "8b079b156fb25c9b0a23ed30a8a57e83c64eaecd68f962e6859fa088ba6b26e2"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_284520.png",
+      "group": "exp3_num_284520",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_284520.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "3ae412b1b522d11801fd640a601ed50e5fab85ee542e24be01cb4acfbb0eb083",
+      "mask_sha256": "81b73dc71cf5dc17e7f6a3e4cae235b3dfb268b685b942088de4642a3d597ee3"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_308061.png",
+      "group": "exp3_num_308061",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_308061.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "3760af66dcf956e8c1db4db83f6fd2110e1453654d947525727979eff29d8360",
+      "mask_sha256": "aa01a01e9aae2735b5af4b612eeaed9ffb521da3c44aaaab041bc3ca4cb01197"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_313507.png",
+      "group": "exp3_num_313507",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_313507.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "2e9911a1cf8065640a86e00cffa33d36f9177e53d52afaf5e94a2cee6c482876",
+      "mask_sha256": "43551013e2ff502346cab18cdcf4f704492c5cd0d1f48ed943aa4528762c2326"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_317526.png",
+      "group": "exp3_num_317526",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_317526.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "0ff9c33a735edd6b6b5cebcbff18d6e6f84b095ba0c63d7c9819425efc514847",
+      "mask_sha256": "3ff727fcf04626c98fc566a51db4ca238dab4ed269040373e1dcac185d5bbb70"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_320689.png",
+      "group": "exp3_num_320689",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_320689.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "b6d63373f0ad680b2776879086b3e848fbc1dd2a304c61c55e37277b5314a8d7",
+      "mask_sha256": "da2b347699875b57802e619284b819bb6b689aa48857418c4306184301c8c180"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_32171.png",
+      "group": "exp3_num_32171",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_32171.png",
+      "family": "Crack",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "d44f5b66529546261d24a425db63ab134072673427f8a1ca2426633175e28820",
+      "mask_sha256": "aed49d2d95afd3970718c373726145817505a52fbd7ec10df11c1b1452f85864"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_322643.png",
+      "group": "exp3_num_322643",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_322643.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8338b4b004d8386f893f7ec595743da1544dc3b3828c8810b58c8b3361c8af56",
+      "mask_sha256": "9848fcfed6dff9b3c556b272f18d6b5029b6187455ed10ef358137b3d85cbfe3"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_33395.png",
+      "group": "exp3_num_33395",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_33395.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "de29ab15386878ae2b9182905941e7f97492155085434950d5a713d2f3b13405",
+      "mask_sha256": "0b1f7291b1a8d074e54b2b4f96da4a36587970386d73c64748646e5d4293cb14"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_342176.png",
+      "group": "exp3_num_342176",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_342176.png",
+      "family": "Crack",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "425c5d7c310dd99a3705464a7c649b5536f0b0a93fffa436f946cdb08d92fd7e",
+      "mask_sha256": "244d3d26d662e620fd96cb62e6b88ded27038649f2ff845aa1cda8a81465ccca"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_348661.png",
+      "group": "exp3_num_348661",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_348661.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "a959ea65ed322636909bf55e7bf95fbee75ab677fa6730f86fb14ecb0cdd367e",
+      "mask_sha256": "3cbd68cff86ddbeeb17b34f2aa33fe2367b01062b9221d0d13654e920d70dd0e"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_352516.png",
+      "group": "exp3_num_352516",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_352516.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "6f4f467444f2f88109f4461522af697d02defdded71a50262bfedeba04f72129",
+      "mask_sha256": "440c72cdfb20c93b025ab138de98e2249f9fcebbf3b990bacc420d4f75d04aba"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_356756.png",
+      "group": "exp3_num_356756",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_356756.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "73e59870813b818c80e5210d9db51600c800ed51a03a7887b344d20ed84bcca2",
+      "mask_sha256": "2159ef8fc2c5493b93edded5beafeb098e9ee4619b4370034a42141e51660954"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_36246.png",
+      "group": "exp3_num_36246",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_36246.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "b51817968ba67adb3a7a8fd4bda9f7946f8f6891dc43d3cfb5b0ac16464af02e",
+      "mask_sha256": "c687f0946d1139141c24ca62f0b4117d4bc90b64e8278547fc2151d7d650c284"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_3710.png",
+      "group": "exp3_num_3710",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_3710.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "e284dac8a5e2863c4cad25f6ca416f555ab9dd56ed7ee31dc9f05a41e021e335",
+      "mask_sha256": "3f85b19dc19b1f1039850cdf1c169b4f11f8bbf90ad57bcfad357ae1e3c8c575"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_45042.png",
+      "group": "exp3_num_45042",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_45042.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "7329d79f92f4b499fadf9ef2ea09023234603563ed6091f33bcb4ffd6c0e9291",
+      "mask_sha256": "7426657c52e16a74637c3b2de74cfee96dfee744e586866cef8cae1b355a1a69"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_4978.png",
+      "group": "exp3_num_4978",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_4978.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "91812102645726346d4aa32ef021539a3fce57a786278b0dce0e829ae323e335",
+      "mask_sha256": "d332552fb44979ab282423c5293c23eac7c88e82d5655a3129cb4fa78f95413b"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_51711.png",
+      "group": "exp3_num_51711",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_51711.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "a8d4e87e65468217cf43bf8e16db12f15bd0dd907652c045037b235e678b7a79",
+      "mask_sha256": "dfca9b1f3891247a8113614407c5e0039506235e3a9ab578557f9a488cbdc741"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_557.png",
+      "group": "exp3_num_557",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_557.png",
+      "family": "Uneven",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "bd1a656493fd355ae141ec6c82faba402691e439759b475494bfd10e9b0ae7b6",
+      "mask_sha256": "aa2bc018eded07a1635af2d1014f5649e71caad18809848f5f8a5ee4d12d8577"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_7023.png",
+      "group": "exp3_num_7023",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_7023.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "65ac0854bacf7e28316ea6c9cc1f0bfee175878b7ab1ddf46c95a2cbf15de01e",
+      "mask_sha256": "c3cbd9b81424ceeca5b929e503fc713db130e37f78815679c4f6727d9e5e3cf1"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_85897.png",
+      "group": "exp3_num_85897",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_85897.png",
+      "family": "Crack",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "8bf935f4fe0bffccb25e4c31461a128f509efd514a5be6b11a52f7f27646a6bd",
+      "mask_sha256": "09a4d9b2d54ae146c6edd0c6aa00c0d2d1f302bd0645a6ec3f69ccd08dd990c2"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_9508.png",
+      "group": "exp3_num_9508",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_9508.png",
+      "family": "Blowhole",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "a14f0dbbbff3687cc24425f265f61dd9d215a048a0796b5fb0adda919d9cd04c",
+      "mask_sha256": "64ccd74f1afac814f01f4274aabfcfb3cc8f7b459864f79b7428e2abda992678"
+    },
+    {
+      "product": "tiles",
+      "role": "test",
+      "image": "test/defect/exp3_num_98116.png",
+      "group": "exp3_num_98116",
+      "truth": "defect",
+      "mask": "test/defect/exp3_num_98116.png",
+      "family": "Break",
+      "shape": [
+        240,
+        320
+      ],
+      "sha256": "c452538ba0dec3602538e7348e4bfba9aedaf67a7c4e1c04166f8d74589e23f7",
+      "mask_sha256": "f3977af5ebd1c0f2b4455ef0ad238728816b56131846473b23f51cd546cc8bae"
+    }
+  ],
+  "calibration": [
+    {
+      "image": "validation/good/exp3_num_110136.png",
+      "scores": {
+        "coarse": 0.30494652633986824,
+        "one": 0.25226306751733873,
+        "bank": 0.23151056413970342,
+        "fusion": 0.25196057821555834,
+        "relative": 1.6810506153397444,
+        "adaptive": 2.011524365442555
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_11304.png",
+      "scores": {
+        "coarse": 0.4089916504737807,
+        "one": 0.3696829600305092,
+        "bank": 0.29303447229833135,
+        "fusion": 0.32825784076277803,
+        "relative": 1.8593992111159534,
+        "adaptive": 1.8934142953012048
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_116991.png",
+      "scores": {
+        "coarse": 0.3260508497677198,
+        "one": 0.40428031908302775,
+        "bank": 0.29285096613372247,
+        "fusion": 0.3016487670744338,
+        "relative": 1.8207748503219792,
+        "adaptive": 1.8246417285465613
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_118911.png",
+      "scores": {
+        "coarse": 0.26662375996025595,
+        "one": 0.2996725354616235,
+        "bank": 0.249959045793952,
+        "fusion": 0.24385788164487698,
+        "relative": 1.6245394094688137,
+        "adaptive": 1.628095062767587
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_154595.png",
+      "scores": {
+        "coarse": 0.3425597617538964,
+        "one": 0.2951493953786245,
+        "bank": 0.2732622201849775,
+        "fusion": 0.29527160398116925,
+        "relative": 1.6611585987777244,
+        "adaptive": 1.7637199592299577
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_165409.png",
+      "scores": {
+        "coarse": 0.25734934946749266,
+        "one": 0.3382827383352489,
+        "bank": 0.25108639314407255,
+        "fusion": 0.24886903775537886,
+        "relative": 1.5615102314367526,
+        "adaptive": 1.5638516923276389
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_180885.png",
+      "scores": {
+        "coarse": 0.3481718505301127,
+        "one": 0.28903616546857647,
+        "bank": 0.26213440735165666,
+        "fusion": 0.2969027047113674,
+        "relative": 1.744749581668435,
+        "adaptive": 1.811154593781727
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_183846.png",
+      "scores": {
+        "coarse": 0.32395098103982645,
+        "one": 0.2716176540749829,
+        "bank": 0.23731482510523097,
+        "fusion": 0.2590688364353122,
+        "relative": 1.6439087579889995,
+        "adaptive": 1.8002799545846335
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_187556.png",
+      "scores": {
+        "coarse": 0.30154852932546194,
+        "one": 0.2899263359424544,
+        "bank": 0.25641818871585337,
+        "fusion": 0.2635778355889204,
+        "relative": 1.7128799993817398,
+        "adaptive": 1.7128799993817398
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_193139.png",
+      "scores": {
+        "coarse": 0.3147946726985094,
+        "one": 0.34028286668585567,
+        "bank": 0.2874033265724415,
+        "fusion": 0.29159979558572535,
+        "relative": 1.8988522516518105,
+        "adaptive": 1.8997861452218963
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_246338.png",
+      "scores": {
+        "coarse": 0.3336302365471677,
+        "one": 0.432542077651838,
+        "bank": 0.30277446820968534,
+        "fusion": 0.3106457765509443,
+        "relative": 1.8368468284606934,
+        "adaptive": 1.8368468284606934
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_256305.png",
+      "scores": {
+        "coarse": 0.2727409037874966,
+        "one": 0.3600247324239917,
+        "bank": 0.25310818087763903,
+        "fusion": 0.2532149208936749,
+        "relative": 1.6361882962831638,
+        "adaptive": 1.6361882962831638
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_262246.png",
+      "scores": {
+        "coarse": 0.3430729980875806,
+        "one": 0.4140739306444075,
+        "bank": 0.30673714818024056,
+        "fusion": 0.31374183805977424,
+        "relative": 2.365164822194634,
+        "adaptive": 2.892278072310657
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_263864.png",
+      "scores": {
+        "coarse": 0.21552973531368302,
+        "one": 0.3736883727152173,
+        "bank": 0.20882706834775647,
+        "fusion": 0.2059233889165448,
+        "relative": 1.7634196615800626,
+        "adaptive": 1.8718616744367087
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_2642.png",
+      "scores": {
+        "coarse": 0.4042737258643639,
+        "one": 0.4220313317165142,
+        "bank": 0.3201743782293506,
+        "fusion": 0.34269667798426096,
+        "relative": 1.3870635919454621,
+        "adaptive": 1.4572615361795194
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_266316.png",
+      "scores": {
+        "coarse": 0.27576660164972633,
+        "one": 0.268296492354172,
+        "bank": 0.25748093344452905,
+        "fusion": 0.25499979979017884,
+        "relative": 1.5713307116089799,
+        "adaptive": 1.5862566741501414
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_269668.png",
+      "scores": {
+        "coarse": 0.27058829221783615,
+        "one": 0.29605111079971963,
+        "bank": 0.2543114752667706,
+        "fusion": 0.2462761999085182,
+        "relative": 1.7117643596195593,
+        "adaptive": 1.7471242837789582
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_275407.png",
+      "scores": {
+        "coarse": 0.26078389494157417,
+        "one": 0.33160815896784385,
+        "bank": 0.24537447349327365,
+        "fusion": 0.23977368125101414,
+        "relative": 1.9487021609050472,
+        "adaptive": 2.0633509311734177
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_279122.png",
+      "scores": {
+        "coarse": 0.4750824096362765,
+        "one": 0.40504464925062367,
+        "bank": 0.3799720595522625,
+        "fusion": 0.41878538033584267,
+        "relative": 2.3070614381534296,
+        "adaptive": 2.341876277109472
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_280977.png",
+      "scores": {
+        "coarse": 0.36096100890781824,
+        "one": 0.4602580183162922,
+        "bank": 0.3749313581644035,
+        "fusion": 0.36119969243683464,
+        "relative": 1.9887767201516686,
+        "adaptive": 1.9887767201516686
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_292124.png",
+      "scores": {
+        "coarse": 0.4446467077586709,
+        "one": 0.4333195991632415,
+        "bank": 0.3943944816909185,
+        "fusion": 0.4143909555746288,
+        "relative": 3.0883337012151393,
+        "adaptive": 3.1959011801859227
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_293289.png",
+      "scores": {
+        "coarse": 0.26171924773512817,
+        "one": 0.3121507949218517,
+        "bank": 0.24871796842028454,
+        "fusion": 0.24686824639395968,
+        "relative": 1.7132935974656083,
+        "adaptive": 1.715230783311332
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_293742.png",
+      "scores": {
+        "coarse": 0.34164166159746123,
+        "one": 0.4605482769448583,
+        "bank": 0.2871907411552057,
+        "fusion": 0.29451496935472254,
+        "relative": 1.733126502211501,
+        "adaptive": 1.7547193300433275
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_299758.png",
+      "scores": {
+        "coarse": 0.3129867440680178,
+        "one": 0.3383299788323844,
+        "bank": 0.30401755415084886,
+        "fusion": 0.29762706542160455,
+        "relative": 1.6168633939289465,
+        "adaptive": 1.7507116947232224
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_301511.png",
+      "scores": {
+        "coarse": 0.2826320081949234,
+        "one": 0.34382511112021236,
+        "bank": 0.2773382316638784,
+        "fusion": 0.2572497559211603,
+        "relative": 2.0357977733379458,
+        "adaptive": 2.0357977733379458
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_309379.png",
+      "scores": {
+        "coarse": 0.23957578083727418,
+        "one": 0.31276109196790836,
+        "bank": 0.26177050227799065,
+        "fusion": 0.24683342119906007,
+        "relative": 1.9566186542918043,
+        "adaptive": 1.9807822471711694
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_309681.png",
+      "scores": {
+        "coarse": 0.29128359330863485,
+        "one": 0.3798343937208013,
+        "bank": 0.27481241524219513,
+        "fusion": 0.27416908304865767,
+        "relative": 1.6775106402432047,
+        "adaptive": 1.711768595183768
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_31138.png",
+      "scores": {
+        "coarse": 0.33658420530761163,
+        "one": 0.46339697299934013,
+        "bank": 0.33457764401668455,
+        "fusion": 0.323449491000757,
+        "relative": 1.2717265392222055,
+        "adaptive": 1.2824610951470166
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_316726.png",
+      "scores": {
+        "coarse": 0.23624089887229408,
+        "one": 0.2876508386760223,
+        "bank": 0.23394678660282275,
+        "fusion": 0.22652028228451565,
+        "relative": 1.5488793966246814,
+        "adaptive": 1.5488793966246814
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_320486.png",
+      "scores": {
+        "coarse": 0.23492510880275472,
+        "one": 0.2766963265291074,
+        "bank": 0.21846288160943403,
+        "fusion": 0.2056069571252276,
+        "relative": 1.5808806026854165,
+        "adaptive": 1.5818857797762242
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_321466.png",
+      "scores": {
+        "coarse": 0.2405231901240058,
+        "one": 0.2629460457076387,
+        "bank": 0.20378523756091188,
+        "fusion": 0.21395888270401373,
+        "relative": 1.7025010287761688,
+        "adaptive": 1.7025010287761688
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_331190.png",
+      "scores": {
+        "coarse": 0.366387896421479,
+        "one": 0.3901977119285886,
+        "bank": 0.3110527616085076,
+        "fusion": 0.30916727297916646,
+        "relative": 1.7506137802833464,
+        "adaptive": 2.088789612781711
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_349856.png",
+      "scores": {
+        "coarse": 0.31751430507113293,
+        "one": 0.4035482726446012,
+        "bank": 0.2942131690499259,
+        "fusion": 0.29372938031830437,
+        "relative": 1.4092099942812106,
+        "adaptive": 1.4096735984813877
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_43853.png",
+      "scores": {
+        "coarse": 0.246747210894416,
+        "one": 0.28116979522676,
+        "bank": 0.2599858660705206,
+        "fusion": 0.2400578409433365,
+        "relative": 1.9951834097141172,
+        "adaptive": 2.0441182277551513
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_50415.png",
+      "scores": {
+        "coarse": 0.3570712590362968,
+        "one": 0.3438379953547222,
+        "bank": 0.28005404715857857,
+        "fusion": 0.30314767142621485,
+        "relative": 1.8294133943755453,
+        "adaptive": 1.8432425362307852
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_51112.png",
+      "scores": {
+        "coarse": 0.3601239868780462,
+        "one": 0.33637605843747537,
+        "bank": 0.30706801156445246,
+        "fusion": 0.3241853808484426,
+        "relative": 2.1588470746831194,
+        "adaptive": 2.185038892234244
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_61338.png",
+      "scores": {
+        "coarse": 0.2923646990845843,
+        "one": 0.4568340358574216,
+        "bank": 0.4360436891637197,
+        "fusion": 0.338328299362485,
+        "relative": 2.33287519652669,
+        "adaptive": 2.33287519652669
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_68398.png",
+      "scores": {
+        "coarse": 0.29519061653352363,
+        "one": 0.4054997396178362,
+        "bank": 0.2768591715068352,
+        "fusion": 0.2712796321365891,
+        "relative": 1.5767042266159523,
+        "adaptive": 1.5974350818773595
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_71224.png",
+      "scores": {
+        "coarse": 0.2864206653179192,
+        "one": 0.34759306980342397,
+        "bank": 0.2755894315678899,
+        "fusion": 0.27240725624852064,
+        "relative": 1.6129603415000728,
+        "adaptive": 1.6262589053409855
+      }
+    },
+    {
+      "image": "validation/good/exp3_num_913.png",
+      "scores": {
+        "coarse": 0.3002746056129293,
+        "one": 0.37073262562839,
+        "bank": 0.2986078722084441,
+        "fusion": 0.2887827094371726,
+        "relative": 1.5478747247195825,
+        "adaptive": 1.5532726376521877
+      }
+    }
+  ],
+  "thresholds": {
+    "coarse": 0.4446467077586709,
+    "one": 0.4605482769448583,
+    "bank": 0.3943944816909185,
+    "fusion": 0.4143909555746288,
+    "relative": 2.365164822194634,
+    "adaptive": 2.892278072310657
+  },
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "resolution": 128,
+  "paired": false
+}

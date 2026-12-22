@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenInspect · Review queue</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f7;font:14px/1.55 system-ui;color:#173149}
+header,main{padding:0 max(3vw,(100vw - 1480px)/2)}header{display:flex;align-items:center;gap:17px;background:#102335;color:white;height:66px}
+header strong{font-size:21px;letter-spacing:-.8px}header span{color:#82e2cc;font:12px monospace;margin-left:auto}
+h1,h2,p{margin:0}h1{font-size:25px;letter-spacing:-.6px;margin-top:24px}h2{font-size:16px}p{color:#51687a}
+.layout{display:grid;grid-template-columns:302px minmax(0,1fr);gap:18px;margin:20px 0}
+fieldset,section{border:1px solid #d7e0e7;background:white;border-radius:10px;min-width:0;margin:0;padding:18px;align-self:start}
+input,select,button{width:100%;background:white;border:1px solid #bbcad6;padding:10px;font:inherit;border-radius:6px;color:inherit}
+label{display:block;margin:16px 0 6px;font-weight:600}button,select{cursor:pointer}
+button:disabled{opacity:.5;cursor:default}#run{background:#006c61;color:white;font-weight:600;margin-top:20px}
+small{color:#536978;display:block;margin:6px 0}.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.bar button{width:auto}#state{flex:1;overflow-wrap:anywhere}
+#stage{height:clamp(300px,51vh,640px);background:#10202f;display:grid;place-items:center;margin-top:12px;color:#c8deee;border-radius:6px;overflow:hidden;text-align:center}
+#view{max-height:100%;max-width:100%;object-fit:contain;width:100%;height:100%;min-height:0;grid-area:1/1}
+#stage span{padding:20px;overflow-wrap:anywhere;grid-area:1/1}
+#detail{font:13px/1.65 monospace;padding:12px 0;overflow-wrap:anywhere}
+#queue{overflow:auto;max-height:35vh;margin-top:12px}#queue button{border-radius:0;border:0;border-top:1px solid #d4dfe7;text-align:left;overflow-wrap:anywhere}
+#queue button b{float:right;font-family:monospace}#queue button:hover,#queue button.selected{background:#e2f6f0;color:#00584f}
+#message{color:#ab341d;overflow-wrap:anywhere}[hidden]{display:none!important}
+@media(max-width:800px){.layout{grid-template-columns:1fr}header{font-size:12px;gap:7px}header span{font-size:10px}}
+</style>
+<header><strong>OpenInspect</strong> Foundation models <span>LOCAL REVIEW</span></header>
+<main><h1>Review a new product</h1><p>Rank unusual captures before you have defect labels. All parts still require independent inspection.</p>
+<div class="layout"><fieldset id="panel"><h2>Inspection inputs</h2>
+<label for="mode">Comparison</label><select id="mode"><option value="vision">DINOv2 · good references</option><option value="text">SigLIP 2 · text only</option><option value="both">Visual ranking + text evidence</option></select>
+<div id="refs"><label for="ref">Verified good views</label><input id="ref" type="file" multiple accept="image/*"><small>Choose one to eight views of the same product.</small></div>
+<div id="prompts" hidden><label for="normal">Normal appearance</label><input id="normal" maxlength="260" placeholder="a board with intact contacts">
+<label for="defect">Suspected defect</label><input id="defect" maxlength="260" placeholder="a board with bent contacts">
+<small>Text contrast is a visual hypothesis. Check it against the original.</small></div>
+<label for="batch">New captures</label><input id="batch" type="file" multiple accept="image/*"><small>Up to 100 captures, 24 MiB per file.</small>
+<button id="run">Build review queue</button>
+<p id="message" role="alert"></p><small>Use only trusted local images. Scores have no pass or fail threshold. Models may take time to load.</small></fieldset>
+<section>
+<div class="bar"><h2 id="state" role="status">No batch yet</h2><button id="toggle" disabled>Original</button><button id="save" disabled>Export JSON</button></div>
+<div id="stage"><img id="view" hidden alt="Selected capture"><span id="placeholder">Select your inputs to compare captures</span></div>
+<div id="detail">Uncalibrated · Review only</div>
+<p>Each overlay has its own color range. Bright areas indicate stronger relative response, even on good parts.</p>
+<div id="queue"></div>
+</section></div></main>
+<script>
+const $=id=>document.getElementById(id), list=id=>Array.from($(id).files)
+let session='', results=[], selected, original=false, meta
+$('mode').onchange=()=>{$('refs').hidden=$('mode').value==='text';$('prompts').hidden=$('mode').value==='vision'}
+async function request(action,body={}){
+ const file=body instanceof File
+ const response=await fetch(action,{method:'POST',headers:{'Content-Type':'application/octet-stream','X-Session':session,'X-Name':file?encodeURIComponent(body.name):''},body:file?body:JSON.stringify(body)})
+ const data=await response.json()
+ if(!response.ok)throw Error(data.error||'Station unavailable')
+ return data
+}
+function show(i){
+ const r=results[i];selected=i
+ $('placeholder').hidden=!!r.overlay;$('view').hidden=!r.overlay
+ $('toggle').disabled=!r.overlay;$('toggle').textContent=original?'Overlay':'Original'
+ $('detail').textContent=r.record.image+' · '+(r.record.error||Object.entries(r.record.scores).map(([k,v])=>k+' '+v.toFixed(4)).join('  ·  '))
+ if(r.overlay)$('view').src=original?r.url:r.overlay
+ else $('placeholder').textContent='Capture error'
+ Array.from($('queue').children).forEach((b,k)=>b.classList.toggle('selected',k===i))
+}
+$('toggle').onclick=()=>{original=!original;show(selected)}
+$('run').onclick=async()=>{
+ $('message').textContent=''
+ const mode=$('mode').value,refs=mode==='text'?[]:list('ref'),batch=list('batch')
+ if(!batch.length||batch.length>100||refs.length>8||(mode!=='text'&&!refs.length)){ $('message').textContent='Check the number of reference images and captures.';return }
+ if(mode!=='vision'&&(!$('normal').value.trim()||!$('defect').value.trim())){$('message').textContent='Enter both descriptions.';return}
+ $('panel').disabled=true;$('save').disabled=true;$('toggle').disabled=true
+ results.forEach(r=>URL.revokeObjectURL(r.url));results=[];original=false;$('queue').replaceChildren()
+ $('view').hidden=true;$('placeholder').hidden=false;$('placeholder').textContent='Preparing the model…';$('detail').textContent=''
+ try{
+ session=(await request('start')).session
+ $('state').textContent='Preparing references'
+ for(const file of refs)await request('reference',file)
+ const spec={mode,normal:mode==='vision'?'':$('normal').value,defect:mode==='vision'?'':$('defect').value}
+ meta={...spec,...await request('prepare',spec)}
+ for(const file of batch){
+ $('state').textContent='Inspecting '+(results.length+1)+' / '+batch.length
+ const r=await request('score',file);r.url=URL.createObjectURL(file);results.push(r)
+ }
+ results.sort((a,b)=>(b.record.score??Infinity)-(a.record.score??Infinity))
+ for(const [i,r] of results.entries()){
+ const button=document.createElement('button'),score=document.createElement('b')
+ score.textContent=r.record.error?'ERROR':r.record.score.toFixed(4)
+ button.append(score,document.createTextNode((i+1)+'  '+r.record.image));button.onclick=()=>show(i);$('queue').append(button)
+ }
+ $('state').textContent=results.length+' captures · '+results.filter(r=>r.record.error).length+' errors'
+ $('save').disabled=false;show(0)
+ }catch(e){$('state').textContent='Batch incomplete';$('message').textContent=e.message;$('placeholder').textContent='Check inputs and local model access.'}
+ finally{$('panel').disabled=false}
+}
+$('save').onclick=()=>{
+ const data=JSON.stringify({...meta,status:'UNCALIBRATED',records:results.map(r=>r.record)},null,2)
+ const a=document.createElement('a');a.download='review.json';a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+</script></html>

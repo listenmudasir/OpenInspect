@@ -1,0 +1,1679 @@
+{
+  "version": 1,
+  "backend": {
+    "device": "cuda",
+    "torch": "2.5.1+cu121",
+    "transformers": "4.56.2",
+    "hardware": "NVIDIA RTX A5000",
+    "models": {
+      "facebook/dinov2-small": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "google/siglip2-base-patch16-224": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2"
+    }
+  },
+  "normal": "a photo of a flawless cashew nut",
+  "defect": "a photo of a damaged cashew nut with a visible defect",
+  "alpha": 0.05,
+  "roster": [
+    {
+      "product": "cashew",
+      "role": "reference",
+      "image": "fit/good/00c39746ba31.jpg",
+      "group": "cashew/Data/Images/Normal/345.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "10e77f0dbfc2bae0ff1289230535480de8e39040a63c7f8cf78dd63727da1b79"
+    },
+    {
+      "product": "cashew",
+      "role": "reference",
+      "image": "fit/good/00e06fcbd8b7.jpg",
+      "group": "cashew/Data/Images/Normal/251.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "d1dd4619c65d123c4d251884d2974615e2896f8c678b52f7e086429f0db5d701"
+    },
+    {
+      "product": "cashew",
+      "role": "reference",
+      "image": "fit/good/00fdd9b00d66.jpg",
+      "group": "cashew/Data/Images/Normal/069.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "fc8fe7a567a6004e2a3e5355c0c7f928471853b33ceb286ba9270e8e14d65fb6"
+    },
+    {
+      "product": "cashew",
+      "role": "reference",
+      "image": "fit/good/01292ddddb1d.jpg",
+      "group": "cashew/Data/Images/Normal/202.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "c1b707315d23e345161b3eb785f4489f7ee69b15157d567f581a8062bf96bd56"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/05a60f297059.jpg",
+      "group": "cashew/Data/Images/Normal/148.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "eb8b299c789da101c2856f1693bab14c7297f268db817fc29c505710653e7998"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/0ea22149dbdc.jpg",
+      "group": "cashew/Data/Images/Normal/244.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "070026c3c1f52a67ad8526ff57f6b25d9ebcdfb5c3e044ef260f82cf6a221fc2"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/108ded7f6fee.jpg",
+      "group": "cashew/Data/Images/Normal/352.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "b5988a0f63a00e31f0a5c0b3b017bd806ca82fcc315eec6c7e40176c906bb5e3"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/139d20a5b447.jpg",
+      "group": "cashew/Data/Images/Normal/324.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "85a066d105d04caba4e3010297580174546a9394552035fc9c58c8517ccd2cae"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/19c99a54344c.jpg",
+      "group": "cashew/Data/Images/Normal/369.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "aa5efd323327485830c6186eb21f0441c1534e13e78f2b9cc3ba40d1805effc5"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/2161ca7e414c.jpg",
+      "group": "cashew/Data/Images/Normal/245.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "914c8f76d75c7b2c73ba8a4deb323ab4e614b487ff189ffde794c0bc7e06b482"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/236ab0bf3b1b.jpg",
+      "group": "cashew/Data/Images/Normal/006.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "4a0c0a6607571d54302bbab3605ecf764e66eb282618580a598ed9485f9c426c"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/29a74fb5c203.jpg",
+      "group": "cashew/Data/Images/Normal/013.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "b1df106228847db2ae14725109aa2e70c5e6f63bc972f36029f12a3ae8b30d98"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/3347523b4f6c.jpg",
+      "group": "cashew/Data/Images/Normal/461.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "bc7c65dd416ad222f610bbcb41adc5a57d40e48991190ad4c588e0e28238a56f"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/352060b85124.jpg",
+      "group": "cashew/Data/Images/Normal/276.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "c380bbcfe962baa20128471ebc5647f8aed651119db4fd0aebdb0d7ee11ce5c1"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/39edf7bd88f5.jpg",
+      "group": "cashew/Data/Images/Normal/228.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "a0bfa3680284a78c21e334458e3ba2be40dae0371b42edd36b9c00b8d71c7555"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/3c4f8bdb3012.jpg",
+      "group": "cashew/Data/Images/Normal/337.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "560cd4f581079ce13e661f5fc538c32f69983c0df7a5406dcc06ed6dd58a1ac6"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/41526f8e4a54.jpg",
+      "group": "cashew/Data/Images/Normal/467.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "f94cfc31389450515dff4da4a1e3c0e44dcdd445367ccd109cb7e2ac5c4a50fb"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/43789cdbb23d.jpg",
+      "group": "cashew/Data/Images/Normal/484.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "c2d85b228a181c15953d78c6321dd9cad3a9e9d2a919faed108235efa7fd3d39"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/4adc1360d008.jpg",
+      "group": "cashew/Data/Images/Normal/260.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "95b2c3ae450f10b37ff19ff99697cc48ecf762bae1f56db6ac8c762471d31891"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/519b1d6365f7.jpg",
+      "group": "cashew/Data/Images/Normal/446.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "2854861a65506b2685205abb63f1bb9d02f68204385f13ddaec3aeeff43b248e"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/528c2e421fdb.jpg",
+      "group": "cashew/Data/Images/Normal/389.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "35db528fd2477857bea07a53c62e8a9a6c4370a5781b0ea83169b53e603563ed"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/539843fca265.jpg",
+      "group": "cashew/Data/Images/Normal/143.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "ba202711c41eb3d71d1afda4c1ca1f84e8b1bd744e853c8e1d6b907ca6676fc2"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/53ef8fd61556.jpg",
+      "group": "cashew/Data/Images/Normal/104.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "5a2f5ec9e35a18497525f220666e3a8a090f4439d68f3d2724c69acc1511452a"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/5e719298e1c2.jpg",
+      "group": "cashew/Data/Images/Normal/098.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "57f29ccfb56f9fadf17b61e2fd1283db921ba0ccd906e294938155fcd85f0fcf"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/69dd1481691e.jpg",
+      "group": "cashew/Data/Images/Normal/482.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "db1cb02e19ce0d427e999a8f10b4d3a0db23e32f365330efdeeede86b0ac1cc8"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/6e84e2831981.jpg",
+      "group": "cashew/Data/Images/Normal/087.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "491c8ce73cb94bc376d48c22e33db81bd535eb10c942e76479a5d0ea68f68016"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/709453896059.jpg",
+      "group": "cashew/Data/Images/Normal/084.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "7a31658ff62a6c679988f4fe00da6ae1962e0ca1a4c413277fd1b2df960ca733"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/79429f481d1a.jpg",
+      "group": "cashew/Data/Images/Normal/402.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "87a79d7844c326cc58158dd8513d8011876192a65867c9e56e29fcd3848a7c3b"
+    },
+    {
+      "product": "cashew",
+      "role": "calibration",
+      "image": "validation/good/81aa9bc6a48a.jpg",
+      "group": "cashew/Data/Images/Normal/460.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "4365915112c2d354dd9640508b225312c6060c653b5629428df4872038d85445"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/8c3dee8de24e.jpg",
+      "group": "cashew/Data/Images/Normal/309.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "3e1a3c06a9742600e6e5f377eed69441a98bdeef465175cc3f1580e25d36e346"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/8df685a698e9.jpg",
+      "group": "cashew/Data/Images/Normal/023.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "5d36d00bdfe844f2e34136112078158ad0e9739a82b17c6b3800d015a6cfdb56"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/8e0f63aecbdc.jpg",
+      "group": "cashew/Data/Images/Normal/213.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "9f25ab443d48e5b4f5c4e030a85c9214368715258e89327175458f8a4672eff5"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/8edb63207096.jpg",
+      "group": "cashew/Data/Images/Normal/239.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "a701b133e01246025b418391b6cf0bfa7da431486fd29a4a8cd964c6ca85e007"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/8faf0bb80061.jpg",
+      "group": "cashew/Data/Images/Normal/284.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "3884d8742d277004b5740bcde69def9dad1ca9b3993e180e3d4570706dc2f6e0"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/93ffce08077e.jpg",
+      "group": "cashew/Data/Images/Normal/093.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "74ec1060a2e4da765e277a7e85e81a71a8b6941bb4557436d06ef792df5881f0"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/95681258567b.jpg",
+      "group": "cashew/Data/Images/Normal/435.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "3b5778a5571b18730dad9beeaf2bd570e823c367e060e02ff6697f8dbbedadc7"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/9641e7a97673.jpg",
+      "group": "cashew/Data/Images/Normal/377.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "5e65b242d5647b663f2e649d8f1a7efdf0c9f11138655ee3caba639f849c7a79"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/9c9f9fefd456.jpg",
+      "group": "cashew/Data/Images/Normal/400.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "c591d72c32cd5b53b4d7fd9265098ae905a7b83014e6b4d5cd3f6399c9a4b095"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/a328d668e216.jpg",
+      "group": "cashew/Data/Images/Normal/130.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "8cddfe1e6601c0565812dfab8383c6875da125d0705f0ed1460bc647e944384b"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/a79e2d08117f.jpg",
+      "group": "cashew/Data/Images/Normal/392.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "0c6475f5a03daefc4136040f12a798b4f5a3eedbb904dd29e49b433e069d0566"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/acbbf1378136.jpg",
+      "group": "cashew/Data/Images/Normal/012.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "494eb7731a83b707726944af16a645ceb887071a68f25d2f45beb039f8c95a01"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/b972914b1e77.jpg",
+      "group": "cashew/Data/Images/Normal/089.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "b77aa89e6460e0d5f48b39fd45eb210fb9773dbb80b03a07706b86fb682109cd"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/bf0dd2bfd5a4.jpg",
+      "group": "cashew/Data/Images/Normal/307.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "b236323a6c93b8940e8ece3132375149c443fbd45c0dcdf28434cf43a9359432"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/c36f9f8614ef.jpg",
+      "group": "cashew/Data/Images/Normal/344.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "226ee279d471f181a4332cabc5ba2c82581fd65bf2205a4a8352af064c1eaa6e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/c51d979c1845.jpg",
+      "group": "cashew/Data/Images/Normal/166.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "e9321e7f07ff915eefd7e1bb278ad53439c3c9403da0db33925814b16ecf97d1"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/c5892d4fbf5b.jpg",
+      "group": "cashew/Data/Images/Normal/405.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "10d02d979744b0b63fb47ca51ead65b3d6356057d9429e00783a66e505a8d9a1"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/cb53ae45c3eb.jpg",
+      "group": "cashew/Data/Images/Normal/384.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "03cc6104b351eb87b3ee76691f94dc6fe4566fc5ece5870fbbdb3666f5024f2a"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/cb60c3722303.jpg",
+      "group": "cashew/Data/Images/Normal/050.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "14eecd411457339e2f9bd85bc87894acc73125d5d4f26aaeb35d17be52ddd073"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/d1b6289e6176.jpg",
+      "group": "cashew/Data/Images/Normal/367.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "2d847bca6ad1c89d7819bf553f3f1ace1a8e4087401cbedb55a4c9fd8a6b17c8"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/dd7fca32390f.jpg",
+      "group": "cashew/Data/Images/Normal/487.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "392f72bb5db4d57f5df86b32465538ae7d905f82809dfe36d82fddb129a3f7f5"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/deac82fbe53e.jpg",
+      "group": "cashew/Data/Images/Normal/342.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "6e6fe8ef555fc0b882680e1c55e64693cfc66b336c9e704b235ececff5648646"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/e002682cf60d.jpg",
+      "group": "cashew/Data/Images/Normal/272.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "035b1bc38b8ac7d7979caf491a902d12afa7f02a9b30714b725bed21503d31a9"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/e61254fe721d.jpg",
+      "group": "cashew/Data/Images/Normal/398.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "09a805d48a5eaf64a119b0d868b925697a52c2edf8f54586ed89eb66d85e84a9"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/good/fbc0e268a534.jpg",
+      "group": "cashew/Data/Images/Normal/181.JPG",
+      "truth": "good",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "de2cc1726b2d82b7d138a4ba013acd024ddce97575b981d50d0b7f5fe0d3616a"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/776595152753.jpg",
+      "group": "cashew/Data/Images/Anomaly/093.JPG",
+      "truth": "defect",
+      "mask": "test/defect/776595152753.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "ba581bed168e3b762d6ec1c91a6ef800676314b176d28b42a31814351025eacd",
+      "mask_sha256": "fa17460f0827be4c113184a98099df78b55faefedfd9bf55efbedbfb36b5edc8"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/77c46bc493a1.jpg",
+      "group": "cashew/Data/Images/Anomaly/056.JPG",
+      "truth": "defect",
+      "mask": "test/defect/77c46bc493a1.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "868235b910b333735e825cde8a8feff10b357ef1689a2b56c51e9ff1b7becee2",
+      "mask_sha256": "aaa0a971f912269c3840264d06fabebda6d62ba72167437e80d7d49e61efa496"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/78a743eebc77.jpg",
+      "group": "cashew/Data/Images/Anomaly/011.JPG",
+      "truth": "defect",
+      "mask": "test/defect/78a743eebc77.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "092024555927b90207bb0f42304c585e359ae593a48dc6c6d696faf50dcd1b68",
+      "mask_sha256": "365e1b6014392e070b8049b3dbf2ef5b4e1799416025a133f8ae316c4047f0a2"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/79b6f6cdbdc9.jpg",
+      "group": "cashew/Data/Images/Anomaly/085.JPG",
+      "truth": "defect",
+      "mask": "test/defect/79b6f6cdbdc9.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "4fe0c4e50d512f8eb102c6c613da596902b99e8c315d8c0b27a03281955392ed",
+      "mask_sha256": "f6a51b5247b2f0eecb56acfd25f663130206d216aac12633530f1e979641ed15"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/7b1bf596215d.jpg",
+      "group": "cashew/Data/Images/Anomaly/066.JPG",
+      "truth": "defect",
+      "mask": "test/defect/7b1bf596215d.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "3fb01d7debf6369fd33a73b6e3ba820475d750d32e92c30abe78f043572b5e53",
+      "mask_sha256": "cc4cf212d7050a0f9b38f2e87f8328d9d5d386a3d2b49db0fcbd16fdde478967"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/7f22f7a2ff62.jpg",
+      "group": "cashew/Data/Images/Anomaly/089.JPG",
+      "truth": "defect",
+      "mask": "test/defect/7f22f7a2ff62.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "dae18fd2615f0acd11b1860f88e7d5aa426ec8afd0848dc01ccefe157d36d034",
+      "mask_sha256": "3b73ee3673a18ccf0612ab7971278826c0ddf2df5eb5e70874d5d3f70ec38ac3"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/8269461c7353.jpg",
+      "group": "cashew/Data/Images/Anomaly/043.JPG",
+      "truth": "defect",
+      "mask": "test/defect/8269461c7353.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "f4488431532ccc2b7938edf777649129cfa16935403398e9fe84666077123528",
+      "mask_sha256": "4a9bc0929da880e447f20fd7e5efc178ae1e3e4165b4afe60f296f6e2e418756"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/82917976f3ff.jpg",
+      "group": "cashew/Data/Images/Anomaly/004.JPG",
+      "truth": "defect",
+      "mask": "test/defect/82917976f3ff.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "45d663eff3442220b6c67e1677f9c31188ac9aa6eba455dd1d7730a58551ad66",
+      "mask_sha256": "bc22debe5e9e8b156ef9f064cc477bcdfc01deab02465d780c3a5762d1a25c27"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/858bed87d3e5.jpg",
+      "group": "cashew/Data/Images/Anomaly/092.JPG",
+      "truth": "defect",
+      "mask": "test/defect/858bed87d3e5.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "88a4ed3ac7ce2f1e19147667a548da6927b84eb1db2e1aaf5fd6a18fa4cab9cd",
+      "mask_sha256": "c25a870e78300ddc5cd244b6eed41404db1cd02e0ef30304d8b21cb33556cb11"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/863e95c0d433.jpg",
+      "group": "cashew/Data/Images/Anomaly/074.JPG",
+      "truth": "defect",
+      "mask": "test/defect/863e95c0d433.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "85e5b2c8efbd0736e31f28ab9a9ca602248fd47b254fd4fa187b48008855260e",
+      "mask_sha256": "3b870dc30ceaf62cdcc126679b0f03403e8a039f2e27a558e908bc777361e89e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/903a6f524381.jpg",
+      "group": "cashew/Data/Images/Anomaly/076.JPG",
+      "truth": "defect",
+      "mask": "test/defect/903a6f524381.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "e128b2de664eaa2e70fecd558de434714e7aa204d47eafe9ff22ff33910a4c15",
+      "mask_sha256": "250bd74be4f9a8aa87c43c5b8e99bb0e5230d3102ab81ba97757afd77839569d"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9825c2785e98.jpg",
+      "group": "cashew/Data/Images/Anomaly/075.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9825c2785e98.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "d9eb3cf8ff878eac084c0d9e4bad90322ea3fae7eddeafb4fbf99ddd8a55de15",
+      "mask_sha256": "53bd6b8acd81ee54bcb457e03c2fb957c141eafd9cf0919b64878d8c3d705faf"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/998196046da3.jpg",
+      "group": "cashew/Data/Images/Anomaly/033.JPG",
+      "truth": "defect",
+      "mask": "test/defect/998196046da3.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "7848aec7251cd4ef1bff7955bb9e0f92987770b5040ed5eebe0dd957d85086eb",
+      "mask_sha256": "e844d74f4002c5fa3099752ed8c44d49925f90bbdc87b1dfbc8f1876e1d3ee07"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9acb45c1e985.jpg",
+      "group": "cashew/Data/Images/Anomaly/037.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9acb45c1e985.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "64c023785a044cad331225052541ff9d068be8c21a8f5e88aa8d46823ca95e1b",
+      "mask_sha256": "d09e55432bfc4e35b96b692cf85dd6b83d87ad882a63a24e97a86753efb9258c"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9ae44e40f79f.jpg",
+      "group": "cashew/Data/Images/Anomaly/007.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9ae44e40f79f.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "b9bee2aa906dbb2d043871a0d268cacd7f5de0e2d4c326dfb80c1ef30ca581fb",
+      "mask_sha256": "708fa8cd8c598e3e28fdefd9e86962dcc383e0bd527df57927aef0d92dcf768e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9c9f7426bde0.jpg",
+      "group": "cashew/Data/Images/Anomaly/000.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9c9f7426bde0.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "f28c4dad19810bc27bd38389a430dcc77c4aace06a5350e74c66c9ccb38affbd",
+      "mask_sha256": "8d349c177bde6ffe68f17171f7994b2174ab3f539ab3c4c55492b8e69898d3c9"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9da15297c8d8.jpg",
+      "group": "cashew/Data/Images/Anomaly/079.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9da15297c8d8.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "0692995106653d68ba73dd2394e09a6c83d3850aa81029d14c65375facf422f4",
+      "mask_sha256": "148f661d8fc588e16db619bcba42911e35a387539b02e9f3191c032e5fa9795c"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9e6021ef1856.jpg",
+      "group": "cashew/Data/Images/Anomaly/086.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9e6021ef1856.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "55b5b61f144016955c76981448d2df546d168f4e0ab03d35767bd8fe01864e60",
+      "mask_sha256": "c6d024f50aa49eaafa2b6d18e2902bc01f5d9a4f9c6407d07e1bc6f2223a26ec"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/9ed168f199ab.jpg",
+      "group": "cashew/Data/Images/Anomaly/010.JPG",
+      "truth": "defect",
+      "mask": "test/defect/9ed168f199ab.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "097a1e896fe72e46172d059f613cfbd7b95748a8c6080b4ef26b184af686db0c",
+      "mask_sha256": "1f80c83244ac86f0c4e74cb25baaec2490070e9f840237c1b96729dfa5a04f9d"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/a076c124ef9e.jpg",
+      "group": "cashew/Data/Images/Anomaly/014.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a076c124ef9e.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "6480685c4fb8abae24ba05f68846824d9bc50520f207841ba6314070106ad748",
+      "mask_sha256": "3a2c445929c8818fde89a53c0f1733fa7bb0c39edef5a605ce3aebb7d251840b"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/a3c6de84a269.jpg",
+      "group": "cashew/Data/Images/Anomaly/046.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a3c6de84a269.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "129e2ad0414b654ee200de6a60629242c5855a8aab3edcc6b8b4161ffb573204",
+      "mask_sha256": "fd4f053f32236b8938ab3e26ea1a988de8fd94e660376cf994481ad5041e2e25"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/a3dc59825936.jpg",
+      "group": "cashew/Data/Images/Anomaly/054.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a3dc59825936.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "28a7d78011dda969a047c43fe4d7b77adc28e1d4dae08201791f52f78ef73ba6",
+      "mask_sha256": "79ba97120feb83831336e66b05bbc401b6d161a0b1d464964da2ebfafb625259"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/a478da484573.jpg",
+      "group": "cashew/Data/Images/Anomaly/065.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a478da484573.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "da010d69a70ccd8d2b68c5170f1330fe440ef91d95d99b9a17f54e1462744c72",
+      "mask_sha256": "19f632f6d590007c2d9592167b38d93226dd194f86890f4124a89f998f0f3dde"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/a5bd93748ede.jpg",
+      "group": "cashew/Data/Images/Anomaly/053.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a5bd93748ede.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "a8a78c492c98f87da21bbf4155311ede574403477a8d3a14fb7d83c2e87fae20",
+      "mask_sha256": "0c390fa7775c0e7a48e6b323b65464fc9e009006aed9fd447d5de627dbeae6df"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/a90d28e7e4e4.jpg",
+      "group": "cashew/Data/Images/Anomaly/045.JPG",
+      "truth": "defect",
+      "mask": "test/defect/a90d28e7e4e4.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "8e2d179dc4293e20a3610354fb33018c4717d12fdc68562b13444fa4a106739a",
+      "mask_sha256": "0834f06174bbab795d4ad080d9ff2d622569574ec412c34967749c395fecf714"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/aa214852f129.jpg",
+      "group": "cashew/Data/Images/Anomaly/069.JPG",
+      "truth": "defect",
+      "mask": "test/defect/aa214852f129.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "8563ea0f5b787c19274e4ec865d226ac09605542f7f003f13f0c7bb593590151",
+      "mask_sha256": "9a260b53c0af16972329aa5876493cd87baab9c55ee43228f6b1a3b3d0b3af09"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/add9f4b99f8a.jpg",
+      "group": "cashew/Data/Images/Anomaly/009.JPG",
+      "truth": "defect",
+      "mask": "test/defect/add9f4b99f8a.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "1de23d3918040a75681172c92be8c8d7730ea0858511fd4c5213e63ce667b86a",
+      "mask_sha256": "716206d62bb28b3d15132811b081f79d18069bb87b574b54aca48a71c18479c0"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/b020bbf738c0.jpg",
+      "group": "cashew/Data/Images/Anomaly/038.JPG",
+      "truth": "defect",
+      "mask": "test/defect/b020bbf738c0.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "716ff0c1dbab230797aab0299b4d7e97286e53f38f0ef8202a77e1f5f1039a0f",
+      "mask_sha256": "3e11bb0bfda14497303c983fad86903f2444cba9d8b68eac1844ac3394ec7dbc"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/bc7fce3e4804.jpg",
+      "group": "cashew/Data/Images/Anomaly/039.JPG",
+      "truth": "defect",
+      "mask": "test/defect/bc7fce3e4804.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "392759bb3d41ab7b655e1e43662116f31ab326838c1e0a8785feed505faf82aa",
+      "mask_sha256": "804483b4edd7022ed3cbf46abbef2a2b712d8c186419aabac08a6a68d27c35b5"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/c3b02b3eed29.jpg",
+      "group": "cashew/Data/Images/Anomaly/057.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c3b02b3eed29.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "ad811220191260bbe24a935c22bb8e036e08357a2d0ef5632ac47ae812c6da49",
+      "mask_sha256": "75f3e427a6892517d1e45627db4b3702dc89e9f7afb718e716b82b5537456f9e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/c7555cb808f8.jpg",
+      "group": "cashew/Data/Images/Anomaly/097.JPG",
+      "truth": "defect",
+      "mask": "test/defect/c7555cb808f8.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "efe707ec993500470947b4e03df45d1eb630d99452b17ba2681de2f9fc41a862",
+      "mask_sha256": "07902b045e87f74e2d75db4e59e0418df03d7ae6902b36d209b5ae3891ee300e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/cd4086cbf0e8.jpg",
+      "group": "cashew/Data/Images/Anomaly/049.JPG",
+      "truth": "defect",
+      "mask": "test/defect/cd4086cbf0e8.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "abd6940583cb435c246a9f30c71eed10d9bd7f58c10bd419e0fc80ddfb9afe1c",
+      "mask_sha256": "e58f2107b2877869fd317817a8a20e1073f8d6a941030eea962e7f9ed800f385"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/ce3eaf8ddf04.jpg",
+      "group": "cashew/Data/Images/Anomaly/016.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ce3eaf8ddf04.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "dfecbed137813a7ff810d9d2780e685d630e511d3e5529a3e8188d40cf7b116b",
+      "mask_sha256": "caf93d03a84f06de5330f6aacf32ebdfc6fe444fe653cb67afa4ae96bc6de717"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/cf8771a0f2a4.jpg",
+      "group": "cashew/Data/Images/Anomaly/070.JPG",
+      "truth": "defect",
+      "mask": "test/defect/cf8771a0f2a4.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "af46b61bf22fcf80d139251946d30310aad1858f35585ed33009e18d806112c4",
+      "mask_sha256": "2644698922fba7aac16a8d41e8efa8c05356a97ef7be28d0f0a109fa9d880469"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/d5bf6c144d13.jpg",
+      "group": "cashew/Data/Images/Anomaly/001.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d5bf6c144d13.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "1ed3b61cb81c75ffebf65bb8cbf49282f488ad634846b78c039b429c9aea61af",
+      "mask_sha256": "96a1c124fb9b6ab92cff87432577c8ea54f2f76406f34e2f07275fb3d116cf7e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/d883b44dff3e.jpg",
+      "group": "cashew/Data/Images/Anomaly/077.JPG",
+      "truth": "defect",
+      "mask": "test/defect/d883b44dff3e.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "7bf16d2a67baa3419d3ccc4e84d34232731a8235668f1eea0e40a704e17081d7",
+      "mask_sha256": "ab0f6bad3ee2d7894fe3c2141a3dad249930e6bcf346f07f7f83d2d272dc13e9"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/da40a68adbbf.jpg",
+      "group": "cashew/Data/Images/Anomaly/078.JPG",
+      "truth": "defect",
+      "mask": "test/defect/da40a68adbbf.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "cb3caf32e8ed901c0c793a0810d721739e8b36bd7363504f0c47df3b7d16cbae",
+      "mask_sha256": "4e804a2db9bc9c9a256b4ca74bf52fccac33d7f2e89aacc826dc7c533706b840"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/dd4ebcb7ec2c.jpg",
+      "group": "cashew/Data/Images/Anomaly/025.JPG",
+      "truth": "defect",
+      "mask": "test/defect/dd4ebcb7ec2c.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "642685d7e32f6c6ce52b6531eb183abed50b813a3f731f23e4254fd179a408cb",
+      "mask_sha256": "70a64ce0233d4d621b190d2e2544e8360edcd27473d529474e8773c33a695695"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/de90cab9b40c.jpg",
+      "group": "cashew/Data/Images/Anomaly/095.JPG",
+      "truth": "defect",
+      "mask": "test/defect/de90cab9b40c.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "977a9bbd36a97c135fb04ede695d01ae7ea5842526482ea4c8e16991bf0c5638",
+      "mask_sha256": "93ff01cfba76e937b64877275e3d4fa52436df73fae3fedf77c1822992cf67f3"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/e544e206e17e.jpg",
+      "group": "cashew/Data/Images/Anomaly/098.JPG",
+      "truth": "defect",
+      "mask": "test/defect/e544e206e17e.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "12c87f3bc3a5f5ada71344c3a64e4f02f50db696c0e76f035d9a3b38b0afcfac",
+      "mask_sha256": "de2b2469796060d62298f18177c7b32b4770d7eb1e61fb2b36834cae7b3851cd"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/eb237ef54c99.jpg",
+      "group": "cashew/Data/Images/Anomaly/028.JPG",
+      "truth": "defect",
+      "mask": "test/defect/eb237ef54c99.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "f8f2281ab983cbeb9cb650ffe437b81642df1565764d2c7675ff173788bf1008",
+      "mask_sha256": "21679191a1cd819cfc0558328a8b18dc9194cbe26fd26ade4c612efc5a4ad095"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/f262157a7c8a.jpg",
+      "group": "cashew/Data/Images/Anomaly/032.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f262157a7c8a.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "fd78e36ad21b32a65ac940279be55cf8817cdaa05d55be17e0987c40acf614d0",
+      "mask_sha256": "d3507fddd49a35dae8ac227938731e2370f57d0497be8313ef53dc41cfeee936"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/f4170fab522c.jpg",
+      "group": "cashew/Data/Images/Anomaly/030.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f4170fab522c.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "ec1295138bd464c739c1d54b4fb502cf45cbeb79b69101ce8be8cb29eacb7a2c",
+      "mask_sha256": "393e6432fb0cbfd80c0471ecb3539fddbd18318640cb3d37265133e455b2a206"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/f46dffdfa476.jpg",
+      "group": "cashew/Data/Images/Anomaly/034.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f46dffdfa476.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "84ff5d59f3e24419625f495f28bc9e0827b6ff7a24e4d047cda4f19b81f310b1",
+      "mask_sha256": "d38fb1d997765d29815df1f62b75165b2da22fdd68b90fe598e036cab09f863e"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/f61e9f8f673d.jpg",
+      "group": "cashew/Data/Images/Anomaly/040.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f61e9f8f673d.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "e62b1b12714fca373b124aa309f934b5fd7073049558a55c75cdc88a0d5e6c28",
+      "mask_sha256": "a66203a514ef930ebc3e684925db39a0527f6ad07804dcc8c7ab28a0ff75ce08"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/f7966b26167f.jpg",
+      "group": "cashew/Data/Images/Anomaly/064.JPG",
+      "truth": "defect",
+      "mask": "test/defect/f7966b26167f.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "80d1c1f5eae37620d5e072c89f6f9ab593ba92d2749892a49ab022323c6b1959",
+      "mask_sha256": "684c2822429cedf6de293ddf0f370cb37fe6764410bdd7ad55bd4f4ef10e09fb"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/fb7b76493ada.jpg",
+      "group": "cashew/Data/Images/Anomaly/059.JPG",
+      "truth": "defect",
+      "mask": "test/defect/fb7b76493ada.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "56f45eaca3c8b8e9cc7641e1216adf60055779e1a5ace2a5507959a6e019b089",
+      "mask_sha256": "ee372ffb97707548f22881cd2e6f5dc3f6b29e863cce65342533b5a62d8d1865"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/fcd2e7ea068e.jpg",
+      "group": "cashew/Data/Images/Anomaly/088.JPG",
+      "truth": "defect",
+      "mask": "test/defect/fcd2e7ea068e.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "2b0ac194c98338f44b5b3ebf3fe9e96b955b0a9cb2745b5e4f6005b75a677b20",
+      "mask_sha256": "323a9096d5bbb9c1dcdb9cac27887f274efb9176915fe56e36a8ebd7e6e93808"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/ff1eb372aabc.jpg",
+      "group": "cashew/Data/Images/Anomaly/058.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ff1eb372aabc.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "c765753d3b3f06de90428ee947f4ec5f51ee3baaacd10ff6dcd23ce533474432",
+      "mask_sha256": "0391704c40bf9496830d894739088b8f85ed52b3821e03a3e2515cfcb36e7bf8"
+    },
+    {
+      "product": "cashew",
+      "role": "test",
+      "image": "test/defect/ff76665e2008.jpg",
+      "group": "cashew/Data/Images/Anomaly/044.JPG",
+      "truth": "defect",
+      "mask": "test/defect/ff76665e2008.png",
+      "family": "cashew",
+      "shape": [
+        1176,
+        1274
+      ],
+      "sha256": "0ff644948f103d0a81d7d46e569e8f95d23c48bd5ef4c9f9c391bf75964e7bae",
+      "mask_sha256": "5aadc50844bd885c9d0a457f032610b0b4dbb463f8e9cb4ba4fac3adf375e4ad"
+    }
+  ],
+  "calibration": [
+    {
+      "image": "validation/good/05a60f297059.jpg",
+      "scores": {
+        "coarse": 0.13134680592977419,
+        "one": 0.15843726449259898,
+        "bank": 0.1361821305188464,
+        "fusion": 0.11370839401170975,
+        "text": -0.004227887839078903
+      }
+    },
+    {
+      "image": "validation/good/0ea22149dbdc.jpg",
+      "scores": {
+        "coarse": 0.15166510391707827,
+        "one": 0.15520946327142598,
+        "bank": 0.12506639862024202,
+        "fusion": 0.12331694441779358,
+        "text": -0.0010999888181686401
+      }
+    },
+    {
+      "image": "validation/good/108ded7f6fee.jpg",
+      "scores": {
+        "coarse": 0.12674452587053542,
+        "one": 0.1395261883281353,
+        "bank": 0.10835232608383749,
+        "fusion": 0.09237178224252492,
+        "text": -0.006595198065042496
+      }
+    },
+    {
+      "image": "validation/good/139d20a5b447.jpg",
+      "scores": {
+        "coarse": 0.12223995808602833,
+        "one": 0.13666934778959286,
+        "bank": 0.11328765500064303,
+        "fusion": 0.09322049686821496,
+        "text": -0.007374882698059082
+      }
+    },
+    {
+      "image": "validation/good/19c99a54344c.jpg",
+      "scores": {
+        "coarse": 0.16111895387492528,
+        "one": 0.15339771521891035,
+        "bank": 0.1237396966756844,
+        "fusion": 0.1203228128029079,
+        "text": -0.0031412504613399506
+      }
+    },
+    {
+      "image": "validation/good/2161ca7e414c.jpg",
+      "scores": {
+        "coarse": 0.11014174238392492,
+        "one": 0.11842291997518481,
+        "bank": 0.09377086453321504,
+        "fusion": 0.08767303851682966,
+        "text": -0.007806155830621719
+      }
+    },
+    {
+      "image": "validation/good/236ab0bf3b1b.jpg",
+      "scores": {
+        "coarse": 0.17523335283849298,
+        "one": 0.19199564653198894,
+        "bank": 0.15038883667893527,
+        "fusion": 0.14399878962374316,
+        "text": 0.001227777632998257
+      }
+    },
+    {
+      "image": "validation/good/29a74fb5c203.jpg",
+      "scores": {
+        "coarse": 0.1642588970319527,
+        "one": 0.181737484637557,
+        "bank": 0.17399707091290775,
+        "fusion": 0.1440727540814295,
+        "text": 0.00023721903562545776
+      }
+    },
+    {
+      "image": "validation/good/3347523b4f6c.jpg",
+      "scores": {
+        "coarse": 0.12089752951046316,
+        "one": 0.1516743812982629,
+        "bank": 0.10783641735409819,
+        "fusion": 0.09841369773919989,
+        "text": -0.0033753514233067997
+      }
+    },
+    {
+      "image": "validation/good/352060b85124.jpg",
+      "scores": {
+        "coarse": 0.12468854133494017,
+        "one": 0.16938128449567935,
+        "bank": 0.11365429689062805,
+        "fusion": 0.11169573746439887,
+        "text": -0.0004688910117781744
+      }
+    },
+    {
+      "image": "validation/good/39edf7bd88f5.jpg",
+      "scores": {
+        "coarse": 0.16341261647459937,
+        "one": 0.16750506148105715,
+        "bank": 0.11738912652178508,
+        "fusion": 0.11856605471452562,
+        "text": -0.001009620726108551
+      }
+    },
+    {
+      "image": "validation/good/3c4f8bdb3012.jpg",
+      "scores": {
+        "coarse": 0.13295027559123387,
+        "one": 0.15713554493537762,
+        "bank": 0.12396649134958662,
+        "fusion": 0.11138538743664579,
+        "text": -0.003519684076309204
+      }
+    },
+    {
+      "image": "validation/good/41526f8e4a54.jpg",
+      "scores": {
+        "coarse": 0.1379182327811311,
+        "one": 0.13901066266727158,
+        "bank": 0.11477899892119373,
+        "fusion": 0.09850095212459564,
+        "text": -0.0009468233258259006
+      }
+    },
+    {
+      "image": "validation/good/43789cdbb23d.jpg",
+      "scores": {
+        "coarse": 0.17484370837124383,
+        "one": 0.17990090825208804,
+        "bank": 0.13714224876972234,
+        "fusion": 0.1254888438596958,
+        "text": -0.007657717913389206
+      }
+    },
+    {
+      "image": "validation/good/4adc1360d008.jpg",
+      "scores": {
+        "coarse": 0.11514553400438006,
+        "one": 0.1448118413185201,
+        "bank": 0.10432681609399436,
+        "fusion": 0.08826386410652137,
+        "text": -0.0064415745209993385
+      }
+    },
+    {
+      "image": "validation/good/519b1d6365f7.jpg",
+      "scores": {
+        "coarse": 0.22105823448154985,
+        "one": 0.1553806430864625,
+        "bank": 0.13272535355716217,
+        "fusion": 0.13915173382293888,
+        "text": -0.0030876807868480682
+      }
+    },
+    {
+      "image": "validation/good/528c2e421fdb.jpg",
+      "scores": {
+        "coarse": 0.14744938932722662,
+        "one": 0.16349925918550026,
+        "bank": 0.11114542717795546,
+        "fusion": 0.11198774307239347,
+        "text": -0.0007788240455272721
+      }
+    },
+    {
+      "image": "validation/good/539843fca265.jpg",
+      "scores": {
+        "coarse": 0.1654255025815673,
+        "one": 0.1790076385184032,
+        "bank": 0.14234714032854975,
+        "fusion": 0.12925553935148368,
+        "text": -0.0022450238125535046
+      }
+    },
+    {
+      "image": "validation/good/53ef8fd61556.jpg",
+      "scores": {
+        "coarse": 0.1372927080203847,
+        "one": 0.15869420212579938,
+        "bank": 0.12419089661320536,
+        "fusion": 0.11064588224015585,
+        "text": -0.008693892508745193
+      }
+    },
+    {
+      "image": "validation/good/5e719298e1c2.jpg",
+      "scores": {
+        "coarse": 0.1596138287426495,
+        "one": 0.19643319361820455,
+        "bank": 0.17262161732083414,
+        "fusion": 0.14255823885522237,
+        "text": 0.0019961736710151523
+      }
+    },
+    {
+      "image": "validation/good/69dd1481691e.jpg",
+      "scores": {
+        "coarse": 0.14395416237232161,
+        "one": 0.2025356250020062,
+        "bank": 0.1325198947111281,
+        "fusion": 0.11814661923705078,
+        "text": -0.008499285206198692
+      }
+    },
+    {
+      "image": "validation/good/6e84e2831981.jpg",
+      "scores": {
+        "coarse": 0.22095924970216868,
+        "one": 0.15794012495657292,
+        "bank": 0.10904427236173211,
+        "fusion": 0.1249896466459443,
+        "text": -0.004753421992063522
+      }
+    },
+    {
+      "image": "validation/good/709453896059.jpg",
+      "scores": {
+        "coarse": 0.1977265027419823,
+        "one": 0.16388966397541324,
+        "bank": 0.12689605723248748,
+        "fusion": 0.14419251057978083,
+        "text": -0.005223136395215988
+      }
+    },
+    {
+      "image": "validation/good/79429f481d1a.jpg",
+      "scores": {
+        "coarse": 0.12743910624668364,
+        "one": 0.14052328185700788,
+        "bank": 0.1146012288404674,
+        "fusion": 0.10879277119912752,
+        "text": -0.0025934055220426582
+      }
+    },
+    {
+      "image": "validation/good/81aa9bc6a48a.jpg",
+      "scores": {
+        "coarse": 0.15152051445187592,
+        "one": 0.15069588964305272,
+        "bank": 0.13474292553416112,
+        "fusion": 0.13548208137110965,
+        "text": 0.0025127793821256334
+      }
+    }
+  ],
+  "thresholds": {
+    "coarse": 0.22105823448154985,
+    "one": 0.2025356250020062,
+    "bank": 0.17399707091290775,
+    "fusion": 0.14419251057978083,
+    "text": 0.0025127793821256334
+  },
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "resolution": 128,
+  "paired": false
+}
